@@ -40,3 +40,4 @@
 ## [2026-11-08] ingest | 150_261010副业SC精华《不会写代码，烧了1300亿Token把App送上App-Store：从个体户、软著、备案到提审，0-1开发5万字全流程》_derep -> no-code-app-store-publishing.md, ai-no-code-mini-app-productization.md, ai-coding-session-discipline.md
 ## [2026-11-08] ingest | 151_261010副业SC精华《复盘分享：「高性价比人生指南」衍生网站，一周-8k+-用户》_derep -> open-source-derivative-tool-site.md, indie-site-traffic-channel-decomposition.md, china-facing-site-mobile-perf-and-homescreen.md
 ## [2026-11-08] ingest | 152_261010副业SC精华《学习刘小排老师课程之后，如何跑出第一批订单》_derep -> seo-geo-first-paid-customers-playbook.md, site-professionalism-and-conversion-audit.md
+## [2026-11-08] ingest | 153_261010副业SC精华《教辅做了三个月卖了1000元，给自己做的拼豆图纸，半个月卖了6000多》_derep -> ai-content-product-payment-motivation.md, virtual-goods-business-selection.md
