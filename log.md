@@ -34,3 +34,6 @@
 ## [2026-11-08] ingest | 132_261012副业SC精华《律师嫌6万多的案子太小不接，我用AI为自己维权了8个月，最后拿到67,555元赔付》_derep -> ai-assisted-self-help-legal-claim.md, insurance-claim-first-offer-tactics.md, ai-long-running-case-file-handoff.md
 ## [2026-11-08] ingest | 133_261012副业SC精华《看完超级标-19，补一个我-X-3000-多粉、没开通创作收益，一个半月如何做到收入5-万案例》_derep -> x-low-follower-invite-reward-monetization.md, telegram-group-staged-support.md
 ## [2026-11-08] ingest | 146_261010副业SC精华《03年生写老年赛道，单账号纯赞赏2万：我如何从煽情文走向长期内容》_derep -> silver-haired-content-audience-and-tips.md, codex-silver-haired-content-workflow.md
+## [2026-11-08] ingest | 147_261010副业SC精华《2026-AI-自媒体-2-个账号商单破-20w，复盘来时路》_derep -> ai-content-account-pivot.md, ai-content-sponsorship-and-niche.md, ip-to-paid-ai-service.md
+## [2026-11-08] ingest | 148_261010副业SC精华《【超级标19】X-中文-AI-自媒体》_derep -> x-chinese-ai-content-opportunity.md, x-account-monetization-safety.md
+## [2026-11-08] ingest | 149_261010副业SC精华《【超级标20】行业-AI-工作台》_derep -> industry-ai-workbench-productization.md, focused-single-point-ai-workbench.md, ai-workbench-encapsulation-standard.md
