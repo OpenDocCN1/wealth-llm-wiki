@@ -37,3 +37,4 @@
 ## [2026-11-08] ingest | 147_261010副业SC精华《2026-AI-自媒体-2-个账号商单破-20w，复盘来时路》_derep -> ai-content-account-pivot.md, ai-content-sponsorship-and-niche.md, ip-to-paid-ai-service.md
 ## [2026-11-08] ingest | 148_261010副业SC精华《【超级标19】X-中文-AI-自媒体》_derep -> x-chinese-ai-content-opportunity.md, x-account-monetization-safety.md
 ## [2026-11-08] ingest | 149_261010副业SC精华《【超级标20】行业-AI-工作台》_derep -> industry-ai-workbench-productization.md, focused-single-point-ai-workbench.md, ai-workbench-encapsulation-standard.md
+## [2026-11-08] ingest | 150_261010副业SC精华《不会写代码，烧了1300亿Token把App送上App-Store：从个体户、软著、备案到提审，0-1开发5万字全流程》_derep -> no-code-app-store-publishing.md, ai-no-code-mini-app-productization.md, ai-coding-session-discipline.md
