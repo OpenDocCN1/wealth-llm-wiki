@@ -41,3 +41,5 @@
 ## [2026-11-08] ingest | 151_261010副业SC精华《复盘分享：「高性价比人生指南」衍生网站，一周-8k+-用户》_derep -> open-source-derivative-tool-site.md, indie-site-traffic-channel-decomposition.md, china-facing-site-mobile-perf-and-homescreen.md
 ## [2026-11-08] ingest | 152_261010副业SC精华《学习刘小排老师课程之后，如何跑出第一批订单》_derep -> seo-geo-first-paid-customers-playbook.md, site-professionalism-and-conversion-audit.md
 ## [2026-11-08] ingest | 153_261010副业SC精华《教辅做了三个月卖了1000元，给自己做的拼豆图纸，半个月卖了6000多》_derep -> ai-content-product-payment-motivation.md, virtual-goods-business-selection.md
+## [2026-11-08] ingest | 154_261010副业SC精华《（3-万字超干货）AI贴图号踩坑实录：爆10w+后账号被限，重构人机协作内容全流程｜附SOP&工具包&插件》_derep -> tietu-human-machine-collaboration-sop.md, wechat-traffic-master-throttling-recovery.md, tietu-traffic-master-monetization.md
+## [2026-11-08] ingest | 156_261009副业SC精华《从百万、千万到参与过亿项目：我的心理IP创业复盘》_derep -> content-course-business-scaling-stages.md, content-course-offline-conversion-mechanisms.md

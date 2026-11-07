@@ -1,3 +1,10 @@
+---
+compiled: true
+pages:
+- tietu-human-machine-collaboration-sop.md
+- tietu-traffic-master-monetization.md
+- wechat-traffic-master-throttling-recovery.md
+---
 # 一次十二点九万次曝光后的翻车与重做：贴图号从机器包办改为人机配合｜附流程手册、提示词、插件和避坑表
 
 261002 副业 SC 精编
