@@ -290,3 +290,4 @@
 ## [2026-11-09] ingest | 20230418_052_derep -> wechat-moments-seven-figure-archive.md, logical-thread-moments-posting.md, private-domain-cultivation-operation.md
 ## [2026-11-09] ingest | 20230418_053_derep -> douyin-yuque-pending-source-archive.md
 ## [2026-11-09] ingest | 20230418_054_derep -> douyin-blind-box-live-arbitrage.md
+## [2026-11-09] ingest | 20230418_055_derep -> douyin-book-short-video-paid-traffic-playbook.md, viral-content-decomposition-method.md
