@@ -263,3 +263,4 @@
 ## [2026-11-09] ingest | 20230418_025_derep -> money-mindset-four-rewrites.md, money-mindset-three-hearts.md, creator-lens-information-decoding.md
 ## [2026-11-09] ingest | 20230418_026_derep -> resource-inventory-project-selection.md, platform-demand-product-attribute-ip-paths.md
 ## [2026-11-09] ingest | 20230418_027_derep -> zero-resource-newbie-action-startup.md, resource-inventory-project-selection.md, playbook-filter-by-personal-fit.md
+## [2026-11-09] ingest | 20230418_028_derep -> newbie-mentor-three-year-feishu-archive.md, beginner-to-mentor-growth-loop.md
