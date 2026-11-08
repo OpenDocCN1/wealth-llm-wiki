@@ -236,3 +236,4 @@
 ## [2026-11-09] ingest | 20230328_174_derep -> etsy-newbie-entry-and-local-account-loop.md, etsy-registration-resource-and-workflow.md, etsy-risk-control-operation-and-appeal.md
 ## [2026-11-09] ingest | 202304 -> monthly-opportunity-analysis-report-202304.md, business-opportunity-intelligence-mining.md
 ## [2026-11-09] ingest | 20230418_000_derep -> longge-weekly-report-archive.md
+## [2026-11-09] ingest | 20230418_001_derep -> longge-weekly-report-archive.md
