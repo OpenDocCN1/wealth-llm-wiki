@@ -267,3 +267,4 @@
 ## [2026-11-09] ingest | 20230418_029_derep -> beifeng-programmer-first-side-project-archive.md, zero-resource-newbie-action-startup.md, fengxiangbiao-crowding-and-co-creation.md
 ## [2026-11-09] ingest | 20230418_030_derep -> hangyi-two-year-online-monetization-retrospective.md, growth-stage-discipline-and-traffic-efficiency.md
 ## [2026-11-09] ingest | 20230418_031_derep -> money-hidden-power-buffer-and-social-judgment.md, money-as-helping-others-value-exchange.md
+## [2026-11-09] ingest | 20230418_032_derep -> people-pleaser-boundary-building.md, ai-external-brain-for-emotional-decoding.md
