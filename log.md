@@ -259,3 +259,4 @@
 ## [2026-11-09] ingest | 20230418_021_derep -> fengxiangbiao-newbie-mindmap-guide.md, cohort-content-sedimentation-and-retrieval.md
 ## [2026-11-09] ingest | 20230418_022_derep -> indie-tool-mvp-passive-income-loop.md
 ## [2026-11-09] ingest | 20230418_023_derep -> chongqing-first-offline-meetup-and-local-group.md, offline-meetup-hosting-experience.md
+## [2026-11-09] ingest | 20230418_024_derep -> ai-content-community-collaboration-archive.md, community-matchmaking-trust-cost.md
