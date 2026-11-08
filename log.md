@@ -249,3 +249,4 @@
 ## [2026-11-09] ingest | 20230418_011_derep -> newbie-guide-yuque-pending-source-archive.md
 ## [2026-11-09] ingest | 20230418_012_derep -> newbie-money-first-week-feishu-archive.md
 ## [2026-11-09] ingest | 20230418_013_derep -> fengxiangbiao-crowding-and-co-creation.md, community-incentive-and-exposure-allocation.md
+## [2026-11-09] ingest | 20230418_014_derep -> money-community-7day-playbook-filter-archive.md, playbook-filter-by-personal-fit.md, resource-inventory-project-selection.md
