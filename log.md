@@ -265,3 +265,4 @@
 ## [2026-11-09] ingest | 20230418_027_derep -> zero-resource-newbie-action-startup.md, resource-inventory-project-selection.md, playbook-filter-by-personal-fit.md
 ## [2026-11-09] ingest | 20230418_028_derep -> newbie-mentor-three-year-feishu-archive.md, beginner-to-mentor-growth-loop.md
 ## [2026-11-09] ingest | 20230418_029_derep -> beifeng-programmer-first-side-project-archive.md, zero-resource-newbie-action-startup.md, fengxiangbiao-crowding-and-co-creation.md
+## [2026-11-09] ingest | 20230418_030_derep -> hangyi-two-year-online-monetization-retrospective.md, growth-stage-discipline-and-traffic-efficiency.md
