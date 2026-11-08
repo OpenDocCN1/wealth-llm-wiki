@@ -71,3 +71,4 @@
 ## [2026-11-08] ingest | 20230328_008_derep -> money-as-helping-others-value-exchange.md
 ## [2026-11-08] ingest | 20230328_009_derep -> effective-question-asking-standards.md
 ## [2026-11-08] ingest | 20230328_010_derep -> process-as-reward.md
+## [2026-11-08] ingest | 20230328_011_derep -> long-term-presence-credibility.md
