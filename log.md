@@ -272,3 +272,4 @@
 ## [2026-11-09] ingest | 20230418_034_derep -> ai-yuque-pending-source-archive.md
 ## [2026-11-09] ingest | 20230418_035_derep -> overseas-blog-affiliate-ai-content-production.md, overseas-blog-affiliate-ai-content-feishu-archive.md
 ## [2026-11-09] ingest | 20230418_036_derep -> gpt-employee-efficiency-yuque-archive.md, enterprise-ai-adoption-six-stages.md
+## [2026-11-09] ingest | 20230418_037_derep -> chatgpt-super-writer-bot-archive.md, chatgpt-batch-writing-automation-thresholds.md
