@@ -240,3 +240,4 @@
 ## [2026-11-09] ingest | 20230418_002_derep -> money-cognition-yuque-pending-source-archive.md
 ## [2026-11-09] ingest | 20230418_003_derep -> private-domain-cultivation-operation.md, private-domain-group-size-threshold.md, private-domain-existing-contact-reactivation.md
 ## [2026-11-09] ingest | 20230418_004_derep -> cofounder-selection-framework.md, startup-team-fatigue-diagnosis.md
+## [2026-11-09] ingest | 20230418_005_derep -> art-educator-creation-principles.md
