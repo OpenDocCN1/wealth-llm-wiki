@@ -251,3 +251,4 @@
 ## [2026-11-09] ingest | 20230418_013_derep -> fengxiangbiao-crowding-and-co-creation.md, community-incentive-and-exposure-allocation.md
 ## [2026-11-09] ingest | 20230418_014_derep -> money-community-7day-playbook-filter-archive.md, playbook-filter-by-personal-fit.md, resource-inventory-project-selection.md
 ## [2026-11-09] ingest | 20230418_015_derep -> intel-signal-to-paid-validation.md, group-sale-launch-playbook.md, wechat-article-title-traffic-and-lead-magnet.md
+## [2026-11-09] ingest | 20230418_016_derep -> paid-community-co-learning-playbook.md
