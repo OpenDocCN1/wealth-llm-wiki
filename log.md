@@ -287,3 +287,4 @@
 ## [2026-11-09] ingest | 20230418_049_derep -> nft-launch-new-subscription-archive.md, nft-launch-new-low-barrier-entry.md
 ## [2026-11-09] ingest | 20230418_050_derep -> satellite-yuque-pending-source-archive.md
 ## [2026-11-09] ingest | 20230418_051_derep -> wechat-account-startup-review.md, wechat-article-title-traffic-and-lead-magnet.md
+## [2026-11-09] ingest | 20230418_052_derep -> wechat-moments-seven-figure-archive.md, logical-thread-moments-posting.md, private-domain-cultivation-operation.md
