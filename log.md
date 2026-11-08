@@ -205,3 +205,4 @@
 ## [2026-11-08] ingest | 20230328_143_derep -> wedding-account-douyin-search-leads.md
 ## [2026-11-08] ingest | 20230328_144_derep -> douyin-niche-high-ticket-livestream-playbook.md, wenwan-category-whitelist-and-quality-base.md, qianchuan-low-budget-niche-livestream-bidding.md
 ## [2026-11-08] ingest | 20230328_145_derep -> douyin-resource-account-operation-archive.md, satellite-yuque-pending-source-archive.md
+## [2026-11-08] ingest | 20230328_146_derep -> short-drama-cps-low-barrier-playbook.md, short-drama-cps-qinghuan-feishu-archive.md
