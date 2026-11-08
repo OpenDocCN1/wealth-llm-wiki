@@ -302,3 +302,4 @@
 ## [2026-11-09] ingest | 20230418_063_derep -> xiaohongshu-avatar-wallpaper-monetization-archive.md
 ## [2026-11-09] ingest | 20230418_064_derep -> offline-physical-pending-source-archive.md
 ## [2026-11-09] ingest | 20230418_065_derep -> physical-store-acquisition-ten-rules.md
+## [2026-11-09] ingest | 20230418_066_derep -> kuaituantuan-yuque-intro-archive.md, kuaituantuan-wechat-group-buying-playbook.md
