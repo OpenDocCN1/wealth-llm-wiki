@@ -192,3 +192,4 @@
 ## [2026-11-08] ingest | 20230328_130_derep -> chatgpt-plugins-launch-internet-access-archive.md, llm-impact-underestimation.md
 ## [2026-11-08] ingest | 20230328_131_derep -> aigc-pain-point-entry-and-monetization-paths.md, ai-ppt-order-sop.md
 ## [2026-11-08] ingest | 20230328_132_derep -> chatgpt-plugin-traffic-entry-rewrite.md
+## [2026-11-08] ingest | 20230328_133_derep -> chatgpt-browser-extension-ecosystem.md, chatgpt-prompt-tool-saas-and-overseas-product.md
