@@ -235,3 +235,4 @@
 ## [2026-11-09] ingest | 20230328_173_derep -> medical-accompaniment-monetization-11-methods.md, medical-accompaniment-practitioner-risk-and-emotional-labor.md
 ## [2026-11-09] ingest | 20230328_174_derep -> etsy-newbie-entry-and-local-account-loop.md, etsy-registration-resource-and-workflow.md, etsy-risk-control-operation-and-appeal.md
 ## [2026-11-09] ingest | 202304 -> monthly-opportunity-analysis-report-202304.md, business-opportunity-intelligence-mining.md
+## [2026-11-09] ingest | 20230418_000_derep -> longge-weekly-report-archive.md
