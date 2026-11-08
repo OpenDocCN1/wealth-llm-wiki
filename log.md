@@ -199,3 +199,4 @@
 ## [2026-11-08] ingest | 20230328_137_derep -> chatgpt-video-account-10day-archive.md, chatgpt-video-account-cold-start-and-monetization.md
 ## [2026-11-08] ingest | 20230328_138_derep -> huang-yiseng-parenting-community-archive.md, parenting-community-zero-to-one-basics.md
 ## [2026-11-08] ingest | 20230328_139_derep -> wechat-channels-commerce-efficiency-feishu-archive.md, wechat-channels-commerce-efficiency-playbook.md, wechat-channels-account-decomposition-table.md
+## [2026-11-08] ingest | 20230328_140_derep -> english-parenting-booklist-account-playbook.md, cross-language-content-migration-originality.md
