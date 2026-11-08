@@ -297,3 +297,4 @@
 ## [2026-11-09] ingest | 20230418_060_derep -> book-yuque-pending-source-archive.md
 ## [2026-11-09] ingest | 20230418_061_derep -> xiaohongshu-private-message-diversion-archive.md, xiaohongshu-private-message-diversion-playbook.md
 ## [2026-11-09] ingest | 20230418_062_derep -> data-driven-ecommerce-selection-ranking.md
+## [2026-11-09] ingest | 20230328_072_derep -> zhihu-hotspot-keyword-hijack-playbook.md
