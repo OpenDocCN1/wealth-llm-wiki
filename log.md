@@ -256,3 +256,5 @@
 ## [2026-11-09] ingest | 20230418_018_derep -> money-community-one-week-5000-archive.md, paid-community-entry-and-circle-strategy.md
 ## [2026-11-09] ingest | 20230418_019_derep -> money-skills-yuque-pending-source-archive.md
 ## [2026-11-09] ingest | 20230418_020_derep -> feishu-mcn-business-solutions-archive.md
+## [2026-11-09] ingest | 20230418_021_derep -> fengxiangbiao-newbie-mindmap-guide.md, cohort-content-sedimentation-and-retrieval.md
+## [2026-11-09] ingest | 20230418_022_derep -> indie-tool-mvp-passive-income-loop.md
