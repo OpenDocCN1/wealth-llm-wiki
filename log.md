@@ -227,3 +227,4 @@
 ## [2026-11-08] ingest | 20230328_165_derep -> mini-program-passive-income-archive.md, wechat-mini-program-search-matrix-traffic.md
 ## [2026-11-08] ingest | 20230328_166_derep -> bank-month-end-deposit-arbitrage.md
 ## [2026-11-08] ingest | 20230328_167_derep -> xianyu-secondhand-book-six-license-archive.md
+## [2026-11-08] ingest | 20230328_168_derep -> mmorpg-blockbuster-monetization-archive.md, mmorpg-traffic-pool-monetization-entry-points.md
