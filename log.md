@@ -225,3 +225,4 @@
 ## [2026-11-08] ingest | 20230328_163_derep -> kuaishou-unmanned-live-knowledge-payment-case.md, unmanned-live-stream-matrix.md
 ## [2026-11-08] ingest | 20230328_164_derep -> other-yuque-second-pending-source-archive.md, other-yuque-pending-source-archive.md
 ## [2026-11-08] ingest | 20230328_165_derep -> mini-program-passive-income-archive.md, wechat-mini-program-search-matrix-traffic.md
+## [2026-11-08] ingest | 20230328_166_derep -> bank-month-end-deposit-arbitrage.md
