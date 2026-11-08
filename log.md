@@ -219,3 +219,4 @@
 ## [2026-11-08] ingest | 20230328_157_derep -> personal-finance-beginner-framework.md
 ## [2026-11-08] ingest | 20230328_158_derep -> gold-investment-newbie-entry-feishu-archive.md
 ## [2026-11-08] ingest | 20230328_159_derep -> personal-finance-beginner-framework.md, personal-financial-statement-model.md, bookkeeping-habit-formation.md
+## [2026-11-08] ingest | 20230328_160_derep -> knowledge-payment-yuque-pending-source-archive.md
