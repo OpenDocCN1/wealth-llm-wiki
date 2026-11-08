@@ -211,3 +211,4 @@
 ## [2026-11-08] ingest | 20230328_149_derep -> book-yuque-pending-source-archive.md
 ## [2026-11-08] ingest | 20230328_150_derep -> xiaohongshu-content-marketing-roi-case.md, xiaohongshu-acquisition-channel-matrix.md, paid-acquisition-unit-economics.md
 ## [2026-11-08] ingest | 20230328_151_derep -> xiaohongshu-comment-mining-demand-signal.md, xiaohongshu-monetization-quadrant-and-cases.md, xiaohongshu-sample-analysis-and-anomaly-reading.md
+## [2026-11-08] ingest | 20230328_152_derep -> offline-physical-pending-source-archive.md
