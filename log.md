@@ -253,3 +253,4 @@
 ## [2026-11-09] ingest | 20230418_015_derep -> intel-signal-to-paid-validation.md, group-sale-launch-playbook.md, wechat-article-title-traffic-and-lead-magnet.md
 ## [2026-11-09] ingest | 20230418_016_derep -> paid-community-co-learning-playbook.md
 ## [2026-11-09] ingest | 20230418_017_derep -> longge-service-account-novice-entry.md, cohort-content-sedimentation-and-retrieval.md, community-participation-motivation-layers.md
+## [2026-11-09] ingest | 20230418_018_derep -> money-community-one-week-5000-archive.md, paid-community-entry-and-circle-strategy.md
