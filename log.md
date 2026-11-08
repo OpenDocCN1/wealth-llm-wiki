@@ -57,3 +57,4 @@
 ## [2026-11-08] ingest | 20230207_07_derep -> longge-weekly-report-archive.md, growth-anxiety-to-value-creation.md, strategy-and-loss-prevention-playbook.md
 ## [2026-11-08] ingest | 20230207_08_derep -> longge-weekly-report-archive.md, labor-contract-dispute-defense.md, high-net-worth-client-sales-diagnosis.md
 ## [2026-11-08] ingest | 20230207_09_derep -> longge-weekly-report-archive.md, daily-writing-compounding-system.md, resource-inventory-project-selection.md
+## [2026-11-08] ingest | 20230207_10_derep -> longge-weekly-report-archive.md
