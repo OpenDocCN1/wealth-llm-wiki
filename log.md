@@ -203,3 +203,4 @@
 ## [2026-11-08] ingest | 20230328_141_derep -> douyin-yuque-pending-source-archive.md
 ## [2026-11-08] ingest | 20230328_142_derep -> unmanned-live-stream-2m-monthly-case-archive.md, unmanned-live-stream-matrix.md
 ## [2026-11-08] ingest | 20230328_143_derep -> wedding-account-douyin-search-leads.md
+## [2026-11-08] ingest | 20230328_144_derep -> douyin-niche-high-ticket-livestream-playbook.md, wenwan-category-whitelist-and-quality-base.md, qianchuan-low-budget-niche-livestream-bidding.md
