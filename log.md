@@ -66,3 +66,5 @@
 ## [2026-11-08] ingest | 20230328_003_derep -> organizational-information-filtering-and-frontline-truth.md, exit-interview-and-refusal-signal-reading.md
 ## [2026-11-08] ingest | 20230328_004_derep -> business-strategy-boundary-and-second-curve.md, organization-standardization-and-talent-discipline.md, growth-stage-discipline-and-traffic-efficiency.md
 ## [2026-11-08] ingest | 20230328_005_derep -> business-license-annual-report.md
+## [2026-11-08] ingest | 20230328_006_derep -> advisor-deferred-settlement-equity.md, joint-venture-partnership-boundary.md
+## [2026-11-08] ingest | 20230328_007_derep -> (无沉淀)
