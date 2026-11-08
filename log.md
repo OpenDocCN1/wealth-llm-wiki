@@ -293,3 +293,4 @@
 ## [2026-11-09] ingest | 20230418_055_derep -> douyin-book-short-video-paid-traffic-playbook.md, viral-content-decomposition-method.md
 ## [2026-11-09] ingest | 20230418_057_derep -> douyin-silver-haired-booklist-playbook.md
 ## [2026-11-09] ingest | 20230418_058_derep -> snatch-deal-business-playbook.md, snatch-deal-content-acquisition-and-monetization.md
+## [2026-11-09] ingest | 20230418_059_derep -> qipai-game-live-stream-ecommerce-archive.md
