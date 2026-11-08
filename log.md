@@ -63,3 +63,4 @@
 ## [2026-11-08] ingest | 20230328_000_derep -> longge-weekly-report-archive.md
 ## [2026-11-08] ingest | 20230328_001_derep -> longge-weekly-report-archive.md
 ## [2026-11-08] ingest | 20230328_002_derep -> (无沉淀)
+## [2026-11-08] ingest | 20230328_003_derep -> organizational-information-filtering-and-frontline-truth.md, exit-interview-and-refusal-signal-reading.md
