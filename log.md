@@ -81,3 +81,111 @@
 ## [2026-11-08] ingest | 20230328_018_derep -> afeng-trend-signal-archive.md
 ## [2026-11-08] ingest | 20230328_019_derep -> batch-mix-200-daily-course-archive.md
 ## [2026-11-08] ingest | 20230328_020_derep -> english-tool-site-mobile-ads-voyage-archive.md
+## [2026-11-08] ingest | 20230328_021_derep -> yangyang-monetization-notes-archive.md, adult-vocational-cert-training-chain.md, paid-community-entry-and-circle-strategy.md
+## [2026-11-08] ingest | 20230328_022_derep -> logical-thread-moments-posting.md
+## [2026-11-08] ingest | 20230328_023_derep -> personal-knowledge-management-30-tips.md, legacy-knowledge-archive-migration.md, search-quotient-framework.md
+## [2026-11-08] ingest | 20230328_024_derep -> community-section-taxonomy-design.md, cohort-content-sedimentation-and-retrieval.md, community-incentive-and-exposure-allocation.md
+## [2026-11-08] ingest | 20230328_025_derep -> offline-event-retrospective-four-steps.md, retrospective-silent-signals-and-behavioral-feedback.md
+## [2026-11-08] ingest | 20230328_026_derep -> offline-event-live-mindmap-output.md, community-contribution-to-trust-and-income.md
+## [2026-11-08] ingest | 20230328_027_derep -> douyin-ecommerce-traffic-playbook.md, organization-standardization-and-talent-discipline.md, high-net-worth-client-sales-diagnosis.md
+## [2026-11-08] ingest | 20230328_028_derep -> offline-meetup-hype-pitfall-archive.md, paid-community-entry-and-circle-strategy.md
+## [2026-11-08] ingest | 20230328_029_derep -> offline-meetup-hosting-experience.md
+## [2026-11-08] ingest | 20230328_030_derep -> offline-event-quote-desktop-asset-archive.md, offline-event-live-mindmap-output.md
+## [2026-11-08] ingest | 20230328_031_derep -> money-mindset-yuque-archive.md
+## [2026-11-08] ingest | 20230328_032_derep -> money-self-reliance-and-inner-attribution.md, paid-community-entry-and-circle-strategy.md, earning-capability-internalization.md
+## [2026-11-08] ingest | 20230328_033_derep -> entrepreneur-inner-game-and-confidence.md
+## [2026-11-08] ingest | 20230328_034_derep -> money-circle-20-questions-live-archive.md, offline-event-live-mindmap-output.md
+## [2026-11-08] ingest | 20230328_035_derep -> community-rookie-speaking-up-path.md, ai-drawing-moments-to-paid-team.md, paid-community-entry-and-circle-strategy.md
+## [2026-11-08] ingest | 20230328_036_derep -> entrepreneur-inner-game-and-confidence.md, process-as-reward.md
+## [2026-11-08] ingest | 20230328_037_derep -> paid-community-entry-and-circle-strategy.md, expectation-offer-match-checklist.md
+## [2026-11-08] ingest | 20230328_038_derep -> graceful-money-collection.md, money-as-helping-others-value-exchange.md
+## [2026-11-08] ingest | 20230328_039_derep -> money-project-pending-source-archive.md
+## [2026-11-08] ingest | 20230328_040_derep -> ai-era-professional-power-shift.md, ai-output-traceability-and-critique.md
+## [2026-11-08] ingest | 20230328_041_derep -> web3-low-barrier-entry.md
+## [2026-11-08] ingest | 20230328_042_derep -> chatgpt-wechat-emotional-viral-writing-six-steps.md, wechat-emotional-account-cold-start-case.md
+## [2026-11-08] ingest | 20230328_043_derep -> gpt-fine-tuning-chatbot-feishu-archive.md
+## [2026-11-08] ingest | 20230328_044_derep -> chatgpt-as-commander-not-oracle.md, tiktok-ai-movie-commentary-pipeline.md, ai-era-professional-power-shift.md
+## [2026-11-08] ingest | 20230328_045_derep -> ai-painting-keyword-control-archive.md
+## [2026-11-08] ingest | 20230328_046_derep -> llm-impact-underestimation.md, ai-education-information-gap.md
+## [2026-11-08] ingest | 20230328_047_derep -> recruitment-platform-opportunity-mining.md, high-ticket-low-competition-niche-case.md
+## [2026-11-08] ingest | 20230328_048_derep -> crypto-code-profit-opportunities-archive.md, mev-scam-script-warning.md
+## [2026-11-08] ingest | 20230328_049_derep -> web3-low-barrier-entry.md, web3-20-monetization-methods-archive.md
+## [2026-11-08] ingest | 20230328_050_derep -> ai-virtual-model-ecommerce-photo-archive.md, ai-virtual-model-garment-restoration-limits.md
+## [2026-11-08] ingest | 20230328_051_derep -> ai-digital-human-cost-collapse-and-content-ceiling.md, ai-education-information-gap.md
+## [2026-11-08] ingest | 20230328_052_derep -> midjourney-operation-manual.md
+## [2026-11-08] ingest | 20230328_053_derep -> satellite-yuque-pending-source-archive.md
+## [2026-11-08] ingest | 20230328_054_derep -> wechat-video-content-commercialization.md, viral-content-decomposition-method.md
+## [2026-11-08] ingest | 20230328_055_derep -> short-video-official-account-private-domain-10-day-funnel.md
+## [2026-11-08] ingest | 20230328_056_derep -> video-account-daily-update-hotspot-growth.md, viral-content-decomposition-method.md, wechat-video-content-commercialization.md
+## [2026-11-08] ingest | 20230328_057_derep -> wechat-channels-nostalgia-account-cold-start.md, short-video-recut-dedup-playbook.md, wechat-account-farm-isolation.md
+## [2026-11-08] ingest | 20230328_058_derep -> douyin-yuque-pending-source-archive.md
+## [2026-11-08] ingest | 20230328_059_derep -> auto-aftermarket-parts-matrix-short-video.md, matrix-content-platform-seeding-selection.md, unmanned-live-stream-matrix.md
+## [2026-11-08] ingest | 20230328_060_derep -> douyin-live-private-domain-diversion-paths.md
+## [2026-11-08] ingest | 20230328_061_derep -> douyin-ar-effect-creator-playbook.md, ar-asset-production-genai-photogrammetry.md
+## [2026-11-08] ingest | 20230328_062_derep -> short-drama-cps-matrix-account-playbook.md, short-drama-cps-splits-and-agent-model.md, student-part-time-team-and-pay-structure.md
+## [2026-11-08] ingest | 20230328_063_derep -> book-yuque-pending-source-archive.md
+## [2026-11-08] ingest | 20230328_064_derep -> no-inventory-ecommerce-playbook.md
+## [2026-11-08] ingest | 20230328_065_derep -> xhs-paid-community-launch-case.md
+## [2026-11-08] ingest | 20230328_066_derep -> owned-goods-ip-store-playbook.md
+## [2026-11-08] ingest | 20230328_067_derep -> xiaohongshu-newbie-three-brand-deals-archive.md
+## [2026-11-08] ingest | 20230328_068_derep -> xiaohongshu-data-tool-viral-model-reverse-engineering.md, xiaohongshu-tag-indexing-and-search-traffic.md, xiaohongshu-operation-playbook.md
+## [2026-11-08] ingest | 20230328_069_derep -> xiaohongshu-zero-inventory-store-startup.md, no-inventory-ecommerce-playbook.md
+## [2026-11-08] ingest | 20230328_070_derep -> xiaohongshu-research-report-account-playbook.md, xiaohongshu-operation-playbook.md
+## [2026-11-08] ingest | 20230328_071_derep -> zhihu-pending-source-archive.md
+## [2026-11-08] ingest | 20230328_073_derep -> jd-yuque-pending-source-archive.md
+## [2026-11-08] ingest | 20230328_074_derep -> appliance-proxy-order-token-price-resale.md
+## [2026-11-08] ingest | 20230328_075_derep -> kuaituantuan-wechat-group-buying-playbook.md, private-domain-group-buying-leader-and-cashflow-structure.md
+## [2026-11-08] ingest | 20230328_076_derep -> kuaituantuan-2m-monthly-scale-case.md, kuaituantuan-wechat-group-buying-playbook.md
+## [2026-11-08] ingest | 20230328_077_derep -> kuaituantuan-15day-40k-case-archive.md, kuaituantuan-wechat-group-buying-playbook.md
+## [2026-11-08] ingest | 20230328_078_derep -> kuaituantuan-wechat-group-buying-playbook.md, kuaituantuan-supplier-vetting-and-trust-retention.md
+## [2026-11-08] ingest | 20230328_079_derep -> meituan-yuque-pending-source-archive.md, meituan-local-life-platform-layout.md
+## [2026-11-08] ingest | 20230328_080_derep -> meituan-ecommerce-entry-assessment-archive.md, organization-standardization-and-talent-discipline.md
+## [2026-11-08] ingest | 20230328_081_derep -> adult-products-delivery-business-review.md, adult-products-delivery-operations-playbook.md
+## [2026-11-08] ingest | 20230328_082_derep -> other-yuque-pending-source-archive.md
+## [2026-11-08] ingest | 20230328_083_derep -> amazon-unprofitable-listing-rescue-playbook.md, amazon-search-term-four-category-rebuild.md, amazon-six-step-conversion-model.md
+## [2026-11-08] ingest | 20230328_084_derep -> campus-dorm-bedding-confession-board-case-archive.md, campus-scene-monetization-and-trust-carrier.md
+## [2026-11-08] ingest | 20230328_085_derep -> amazon-offsite-promotion-playbook.md, amazon-offsite-channel-taxonomy.md, amazon-seller-to-offsite-service-pivot.md
+## [2026-11-08] ingest | 20230328_086_derep -> xianyu-secondhand-book-project-failure-modes.md, secondhand-book-light-asset-manual-operation.md
+## [2026-11-08] ingest | 20230328_087_derep -> emotional-consulting-agency-operating-model.md
+## [2026-11-08] ingest | 20230328_088_derep -> bank-month-end-deposit-arbitrage.md, information-gap-and-circle-reaction-gap.md, paid-community-entry-and-circle-strategy.md
+## [2026-11-08] ingest | 20230328_089_derep -> longge-interview-yuque-pending-source-archive.md
+## [2026-11-08] ingest | 20230328_090_derep -> student-private-domain-monetization-case.md, resource-inventory-project-selection.md, content-course-business-scaling-stages.md
+## [2026-11-08] ingest | 20230328_091_derep -> money-cognition-distilled-list.md
+## [2026-11-08] ingest | 20230328_092_derep -> content-operator-scout-model.md, track-choice-shapes-team-temperament.md
+## [2026-11-08] ingest | 20230328_093_derep -> digital-human-live-streaming-application-assessment.md, ai-digital-human-cost-collapse-and-content-ceiling.md
+## [2026-11-08] ingest | 20230328_094_derep -> desire-as-currency-general-money.md, family-micro-economy-token-model.md, desire-arbitrage-and-platform-virtual-currency.md
+## [2026-11-08] ingest | 20230328_095_derep -> company-perfect-persona-and-expectation-gap.md, organizational-imperfection-and-continuous-correction.md
+## [2026-11-08] ingest | 20230328_096_derep -> service-design-unconscious-choice.md, onsite-observation-need-inference.md
+## [2026-11-08] ingest | 20230328_097_derep -> wealth-mindset-ten-rules-feishu-archive.md
+## [2026-11-08] ingest | 20230328_098_derep -> xiaobaotong-column-launch-playbook.md
+## [2026-11-08] ingest | 20230328_099_derep -> offline-meetup-hosting-experience.md, offline-event-retrospective-four-steps.md
+## [2026-11-08] ingest | 20230328_100_derep -> student-private-domain-monetization-case.md, resource-inventory-project-selection.md
+## [2026-11-08] ingest | 20230328_101_derep -> passive-cashflow-site-portfolio.md, traffic-bonus-decline-signals.md, niche-project-sourcing-and-information-gap.md
+## [2026-11-08] ingest | 20230328_102_derep -> money-skills-yuque-pending-source-archive.md
+## [2026-11-08] ingest | 20230328_103_derep -> linkedin-b2b-inbound-client-acquisition.md, linkedin-four-account-content-matrix.md
+## [2026-11-08] ingest | 20230328_104_derep -> artistic-qr-code-traffic-case-archive.md, artistic-qr-code-as-traffic-tool.md
+## [2026-11-08] ingest | 20230328_105_derep -> double-pinyin-input-efficiency.md, chinese-input-method-comparison.md
+## [2026-11-08] ingest | 20230328_106_derep -> batch-video-clip-tool-feishu-archive.md, batch-video-production-tool-capabilities.md
+## [2026-11-08] ingest | 20230328_107_derep -> davinci-jianying-rpa-mixing-pipeline.md, wechat-channels-mixed-cut-account-journey.md, batch-mix-200-daily-course-archive.md
+## [2026-11-08] ingest | 20230328_108_derep -> qiao-bangzhu-efficiency-tools-4t-feishu-archive.md, operations-efficiency-tool-substitution.md
+## [2026-11-08] ingest | 20230328_109_derep -> amazon-post-rpa-auto-publishing.md, amazon-post-rpa-feishu-archive.md
+## [2026-11-08] ingest | 20230328_110_derep -> intel-signal-72h-first-paid-archive.md, intel-signal-to-paid-validation.md, light-start-validation-and-upstream-bet-risk.md
+## [2026-11-08] ingest | 20230328_111_derep -> offline-meetup-hosting-experience.md, offline-event-conversion-and-followup.md, peer-consultation-mastermind-format.md
+## [2026-11-08] ingest | 20230328_112_derep -> money-mindset-three-hearts.md, money-mindset-yuque-archive.md, earning-capability-internalization.md
+## [2026-11-08] ingest | 20230328_113_derep -> self-caring-year-practice.md, writing-exposure-trauma-healing.md, annual-review-gap-diagnosis.md
+## [2026-11-08] ingest | 20230328_114_derep -> in-system-side-business-boundary-playbook.md, life-scenario-paid-community-and-consulting.md, paid-community-entry-and-circle-strategy.md
+## [2026-11-08] ingest | 20230328_115_derep -> social-anxiety-meetup-notes-feishu-archive.md, social-anxiety-offline-meetup-participation.md
+## [2026-11-08] ingest | 20230328_116_derep -> multi-voyage-parallel-participation.md, community-participation-motivation-layers.md
+## [2026-11-08] ingest | 20230328_117_derep -> money-project-pending-source-archive.md
+## [2026-11-08] ingest | 20230328_118_derep -> ai-yuque-pending-source-archive.md
+## [2026-11-08] ingest | 20230328_119_derep -> chatgpt-python-crawler-beginner-archive.md, chatgpt-assisted-crawler-workflow.md
+## [2026-11-08] ingest | 20230328_120_derep -> chatgpt-prompt-calibration-layers.md
+## [2026-11-08] ingest | 20230328_121_derep -> chatgpt-api-no-code-automation-pipeline.md, chatgpt-api-automation-productivity-archive.md
+## [2026-11-08] ingest | 20230328_122_derep -> gpt4-mvp-incubation-feishu-archive.md, gpt4-rapid-mvp-incubation.md
+## [2026-11-08] ingest | 20230328_123_derep -> zhihu-haowu-chatgpt-rpa-content-pipeline.md, web-rpa-tool-selection-and-troubleshooting.md
+## [2026-11-08] ingest | 20230328_124_derep -> ai-art-inspiration-tool-directory.md, ai-art-prompt-reverse-engineering.md
+## [2026-11-08] ingest | 20230328_125_derep -> chatgpt-plus-registration-archive.md
+## [2026-11-08] ingest | 20230328_126_derep -> chatgpt-wechat-emotional-viral-writing-six-steps.md, content-operator-three-start-lessons-and-account-asset.md, wechat-content-compliance-and-niche-selection.md
+## [2026-11-08] ingest | 20230328_127_derep -> chatgpt-note-creation-pipeline.md, chatgpt-prompt-calibration-layers.md, ai-era-professional-power-shift.md
+## [2026-11-08] ingest | 20230328_128_derep -> cross-border-ecommerce-chatgpt-prompt-playbook.md
+## [2026-11-08] ingest | 20230328_129_derep -> ai-voice-tts-tool-project-playbook.md, wechat-mini-program-search-matrix-traffic.md
