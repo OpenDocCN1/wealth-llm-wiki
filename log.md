@@ -261,3 +261,4 @@
 ## [2026-11-09] ingest | 20230418_023_derep -> chongqing-first-offline-meetup-and-local-group.md, offline-meetup-hosting-experience.md
 ## [2026-11-09] ingest | 20230418_024_derep -> ai-content-community-collaboration-archive.md, community-matchmaking-trust-cost.md
 ## [2026-11-09] ingest | 20230418_025_derep -> money-mindset-four-rewrites.md, money-mindset-three-hearts.md, creator-lens-information-decoding.md
+## [2026-11-09] ingest | 20230418_026_derep -> resource-inventory-project-selection.md, platform-demand-product-attribute-ip-paths.md
