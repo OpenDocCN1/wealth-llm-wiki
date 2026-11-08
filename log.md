@@ -43,3 +43,15 @@
 ## [2026-11-08] ingest | 153_261010副业SC精华《教辅做了三个月卖了1000元，给自己做的拼豆图纸，半个月卖了6000多》_derep -> ai-content-product-payment-motivation.md, virtual-goods-business-selection.md
 ## [2026-11-08] ingest | 154_261010副业SC精华《（3-万字超干货）AI贴图号踩坑实录：爆10w+后账号被限，重构人机协作内容全流程｜附SOP&工具包&插件》_derep -> tietu-human-machine-collaboration-sop.md, wechat-traffic-master-throttling-recovery.md, tietu-traffic-master-monetization.md
 ## [2026-11-08] ingest | 156_261009副业SC精华《从百万、千万到参与过亿项目：我的心理IP创业复盘》_derep -> content-course-business-scaling-stages.md, content-course-offline-conversion-mechanisms.md
+## [2026-11-08] ingest | 167_261008副业SC精华《1–2个人、1–2个蓝V账号，如何做到单月50–100万营收？我们的小红书付费流获客实战复盘》_derep -> xiaohongshu-paid-acquisition-sop.md, paid-acquisition-unit-economics.md, xiaohongshu-acquisition-channel-matrix.md
+## [2026-11-08] ingest | 168_261008副业SC精华《3天600人加我微信、变现1万：为什么这个时代一定要玩推特（附从0起号全流程）》_derep -> x-account-warmup-and-private-domain-funnel.md, x-content-operating-system.md, x-content-growth-playbook.md
+## [2026-11-08] ingest | 169_261008副业SC精华《从休学做项目到毕业，一个大学生用-AI-赚到-40-万的经历与思考》_derep -> three-tier-effort-allocation.md, human-assist-first-ai-entry.md, light-start-validation-and-upstream-bet-risk.md
+## [2026-11-08] ingest | 202301-02 -> business-opportunity-intelligence-mining.md, cross-border-blue-ocean-product-selection.md, unmanned-live-stream-matrix.md
+## [2026-11-08] ingest | 20230207_00_derep -> longge-weekly-report-archive.md
+## [2026-11-08] ingest | 20230207_01_derep -> entrepreneur-inner-game-and-confidence.md, post-pandemic-spring-opportunity-window.md, longge-weekly-report-archive.md
+## [2026-11-08] ingest | 20230207_02_derep -> cross-border-blue-ocean-product-selection.md, compliant-substitute-and-brand-halo-playbook.md, longge-weekly-report-archive.md
+## [2026-11-08] ingest | 20230207_03_derep -> longge-weekly-report-archive.md, paid-acquisition-unit-economics.md, qiwei-taoke-deal-group-operations.md
+## [2026-11-08] ingest | 20230207_04_derep -> business-model-canvas-project-breakdown.md, annual-review-gap-diagnosis.md, short-video-product-selection-secondhand.md
+## [2026-11-08] ingest | 20230207_05_derep -> longge-weekly-report-archive.md, content-creation-hook-and-holdback.md, money-cognition-distilled-list.md
+## [2026-11-08] ingest | 20230207_06_derep -> longge-weekly-report-archive.md, traffic-cognition-four-points.md, wealth-accumulation-four-stages.md
+## [2026-11-08] ingest | 20230207_07_derep -> longge-weekly-report-archive.md, growth-anxiety-to-value-creation.md, strategy-and-loss-prevention-playbook.md
