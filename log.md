@@ -285,3 +285,4 @@
 ## [2026-11-09] ingest | 20230418_047_derep -> web3-pending-source-archive.md
 ## [2026-11-09] ingest | 20230418_048_derep -> web3-airdrop-research-archive.md
 ## [2026-11-09] ingest | 20230418_049_derep -> nft-launch-new-subscription-archive.md, nft-launch-new-low-barrier-entry.md
+## [2026-11-09] ingest | 20230418_050_derep -> satellite-yuque-pending-source-archive.md
