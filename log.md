@@ -189,3 +189,4 @@
 ## [2026-11-08] ingest | 20230328_127_derep -> chatgpt-note-creation-pipeline.md, chatgpt-prompt-calibration-layers.md, ai-era-professional-power-shift.md
 ## [2026-11-08] ingest | 20230328_128_derep -> cross-border-ecommerce-chatgpt-prompt-playbook.md
 ## [2026-11-08] ingest | 20230328_129_derep -> ai-voice-tts-tool-project-playbook.md, wechat-mini-program-search-matrix-traffic.md
+## [2026-11-08] ingest | 20230328_130_derep -> chatgpt-plugins-launch-internet-access-archive.md, llm-impact-underestimation.md
