@@ -60,3 +60,6 @@
 ## [2026-11-08] ingest | 20230207_10_derep -> longge-weekly-report-archive.md
 ## [2026-11-08] ingest | 20230207_11_derep -> longge-weekly-report-archive.md, unmanned-live-stream-matrix.md, xiaohongshu-operation-playbook.md
 ## [2026-11-08] ingest | 202303 -> monthly-opportunity-analysis-report-202303.md, business-opportunity-intelligence-mining.md
+## [2026-11-08] ingest | 20230328_000_derep -> longge-weekly-report-archive.md
+## [2026-11-08] ingest | 20230328_001_derep -> longge-weekly-report-archive.md
+## [2026-11-08] ingest | 20230328_002_derep -> (无沉淀)
