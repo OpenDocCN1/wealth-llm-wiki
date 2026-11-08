@@ -223,3 +223,4 @@
 ## [2026-11-08] ingest | 20230328_161_derep -> family-education-high-ticket-business-model.md, high-ticket-education-conversion-assets.md
 ## [2026-11-08] ingest | 20230328_162_derep -> paid-learning-tier-judgment.md, paid-community-entry-and-circle-strategy.md, earning-capability-internalization.md
 ## [2026-11-08] ingest | 20230328_163_derep -> kuaishou-unmanned-live-knowledge-payment-case.md, unmanned-live-stream-matrix.md
+## [2026-11-08] ingest | 20230328_164_derep -> other-yuque-second-pending-source-archive.md, other-yuque-pending-source-archive.md
