@@ -68,3 +68,4 @@
 ## [2026-11-08] ingest | 20230328_005_derep -> business-license-annual-report.md
 ## [2026-11-08] ingest | 20230328_006_derep -> advisor-deferred-settlement-equity.md, joint-venture-partnership-boundary.md
 ## [2026-11-08] ingest | 20230328_007_derep -> (无沉淀)
+## [2026-11-08] ingest | 20230328_008_derep -> money-as-helping-others-value-exchange.md
