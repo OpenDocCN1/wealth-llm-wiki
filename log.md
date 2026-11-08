@@ -77,3 +77,4 @@
 ## [2026-11-08] ingest | 20230328_014_derep -> time-management-principles-and-practice.md
 ## [2026-11-08] ingest | 20230328_015_derep -> paid-community-entry-and-circle-strategy.md, community-contribution-to-trust-and-income.md, effective-question-asking-standards.md
 ## [2026-11-08] ingest | 20230328_016_derep -> fingerprint-browser-multi-account-isolation.md, proxy-ip-types-and-selection.md, wechat-account-farm-isolation.md
+## [2026-11-08] ingest | 20230328_017_derep -> search-quotient-framework.md
