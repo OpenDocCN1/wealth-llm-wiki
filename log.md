@@ -279,3 +279,4 @@
 ## [2026-11-09] ingest | 20230418_041_derep -> chatgpt-cross-border-ecommerce-use-cases.md
 ## [2026-11-09] ingest | 20230418_042_derep -> ai-chatbot-mirror-site-pitfalls.md, ai-startup-operation-over-product.md
 ## [2026-11-09] ingest | 20230418_043_derep -> ai-revive-elder-tutorial-feishu-archive.md, ai-revive-elderly-emotional-content-playbook.md
+## [2026-11-09] ingest | 20230418_044_derep -> chatgpt-six-word-communication-archive.md, chatgpt-six-word-communication-method.md
