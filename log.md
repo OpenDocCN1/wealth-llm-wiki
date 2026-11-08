@@ -242,3 +242,4 @@
 ## [2026-11-09] ingest | 20230418_004_derep -> cofounder-selection-framework.md, startup-team-fatigue-diagnosis.md
 ## [2026-11-09] ingest | 20230418_005_derep -> art-educator-creation-principles.md
 ## [2026-11-09] ingest | 20230418_006_derep -> business-dark-side-and-integrity-line.md, worldview-projection-and-maturity.md
+## [2026-11-09] ingest | 20230418_007_derep -> business-timing-location-people.md
