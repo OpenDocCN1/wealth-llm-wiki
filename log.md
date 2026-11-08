@@ -201,3 +201,4 @@
 ## [2026-11-08] ingest | 20230328_139_derep -> wechat-channels-commerce-efficiency-feishu-archive.md, wechat-channels-commerce-efficiency-playbook.md, wechat-channels-account-decomposition-table.md
 ## [2026-11-08] ingest | 20230328_140_derep -> english-parenting-booklist-account-playbook.md, cross-language-content-migration-originality.md
 ## [2026-11-08] ingest | 20230328_141_derep -> douyin-yuque-pending-source-archive.md
+## [2026-11-08] ingest | 20230328_142_derep -> unmanned-live-stream-2m-monthly-case-archive.md, unmanned-live-stream-matrix.md
