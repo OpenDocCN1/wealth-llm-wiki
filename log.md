@@ -275,3 +275,4 @@
 ## [2026-11-09] ingest | 20230418_037_derep -> chatgpt-super-writer-bot-archive.md, chatgpt-batch-writing-automation-thresholds.md
 ## [2026-11-09] ingest | 20230418_038_derep -> ai-seo-site-cluster-traffic-model.md, ai-site-cluster-cps-partnership.md
 ## [2026-11-09] ingest | 20230418_039_derep -> cross-border-ecommerce-chatgpt-prompt-playbook.md
+## [2026-11-09] ingest | 20230418_040_derep -> chatgpt-plus-usdt-virtual-card-subscription.md, virtual-card-payment-cost-comparison.md
