@@ -214,3 +214,4 @@
 ## [2026-11-08] ingest | 20230328_152_derep -> offline-physical-pending-source-archive.md
 ## [2026-11-08] ingest | 20230328_153_derep -> shop-location-vs-instore-conversion-archive.md, instore-conversion-and-entry-rate.md
 ## [2026-11-08] ingest | 20230328_154_derep -> physical-store-acquisition-ten-rules.md, instore-conversion-and-entry-rate.md, store-work-account-customer-asset.md
+## [2026-11-08] ingest | 20230328_155_derep -> local-matchmaking-product-lines-and-team-slimming.md, local-matchmaking-content-acquisition-forms.md, matchmaking-image-makeover-extension.md
