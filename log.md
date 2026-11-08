@@ -220,3 +220,4 @@
 ## [2026-11-08] ingest | 20230328_158_derep -> gold-investment-newbie-entry-feishu-archive.md
 ## [2026-11-08] ingest | 20230328_159_derep -> personal-finance-beginner-framework.md, personal-financial-statement-model.md, bookkeeping-habit-formation.md
 ## [2026-11-08] ingest | 20230328_160_derep -> knowledge-payment-yuque-pending-source-archive.md
+## [2026-11-08] ingest | 20230328_161_derep -> family-education-high-ticket-business-model.md, high-ticket-education-conversion-assets.md
