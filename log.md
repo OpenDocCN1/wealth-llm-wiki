@@ -294,3 +294,4 @@
 ## [2026-11-09] ingest | 20230418_057_derep -> douyin-silver-haired-booklist-playbook.md
 ## [2026-11-09] ingest | 20230418_058_derep -> snatch-deal-business-playbook.md, snatch-deal-content-acquisition-and-monetization.md
 ## [2026-11-09] ingest | 20230418_059_derep -> qipai-game-live-stream-ecommerce-archive.md
+## [2026-11-09] ingest | 20230418_060_derep -> book-yuque-pending-source-archive.md
