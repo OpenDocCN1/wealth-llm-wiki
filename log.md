@@ -270,3 +270,4 @@
 ## [2026-11-09] ingest | 20230418_032_derep -> people-pleaser-boundary-building.md, ai-external-brain-for-emotional-decoding.md
 ## [2026-11-09] ingest | 20230418_033_derep -> money-project-pending-source-archive.md
 ## [2026-11-09] ingest | 20230418_034_derep -> ai-yuque-pending-source-archive.md
+## [2026-11-09] ingest | 20230418_035_derep -> overseas-blog-affiliate-ai-content-production.md, overseas-blog-affiliate-ai-content-feishu-archive.md
