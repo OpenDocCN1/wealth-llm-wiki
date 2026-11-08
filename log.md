@@ -69,3 +69,5 @@
 ## [2026-11-08] ingest | 20230328_006_derep -> advisor-deferred-settlement-equity.md, joint-venture-partnership-boundary.md
 ## [2026-11-08] ingest | 20230328_007_derep -> (无沉淀)
 ## [2026-11-08] ingest | 20230328_008_derep -> money-as-helping-others-value-exchange.md
+## [2026-11-08] ingest | 20230328_009_derep -> effective-question-asking-standards.md
+## [2026-11-08] ingest | 20230328_010_derep -> process-as-reward.md
