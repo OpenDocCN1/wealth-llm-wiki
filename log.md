@@ -78,3 +78,5 @@
 ## [2026-11-08] ingest | 20230328_015_derep -> paid-community-entry-and-circle-strategy.md, community-contribution-to-trust-and-income.md, effective-question-asking-standards.md
 ## [2026-11-08] ingest | 20230328_016_derep -> fingerprint-browser-multi-account-isolation.md, proxy-ip-types-and-selection.md, wechat-account-farm-isolation.md
 ## [2026-11-08] ingest | 20230328_017_derep -> search-quotient-framework.md
+## [2026-11-08] ingest | 20230328_018_derep -> afeng-trend-signal-archive.md
+## [2026-11-08] ingest | 20230328_019_derep -> batch-mix-200-daily-course-archive.md
