@@ -269,3 +269,4 @@
 ## [2026-11-09] ingest | 20230418_031_derep -> money-hidden-power-buffer-and-social-judgment.md, money-as-helping-others-value-exchange.md
 ## [2026-11-09] ingest | 20230418_032_derep -> people-pleaser-boundary-building.md, ai-external-brain-for-emotional-decoding.md
 ## [2026-11-09] ingest | 20230418_033_derep -> money-project-pending-source-archive.md
+## [2026-11-09] ingest | 20230418_034_derep -> ai-yuque-pending-source-archive.md
