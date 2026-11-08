@@ -194,3 +194,4 @@
 ## [2026-11-08] ingest | 20230328_132_derep -> chatgpt-plugin-traffic-entry-rewrite.md
 ## [2026-11-08] ingest | 20230328_133_derep -> chatgpt-browser-extension-ecosystem.md, chatgpt-prompt-tool-saas-and-overseas-product.md
 ## [2026-11-08] ingest | 20230328_134_derep -> web3-ai-efficiency-rule-window.md, web3-active-player-scale-and-financial-logic.md, web3-low-barrier-entry.md
+## [2026-11-08] ingest | 20230328_135_derep -> satellite-yuque-pending-source-archive.md
