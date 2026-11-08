@@ -80,3 +80,4 @@
 ## [2026-11-08] ingest | 20230328_017_derep -> search-quotient-framework.md
 ## [2026-11-08] ingest | 20230328_018_derep -> afeng-trend-signal-archive.md
 ## [2026-11-08] ingest | 20230328_019_derep -> batch-mix-200-daily-course-archive.md
+## [2026-11-08] ingest | 20230328_020_derep -> english-tool-site-mobile-ads-voyage-archive.md
