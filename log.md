@@ -231,3 +231,4 @@
 ## [2026-11-08] ingest | 20230328_169_derep -> old-book-sourcing-and-cross-region-arbitrage.md, old-book-version-condition-pricing.md, secondhand-book-light-asset-manual-operation.md
 ## [2026-11-08] ingest | 20230328_170_derep -> local-home-service-brokerage.md
 ## [2026-11-09] ingest | 20230328_171_derep -> baijiahao-oral-video-monetization-playbook.md, baijiahao-topic-selection-and-forbidden-zones.md
+## [2026-11-09] ingest | 20230328_172_derep -> baidu-search-ads-niche-product-playbook.md, search-ad-account-structure-and-bidding.md, paid-acquisition-unit-economics.md
