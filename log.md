@@ -291,3 +291,4 @@
 ## [2026-11-09] ingest | 20230418_053_derep -> douyin-yuque-pending-source-archive.md
 ## [2026-11-09] ingest | 20230418_054_derep -> douyin-blind-box-live-arbitrage.md
 ## [2026-11-09] ingest | 20230418_055_derep -> douyin-book-short-video-paid-traffic-playbook.md, viral-content-decomposition-method.md
+## [2026-11-09] ingest | 20230418_057_derep -> douyin-silver-haired-booklist-playbook.md
