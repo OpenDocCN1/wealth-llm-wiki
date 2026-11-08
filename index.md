@@ -246,6 +246,7 @@
 - [[chatgpt-plus-usdt-virtual-card-subscription]] `ChatGPT Plus` `USDT` `欧易` `nobepay` `虚拟卡` `订阅支付` `费用拆解` `避坑` — 复盘一条 2023 年 4 月的 ChatGPT Plus 订阅链路：在欧易买 USDT、提币到 nobepay、开通美国虚拟卡、用免税州地址完成扣款，并拆解首单约 163 元与后续每月 144–152 元的费用结构，附节点与地址一致性的避坑提示。
 - [[chatgpt-prompt-tool-saas-and-overseas-product]] `ChatGPT` `浏览器插件` `Prompt` `Mini Tool` `Mini SaaS` `出海` `产品判断` — 把三林对 ChatGPT 第三方浏览器插件的观察整理为可复用产品框架：面向 ChatGPT 编程、Prompt 作为流量与变现钥匙、一条 Prompt 即 Mini Tool／一套 Prompt 即 Mini SaaS、先找业务痛点再赋能团队，以及优先出海的取舍。
 - [[chatgpt-six-word-communication-method]] `ChatGPT` `六字真经` `沟通心法` `提问精度` `用户洞察` `提示词` `单兵作战` `多人产能` `内容运营` `RPA` — 以菜菜两个月 ChatGPT 实操为底，梳理高效对话的 6 字沟通心法主线——模型智力强但共情弱，必须用它能立刻理解的语言引导；并延伸出提问精度与单兵作战多人产能两个方向，六字真经细节待飞书文档补读。
+- [[chatgpt-title-prompt-training-archive]] `ChatGPT` `Prompt` `标题生成` `小红书` `实操手册` `AI写作` `飞书外链` `先术后道` — 登记《胎教级标题党培训手册——4 步让 GPT 成为📕标题大师》一文，记录其从通用 Prompt 框架转向单点标题训练的定位、先术后道的教学结构，以及完整四步提示词与认知拔高待飞书文档补读的边界。
 - [[gpt-fine-tuning-chatbot-feishu-archive]] `Fine-Tuning` `GPT` `对话机器人` `OpenAI API` `训练数据` `飞书外链` — 登记徐同学 2023-03-28 飞书外链《用 GPT API Key 微调模型，快速打造属于你的智能对话机器人》，梳理“选基础模型—搭训练语料—执行微调—验证迭代”四步骨架与前置能力清单，并记下评论区对训练数据质量的提醒。
 - [[llm-impact-underestimation]] `大模型` `基础设施` `国产大模型` `认知差` `机会判断` `插件` `联网` — 记录一位连续创业者对大模型影响力的判断——大模型是新一代基础设施、智慧程度远超聊天玩具、未来三到五年最值得押注、国产大模型在中文环境有其独特优势；并补入 2023-03-24 插件上线这一能力里程碑，作为模型打破信息孤岛、接入外部网络与工具后被低估的具体证据。
 - [[ppt-rebuilder-king-workflow]] `ChatGPT` `PPT-Rebuilder-King` `PPTX` `工作流` `验收标准` `AI 设计还原` — 梳理用 ChatGPT 网页版项目加载 PPT-Rebuilder-King 还原包，将 AI 生成的单页设计图逐页转成可编辑 PPTX，并以文件可打开、文字可改、组件可改、合并后保持一致作为验收线的工作流。

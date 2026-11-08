@@ -281,3 +281,4 @@
 ## [2026-11-09] ingest | 20230418_043_derep -> ai-revive-elder-tutorial-feishu-archive.md, ai-revive-elderly-emotional-content-playbook.md
 ## [2026-11-09] ingest | 20230418_044_derep -> chatgpt-six-word-communication-archive.md, chatgpt-six-word-communication-method.md
 ## [2026-11-09] ingest | 20230418_045_derep -> ai-era-professional-power-shift.md
+## [2026-11-09] ingest | 20230418_046_derep -> chatgpt-title-prompt-training-archive.md
