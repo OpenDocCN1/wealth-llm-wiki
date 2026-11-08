@@ -196,3 +196,4 @@
 ## [2026-11-08] ingest | 20230328_134_derep -> web3-ai-efficiency-rule-window.md, web3-active-player-scale-and-financial-logic.md, web3-low-barrier-entry.md
 ## [2026-11-08] ingest | 20230328_135_derep -> satellite-yuque-pending-source-archive.md
 ## [2026-11-08] ingest | 20230328_136_derep -> private-domain-tea-selling-playbook.md, longjing-tea-industry-and-price-lens.md, owned-goods-ip-store-playbook.md
+## [2026-11-08] ingest | 20230328_137_derep -> chatgpt-video-account-10day-archive.md, chatgpt-video-account-cold-start-and-monetization.md
