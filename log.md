@@ -55,3 +55,4 @@
 ## [2026-11-08] ingest | 20230207_05_derep -> longge-weekly-report-archive.md, content-creation-hook-and-holdback.md, money-cognition-distilled-list.md
 ## [2026-11-08] ingest | 20230207_06_derep -> longge-weekly-report-archive.md, traffic-cognition-four-points.md, wealth-accumulation-four-stages.md
 ## [2026-11-08] ingest | 20230207_07_derep -> longge-weekly-report-archive.md, growth-anxiety-to-value-creation.md, strategy-and-loss-prevention-playbook.md
+## [2026-11-08] ingest | 20230207_08_derep -> longge-weekly-report-archive.md, labor-contract-dispute-defense.md, high-net-worth-client-sales-diagnosis.md
