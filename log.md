@@ -244,3 +244,4 @@
 ## [2026-11-09] ingest | 20230418_006_derep -> business-dark-side-and-integrity-line.md, worldview-projection-and-maturity.md
 ## [2026-11-09] ingest | 20230418_007_derep -> business-timing-location-people.md
 ## [2026-11-09] ingest | 20230418_008_derep -> longge-club-community-values-culture.md, free-skill-contribution-trust-compounding.md, long-term-presence-credibility.md
+## [2026-11-09] ingest | 20230418_009_derep -> qunmaimai-service-provider-two-year-review.md, social-commerce-platform-distribution-trust-lessons.md
