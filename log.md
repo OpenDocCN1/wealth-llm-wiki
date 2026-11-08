@@ -247,3 +247,4 @@
 ## [2026-11-09] ingest | 20230418_009_derep -> qunmaimai-service-provider-two-year-review.md, social-commerce-platform-distribution-trust-lessons.md
 ## [2026-11-09] ingest | 20230418_010_derep -> township-small-subcontractor-labor-economics.md, subcontractor-advance-payment-cashflow-risk.md
 ## [2026-11-09] ingest | 20230418_011_derep -> newbie-guide-yuque-pending-source-archive.md
+## [2026-11-09] ingest | 20230418_012_derep -> newbie-money-first-week-feishu-archive.md
