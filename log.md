@@ -208,3 +208,4 @@
 ## [2026-11-08] ingest | 20230328_146_derep -> short-drama-cps-low-barrier-playbook.md, short-drama-cps-qinghuan-feishu-archive.md
 ## [2026-11-08] ingest | 20230328_147_derep -> change-first-iteration-learning.md, douyin-vertical-niche-ip-matrix.md, growth-stage-discipline-and-traffic-efficiency.md
 ## [2026-11-08] ingest | 20230328_148_derep -> short-drama-cps-low-barrier-playbook.md, short-drama-cps-coaching-deposit-delivery.md
+## [2026-11-08] ingest | 20230328_149_derep -> book-yuque-pending-source-archive.md
