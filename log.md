@@ -380,3 +380,4 @@
 ## [2026-11-09] ingest | 20230418_141_derep -> (无沉淀)
 ## [2026-11-09] ingest | 20230418_142_derep -> tiktok-usa-live-commerce-quarterly-playbook.md
 ## [2026-11-09] ingest | 20230418_143_derep -> tiktok-short-video-viral-intuition-source-archive.md, viral-content-decomposition-method.md
+## [2026-11-09] ingest | 20230418_144_derep -> book-yuque-pending-source-archive.md
