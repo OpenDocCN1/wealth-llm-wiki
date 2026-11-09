@@ -373,3 +373,4 @@
 ## [2026-11-09] ingest | 20230418_134_derep -> video-number-emotional-cold-start-7day-case.md, wechat-channels-nostalgia-account-cold-start.md
 ## [2026-11-09] ingest | 20230418_135_derep -> douyin-yuque-pending-source-archive.md
 ## [2026-11-09] ingest | 20230418_136_derep -> douyin-seo-forecast-keyword-guide-archive.md
+## [2026-11-09] ingest | 20230418_137_derep -> douyin-danmu-game-livestream.md, douyin-danmu-game-livestream-feishu-archive.md
