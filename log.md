@@ -370,3 +370,4 @@
 ## [2026-11-09] ingest | 20230418_131_derep -> enterprise-feishu-public-class-feedback.md
 ## [2026-11-09] ingest | 20230418_132_derep -> erik-video-number-live-entry-2023.md
 ## [2026-11-09] ingest | 20230418_133_derep -> wechat-public-account-private-domain-startup.md, private-domain-cultivation-operation.md
+## [2026-11-09] ingest | 20230418_134_derep -> video-number-emotional-cold-start-7day-case.md, wechat-channels-nostalgia-account-cold-start.md
