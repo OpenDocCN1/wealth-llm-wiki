@@ -342,3 +342,4 @@
 ## [2026-11-09] ingest | 20230418_103_derep -> fengxiangbiao-crowding-and-co-creation.md
 ## [2026-11-09] ingest | 20230418_104_derep -> zero-resource-newbie-action-startup.md, xiaobaotong-column-launch-playbook.md, xiaohongshu-zero-inventory-store-startup.md
 ## [2026-11-09] ingest | 20230418_105_derep -> money-skills-yuque-pending-source-archive.md
+## [2026-11-09] ingest | 20230418_106_derep -> rpa-mobile-redpacket-scraping-case.md, web-rpa-tool-selection-and-troubleshooting.md
