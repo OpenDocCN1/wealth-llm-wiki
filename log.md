@@ -330,3 +330,4 @@
 ## [2026-11-09] ingest | 20230418_091_derep -> money-vs-learning-distinction.md, money-cognition-distilled-list.md
 ## [2026-11-09] ingest | 20230418_092_derep -> entrepreneur-seven-tier-model.md, revenue-ceiling-and-track-leverage.md
 ## [2026-11-09] ingest | 20230418_093_derep -> money-vs-learning-distinction.md, earning-capability-internalization.md
+## [2026-11-09] ingest | 20230418_094_derep -> business-opportunity-intelligence-mining.md, garbage-disposal-service-local-playbook.md
