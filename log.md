@@ -400,3 +400,4 @@
 ## [2026-11-10] ingest | 20230516_001_derep -> longge-weekly-report-archive.md
 ## [2026-11-10] ingest | 20230516_002_derep -> money-cognition-yuque-pending-source-archive.md
 ## [2026-11-10] ingest | 20230516_003_derep -> execution-over-ideas.md
+## [2026-11-10] ingest | 20230516_004_derep -> cognitive-breakthrough-feishu-archive.md
