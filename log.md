@@ -310,3 +310,4 @@
 ## [2026-11-09] ingest | 20230418_071_derep -> other-yuque-pending-source-archive.md
 ## [2026-11-09] ingest | 20230418_072_derep -> real-estate-ip-matrix-monetization.md
 ## [2026-11-09] ingest | 20230418_073_derep -> trademark-investment-passive-income-archive.md
+## [2026-11-09] ingest | 20230418_074_derep -> icp-beian-side-hustle.md
