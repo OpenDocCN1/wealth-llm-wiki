@@ -346,3 +346,4 @@
 ## [2026-11-09] ingest | 20230418_107_derep -> qianzhuan418-laxin-replay-idolaoxu.md
 ## [2026-11-09] ingest | 20230418_108_derep -> beginner-to-mentor-growth-loop.md, xiaohongshu-private-message-diversion-playbook.md
 ## [2026-11-09] ingest | 20230418_109_derep -> referral-marketing-product-service-prerequisites.md
+## [2026-11-09] ingest | 20230418_110_derep -> earning-capability-internalization.md
