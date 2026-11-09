@@ -314,3 +314,4 @@
 ## [2026-11-09] ingest | 20230418_075_derep -> internet-medical-clinic-feishu-archive.md
 ## [2026-11-09] ingest | 20230418_076_derep -> shared-wifi-code-business-model.md
 ## [2026-11-09] ingest | 20230418_077_derep -> emotional-ip-male-niche-playbook.md
+## [2026-11-09] ingest | 20230418_078_derep -> xianyu-secondhand-clothing-case.md, earning-capability-internalization.md
