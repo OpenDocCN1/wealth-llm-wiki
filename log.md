@@ -323,3 +323,4 @@
 ## [2026-11-09] ingest | 20230418_084_derep -> public-welfare-book-gifting-playbook.md, private-domain-cultivation-operation.md
 ## [2026-11-09] ingest | 20230418_085_derep -> anti-normal-decision-luck-pivot.md
 ## [2026-11-09] ingest | 20230418_086_derep -> entrepreneurial-self-deception-execution-gap.md
+## [2026-11-09] ingest | 20230418_087_derep -> money-mindset-yuque-archive.md, paid-community-entry-and-circle-strategy.md
