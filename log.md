@@ -410,3 +410,4 @@
 ## [2026-11-10] ingest | 20230516_011_derep -> multi-voyage-parallel-participation.md
 ## [2026-11-10] ingest | 20230516_012_derep -> money-skills-yuque-pending-source-archive.md
 ## [2026-11-10] ingest | 20230516_013_derep -> faceless-ip-douyin-ppt-playbook.md
+## [2026-11-10] ingest | 20230516_014_derep -> mao-han-hanghai-20k-feishu-archive.md, beginner-to-mentor-growth-loop.md
