@@ -375,3 +375,4 @@
 ## [2026-11-09] ingest | 20230418_136_derep -> douyin-seo-forecast-keyword-guide-archive.md
 ## [2026-11-09] ingest | 20230418_137_derep -> douyin-danmu-game-livestream.md, douyin-danmu-game-livestream-feishu-archive.md
 ## [2026-11-09] ingest | 20230418_138_derep -> emotional-fans-traffic-lead-generation.md
+## [2026-11-09] ingest | 20230418_139_derep -> short-drama-cps-low-barrier-playbook.md, short-drama-script-list-resource-arbitrage.md
