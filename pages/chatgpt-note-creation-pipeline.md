@@ -1,8 +1,8 @@
 ---
 title: ChatGPT 笔记创作流水线：五类指令自检与需求拆解演示
-description: 以常常 2023-03-23 的分享为入口，梳理把 ChatGPT 融入小红书/笔记社区内容生产的两大核心：五类指令引导词自检框架与从需求拆解到迭代打磨的笔记指令演示；原文只给出框架，完整版在飞书文档待补读，并附评论区关于
-  AI 绘画结合、普通人补短板的延伸视角。
-category: agent-engineering
+description: 以常常 2023-03-23 分享为入口，梳理把 ChatGPT 融入小红书/笔记社区内容生产的人机协作流水线；补充孙哲《各类型博主使用
+  ChatGPT 指南》在选题文案提效与可直接套用模板上的实践视角，并保留五类指令自检与需求拆解演示待补读框架。
+category: llm-systems
 tags:
 - ChatGPT
 - 笔记社区
@@ -13,9 +13,12 @@ tags:
 - 需求拆解
 - 迭代打磨
 - 人机分工
+- 选题提效
+- 文案模板
+- 孙哲指南
 - 待补读
 date: 2023-03-23
-updated: '2026-11-08'
+updated: '2026-11-09'
 ---
 
 ## 分享背景与作者资历
@@ -48,9 +51,17 @@ updated: '2026-11-08'
 - [[content-workbench-pipeline]] 用 Claude 搭建本地内容工作台，沉淀素材到多平台分发
 - [[ai-writing-preference-loop]] 把人工修改转化为写作偏好规则，逐步逼近个人文风
 
-## 近期新见解
+## 孙哲指南：选题文案提效与可直接套用模板
 
-分享还附带「近期关于 ChatGPT 应用的若干新见解」，原文只提到这一项，未展开具体内容，同样作为待补读线索保留。
+在常常的框架性分享之外，博主孙哲整理的《📕各类型博主使用 ChatGPT 指南》提供了更贴近选题与文案落地的视角。
+
+指南的核心主张是讲清“ChatGPT 到底能帮📕博主做些什么”，并提供一批可直接套用的模板，覆盖面很广。作者以自身创作经历说明效率变化：借助 ChatGPT，仅用半天就完成整份指南的撰写，按常规节奏可能需要几天甚至几个月，时间成本被压缩数倍。
+
+孙哲认为，用 ChatGPT 写文案是一种很新的创作方式，只要用得巧妙，就能成为博主尤其是生活方式类博主的得力帮手。对选题文案的提效诉求，与 [[chatgpt-title-prompt-training-archive]] 中“单点标题训练”的实践方向一致，也呼应 [[ai-era-professional-power-shift]] 里工具冲薄写作门槛、把价值迁移到审美取舍与问题界定权上的判断。
+
+同时指南明确提出人机分工的边界：AI 生成内容有时未必准确，不宜直接拿来就用，需要人工筛选和润色来保证文案质量与阅读体验。这一提醒与 [[ai-output-traceability-and-critique]] 关于流畅表达不等于事实正确、需守住独立判断的观点相通。
+
+完整材料目前可通过作者提供的文档与原文出处对照阅读，具体模板清单与各类型博主的使用差异待补读。
 
 ## 评论区补充视角
 
@@ -59,15 +70,21 @@ updated: '2026-11-08'
 
 评论区提到的「AI 绘画结合洗稿」与 [[ai-art-prompt-reverse-engineering]]、[[tietu-image-account-niche-and-content-reserve]] 的素材处理思路相关；「补齐短板、发挥优势」则呼应 [[ai-education-information-gap]] 中信息差与机会判断，以及 [[ai-hype-participation-decision]] 里实用价值优先的判断。
 
+## 近期新见解
+
+分享还附带「近期关于 ChatGPT 应用的若干新见解」，原文只提到这一项，未展开具体内容，同样作为待补读线索保留。
+
 ## 待补读说明
 
 - 五类指令引导词自检框架的具体内容
 - 笔记创作从需求拆解到迭代打磨的完整演示
 - 近期关于 ChatGPT 应用的若干新见解
-- 飞书完整版地址：https://aogot4f9us.feishu.cn/docx/TQMkd13LIos5sexxqWZcBHMUnif
+- 常常分享飞书完整版地址：https://aogot4f9us.feishu.cn/docx/TQMkd13LIos5sexxqWZcBHMUnif
+- 孙哲指南文档：https://pii2q77orm.feishu.cn/docx/PU9Id4IPMoZ3QdxLzZUcEPBRnWO
+- 孙哲指南原文出处：https://www.yuque.com/for_lazy/thfiu8/apeaeagw34z9ez5l
 
 以上均以原文可确认的框架为界，不虚构具体方法。补齐后可按 [[judgment-memo-review-loop]] 的思路，把五类自检与演示沉淀为可复用的指令规则或审阅清单。
 
 ## 来源
 
-- [20230328_127_derep](../sources/20230328_127_derep.md)
+- [20230418_121_derep](../sources/20230418_121_derep.md)
