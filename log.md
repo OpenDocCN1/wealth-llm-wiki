@@ -407,3 +407,4 @@
 ## [2026-11-10] ingest | 20230516_008_derep -> money-mindset-three-hearts.md
 ## [2026-11-10] ingest | 20230516_009_derep -> execution-over-ideas.md
 ## [2026-11-10] ingest | 20230516_010_derep -> mengchen-seven-year-earning-case.md, zero-resource-newbie-action-startup.md
+## [2026-11-10] ingest | 20230516_011_derep -> multi-voyage-parallel-participation.md
