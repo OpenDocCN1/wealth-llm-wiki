@@ -356,3 +356,4 @@
 ## [2026-11-09] ingest | 20230418_117_derep -> ai-yuque-pending-source-archive.md
 ## [2026-11-09] ingest | 20230418_118_derep -> ai-ecommerce-mj-model-production.md, midjourney-operation-manual.md, ai-virtual-model-garment-restoration-limits.md
 ## [2026-11-09] ingest | 20230418_119_derep -> web3-low-barrier-entry.md, web3-active-player-scale-and-financial-logic.md, web3-airdrop-research-archive.md
+## [2026-11-09] ingest | 20230418_120_derep -> gpt-heartflow-identity-method.md, chatgpt-prompt-calibration-layers.md
