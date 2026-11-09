@@ -324,3 +324,4 @@
 ## [2026-11-09] ingest | 20230418_085_derep -> anti-normal-decision-luck-pivot.md
 ## [2026-11-09] ingest | 20230418_086_derep -> entrepreneurial-self-deception-execution-gap.md
 ## [2026-11-09] ingest | 20230418_087_derep -> money-mindset-yuque-archive.md, paid-community-entry-and-circle-strategy.md
+## [2026-11-09] ingest | 20230418_088_derep -> five-percent-business-principle.md, business-strategy-boundary-and-second-curve.md
