@@ -309,3 +309,4 @@
 ## [2026-11-09] ingest | 20230418_070_derep -> entrepreneur-paid-community-newxia-archive.md, paid-community-co-learning-playbook.md
 ## [2026-11-09] ingest | 20230418_071_derep -> other-yuque-pending-source-archive.md
 ## [2026-11-09] ingest | 20230418_072_derep -> real-estate-ip-matrix-monetization.md
+## [2026-11-09] ingest | 20230418_073_derep -> trademark-investment-passive-income-archive.md
