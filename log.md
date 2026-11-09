@@ -333,3 +333,4 @@
 ## [2026-11-09] ingest | 20230418_094_derep -> business-opportunity-intelligence-mining.md, garbage-disposal-service-local-playbook.md
 ## [2026-11-09] ingest | 20230418_095_derep -> newbie-guide-yuque-for-lazy-pending-source.md
 ## [2026-11-09] ingest | 20230418_096_derep -> short-drama-cps-coaching-deposit-delivery.md, zero-resource-newbie-action-startup.md, short-drama-script-list-resource-arbitrage.md
+## [2026-11-09] ingest | 20230418_097_derep -> newbie-money-first-week-feishu-archive.md, playbook-filter-by-personal-fit.md
