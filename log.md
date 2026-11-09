@@ -351,3 +351,4 @@
 ## [2026-11-09] ingest | 20230418_112_derep -> zero-resource-newbie-action-startup.md, beginner-to-mentor-growth-loop.md
 ## [2026-11-09] ingest | 20230418_113_derep -> community-participation-motivation-layers.md, paid-community-entry-and-circle-strategy.md
 ## [2026-11-09] ingest | 20230418_114_derep -> zero-resource-newbie-action-startup.md, wenlin-short-video-ecommerce-entry-archive.md
+## [2026-11-09] ingest | 20230418_115_derep -> sand-factory-owner-second-pot-gold.md, long-term-presence-credibility.md, resource-inventory-project-selection.md
