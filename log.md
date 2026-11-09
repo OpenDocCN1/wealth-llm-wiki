@@ -353,3 +353,4 @@
 ## [2026-11-09] ingest | 20230418_114_derep -> zero-resource-newbie-action-startup.md, wenlin-short-video-ecommerce-entry-archive.md
 ## [2026-11-09] ingest | 20230418_115_derep -> sand-factory-owner-second-pot-gold.md, long-term-presence-credibility.md, resource-inventory-project-selection.md
 ## [2026-11-09] ingest | 20230418_116_derep -> money-project-pending-source-archive.md
+## [2026-11-09] ingest | 20230418_117_derep -> ai-yuque-pending-source-archive.md
