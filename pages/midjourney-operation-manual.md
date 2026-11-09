@@ -16,7 +16,7 @@ tags:
 - 共建
 - agent-engineering
 date: 2026-04-26
-updated: '2026-11-08'
+updated: '2026-11-09'
 ---
 
 本页以天辉（「AI 绘画联盟」星球创始人、龙哥盟航海家）放出的 Midjourney 基础实操手册为骨架，把“跑通第一张图”到“命令与参数体系”的完整路径沉淀下来；同时记录这份手册背后的行动心法：先动手，好事才有机会上门；再共建，让手册越长越厚。手册源自官方使用手册，叠加天辉的实战经验，全文一万七千多字、配上百张示意图，覆盖 Midjourney 目前所有参数与命令的底层逻辑。
@@ -183,6 +183,49 @@ Midjourney 先生成一张低分辨率“四宫格”预览图，旁边有按钮
 
 手册后面还有命令列表、更多参数、图生图进阶、Remix、免费时长等内容会逐步补全，但核心提醒是：先别急着等“完全体”，先把第一张图跑出来，再去感受命令和参数的差异。动手之后，好事才会真的发生。同时也鼓励使用者参与共建：读到某个片段有启发，写下使用心得；发现哪里可补，标上章节号后 @ 天辉，合适的内容会被贴到攻略下方，让手册越长越厚。这种“先手工跑通、再沉淀复用”的思路，与 [[ai-workbench-business-pipeline]] 中“先跑通业务链路再封装成 Skill”的做法一脉相承。
 
+## 电商主图模特生产线补充实操：敏感词规避、U/V迭代与 /image prompt 服装合成
+
+本节承接 [[ai-ecommerce-mj-model-production]] 中 ChatGPT 生成提示词、Midjourney 生成模特与服装并通过 image prompt 在 MJ 内完成换装合成的电商主图生产线实操复盘，补充归档文章《电商主图里模特也能 AI 来了：从零搭一套可复用的 MJ 模特生产线》里可直接复用的操作细节。
+
+### 核心工具组合：ChatGPT + Midjourney
+
+先把需求描述写出来。第一步让 ChatGPT 帮忙生成模特的人物 Prompt，沟通可以用中文，写好后再用翻译工具翻成英文。市面上可用的接口链接变化很快，归档中未放具体地址，建议自行确认稳定入口。
+
+### 敏感词规避
+
+实测 Midjourney 对“性感”这类词很敏感，一写上去基本直接拒图。规避做法是把敏感词去掉再试，若仍不过，按 MJ 返回的提示逐步删减敏感描述，直到能正常出图为止。这是电商模特生产线的首道风控，与 [[ai-painting-keyword-control-archive]] 的关键词写作纪律一致。
+
+### U/V 四宫格迭代
+
+四张初稿出来后，若不满意可微调或直接图生图迭代，在 MJ 界面操作：
+
+- U1、U2 等指的是当前四宫格里的序号位置，用于放大。
+- V1、V2 等指的是要拿哪几张图去做图生图的来源。
+
+例如看中第四张，点 V4 进入图生图，再选定该张作为底图继续优化。挑定满意版本后下载，模特素材即完成。
+
+### /image prompt 服装合成与 --iw --v 参数
+
+衣服素材可同步用 Midjourney 生成，例如描述 “A solid gray short sleeve with a dot of colored lettering print”。生成后衣服图默认白底，需抠图：
+
+- PS 用魔棒工具点选白底，记得反向选区，快捷键 Ctrl+J 新建图层。
+- 边缘残留锯齿与飞边用快速选择工具细修。
+
+抠干净后导出，上传到 Discord 对接 Midjourney，复制上传后获得的图片链接。
+
+在输入框输入 `/image prompt`，后面依次拼接：图片链接 + 之前生成模特时用的完整英文描述，末尾加上参数。
+
+归档中的完整指令示例为：
+The 185cm tall male model is wearing a white short sleeved T-shirt made of comfortable textured fabric, highlighting his athletic figure. His arms are very strong, and he is obviously a regular exerciser. The lower body of the male model is also very attractive. You can see him wearing a pair of slim fitting jeans. The close fitting design highlights the lines of his hips and legs. His leg muscles are well defined, indicating that he is strong and athletic. Standing against a white background, the male model looks very fresh and natural, giving a feeling of sunshine and confidence. His posture is very natural, showing confidence and elegance. Overall, this male model is a very charming and charming person with outstanding appearance and temperament. - Upscaled by --v 5 --iw 2
+
+实操经验：衣服上不要带字母或复杂图案，效果更稳定，纯色款最好。--v 指定模型版本，--iw 调节图像提示与文本提示的权重，数值越大参考图存在感越强。此流程与 [[ai-ecommerce-mj-model-production]] 中 image prompt 参数用法及稳定性边界的讨论相呼应。
+
+### 迭代与变现心法
+
+该版本为参考抖音原视频教程 https://v.douyin.com/AuXENRn/ 后，结合自身实操补充的文字复盘。英文功底越好可玩出更高级效果。整体思路是先把框架搭起来，后续不断迭代；MJ 会员无 Visa 卡时，归档作者提及可淘宝找人代充。最终效果靠后处理和多次生成调整，方法胜在快，不满意就多跑几遍。
+
+本生产线与 [[ai-virtual-model-garment-restoration-limits]] 中的服饰还原三条技术路线、命中率与 Photoshop 修补边界共同构成电商模特 AI 影像的能力边界图谱。
+
 ## 来源
 
-- [20230328_052_derep](../sources/20230328_052_derep.md)
+- [20230418_118_derep](../sources/20230418_118_derep.md)
