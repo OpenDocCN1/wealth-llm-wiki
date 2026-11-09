@@ -382,3 +382,4 @@
 ## [2026-11-09] ingest | 20230418_143_derep -> tiktok-short-video-viral-intuition-source-archive.md, viral-content-decomposition-method.md
 ## [2026-11-09] ingest | 20230418_144_derep -> book-yuque-pending-source-archive.md
 ## [2026-11-09] ingest | 20230418_145_derep -> xiaohongshu-zero-inventory-store-startup.md, xiaohongshu-operation-playbook.md
+## [2026-11-09] ingest | 20230418_146_derep -> offline-physical-pending-source-archive.md
