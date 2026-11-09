@@ -415,3 +415,4 @@
 ## [2026-11-10] ingest | 20230516_016_derep -> liang-kaopu-gallup-earning-case.md, gallup-strengths-sales-community-playbook.md
 ## [2026-11-10] ingest | 20230516_017_derep -> money-project-pending-source-archive.md
 ## [2026-11-10] ingest | 20230516_018_derep -> ai-yuque-pending-source-archive.md
+## [2026-11-10] ingest | 20230516_019_derep -> chatgpt-first-7k-monetization-feishu-archive.md, ai-service-first-deal-loop.md
