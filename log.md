@@ -304,3 +304,4 @@
 ## [2026-11-09] ingest | 20230418_065_derep -> physical-store-acquisition-ten-rules.md
 ## [2026-11-09] ingest | 20230418_066_derep -> kuaituantuan-yuque-intro-archive.md, kuaituantuan-wechat-group-buying-playbook.md
 ## [2026-11-09] ingest | 20230418_067_derep -> kuaituantuan-luca-80k-commission-case.md, kuaituantuan-wechat-group-buying-playbook.md
+## [2026-11-09] ingest | 20230418_068_derep -> kuaituantuan-leader-query-monetization.md, zero-resource-newbie-action-startup.md
