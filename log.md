@@ -398,3 +398,4 @@
 ## [2026-11-10] ingest | 202305 -> monthly-opportunity-analysis-report-202305.md
 ## [2026-11-10] ingest | 20230516_000_derep -> longge-weekly-report-archive.md
 ## [2026-11-10] ingest | 20230516_001_derep -> longge-weekly-report-archive.md
+## [2026-11-10] ingest | 20230516_002_derep -> money-cognition-yuque-pending-source-archive.md
