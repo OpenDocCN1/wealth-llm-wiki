@@ -368,3 +368,4 @@
 ## [2026-11-09] ingest | 20230418_129_derep -> anonymous-letter-sms-monetization.md
 ## [2026-11-09] ingest | 20230418_130_derep -> zero-resource-newbie-action-startup.md
 ## [2026-11-09] ingest | 20230418_131_derep -> enterprise-feishu-public-class-feedback.md
+## [2026-11-09] ingest | 20230418_132_derep -> erik-video-number-live-entry-2023.md
