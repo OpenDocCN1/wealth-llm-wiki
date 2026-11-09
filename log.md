@@ -378,3 +378,4 @@
 ## [2026-11-09] ingest | 20230418_139_derep -> short-drama-cps-low-barrier-playbook.md, short-drama-script-list-resource-arbitrage.md
 ## [2026-11-09] ingest | 20230418_140_derep -> douyin-push-novel-cold-start.md
 ## [2026-11-09] ingest | 20230418_141_derep -> (无沉淀)
+## [2026-11-09] ingest | 20230418_142_derep -> tiktok-usa-live-commerce-quarterly-playbook.md
