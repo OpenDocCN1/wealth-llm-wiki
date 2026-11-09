@@ -340,3 +340,4 @@
 ## [2026-11-09] ingest | 20230418_101_derep -> hanghai-volunteer-entry-playbook.md, longge-service-account-novice-entry.md
 ## [2026-11-09] ingest | 20230418_102_derep -> longge-newbie-earning-system-note-archive.md
 ## [2026-11-09] ingest | 20230418_103_derep -> fengxiangbiao-crowding-and-co-creation.md
+## [2026-11-09] ingest | 20230418_104_derep -> zero-resource-newbie-action-startup.md, xiaobaotong-column-launch-playbook.md, xiaohongshu-zero-inventory-store-startup.md
