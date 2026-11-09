@@ -391,3 +391,4 @@
 ## [2026-11-10] ingest | 20230418_152_derep -> meituan-ecommerce-entry-assessment-archive.md
 ## [2026-11-10] ingest | 20230418_153_derep -> knowledge-payment-yuque-pending-source-archive.md
 ## [2026-11-10] ingest | 20230418_154_derep -> adult-vocational-cert-training-chain.md
+## [2026-11-10] ingest | 20230418_155_derep -> high-ticket-education-conversion-assets.md, tcm-breast-course-co-creation-case.md
