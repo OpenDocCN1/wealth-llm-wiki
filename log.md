@@ -409,3 +409,4 @@
 ## [2026-11-10] ingest | 20230516_010_derep -> mengchen-seven-year-earning-case.md, zero-resource-newbie-action-startup.md
 ## [2026-11-10] ingest | 20230516_011_derep -> multi-voyage-parallel-participation.md
 ## [2026-11-10] ingest | 20230516_012_derep -> money-skills-yuque-pending-source-archive.md
+## [2026-11-10] ingest | 20230516_013_derep -> faceless-ip-douyin-ppt-playbook.md
