@@ -317,3 +317,4 @@
 ## [2026-11-09] ingest | 20230418_078_derep -> xianyu-secondhand-clothing-case.md, earning-capability-internalization.md
 ## [2026-11-09] ingest | 20230418_079_derep -> longge-weekly-report-archive.md
 ## [2026-11-09] ingest | 20230418_080_derep -> money-cognition-yuque-pending-source-archive.md
+## [2026-11-09] ingest | 20230418_081_derep -> ma-song-macro-observation-202304.md, business-strategy-boundary-and-second-curve.md
