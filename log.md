@@ -322,3 +322,4 @@
 ## [2026-11-09] ingest | 20230418_083_derep -> resource-gap-monopoly-monetization.md, appliance-proxy-order-token-price-resale.md
 ## [2026-11-09] ingest | 20230418_084_derep -> public-welfare-book-gifting-playbook.md, private-domain-cultivation-operation.md
 ## [2026-11-09] ingest | 20230418_085_derep -> anti-normal-decision-luck-pivot.md
+## [2026-11-09] ingest | 20230418_086_derep -> entrepreneurial-self-deception-execution-gap.md
