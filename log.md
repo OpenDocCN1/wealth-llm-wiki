@@ -403,3 +403,4 @@
 ## [2026-11-10] ingest | 20230516_004_derep -> cognitive-breakthrough-feishu-archive.md
 ## [2026-11-10] ingest | 20230516_005_derep -> fame-cost-privacy-choice.md, long-term-presence-credibility.md
 ## [2026-11-10] ingest | 20230516_006_derep -> startup-problem-triage.md
+## [2026-11-10] ingest | 20230516_007_derep -> baifei-hanghai-lihe-practice.md, beginner-to-mentor-growth-loop.md
