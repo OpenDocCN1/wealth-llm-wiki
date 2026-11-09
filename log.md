@@ -359,3 +359,4 @@
 ## [2026-11-09] ingest | 20230418_120_derep -> gpt-heartflow-identity-method.md, chatgpt-prompt-calibration-layers.md
 ## [2026-11-09] ingest | 20230418_121_derep -> xiaohongshu-chatgpt-guide-sun-zhe-archive.md, chatgpt-note-creation-pipeline.md
 ## [2026-11-09] ingest | 20230418_122_derep -> intel-signal-to-p paid-validation.md
+## [2026-11-09] ingest | 20230418_123_derep -> web3-low-barrier-entry.md, web3-start-newbie-entry-archive.md
