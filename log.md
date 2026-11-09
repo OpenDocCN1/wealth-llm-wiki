@@ -364,3 +364,4 @@
 ## [2026-11-09] ingest | 20230418_125_derep -> ai-era-professional-power-shift.md
 ## [2026-11-09] ingest | 20230418_126_derep -> web3going-24h-launch-case.md, web3-start-newbie-entry-archive.md
 ## [2026-11-09] ingest | 20230418_127_derep -> satellite-yuque-pending-source-archive.md
+## [2026-11-09] ingest | 20230418_128_derep -> wechat-live-violation-avoidance-archive.md
