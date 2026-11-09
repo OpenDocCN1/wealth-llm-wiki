@@ -424,3 +424,4 @@
 ## [2026-11-10] ingest | 20230516_025_derep -> douyin-yuque-pending-source-archive.md
 ## [2026-11-10] ingest | 20230516_026_derep -> douyin-danmu-game-livestream.md
 ## [2026-11-10] ingest | 20230516_027_derep -> book-yuque-pending-source-archive.md
+## [2026-11-10] ingest | 20230516_028_derep -> xiaohongshu-cargo-two-month-recap-ahao.md, xiaohongshu-operation-playbook.md
