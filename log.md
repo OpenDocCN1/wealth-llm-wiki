@@ -320,3 +320,4 @@
 ## [2026-11-09] ingest | 20230418_081_derep -> ma-song-macro-observation-202304.md, business-strategy-boundary-and-second-curve.md
 ## [2026-11-09] ingest | 20230418_082_derep -> longge-club-community-values-culture.md, money-cognition-distilled-list.md
 ## [2026-11-09] ingest | 20230418_083_derep -> resource-gap-monopoly-monetization.md, appliance-proxy-order-token-price-resale.md
+## [2026-11-09] ingest | 20230418_084_derep -> public-welfare-book-gifting-playbook.md, private-domain-cultivation-operation.md
