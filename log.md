@@ -397,3 +397,4 @@
 ## [2026-11-10] ingest | 20230418_158_derep -> private-domain-cultivation-operation.md, ade-wurmeat-private-domain-feishu-archive.md
 ## [2026-11-10] ingest | 202305 -> monthly-opportunity-analysis-report-202305.md
 ## [2026-11-10] ingest | 20230516_000_derep -> longge-weekly-report-archive.md
+## [2026-11-10] ingest | 20230516_001_derep -> longge-weekly-report-archive.md
