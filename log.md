@@ -413,3 +413,4 @@
 ## [2026-11-10] ingest | 20230516_014_derep -> mao-han-hanghai-20k-feishu-archive.md, beginner-to-mentor-growth-loop.md
 ## [2026-11-10] ingest | 20230516_015_derep -> xianyu-public-domain-lead-acquisition.md
 ## [2026-11-10] ingest | 20230516_016_derep -> liang-kaopu-gallup-earning-case.md, gallup-strengths-sales-community-playbook.md
+## [2026-11-10] ingest | 20230516_017_derep -> money-project-pending-source-archive.md

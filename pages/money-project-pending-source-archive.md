@@ -1,6 +1,6 @@
 ---
-title: 【赚钱项目】语雀外链登记（待补读）
-description: 归档 for_lazy 语雀《赚钱项目》外链入口，固化作者自述文档完整且逻辑清晰的项目拆解口径，维持原文待补读占位。
+title: 【赚钱项目】语雀外链重复归档确认（待补读）
+description: 确认 for_lazy 语雀《赚钱项目》外链的重复登记，维持情报源占位与待补读状态，不引入玩法细节。
 category: agent-engineering
 tags:
 - 情报源登记
@@ -11,57 +11,48 @@ tags:
 - 外链入口
 - 归档占位
 - 原文缺失
-- 处理回执
-- 二次归档
+- 重复归档
 - 缺失分层
 - 项目拆解
 - 搞钱
 - agent-engineering
 date: 未知
-updated: '2026-11-09'
+updated: '2026-11-10'
 ---
 
 ## 登记卡
 
 - 归档标题：`【赚钱项目】`
-- 入口地址：https://www.yuque.com/for_lazy/thfiu8/ecs76b1kgvacg4qz
-- 平台：语雀 `for_lazy` 空间下的 `/thfiu8/` 路径
-- 归档日期：未知，两轮登记与本次归档均未给出发布日期
-- 作者自述口径：内容相当扎实，把一个完整的赚钱项目从头到尾讲清楚；非标题党，项目逻辑梳理明明白白；适合找副业方向或研究别人靠项目赚钱的人细读
+- 最新归档入口：https://www.yuque.com/for_lazy/thfiu8/ecsb7zullqtkn02p
+- 历史登记入口：https://www.yuque.com/for_lazy/thfiu8/ecs76b1kgvacg4qz、https://www.yuque.com/for_lazy/thfiu8/oer1boyb41hrlf13
+- 平台：语雀 `for_lazy` 空间 `/thfiu8/` 路径
+- 归档日期：未知
+- 作者口径固化：前序归档中作者自述为“文档把一个完整的赚钱项目从头到尾讲清楚、非标题党、项目逻辑梳理明明白白，适合找副业方向或研究别人靠项目赚钱的人细读”。本次归档文章仅为引介语，未补充新事实。
 - 可抽取条目：0，方法本体未进入知识库
-- 状态：待补读空壳条目，已固化作者自述，不升级、不引用为玩法依据
+- 状态：待补读空壳条目，重复归档确认，不升级、不引用为玩法依据
 
-## 作者自述口径固化
+## 本次归档实况
 
-最新归档文章为入口推荐语，非文档正文转述。
+本次归档文章正文仅为：
 
-作者在语雀闲逛时看到标题即【赚钱项目】，点开后认为：
+> 一份语雀文档分享给大家，标题是【赚钱项目】。想知道里面讲了什么，直接点开原文更直观。链接如下：https://www.yuque.com/for_lazy/thfiu8/ecsb7zullqtkn02p
 
-- 文档把一个完整的赚钱项目从头到尾讲清楚了
-- 不是遮遮掩掩的标题党，而是真正把项目逻辑梳理得明明白白
-- 若最近在找副业方向或想研究别人是怎么靠项目赚钱的，这份文档值得花时间细读
-- 具体项目怎么跑、有什么细节，作者在推荐语中未剧透，建议直接看原文
-
-原文链接被明确给出为 `www.yuque.com/for_lazy/thfiu8/ecs76b1kgvacg4qz`，并以“机会往往藏在信息差里，感兴趣就早点打开看看”作结。
-
-该口径仅反映作者对自有文档的评价，不构成对项目类型、流量来源、成交链路、成本收益等事实的确认。
+摘要、日期、作者均未给出。内容仅确认外链存在与标题一致，未提供项目类型、流量来源、成交链路、成本收益等任何可抽取信息。
 
 ## 与既有登记的衔接
 
-此前登记曾以 `https://www.yuque.com/for_lazy/thfiu8/oer1boyb41hrlf13` 作为入口，并记录两次归档实况：
+该外链为 for_lazy 语雀《赚钱项目》的再次登记。与既有页面的关系如下：
 
-- 第一轮补上的是入口与分享语，正文未搬运
-- 第二轮仅剩处理回执，链接与正文均未随素材落入
+- 与 [[money-project-pending-source-archive]] 为同一情报源的重复占位。
+- 入口地址出现 `ecs76b1kgvacg4qz`、`oer1boyb41hrlf13` 与本次 `ecsb7zullqtkn02p` 三个变体，是否指向同一文档或入口迁移，需原文打开核验。
+- 与同属语雀待补读空壳的 [[money-skills-yuque-pending-source-archive]]、[[book-yuque-pending-source-archive]]、[[other-yuque-pending-source-archive]]、[[douyin-yuque-pending-source-archive]]、[[jd-yuque-pending-source-archive]]、[[satellite-yuque-pending-source-archive]]、[[longge-interview-yuque-pending-source-archive]] 相同，均维持“可被找到、未被消化”的登记纪律。
+- 与 [[for_lazy]] 入口相关的周报与社群登记页如 [[longge-weekly-report-archive]]、[[afeng-trend-signal-archive]]、[[money-circle-20-questions-live-archive]]、[[yangyang-monetization-notes-archive]] 一样，其价值在于可检索性而非内容消化。
 
-本次归档提供了新的入口 `ecs76b1kgvacg4qz` 与一段作者自述。入口变更与否、是否指向同一文档，尚需原文打开核验。暂按最新归档地址登记，保留历史地址作为核对线索。
+## 缺失分层
 
-同属语雀待补读空壳的参照页包括 [[money-skills-yuque-pending-source-archive]]、[[book-yuque-pending-source-archive]]、[[other-yuque-pending-source-archive]]、[[douyin-yuque-pending-source-archive]]、[[jd-yuque-pending-source-archive]]、[[satellite-yuque-pending-source-archive]] 与 [[longge-interview-yuque-pending-source-archive]]。其中 [[money-skills-yuque-pending-source-archive]] 与本页情形最接近，均以处理回执与空壳占位为主。
-
-## 缺失原因仍分三层
-
-入口层：新归档已给出可点击地址，但历史登记地址不一致，需验证是否为同一文档或入口迁移。
-读取层：素材中仍无文档正文内容，只有推荐语。未实现全文粘贴与可读性核验。
-内容层：无玩法、无数据、无结论。可确认信息仅为作者自述的“完整且逻辑清晰”评价，项目类型、产品形态、流量来源、成交链路、交付方式、成本结构、收益口径均未提供。
+入口层：新入口已可点击，但与历史登记地址不一致，需验证文档同一性。
+读取层：素材中无文档正文，只有引介语与链接，未实现全文粘贴与可读性核验。
+内容层：无玩法、无数据、无结论。可确认信息仅为“标题为【赚钱项目】的语雀文档存在”，项目类型、产品形态、流量来源、成交链路、交付方式、成本结构、收益口径均未提供。
 
 ## 当前处置与补录路径
 
@@ -78,8 +69,6 @@ updated: '2026-11-09'
 
 在补读完成前，本页仅可被检索、不可被引用为项目可行性依据。链接已登记、内容未知，这是当前可核验的全部状态。
 
-与同为 `for_lazy` 入口的 [[longge-weekly-report-archive]]、[[afeng-trend-signal-archive]]、[[money-circle-20-questions-live-archive]]、[[yangyang-monetization-notes-archive]] 一样，其价值是“可被找到”，而不是“已被消化”。
-
 ## 来源
 
-- [20230418_116_derep](../sources/20230418_116_derep.md)
+- [20230516_017_derep](../sources/20230516_017_derep.md)
