@@ -337,3 +337,4 @@
 ## [2026-11-09] ingest | 20230418_098_derep -> qianmo-newbie-startup-archive.md, zero-resource-newbie-action-startup.md
 ## [2026-11-09] ingest | 20230418_099_derep -> newbie-guide-yuque-for-lazy-pending-source.md, longge-service-account-novice-entry.md
 ## [2026-11-09] ingest | 20230418_100_derep -> resource-inventory-project-selection.md, xiaohongshu-zero-inventory-store-startup.md
+## [2026-11-09] ingest | 20230418_101_derep -> hanghai-volunteer-entry-playbook.md, longge-service-account-novice-entry.md
