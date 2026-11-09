@@ -385,3 +385,4 @@
 ## [2026-11-09] ingest | 20230418_146_derep -> offline-physical-pending-source-archive.md
 ## [2026-11-10] ingest | 20230418_147_derep -> health-cupping-single-product-chain.md, private-domain-cultivation-operation.md
 ## [2026-11-10] ingest | 20230418_148_derep -> (无沉淀)
+## [2026-11-10] ingest | 20230418_149_derep -> kuaituantuan-supplier-vetting-and-trust-retention.md, kuaituantuan-newbie-dropout-steps.md
