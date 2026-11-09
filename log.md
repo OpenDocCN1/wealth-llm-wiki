@@ -366,3 +366,4 @@
 ## [2026-11-09] ingest | 20230418_127_derep -> satellite-yuque-pending-source-archive.md
 ## [2026-11-09] ingest | 20230418_128_derep -> wechat-live-violation-avoidance-archive.md
 ## [2026-11-09] ingest | 20230418_129_derep -> anonymous-letter-sms-monetization.md
+## [2026-11-09] ingest | 20230418_130_derep -> zero-resource-newbie-action-startup.md
