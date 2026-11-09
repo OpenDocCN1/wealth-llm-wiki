@@ -421,3 +421,4 @@
 ## [2026-11-10] ingest | 20230516_022_derep -> satellite-yuque-pending-source-archive.md
 ## [2026-11-10] ingest | 20230516_023_derep -> private-domain-cultivation-operation.md
 ## [2026-11-10] ingest | 20230516_024_derep -> wechat-channels-commerce-efficiency-playbook.md
+## [2026-11-10] ingest | 20230516_025_derep -> douyin-yuque-pending-source-archive.md
