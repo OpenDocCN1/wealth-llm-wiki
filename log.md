@@ -362,3 +362,4 @@
 ## [2026-11-09] ingest | 20230418_123_derep -> web3-low-barrier-entry.md, web3-start-newbie-entry-archive.md
 ## [2026-11-09] ingest | 20230418_124_derep -> douyin-gpt-oral-script-replication.md, chatgpt-as-commander-not-oracle.md
 ## [2026-11-09] ingest | 20230418_125_derep -> ai-era-professional-power-shift.md
+## [2026-11-09] ingest | 20230418_126_derep -> web3going-24h-launch-case.md, web3-start-newbie-entry-archive.md
