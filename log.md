@@ -395,3 +395,4 @@
 ## [2026-11-10] ingest | 20230418_156_derep -> other-category-ontology.md
 ## [2026-11-10] ingest | 20230418_157_derep -> beauty-makeup-account-monetization-playbook.md, makeup-account-persona-typology.md
 ## [2026-11-10] ingest | 20230418_158_derep -> private-domain-cultivation-operation.md, ade-wurmeat-private-domain-feishu-archive.md
+## [2026-11-10] ingest | 202305 -> monthly-opportunity-analysis-report-202305.md
