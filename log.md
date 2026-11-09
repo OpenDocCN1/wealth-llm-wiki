@@ -388,3 +388,4 @@
 ## [2026-11-10] ingest | 20230418_149_derep -> kuaituantuan-supplier-vetting-and-trust-retention.md, kuaituantuan-newbie-dropout-steps.md
 ## [2026-11-10] ingest | 20230418_150_derep -> meituan-yuque-pending-source-archive.md
 ## [2026-11-10] ingest | 20230418_151_derep -> meituan-ranking-gold-medal-playbook.md, meituan-local-life-platform-layout.md
+## [2026-11-10] ingest | 20230418_152_derep -> meituan-ecommerce-entry-assessment-archive.md
