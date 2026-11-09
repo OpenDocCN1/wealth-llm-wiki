@@ -328,3 +328,4 @@
 ## [2026-11-09] ingest | 20230418_089_derep -> paid-community-entry-and-circle-strategy.md
 ## [2026-11-09] ingest | 20230418_090_derep -> earning-capability-internalization.md
 ## [2026-11-09] ingest | 20230418_091_derep -> money-vs-learning-distinction.md, money-cognition-distilled-list.md
+## [2026-11-09] ingest | 20230418_092_derep -> entrepreneur-seven-tier-model.md, revenue-ceiling-and-track-leverage.md
