@@ -440,3 +440,4 @@
 ## [2026-11-10] ingest | 20230516_041_derep -> knowledge-pay-zhilan-bottom-logic.md, knowledge-pay-13-wild-paths.md
 ## [2026-11-10] ingest | 20230516_042_derep -> genyuan-knowledge-payment-feishu-archive.md, private-domain-existing-contact-reactivation.md
 ## [2026-11-10] ingest | 20230516_043_derep -> (无沉淀)
+## [2026-11-10] ingest | 20230516_044_derep -> brc20-vmpx-guateng-practical-review-archive.md
