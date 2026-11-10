@@ -435,3 +435,4 @@
 ## [2026-11-10] ingest | 20230516_036_derep -> xianyu-pending-source-archive.md
 ## [2026-11-10] ingest | 20230516_037_derep -> xianyu-matrix-no-inventory-feishu-archive.md
 ## [2026-11-10] ingest | 20230516_038_derep -> xianyu-secondhand-book-publication-license.md
+## [2026-11-10] ingest | 20230516_039_derep -> xianyu-no-inventory-zero-to-one.md
