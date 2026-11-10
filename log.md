@@ -460,3 +460,4 @@
 ## [2026-11-10] ingest | 20230516_061_derep -> personal-knowledge-management-30-tips.md, daily-writing-compounding-system.md
 ## [2026-11-10] ingest | 20230516_062_derep -> niche-overseas-software-6step.md, indie-tool-mvp-passive-income-loop.md
 ## [2026-11-10] ingest | 20230516_063_derep -> jiliang-baiying-selection-tool.md
+## [2026-11-10] ingest | 20230516_064_derep -> video-customization-reverse-engineering-case.md, light-start-validation-and-upstream-bet-risk.md
