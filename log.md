@@ -513,3 +513,4 @@
 ## [2026-11-11] ingest | 20230613_007_derep -> profit-formula-cost-advantage.md
 ## [2026-11-11] ingest | 20230613_008_derep -> community-operations-long-term-playbook.md, longge-club-community-values-culture.md
 ## [2026-11-11] ingest | 20230613_009_derep -> knowledge-organization-frameworks.md, wen-si-mo-framework.md
+## [2026-11-11] ingest | 20230613_010_derep -> money-skills-yuque-pending-source-archive.md
