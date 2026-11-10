@@ -518,3 +518,4 @@
 ## [2026-11-11] ingest | 20230613_012_derep -> longge-club-community-values-culture.md, secondhand-book-light-asset-manual-operation.md, earning-capability-internalization.md
 ## [2026-11-11] ingest | 20230613_013_derep -> local-life-matrix-account-operation.md, matrix-content-platform-seeding-selection.md
 ## [2026-11-11] ingest | 20230613_014_derep -> chatgpt-browser-extension-ecosystem.md, harpa-ai-reading-notes-plugin.md
+## [2026-11-11] ingest | 20230613_015_derep -> boss-zhipin-jianzhi-private-domain-sop.md
