@@ -503,3 +503,4 @@
 ## [2026-11-11] ingest | 20230516_104_derep -> ershu-industry-overview.md, ershu-fanxiang-hangzhou-live-case.md, ershu-sourcing-risk-control.md
 ## [2026-11-11] ingest | 20230516_105_derep -> xianyu-yangxiaoliu-400-store-six-questions.md
 ## [2026-11-11] ingest | 202306 -> monthly-opportunity-analysis-report-202306.md
+## [2026-11-11] ingest | 20230613_000_derep -> longge-weekly-report-archive.md
