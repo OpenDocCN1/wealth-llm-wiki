@@ -465,3 +465,4 @@
 ## [2026-11-10] ingest | 20230516_066_derep -> beginner-to-mentor-growth-loop.md, short-drama-cps-coaching-deposit-delivery.md
 ## [2026-11-10] ingest | 20230516_067_derep -> self-media-side-hustle-defense.md
 ## [2026-11-10] ingest | 20230516_068_derep -> money-project-pending-source-archive.md
+## [2026-11-10] ingest | 20230516_069_derep -> ai-yuque-pending-source-archive.md
