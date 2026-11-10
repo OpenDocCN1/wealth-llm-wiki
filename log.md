@@ -488,3 +488,4 @@
 ## [2026-11-10] ingest | 20230516_089_derep -> xiaohongshu-niche-high-ticket-lead-lpang.md, xiaohongshu-operation-playbook.md
 ## [2026-11-10] ingest | 20230516_090_derep -> xiaohongshu-ecommerce-two-paths.md, xiaohongshu-operation-playbook.md
 ## [2026-11-10] ingest | 20230516_091_derep -> xiaohongshu-32w-knowledge-account-momanshi-feishu-archive.md, xiaohongshu-operation-playbook.md
+## [2026-11-10] ingest | 20230516_092_derep -> sanjin-xiaohongshu-allin-feishu-archive.md, xiaohongshu-private-message-diversion-archive.md
