@@ -511,3 +511,4 @@
 ## [2026-11-11] ingest | 20230613_005_derep -> organizational-imperfection-and-continuous-correction.md
 ## [2026-11-11] ingest | 20230613_006_derep -> fast-slow-money-fit.md
 ## [2026-11-11] ingest | 20230613_007_derep -> profit-formula-cost-advantage.md
+## [2026-11-11] ingest | 20230613_008_derep -> community-operations-long-term-playbook.md, longge-club-community-values-culture.md
