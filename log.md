@@ -469,3 +469,4 @@
 ## [2026-11-10] ingest | 20230516_070_derep -> web-rpa-tool-selection-and-troubleshooting.md, chatgpt-api-no-code-automation-pipeline.md
 ## [2026-11-10] ingest | 20230516_071_derep -> ai-tuiwen-lingkong-zero-to-one.md
 ## [2026-11-10] ingest | 20230516_072_derep -> ai-seo-site-cluster-traffic-model.md, wechat-mini-program-search-matrix-traffic.md
+## [2026-11-10] ingest | 20230516_073_derep -> ai-fetal-4d-prediction-case.md, business-opportunity-intelligence-mining.md
