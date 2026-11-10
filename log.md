@@ -490,3 +490,4 @@
 ## [2026-11-10] ingest | 20230516_091_derep -> xiaohongshu-32w-knowledge-account-momanshi-feishu-archive.md, xiaohongshu-operation-playbook.md
 ## [2026-11-10] ingest | 20230516_092_derep -> sanjin-xiaohongshu-allin-feishu-archive.md, xiaohongshu-private-message-diversion-archive.md
 ## [2026-11-10] ingest | 20230516_093_derep -> kuaituantuan-yuque-pending-source-archive.md
+## [2026-11-10] ingest | 20230516_094_derep -> kuaituantuan-laojin-monthly-gmv70k.md, kuaituantuan-wechat-group-buying-playbook.md
