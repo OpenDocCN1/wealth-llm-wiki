@@ -497,3 +497,4 @@
 ## [2026-11-11] ingest | 20230516_098_derep -> xianyu-entrepreneur-lead-funnel.md
 ## [2026-11-11] ingest | 20230516_099_derep -> (无沉淀)
 ## [2026-11-11] ingest | 20230516_100_derep -> independent-station-google-seo-b2b-case-france.md, seo-geo-first-paid-customers-playbook.md
+## [2026-11-11] ingest | 20230516_101_derep -> instagram-facebook-private-domain-2000usd-feishu-archive.md, instagram-facebook-cross-border-private-domain-playbook.md
