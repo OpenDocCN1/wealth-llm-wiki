@@ -492,3 +492,4 @@
 ## [2026-11-10] ingest | 20230516_093_derep -> kuaituantuan-yuque-pending-source-archive.md
 ## [2026-11-10] ingest | 20230516_094_derep -> kuaituantuan-laojin-monthly-gmv70k.md, kuaituantuan-wechat-group-buying-playbook.md
 ## [2026-11-10] ingest | 20230516_095_derep -> kuaituantuan-leader-referral-commission-playbook.md
+## [2026-11-10] ingest | 20230516_096_derep -> xianyu-pending-source-archive.md
