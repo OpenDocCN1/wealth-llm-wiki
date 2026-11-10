@@ -505,3 +505,4 @@
 ## [2026-11-11] ingest | 202306 -> monthly-opportunity-analysis-report-202306.md
 ## [2026-11-11] ingest | 20230613_000_derep -> longge-weekly-report-archive.md
 ## [2026-11-11] ingest | 20230613_001_derep -> longge-weekly-report-archive.md
+## [2026-11-11] ingest | 20230613_002_derep -> (无沉淀)
