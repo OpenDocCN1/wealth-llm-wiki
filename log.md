@@ -501,3 +501,4 @@
 ## [2026-11-11] ingest | 20230516_102_derep -> other-yuque-pending-source-archive.md
 ## [2026-11-11] ingest | 20230516_103_derep -> phone-case-side-hustle.md, zero-resource-newbie-action-startup.md
 ## [2026-11-11] ingest | 20230516_104_derep -> ershu-industry-overview.md, ershu-fanxiang-hangzhou-live-case.md, ershu-sourcing-risk-control.md
+## [2026-11-11] ingest | 20230516_105_derep -> xianyu-yangxiaoliu-400-store-six-questions.md
