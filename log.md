@@ -451,3 +451,4 @@
 ## [2026-11-10] ingest | 20230516_052_derep -> money-cognition-distilled-list.md
 ## [2026-11-10] ingest | 20230516_053_derep -> kuaituantuan-wechat-group-buying-playbook.md, kuaituantuan-private-domain-group-buying-leader-and-cashflow-structure.md
 ## [2026-11-10] ingest | 20230516_054_derep -> plain-store-manual-series.md, unmanned-study-room-playbook.md
+## [2026-11-10] ingest | 20230516_055_derep -> founder-humility-and-blind-spot-awareness.md
