@@ -437,3 +437,4 @@
 ## [2026-11-10] ingest | 20230516_038_derep -> xianyu-secondhand-book-publication-license.md
 ## [2026-11-10] ingest | 20230516_039_derep -> xianyu-no-inventory-zero-to-one.md
 ## [2026-11-10] ingest | 20230516_040_derep -> knowledge-payment-yuque-pending-source-archive.md
+## [2026-11-10] ingest | 20230516_041_derep -> knowledge-pay-zhilan-bottom-logic.md, knowledge-pay-13-wild-paths.md
