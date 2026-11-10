@@ -455,3 +455,5 @@
 ## [2026-11-10] ingest | 20230516_056_derep -> biga-ten-million-self-reflection.md, earning-capability-internalization.md
 ## [2026-11-10] ingest | 20230516_057_derep -> ip-unified-id-moat.md, long-term-presence-credibility.md, ip-to-paid-ai-service.md
 ## [2026-11-10] ingest | 20230516_058_derep -> laowu-investment-portfolio-case.md, bank-month-end-deposit-arbitrage.md
+## [2026-11-10] ingest | 20230516_059_derep -> silver-hair-paid-content-market.md, codex-silver-haired-content-workflow.md
+## [2026-11-10] ingest | 20230516_060_derep -> (无沉淀)
