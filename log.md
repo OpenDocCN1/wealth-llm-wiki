@@ -458,3 +458,4 @@
 ## [2026-11-10] ingest | 20230516_059_derep -> silver-hair-paid-content-market.md, codex-silver-haired-content-workflow.md
 ## [2026-11-10] ingest | 20230516_060_derep -> (无沉淀)
 ## [2026-11-10] ingest | 20230516_061_derep -> personal-knowledge-management-30-tips.md, daily-writing-compounding-system.md
+## [2026-11-10] ingest | 20230516_062_derep -> niche-overseas-software-6step.md, indie-tool-mvp-passive-income-loop.md
