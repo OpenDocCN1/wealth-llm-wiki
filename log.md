@@ -426,3 +426,4 @@
 ## [2026-11-10] ingest | 20230516_027_derep -> book-yuque-pending-source-archive.md
 ## [2026-11-10] ingest | 20230516_028_derep -> xiaohongshu-cargo-two-month-recap-ahao.md, xiaohongshu-operation-playbook.md
 ## [2026-11-10] ingest | 20230516_029_derep -> xiaohongshu-private-message-diversion-playbook.md, private-domain-cultivation-operation.md
+## [2026-11-10] ingest | 20230516_030_derep -> no-inventory-ecommerce-playbook.md
