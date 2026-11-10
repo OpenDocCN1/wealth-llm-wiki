@@ -430,3 +430,4 @@
 ## [2026-11-10] ingest | 20230516_031_derep -> private-domain-cultivation-operation.md, xiaohongshu-operation-playbook.md
 ## [2026-11-10] ingest | 20230516_032_derep -> xiaohongshu-private-message-diversion-playbook.md, xiaohongshu-safe-private-diversion-archive.md
 ## [2026-11-10] ingest | 20230516_033_derep -> virtual-goods-business-selection.md, xiaohongshu-private-message-diversion-playbook.md
+## [2026-11-10] ingest | 20230516_034_derep -> xiaohongshu-zero-inventory-store-startup.md, no-inventory-ecommerce-playbook.md
