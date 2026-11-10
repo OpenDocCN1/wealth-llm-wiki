@@ -515,3 +515,4 @@
 ## [2026-11-11] ingest | 20230613_009_derep -> knowledge-organization-frameworks.md, wen-si-mo-framework.md
 ## [2026-11-11] ingest | 20230613_010_derep -> money-skills-yuque-pending-source-archive.md
 ## [2026-11-11] ingest | 20230613_011_derep -> niche-project-sourcing-and-information-gap.md
+## [2026-11-11] ingest | 20230613_012_derep -> longge-club-community-values-culture.md, secondhand-book-light-asset-manual-operation.md, earning-capability-internalization.md
