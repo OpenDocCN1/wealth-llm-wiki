@@ -447,3 +447,4 @@
 ## [2026-11-10] ingest | 20230516_048_derep -> kuaishou-knowledge-payment-playbook.md, kuaishou-sell-course-feishu-archive.md
 ## [2026-11-10] ingest | 20230516_049_derep -> writing-shop-50w-feishu-archive.md
 ## [2026-11-10] ingest | 20230516_050_derep -> wise-referral-mediabuy-arbitrage.md
+## [2026-11-10] ingest | 20230516_051_derep -> longge-weekly-report-archive.md
