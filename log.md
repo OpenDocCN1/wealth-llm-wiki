@@ -474,3 +474,4 @@
 ## [2026-11-10] ingest | 20230516_075_derep -> douyin-sales-script-chatgpt-batch-playbook.md, chatgpt-batch-writing-automation-thresholds.md
 ## [2026-11-10] ingest | 20230516_076_derep -> stable-diffusion-colab-batch.md, stable-diffusion-beginner-guide.md
 ## [2026-11-10] ingest | 20230516_077_derep -> satellite-yuque-pending-source-archive.md
+## [2026-11-10] ingest | 20230516_078_derep -> wechat-video-content-commercialization.md
