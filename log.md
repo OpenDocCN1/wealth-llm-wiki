@@ -445,3 +445,4 @@
 ## [2026-11-10] ingest | 20230516_046_derep -> private-domain-cultivation-operation.md
 ## [2026-11-10] ingest | 20230516_047_derep -> zhihu-fans-growth-playbook.md, zhihu-big-v-forwarding-tactics.md
 ## [2026-11-10] ingest | 20230516_048_derep -> kuaishou-knowledge-payment-playbook.md, kuaishou-sell-course-feishu-archive.md
+## [2026-11-10] ingest | 20230516_049_derep -> writing-shop-50w-feishu-archive.md
