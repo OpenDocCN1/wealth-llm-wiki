@@ -494,3 +494,4 @@
 ## [2026-11-10] ingest | 20230516_095_derep -> kuaituantuan-leader-referral-commission-playbook.md
 ## [2026-11-10] ingest | 20230516_096_derep -> xianyu-pending-source-archive.md
 ## [2026-11-11] ingest | 20230516_097_derep -> xianyu-matrix-no-inventory-feishu-archive.md, xianyu-listing-eight-elements.md
+## [2026-11-11] ingest | 20230516_098_derep -> xianyu-entrepreneur-lead-funnel.md
