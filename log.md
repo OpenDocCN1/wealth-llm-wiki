@@ -463,3 +463,4 @@
 ## [2026-11-10] ingest | 20230516_064_derep -> video-customization-reverse-engineering-case.md, light-start-validation-and-upstream-bet-risk.md
 ## [2026-11-10] ingest | 20230516_065_derep -> earning-capability-internalization.md
 ## [2026-11-10] ingest | 20230516_066_derep -> beginner-to-mentor-growth-loop.md, short-drama-cps-coaching-deposit-delivery.md
+## [2026-11-10] ingest | 20230516_067_derep -> self-media-side-hustle-defense.md
