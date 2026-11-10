@@ -438,3 +438,4 @@
 ## [2026-11-10] ingest | 20230516_039_derep -> xianyu-no-inventory-zero-to-one.md
 ## [2026-11-10] ingest | 20230516_040_derep -> knowledge-payment-yuque-pending-source-archive.md
 ## [2026-11-10] ingest | 20230516_041_derep -> knowledge-pay-zhilan-bottom-logic.md, knowledge-pay-13-wild-paths.md
+## [2026-11-10] ingest | 20230516_042_derep -> genyuan-knowledge-payment-feishu-archive.md, private-domain-existing-contact-reactivation.md
