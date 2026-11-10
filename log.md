@@ -467,3 +467,4 @@
 ## [2026-11-10] ingest | 20230516_068_derep -> money-project-pending-source-archive.md
 ## [2026-11-10] ingest | 20230516_069_derep -> ai-yuque-pending-source-archive.md
 ## [2026-11-10] ingest | 20230516_070_derep -> web-rpa-tool-selection-and-troubleshooting.md, chatgpt-api-no-code-automation-pipeline.md
+## [2026-11-10] ingest | 20230516_071_derep -> ai-tuiwen-lingkong-zero-to-one.md
