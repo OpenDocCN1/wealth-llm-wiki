@@ -484,3 +484,4 @@
 ## [2026-11-10] ingest | 20230516_085_derep -> faceless-ip-douyin-ppt-playbook.md, muzi-tian-ppt-47day-feishu-archive.md
 ## [2026-11-10] ingest | 20230516_086_derep -> douyin-book-short-video-paid-traffic-playbook.md, hunter-liyinshe-eight-year-pit-record.md
 ## [2026-11-10] ingest | 20230516_087_derep -> douyin-yangsheng-weixiao-feishu-archive.md
+## [2026-11-10] ingest | 20230516_088_derep -> book-yuque-pending-source-archive.md
