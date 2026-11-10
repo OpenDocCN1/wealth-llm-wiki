@@ -470,3 +470,4 @@
 ## [2026-11-10] ingest | 20230516_071_derep -> ai-tuiwen-lingkong-zero-to-one.md
 ## [2026-11-10] ingest | 20230516_072_derep -> ai-seo-site-cluster-traffic-model.md, wechat-mini-program-search-matrix-traffic.md
 ## [2026-11-10] ingest | 20230516_073_derep -> ai-fetal-4d-prediction-case.md, business-opportunity-intelligence-mining.md
+## [2026-11-10] ingest | 20230516_074_derep -> stable-diffusion-beginner-guide.md
