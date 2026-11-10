@@ -481,3 +481,4 @@
 ## [2026-11-10] ingest | 20230516_082_derep -> wechat-channels-commerce-efficiency-playbook.md, video-number-paid-hangcar-zhikong-feishu-archive.md
 ## [2026-11-10] ingest | 20230516_083_derep -> (无沉淀)
 ## [2026-11-10] ingest | 20230516_084_derep -> short-drama-cps-low-barrier-playbook.md, short-drama-cps-weiqiao-feishu-archive.md
+## [2026-11-10] ingest | 20230516_085_derep -> faceless-ip-douyin-ppt-playbook.md, muzi-tian-ppt-47day-feishu-archive.md
