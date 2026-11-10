@@ -507,3 +507,4 @@
 ## [2026-11-11] ingest | 20230613_001_derep -> longge-weekly-report-archive.md
 ## [2026-11-11] ingest | 20230613_002_derep -> (无沉淀)
 ## [2026-11-11] ingest | 20230613_003_derep -> small-v-upward-networking-li-ta.md
+## [2026-11-11] ingest | 20230613_004_derep -> qixiao-information-gap-consolidation-archive.md, niche-project-sourcing-and-information-gap.md, information-gap-and-circle-reaction-gap.md
