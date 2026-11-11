@@ -520,3 +520,4 @@
 ## [2026-11-11] ingest | 20230613_014_derep -> chatgpt-browser-extension-ecosystem.md, harpa-ai-reading-notes-plugin.md
 ## [2026-11-11] ingest | 20230613_015_derep -> boss-zhipin-jianzhi-private-domain-sop.md
 ## [2026-11-11] ingest | 20230613_016_derep -> zero-resource-newbie-action-startup.md, chatgpt-wechat-emotional-viral-writing-six-steps.md, wechat-channels-nostalgia-account-cold-start.md
+## [2026-11-11] ingest | 20230613_017_derep -> earning-capability-internalization.md
