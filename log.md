@@ -532,3 +532,4 @@
 ## [2026-11-11] ingest | 20230613_026_derep -> stable-diffusion-beginner-guide.md, stable-diffusion-lora-finetuning-playbook.md
 ## [2026-11-11] ingest | 20230613_027_derep -> chatgpt-as-commander-not-oracle.md
 ## [2026-11-11] ingest | 20230613_028_derep -> tai-feng-gpt-magic-master-feishu-archive.md, chatgpt-as-commander-not-oracle.md
+## [2026-11-11] ingest | 20230613_029_derep -> ai-monetization-outlier-case-library-feishu-archive.md
