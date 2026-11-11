@@ -546,3 +546,4 @@
 ## [2026-11-11] ingest | 20230613_040_derep -> queen-number-traffic-main-aggregation.md, shangzhaohao-public-traffic-surge-feishu-archive.md
 ## [2026-11-11] ingest | 20230613_041_derep -> (无沉淀)
 ## [2026-11-11] ingest | 20230613_042_derep -> douyin-ecommerce-traffic-playbook.md, douyin-single-product-paid-short-video-gmv-case.md
+## [2026-11-11] ingest | 20230613_043_derep -> douyin-silver-haired-booklist-playbook.md, douyin-graphic-bandhuo-liu-xiaoyao-feishu-archive.md
