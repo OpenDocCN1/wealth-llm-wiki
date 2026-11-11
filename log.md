@@ -553,3 +553,4 @@
 ## [2026-11-11] ingest | 20230613_047_derep -> douyin-unmanned-live-emotional-course-feishu-archive.md, unmanned-live-stream-matrix.md
 ## [2026-11-11] ingest | 20230613_048_derep -> douyin-womens-apparel-live-survival-yuque-archive.md
 ## [2026-11-11] ingest | 20230613_049_derep -> douyin-b2b-high-ticket-training-playbook.md
+## [2026-11-11] ingest | 20230613_050_derep -> xiaohongshu-funnel-selection-method.md, xiaohongshu-sample-analysis-and-anomaly-reading.md
