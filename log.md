@@ -555,3 +555,4 @@
 ## [2026-11-11] ingest | 20230613_049_derep -> douyin-b2b-high-ticket-training-playbook.md
 ## [2026-11-11] ingest | 20230613_050_derep -> xiaohongshu-funnel-selection-method.md, xiaohongshu-sample-analysis-and-anomaly-reading.md
 ## [2026-11-11] ingest | 20230613_051_derep -> xiaohongshu-yuque-9papers-collection-archive.md
+## [2026-11-11] ingest | 20230613_052_derep -> xiaohongshu-zero-inventory-store-startup.md, xiaohongshu-ecommerce-two-paths.md
