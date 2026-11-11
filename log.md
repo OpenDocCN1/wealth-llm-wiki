@@ -524,3 +524,4 @@
 ## [2026-11-11] ingest | 20230613_018_derep -> ade-osteonecrosis-recovery-resilience.md
 ## [2026-11-11] ingest | 20230613_019_derep -> bukun-kuaishou-unmanned-live-feishu-archive.md, unmanned-live-stream-matrix.md
 ## [2026-11-11] ingest | 20230613_020_derep -> beginner-to-mentor-growth-loop.md, starbucks-unemployment-midlife-narrative.md
+## [2026-11-11] ingest | 20230613_021_derep -> earning-capability-internalization.md, money-mindset-four-rewrites.md
