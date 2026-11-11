@@ -538,3 +538,4 @@
 ## [2026-11-11] ingest | 20230613_032_derep -> satellite-yuque-pending-source-archive.md
 ## [2026-11-11] ingest | 20230613_033_derep -> friends-circle-auto-conversion-system.md, logical-thread-moments-posting.md
 ## [2026-11-11] ingest | 20230613_034_derep -> jewelry-private-domain-high-ticket-playbook.md, friends-circle-auto-conversion-system.md
+## [2026-11-11] ingest | 20230613_035_derep -> wechat-account-farm-isolation.md, wechat-wind-control-surge-monetization.md
