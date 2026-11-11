@@ -541,3 +541,4 @@
 ## [2026-11-11] ingest | 20230613_035_derep -> wechat-account-farm-isolation.md, wechat-wind-control-surge-monetization.md
 ## [2026-11-11] ingest | 20230613_036_derep -> satellite-short-video-7day-46k-case.md, zero-resource-newbie-action-startup.md
 ## [2026-11-11] ingest | 20230613_037_derep -> wechat-public-account-private-domain-startup.md, friends-circle-auto-conversion-system.md
+## [2026-11-11] ingest | 20230613_038_derep -> queen-number-multi-ip-carpool-paid-traffic-yangliu.md, private-domain-cultivation-operation.md
