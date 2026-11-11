@@ -548,3 +548,4 @@
 ## [2026-11-11] ingest | 20230613_042_derep -> douyin-ecommerce-traffic-playbook.md, douyin-single-product-paid-short-video-gmv-case.md
 ## [2026-11-11] ingest | 20230613_043_derep -> douyin-silver-haired-booklist-playbook.md, douyin-graphic-bandhuo-liu-xiaoyao-feishu-archive.md
 ## [2026-11-11] ingest | 20230613_044_derep -> douyin-jiuyue-graphic-matrix-feishu-archive.md, douyin-silver-haired-booklist-playbook.md
+## [2026-11-11] ingest | 20230613_045_derep -> douyin-education-supplementary-matrix-feishu-archive.md, matrix-content-platform-seeding-selection.md
