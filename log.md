@@ -551,3 +551,4 @@
 ## [2026-11-11] ingest | 20230613_045_derep -> douyin-education-supplementary-matrix-feishu-archive.md, matrix-content-platform-seeding-selection.md
 ## [2026-11-11] ingest | 20230613_046_derep -> douyin-knowledge-account-persona-expectation-gap.md
 ## [2026-11-11] ingest | 20230613_047_derep -> douyin-unmanned-live-emotional-course-feishu-archive.md, unmanned-live-stream-matrix.md
+## [2026-11-11] ingest | 20230613_048_derep -> douyin-womens-apparel-live-survival-yuque-archive.md
