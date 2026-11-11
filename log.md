@@ -527,3 +527,4 @@
 ## [2026-11-11] ingest | 20230613_021_derep -> earning-capability-internalization.md, money-mindset-four-rewrites.md
 ## [2026-11-11] ingest | 20230613_022_derep -> cangshu-net-earning-five-pits-feishu-archive.md
 ## [2026-11-11] ingest | 20230613_023_derep -> writer-career-transition-finance-to-writing-case.md, long-term-presence-credibility.md
+## [2026-11-11] ingest | 20230613_024_derep -> xiaohongshu-operation-playbook.md
