@@ -534,3 +534,4 @@
 ## [2026-11-11] ingest | 20230613_028_derep -> tai-feng-gpt-magic-master-feishu-archive.md, chatgpt-as-commander-not-oracle.md
 ## [2026-11-11] ingest | 20230613_029_derep -> ai-monetization-outlier-case-library-feishu-archive.md
 ## [2026-11-11] ingest | 20230613_030_derep -> xiaohongshu-avatar-wallpaper-monetization-archive.md
+## [2026-11-11] ingest | 20230613_031_derep -> shangzhaohao-public-traffic-surge-feishu-archive.md, private-domain-cultivation-operation.md
