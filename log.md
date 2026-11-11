@@ -530,3 +530,4 @@
 ## [2026-11-11] ingest | 20230613_024_derep -> xiaohongshu-operation-playbook.md
 ## [2026-11-11] ingest | 20230613_025_derep -> (无沉淀)
 ## [2026-11-11] ingest | 20230613_026_derep -> stable-diffusion-beginner-guide.md, stable-diffusion-lora-finetuning-playbook.md
+## [2026-11-11] ingest | 20230613_027_derep -> chatgpt-as-commander-not-oracle.md
