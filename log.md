@@ -543,3 +543,4 @@
 ## [2026-11-11] ingest | 20230613_037_derep -> wechat-public-account-private-domain-startup.md, friends-circle-auto-conversion-system.md
 ## [2026-11-11] ingest | 20230613_038_derep -> queen-number-multi-ip-carpool-paid-traffic-yangliu.md, private-domain-cultivation-operation.md
 ## [2026-11-11] ingest | 20230613_039_derep -> wechat-channels-paid-hangcar-zhikong-feishu-archive.md
+## [2026-11-11] ingest | 20230613_040_derep -> queen-number-traffic-main-aggregation.md, shangzhaohao-public-traffic-surge-feishu-archive.md
