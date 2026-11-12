@@ -636,3 +636,4 @@
 ## [2026-11-13] ingest | 20230613_130_derep -> wechat-channels-commerce-efficiency-playbook.md, wechat-channels-618-guoyiyi-case-feishu-archive.md
 ## [2026-11-13] ingest | 20230613_131_derep -> wechat-official-account-traffic-playbook.md
 ## [2026-11-13] ingest | 20230613_132_derep -> tudouma-home-community-feishu-archive.md, paid-community-entry-and-circle-strategy.md, community-operations-long-term-playbook.md
+## [2026-11-13] ingest | 20230613_133_derep -> wechat-emotional-account-cold-start-case.md, chatgpt-wechat-emotional-viral-writing-six-steps.md
