@@ -621,3 +621,4 @@
 ## [2026-11-13] ingest | 20230613_115_derep -> time-management-principles-and-practice.md
 ## [2026-11-13] ingest | 20230613_116_derep -> batch-mix-200-daily-course-archive.md
 ## [2026-11-13] ingest | 20230613_117_derep -> chatgpt-six-step-writing-workflow.md, content-workbench-pipeline.md
+## [2026-11-13] ingest | 20230613_118_derep -> yuque-money-mindset-three-pillars.md
