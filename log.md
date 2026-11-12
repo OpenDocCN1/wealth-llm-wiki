@@ -587,3 +587,4 @@
 ## [2026-11-12] ingest | 20230613_081_derep -> huati-gushi-yuque-pending-source-archive.md
 ## [2026-11-12] ingest | 20230613_082_derep -> wealth-vs-elite-education-controllability.md, money-mindset-four-rewrites.md
 ## [2026-11-12] ingest | 20230613_083_derep -> li-jiaoshou-strategic-education-career-case.md
+## [2026-11-12] ingest | 20230613_084_derep -> wealth-vs-elite-education-controllability.md, money-mindset-four-rewrites.md
