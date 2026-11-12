@@ -595,3 +595,4 @@
 ## [2026-11-12] ingest | 20230613_089_derep -> monthly-opportunity-analysis-report-202306.md
 ## [2026-11-12] ingest | 20230613_090_derep -> money-cognition-yuque-pending-source-archive.md
 ## [2026-11-12] ingest | 20230613_091_derep -> content-format-text-vs-video-decision.md
+## [2026-11-12] ingest | 20230613_092_derep -> yao-ma-five-money-principles.md
