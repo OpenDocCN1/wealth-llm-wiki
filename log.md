@@ -598,3 +598,4 @@
 ## [2026-11-12] ingest | 20230613_092_derep -> yao-ma-five-money-principles.md
 ## [2026-11-12] ingest | 20230613_093_derep -> tarde-imitation-laws-combinatorial-innovation.md, business-strategy-boundary-and-second-curve.md, beginner-to-mentor-growth-loop.md
 ## [2026-11-12] ingest | 20230613_094_derep -> auto-aftermarket-parts-matrix-short-video.md, sales-closing-by-objection-dismantling.md, fuel-additive-offline-sales-case-study.md
+## [2026-11-12] ingest | 20230613_095_derep -> entrepreneur-50-question-checklist.md
