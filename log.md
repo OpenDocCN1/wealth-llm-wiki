@@ -576,3 +576,4 @@
 ## [2026-11-12] ingest | 20230613_070_derep -> menu-engineering-revenue-optimization.md, plain-store-manual-series.md, instore-conversion-and-entry-rate.md
 ## [2026-11-12] ingest | 20230613_071_derep -> knowledge-payment-4deepread-collection-archive.md
 ## [2026-11-12] ingest | 20230613_072_derep -> zhangyasa-knowledge-payment-feishu-archive.md
+## [2026-11-12] ingest | 20230613_073_derep -> content-course-business-scaling-stages.md, friends-circle-auto-conversion-system.md, finance-course-moments-sales-playbook.md
