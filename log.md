@@ -626,3 +626,4 @@
 ## [2026-11-13] ingest | 20230613_120_derep -> miaozi-three-person-first-million-feishu-archive.md
 ## [2026-11-13] ingest | 20230613_121_derep -> hunter-liyinshe-eight-year-pit-record.md, douyin-book-short-video-paid-traffic-playbook.md, growth-stage-discipline-and-traffic-efficiency.md
 ## [2026-11-13] ingest | 20230613_122_derep -> ai-yuque-pending-source-archive.md
+## [2026-11-13] ingest | 20230613_123_derep -> tai-feng-gpt-magic-master-feishu-archive.md, chatgpt-role-instruction-framework.md
