@@ -572,3 +572,4 @@
 ## [2026-11-12] ingest | 20230613_066_derep -> gaokao-flower-stall-feishu-archive.md, post-pandemic-spring-opportunity-window.md, douyin-live-private-domain-diversion-paths.md
 ## [2026-11-12] ingest | 20230613_067_derep -> offline-physical-pending-source-archive.md
 ## [2026-11-12] ingest | 20230613_068_derep -> plain-store-manual-series.md, retail-preopening-due-diligence.md, instore-conversion-and-entry-rate.md
+## [2026-11-12] ingest | 20230613_069_derep -> douyin-local-service-storefront-playbook.md
