@@ -567,3 +567,4 @@
 ## [2026-11-12] ingest | 20230613_061_derep -> xianyu-high-ticket-niche-tencent-doc-archive.md
 ## [2026-11-12] ingest | 20230613_062_derep -> xianyu-beginner-product-selection.md
 ## [2026-11-12] ingest | 20230613_063_derep -> unmanned-live-stream-matrix.md, luca-kuaishou-unmanned-live-feishu-archive.md
+## [2026-11-12] ingest | 20230613_064_derep -> kuaishou-yuque-pending-source-archive.md
