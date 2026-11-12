@@ -630,3 +630,4 @@
 ## [2026-11-13] ingest | 20230613_124_derep -> browser-extension-zero-to-one-ai-assisted.md
 ## [2026-11-13] ingest | 20230613_125_derep -> indie-tool-mvp-passive-income-loop.md
 ## [2026-11-13] ingest | 20230613_126_derep -> gpt-employee-efficiency-yuque-archive.md, ai-private-deployment-enterprise-case.md
+## [2026-11-13] ingest | 20230613_127_derep -> baiyi-mj-style-atlas-feishu-archive.md, ai-art-inspiration-tool-directory.md
