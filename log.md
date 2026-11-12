@@ -639,3 +639,4 @@
 ## [2026-11-13] ingest | 20230613_133_derep -> wechat-emotional-account-cold-start-case.md, chatgpt-wechat-emotional-viral-writing-six-steps.md
 ## [2026-11-13] ingest | 20230613_134_derep -> chachadi-chatgpt-wechat-hot-topic-voyage.md, chatgpt-wechat-emotional-viral-writing-six-steps.md
 ## [2026-11-13] ingest | 20230613_135_derep -> short-video-recut-dedup-playbook.md, video-account-mixing-editing-launch-guide.md, cps-video-production-rules.md
+## [2026-11-13] ingest | 20230613_136_derep -> unmanned-live-stream-matrix.md, video-account-unmanned-live-15day-300k-feishu-archive.md
