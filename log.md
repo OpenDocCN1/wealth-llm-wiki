@@ -616,3 +616,4 @@
 ## [2026-11-12] ingest | 20230613_110_derep -> wechat-group-acquisition-channels-playbook.md
 ## [2026-11-13] ingest | 20230613_111_derep -> daily-writing-compounding-system.md, viral-content-decomposition-method.md, content-operator-three-start-lessons-and-account-asset.md
 ## [2026-11-13] ingest | 20230613_112_derep -> taobao-blue-ocean-vine-tracing-selection.md
+## [2026-11-13] ingest | 20230613_113_derep -> batch-mix-200-daily-course-archive.md
