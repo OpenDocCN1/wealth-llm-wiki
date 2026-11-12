@@ -599,3 +599,4 @@
 ## [2026-11-12] ingest | 20230613_093_derep -> tarde-imitation-laws-combinatorial-innovation.md, business-strategy-boundary-and-second-curve.md, beginner-to-mentor-growth-loop.md
 ## [2026-11-12] ingest | 20230613_094_derep -> auto-aftermarket-parts-matrix-short-video.md, sales-closing-by-objection-dismantling.md, fuel-additive-offline-sales-case-study.md
 ## [2026-11-12] ingest | 20230613_095_derep -> entrepreneur-50-question-checklist.md
+## [2026-11-12] ingest | 20230613_096_derep -> ma-song-efficient-management-iron-triangle.md, airline-upsell-operations-case-study.md, ma-song-macro-observation-202304.md
