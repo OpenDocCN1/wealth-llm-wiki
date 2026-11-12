@@ -580,3 +580,4 @@
 ## [2026-11-12] ingest | 20230613_074_derep -> qingzhi-designer-knowledge-payment-feishu-archive.md
 ## [2026-11-12] ingest | 20230613_075_derep -> knowledge-payment-delivery-playbook.md
 ## [2026-11-12] ingest | 20230613_076_derep -> (无沉淀)
+## [2026-11-12] ingest | 20230613_077_derep -> overseas-labor-dispatch-japan-three-waves.md
