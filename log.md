@@ -585,3 +585,4 @@
 ## [2026-11-12] ingest | 20230613_079_derep -> snatch-deal-business-playbook.md, snatch-deal-content-acquisition-and-monetization.md, snatch-deal-electronics-category.md
 ## [2026-11-12] ingest | 20230613_080_derep -> wealth-vs-elite-education-controllability.md, money-mindset-four-rewrites.md, earning-capability-internalization.md
 ## [2026-11-12] ingest | 20230613_081_derep -> huati-gushi-yuque-pending-source-archive.md
+## [2026-11-12] ingest | 20230613_082_derep -> wealth-vs-elite-education-controllability.md, money-mindset-four-rewrites.md
