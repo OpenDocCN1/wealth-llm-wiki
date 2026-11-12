@@ -641,3 +641,4 @@
 ## [2026-11-13] ingest | 20230613_135_derep -> short-video-recut-dedup-playbook.md, video-account-mixing-editing-launch-guide.md, cps-video-production-rules.md
 ## [2026-11-13] ingest | 20230613_136_derep -> unmanned-live-stream-matrix.md, video-account-unmanned-live-15day-300k-feishu-archive.md
 ## [2026-11-13] ingest | 20230613_137_derep -> wechat-official-account-traffic-playbook.md, queen-number-seo-copy-paste-playbook.md, jianchuan-queen-number-seo-feishu-archive.md
+## [2026-11-13] ingest | 20230613_138_derep -> douyin-yuque-3-articles-archive.md
