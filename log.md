@@ -608,3 +608,4 @@
 ## [2026-11-12] ingest | 20230613_102_derep -> knowledge-payment-format-selection-framework.md
 ## [2026-11-12] ingest | 20230613_103_derep -> voyage-practice-gamification-design.md
 ## [2026-11-12] ingest | 20230613_104_derep -> money-skills-yuque-pending-source-archive.md
+## [2026-11-12] ingest | 20230613_105_derep -> ad-placement-pitfalls-practical-guide.md, paid-acquisition-unit-economics.md, traffic-cognition-four-points.md
