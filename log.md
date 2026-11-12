@@ -624,3 +624,4 @@
 ## [2026-11-13] ingest | 20230613_118_derep -> yuque-money-mindset-three-pillars.md
 ## [2026-11-13] ingest | 20230613_119_derep -> xiaohongshu-operation-playbook.md, private-domain-cultivation-operation.md, xiaohongshu-matrix-amoeba-team-model.md
 ## [2026-11-13] ingest | 20230613_120_derep -> miaozi-three-person-first-million-feishu-archive.md
+## [2026-11-13] ingest | 20230613_121_derep -> hunter-liyinshe-eight-year-pit-record.md, douyin-book-short-video-paid-traffic-playbook.md, growth-stage-discipline-and-traffic-efficiency.md
