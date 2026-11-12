@@ -596,3 +596,4 @@
 ## [2026-11-12] ingest | 20230613_090_derep -> money-cognition-yuque-pending-source-archive.md
 ## [2026-11-12] ingest | 20230613_091_derep -> content-format-text-vs-video-decision.md
 ## [2026-11-12] ingest | 20230613_092_derep -> yao-ma-five-money-principles.md
+## [2026-11-12] ingest | 20230613_093_derep -> tarde-imitation-laws-combinatorial-innovation.md, business-strategy-boundary-and-second-curve.md, beginner-to-mentor-growth-loop.md
