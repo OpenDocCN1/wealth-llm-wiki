@@ -582,3 +582,4 @@
 ## [2026-11-12] ingest | 20230613_076_derep -> (无沉淀)
 ## [2026-11-12] ingest | 20230613_077_derep -> overseas-labor-dispatch-japan-three-waves.md
 ## [2026-11-12] ingest | 20230613_078_derep -> xiaochengxu-tuiguang-jihua-feishu-archive.md
+## [2026-11-12] ingest | 20230613_079_derep -> snatch-deal-business-playbook.md, snatch-deal-content-acquisition-and-monetization.md, snatch-deal-electronics-category.md
