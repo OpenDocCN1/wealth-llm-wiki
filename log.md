@@ -613,3 +613,4 @@
 ## [2026-11-12] ingest | 20230613_107_derep -> fengxiangbiao-crowding-and-co-creation.md, playbook-filter-by-personal-fit.md
 ## [2026-11-12] ingest | 20230613_108_derep -> qiao-bangzhu-tech-monetization-practice-guide-feishu-archive.md
 ## [2026-11-12] ingest | 20230613_109_derep -> earning-capability-internalization.md, zero-resource-newbie-action-startup.md, growth-anxiety-to-value-creation.md
+## [2026-11-12] ingest | 20230613_110_derep -> wechat-group-acquisition-channels-playbook.md
