@@ -575,3 +575,4 @@
 ## [2026-11-12] ingest | 20230613_069_derep -> douyin-local-service-storefront-playbook.md
 ## [2026-11-12] ingest | 20230613_070_derep -> menu-engineering-revenue-optimization.md, plain-store-manual-series.md, instore-conversion-and-entry-rate.md
 ## [2026-11-12] ingest | 20230613_071_derep -> knowledge-payment-4deepread-collection-archive.md
+## [2026-11-12] ingest | 20230613_072_derep -> zhangyasa-knowledge-payment-feishu-archive.md
