@@ -650,3 +650,4 @@
 ## [2026-11-13] ingest | 20230613_144_derep -> xiaohongshu-operation-playbook.md, xiaohongshu-monetization-quadrant-and-cases.md, high-ticket-education-conversion-assets.md
 ## [2026-11-13] ingest | 20230613_145_derep -> xiaohongshu-private-message-diversion-playbook.md
 ## [2026-11-13] ingest | 20230613_146_derep -> xiaohongshu-store-startup-full-process-feishu-archive.md, xiaohongshu-operation-playbook.md, xiaohongshu-zero-inventory-store-startup.md
+## [2026-11-13] ingest | 20230613_147_derep -> mufeng-zero-inventory-category-validation-feishu-archive.md
