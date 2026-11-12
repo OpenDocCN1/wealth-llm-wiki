@@ -648,3 +648,4 @@
 ## [2026-11-13] ingest | 20230613_142_derep -> sherry-housewife-8years-writing-feishu-archive.md
 ## [2026-11-13] ingest | 20230613_143_derep -> xiaohongshu-11-viral-posts-collection-archive.md
 ## [2026-11-13] ingest | 20230613_144_derep -> xiaohongshu-operation-playbook.md, xiaohongshu-monetization-quadrant-and-cases.md, high-ticket-education-conversion-assets.md
+## [2026-11-13] ingest | 20230613_145_derep -> xiaohongshu-private-message-diversion-playbook.md
