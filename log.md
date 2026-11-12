@@ -577,3 +577,4 @@
 ## [2026-11-12] ingest | 20230613_071_derep -> knowledge-payment-4deepread-collection-archive.md
 ## [2026-11-12] ingest | 20230613_072_derep -> zhangyasa-knowledge-payment-feishu-archive.md
 ## [2026-11-12] ingest | 20230613_073_derep -> content-course-business-scaling-stages.md, friends-circle-auto-conversion-system.md, finance-course-moments-sales-playbook.md
+## [2026-11-12] ingest | 20230613_074_derep -> qingzhi-designer-knowledge-payment-feishu-archive.md
