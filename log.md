@@ -606,3 +606,4 @@
 ## [2026-11-12] ingest | 20230613_100_derep -> jime-cognitive-awakening-monetization-case.md, liang-kaopu-gallup-earning-case.md
 ## [2026-11-12] ingest | 20230613_101_derep -> wealth-accumulation-four-stages.md, business-model-canvas-project-breakdown.md
 ## [2026-11-12] ingest | 20230613_102_derep -> knowledge-payment-format-selection-framework.md
+## [2026-11-12] ingest | 20230613_103_derep -> voyage-practice-gamification-design.md
