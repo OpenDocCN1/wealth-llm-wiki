@@ -637,3 +637,4 @@
 ## [2026-11-13] ingest | 20230613_131_derep -> wechat-official-account-traffic-playbook.md
 ## [2026-11-13] ingest | 20230613_132_derep -> tudouma-home-community-feishu-archive.md, paid-community-entry-and-circle-strategy.md, community-operations-long-term-playbook.md
 ## [2026-11-13] ingest | 20230613_133_derep -> wechat-emotional-account-cold-start-case.md, chatgpt-wechat-emotional-viral-writing-six-steps.md
+## [2026-11-13] ingest | 20230613_134_derep -> chachadi-chatgpt-wechat-hot-topic-voyage.md, chatgpt-wechat-emotional-viral-writing-six-steps.md
