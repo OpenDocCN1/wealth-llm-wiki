@@ -557,3 +557,4 @@
 ## [2026-11-11] ingest | 20230613_051_derep -> xiaohongshu-yuque-9papers-collection-archive.md
 ## [2026-11-11] ingest | 20230613_052_derep -> xiaohongshu-zero-inventory-store-startup.md, xiaohongshu-ecommerce-two-paths.md
 ## [2026-11-12] ingest | 20230613_053_derep -> xiaohongshu-hanghai-7day-material-case.md, xiaohongshu-operation-playbook.md
+## [2026-11-12] ingest | 20230613_054_derep -> xiaohongshu-money-healing-case-study.md, xiaohongshu-monetization-quadrant-and-cases.md, xiaohongshu-operation-playbook.md
