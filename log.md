@@ -561,3 +561,4 @@
 ## [2026-11-12] ingest | 20230613_055_derep -> xiaohongshu-store-voyage-student-feishu-archive.md
 ## [2026-11-12] ingest | 20230613_056_derep -> wechat-group-mute-automation-feishu-archive.md
 ## [2026-11-12] ingest | 20230613_057_derep -> jewelry-agency-operation-1000-roi-case.md
+## [2026-11-12] ingest | 20230613_058_derep -> xiaohongshu-taoke-seeding-product-selection.md, xiaohongshu-acquisition-channel-matrix.md
