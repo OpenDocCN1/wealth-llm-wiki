@@ -593,3 +593,4 @@
 ## [2026-11-12] ingest | 20230613_087_derep -> money-mindset-four-rewrites.md, wealth-vs-elite-education-controllability.md
 ## [2026-11-12] ingest | 20230613_088_derep -> solver-vs-definer-mindset.md, wen-si-mo-framework.md
 ## [2026-11-12] ingest | 20230613_089_derep -> monthly-opportunity-analysis-report-202306.md
+## [2026-11-12] ingest | 20230613_090_derep -> money-cognition-yuque-pending-source-archive.md
