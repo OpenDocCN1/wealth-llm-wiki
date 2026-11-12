@@ -610,3 +610,4 @@
 ## [2026-11-12] ingest | 20230613_104_derep -> money-skills-yuque-pending-source-archive.md
 ## [2026-11-12] ingest | 20230613_105_derep -> ad-placement-pitfalls-practical-guide.md, paid-acquisition-unit-economics.md, traffic-cognition-four-points.md
 ## [2026-11-12] ingest | 20230613_106_derep -> golden-tax-phase4-ecommerce-compliance.md
+## [2026-11-12] ingest | 20230613_107_derep -> fengxiangbiao-crowding-and-co-creation.md, playbook-filter-by-personal-fit.md
