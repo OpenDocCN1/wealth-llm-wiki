@@ -590,3 +590,4 @@
 ## [2026-11-12] ingest | 20230613_084_derep -> wealth-vs-elite-education-controllability.md, money-mindset-four-rewrites.md
 ## [2026-11-12] ingest | 20230613_085_derep -> nineteen-year-old-first-million-feishu-archive.md, wealth-vs-elite-education-controllability.md
 ## [2026-11-12] ingest | 20230613_086_derep -> wealth-vs-elite-education-controllability.md, money-mindset-four-rewrites.md, earning-capability-internalization.md
+## [2026-11-12] ingest | 20230613_087_derep -> money-mindset-four-rewrites.md, wealth-vs-elite-education-controllability.md
