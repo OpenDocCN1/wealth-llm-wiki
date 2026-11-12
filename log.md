@@ -628,3 +628,4 @@
 ## [2026-11-13] ingest | 20230613_122_derep -> ai-yuque-pending-source-archive.md
 ## [2026-11-13] ingest | 20230613_123_derep -> tai-feng-gpt-magic-master-feishu-archive.md, chatgpt-role-instruction-framework.md
 ## [2026-11-13] ingest | 20230613_124_derep -> browser-extension-zero-to-one-ai-assisted.md
+## [2026-11-13] ingest | 20230613_125_derep -> indie-tool-mvp-passive-income-loop.md
