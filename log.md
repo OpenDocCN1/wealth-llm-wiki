@@ -600,3 +600,4 @@
 ## [2026-11-12] ingest | 20230613_094_derep -> auto-aftermarket-parts-matrix-short-video.md, sales-closing-by-objection-dismantling.md, fuel-additive-offline-sales-case-study.md
 ## [2026-11-12] ingest | 20230613_095_derep -> entrepreneur-50-question-checklist.md
 ## [2026-11-12] ingest | 20230613_096_derep -> ma-song-efficient-management-iron-triangle.md, airline-upsell-operations-case-study.md, ma-song-macro-observation-202304.md
+## [2026-11-12] ingest | 20230613_097_derep -> business-model-canvas-project-breakdown.md, paid-acquisition-unit-economics.md, growth-stage-discipline-and-traffic-efficiency.md
