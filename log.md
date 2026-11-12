@@ -622,3 +622,4 @@
 ## [2026-11-13] ingest | 20230613_116_derep -> batch-mix-200-daily-course-archive.md
 ## [2026-11-13] ingest | 20230613_117_derep -> chatgpt-six-step-writing-workflow.md, content-workbench-pipeline.md
 ## [2026-11-13] ingest | 20230613_118_derep -> yuque-money-mindset-three-pillars.md
+## [2026-11-13] ingest | 20230613_119_derep -> xiaohongshu-operation-playbook.md, private-domain-cultivation-operation.md, xiaohongshu-matrix-amoeba-team-model.md
