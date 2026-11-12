@@ -564,3 +564,4 @@
 ## [2026-11-12] ingest | 20230613_058_derep -> xiaohongshu-taoke-seeding-product-selection.md, xiaohongshu-acquisition-channel-matrix.md
 ## [2026-11-12] ingest | 20230613_059_derep -> xiaohongshu-chatgpt-account-positioning.md
 ## [2026-11-12] ingest | 20230613_060_derep -> xianyu-pending-source-archive.md
+## [2026-11-12] ingest | 20230613_061_derep -> xianyu-high-ticket-niche-tencent-doc-archive.md
