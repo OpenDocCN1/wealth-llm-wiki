@@ -632,3 +632,4 @@
 ## [2026-11-13] ingest | 20230613_126_derep -> gpt-employee-efficiency-yuque-archive.md, ai-private-deployment-enterprise-case.md
 ## [2026-11-13] ingest | 20230613_127_derep -> baiyi-mj-style-atlas-feishu-archive.md, ai-art-inspiration-tool-directory.md
 ## [2026-11-13] ingest | 20230613_128_derep -> chatgpt-plugin-personal-knowledge-base.md
+## [2026-11-13] ingest | 20230613_129_derep -> satellite-yuque-pending-source-archive.md
