@@ -643,3 +643,4 @@
 ## [2026-11-13] ingest | 20230613_137_derep -> wechat-official-account-traffic-playbook.md, queen-number-seo-copy-paste-playbook.md, jianchuan-queen-number-seo-feishu-archive.md
 ## [2026-11-13] ingest | 20230613_138_derep -> douyin-yuque-3-articles-archive.md
 ## [2026-11-13] ingest | 20230613_139_derep -> douyin-yangsheng-maojia-feishu-archive.md
+## [2026-11-13] ingest | 20230613_140_derep -> douyin-employee-account-hutao-archive.md, douyin-employee-account-matrix-playbook.md, fingerprint-browser-multi-account-isolation.md
