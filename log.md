@@ -569,3 +569,5 @@
 ## [2026-11-12] ingest | 20230613_063_derep -> unmanned-live-stream-matrix.md, luca-kuaishou-unmanned-live-feishu-archive.md
 ## [2026-11-12] ingest | 20230613_064_derep -> kuaishou-yuque-pending-source-archive.md
 ## [2026-11-12] ingest | 20230613_065_derep -> tk-to-kuaishou-hormone-content-knowledge-payment-playbook.md, kuaishou-knowledge-payment-playbook.md
+## [2026-11-12] ingest | 20230613_066_derep -> gaokao-flower-stall-feishu-archive.md, post-pandemic-spring-opportunity-window.md, douyin-live-private-domain-diversion-paths.md
+## [2026-11-12] ingest | 20230613_067_derep -> offline-physical-pending-source-archive.md
