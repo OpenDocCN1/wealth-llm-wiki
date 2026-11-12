@@ -634,3 +634,4 @@
 ## [2026-11-13] ingest | 20230613_128_derep -> chatgpt-plugin-personal-knowledge-base.md
 ## [2026-11-13] ingest | 20230613_129_derep -> satellite-yuque-pending-source-archive.md
 ## [2026-11-13] ingest | 20230613_130_derep -> wechat-channels-commerce-efficiency-playbook.md, wechat-channels-618-guoyiyi-case-feishu-archive.md
+## [2026-11-13] ingest | 20230613_131_derep -> wechat-official-account-traffic-playbook.md
