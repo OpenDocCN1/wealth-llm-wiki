@@ -603,3 +603,4 @@
 ## [2026-11-12] ingest | 20230613_097_derep -> business-model-canvas-project-breakdown.md, paid-acquisition-unit-economics.md, growth-stage-discipline-and-traffic-efficiency.md
 ## [2026-11-12] ingest | 20230613_098_derep -> career-progression-four-layers.md
 ## [2026-11-12] ingest | 20230613_099_derep -> fengxiangbiao-crowding-and-co-creation.md, cangshu-net-earning-five-pits-feishu-archive.md, community-incentive-and-exposure-allocation.md
+## [2026-11-12] ingest | 20230613_100_derep -> jime-cognitive-awakening-monetization-case.md, liang-kaopu-gallup-earning-case.md
