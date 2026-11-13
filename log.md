@@ -723,3 +723,4 @@
 ## [2026-11-14] ingest | 20230613_217_derep -> (无沉淀)
 ## [2026-11-14] ingest | 20230613_218_derep -> viral-content-decomposition-method.md, book-deconstruction-sales-copy.md, hunter-liyinshe-eight-year-pit-record.md
 ## [2026-11-14] ingest | 20230613_219_derep -> douyin-food-store-low-price-dropshipping-playbook.md, douyin-food-store-low-price-feishu-archive.md
+## [2026-11-14] ingest | 20230613_220_derep -> douyin-snack-recipe-live-streaming-playbook.md, douyin-live-private-domain-diversion-paths.md
