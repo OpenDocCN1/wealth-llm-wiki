@@ -707,3 +707,4 @@
 ## [2026-11-14] ingest | 20230613_201_derep -> ai-yuque-pending-source-archive.md
 ## [2026-11-14] ingest | 20230613_202_derep -> chatgpt-feeding-guide-multimodal-input.md
 ## [2026-11-14] ingest | 20230613_203_derep -> ai-lazy-sketch-animated-emoji-feishu-archive.md, ai-mj-emoji-batch-monetization.md
+## [2026-11-14] ingest | 20230613_204_derep -> wechat-content-compliance-and-niche-selection.md, chatgpt-fengshui-desensitization-feishu-archive.md
