@@ -691,3 +691,4 @@
 ## [2026-11-14] ingest | 20230613_185_derep -> growth-stage-discipline-and-traffic-efficiency.md
 ## [2026-11-14] ingest | 20230613_186_derep -> small-voyage-newbie-single-project-playbook.md
 ## [2026-11-14] ingest | 20230613_187_derep -> money-mindset-yuque-pending-source-archive.md
+## [2026-11-14] ingest | 20230613_188_derep -> university-lecture-student-engagement-gap.md
