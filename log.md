@@ -671,3 +671,4 @@
 ## [2026-11-13] ingest | 20230613_165_derep -> meituan-ranking-gold-medal-playbook.md
 ## [2026-11-13] ingest | 20230613_166_derep -> local-matchmaking-meng-teacher-case-study.md
 ## [2026-11-13] ingest | 20230613_167_derep -> other-yuque-pending-source-archive.md
+## [2026-11-13] ingest | 20230613_168_derep -> brc20-vmpx-guateng-practical-review-archive.md, web3-low-barrier-entry.md, web3-start-newbie-entry-archive.md
