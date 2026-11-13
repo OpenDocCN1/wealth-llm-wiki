@@ -688,3 +688,4 @@
 ## [2026-11-14] ingest | 20230613_182_derep -> business-strategy-boundary-and-second-curve.md, money-cognition-distilled-list.md
 ## [2026-11-14] ingest | 20230613_183_derep -> execution-over-ideas.md
 ## [2026-11-14] ingest | 20230613_184_derep -> information-power-cognitive-framework.md, growth-anxiety-to-value-creation.md
+## [2026-11-14] ingest | 20230613_185_derep -> growth-stage-discipline-and-traffic-efficiency.md
