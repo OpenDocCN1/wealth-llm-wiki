@@ -699,3 +699,4 @@
 ## [2026-11-14] ingest | 20230613_193_derep -> money-project-pending-source-archive.md, business-opportunity-intelligence-mining.md
 ## [2026-11-14] ingest | 20230613_194_derep -> diy-study-abroad-application-playbook.md
 ## [2026-11-14] ingest | 20230613_195_derep -> multi-voyage-parallel-participation.md
+## [2026-11-14] ingest | 20230613_196_derep -> daojie-qixiao-pangye-laxin-feishu-archive.md, zero-resource-newbie-action-startup.md
