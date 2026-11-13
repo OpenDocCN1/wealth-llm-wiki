@@ -662,3 +662,4 @@
 ## [2026-11-13] ingest | 20230613_156_derep -> xianyu-listing-eight-elements.md, xianyu-secondhand-book-light-asset-manual-operation.md
 ## [2026-11-13] ingest | 20230613_157_derep -> xianyu-secondhand-book-automation-development.md, chatgpt-assisted-ecommerce-automation.md
 ## [2026-11-13] ingest | 20230613_158_derep -> xianyu-jinyouyou-two-month-feishu-archive.md
+## [2026-11-13] ingest | 20230613_159_derep -> douyin-local-service-storefront-playbook.md, physical-store-acquisition-ten-rules.md, physical-store-local-short-video-playbook.md
