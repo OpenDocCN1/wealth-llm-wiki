@@ -660,3 +660,4 @@
 ## [2026-11-13] ingest | 20230613_154_derep -> xianyu-secondhand-book-automation-development.md, xianyu-huashao-automation-feishu-archive.md
 ## [2026-11-13] ingest | 20230613_155_derep -> xianyu-pending-source-archive.md
 ## [2026-11-13] ingest | 20230613_156_derep -> xianyu-listing-eight-elements.md, xianyu-secondhand-book-light-asset-manual-operation.md
+## [2026-11-13] ingest | 20230613_157_derep -> xianyu-secondhand-book-automation-development.md, chatgpt-assisted-ecommerce-automation.md
