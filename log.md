@@ -667,3 +667,4 @@
 ## [2026-11-13] ingest | 20230613_161_derep -> physical-store-local-short-video-playbook.md, douyin-local-service-storefront-playbook.md, physical-store-acquisition-ten-rules.md
 ## [2026-11-13] ingest | 20230613_162_derep -> food-business-startup-pitfalls-case.md, retail-preopening-due-diligence.md, plain-store-manual-series.md
 ## [2026-11-13] ingest | 20230613_163_derep -> xiaohongshu-tag-indexing-and-search-traffic.md, xiaohongshu-acquisition-channel-matrix.md, xiaohongshu-qingyimei-search-private-acquisition-yuque-archive.md
+## [2026-11-13] ingest | 20230613_164_derep -> plain-store-manual-series.md, downward-market-physical-store-playbook.md, business-timing-location-people.md
