@@ -670,3 +670,4 @@
 ## [2026-11-13] ingest | 20230613_164_derep -> plain-store-manual-series.md, downward-market-physical-store-playbook.md, business-timing-location-people.md
 ## [2026-11-13] ingest | 20230613_165_derep -> meituan-ranking-gold-medal-playbook.md
 ## [2026-11-13] ingest | 20230613_166_derep -> local-matchmaking-meng-teacher-case-study.md
+## [2026-11-13] ingest | 20230613_167_derep -> other-yuque-pending-source-archive.md
