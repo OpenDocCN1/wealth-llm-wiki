@@ -682,3 +682,4 @@
 ## [2026-11-13] ingest | 20230613_176_derep -> growth-anxiety-to-value-creation.md
 ## [2026-11-13] ingest | 20230613_177_derep -> wealth-accumulation-four-stages.md
 ## [2026-11-13] ingest | 20230613_178_derep -> traditional-industry-agency-partnership-model.md
+## [2026-11-13] ingest | 20230613_179_derep -> generative-power-execution-dual-engine.md, execution-over-ideas.md
