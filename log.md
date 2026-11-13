@@ -681,3 +681,4 @@
 ## [2026-11-13] ingest | 20230613_175_derep -> alumni-dinner-eight-reminders.md, career-progression-four-layers.md, business-model-canvas-project-breakdown.md
 ## [2026-11-13] ingest | 20230613_176_derep -> growth-anxiety-to-value-creation.md
 ## [2026-11-13] ingest | 20230613_177_derep -> wealth-accumulation-four-stages.md
+## [2026-11-13] ingest | 20230613_178_derep -> traditional-industry-agency-partnership-model.md
