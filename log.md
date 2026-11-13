@@ -685,3 +685,4 @@
 ## [2026-11-13] ingest | 20230613_179_derep -> generative-power-execution-dual-engine.md, execution-over-ideas.md
 ## [2026-11-13] ingest | 20230613_180_derep -> money-cognition-distilled-list.md, earning-capability-internalization.md, traffic-side-business-priority.md
 ## [2026-11-13] ingest | 20230613_181_derep -> community-rookie-speaking-up-path.md, resource-inventory-project-selection.md, failure-iteration-to-resource-pivot.md
+## [2026-11-14] ingest | 20230613_182_derep -> business-strategy-boundary-and-second-curve.md, money-cognition-distilled-list.md
