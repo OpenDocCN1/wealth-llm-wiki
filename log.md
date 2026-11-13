@@ -712,3 +712,4 @@
 ## [2026-11-14] ingest | 20230613_206_derep -> niche-overseas-software-6step.md, indie-tool-mvp-passive-income-loop.md, chatgpt-browser-extension-ecosystem.md
 ## [2026-11-14] ingest | 20230613_207_derep -> leiapix-2d-to-3d-video-workflow.md, leiapix-workflow-feishu-archive.md
 ## [2026-11-14] ingest | 20230613_208_derep -> ai-private-deployment-enterprise-case.md, open-source-llm-private-deployment-case.md
+## [2026-11-14] ingest | 20230613_209_derep -> ai-singing-voice-cloning-tutorial.md, ai-voice-tts-tool-project-playbook.md
