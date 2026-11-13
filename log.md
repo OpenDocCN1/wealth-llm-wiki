@@ -656,3 +656,4 @@
 ## [2026-11-13] ingest | 20230613_150_derep -> xiaohongshu-zero-inventory-store-startup.md, xiaohongshu-ecommerce-two-paths.md
 ## [2026-11-13] ingest | 20230613_151_derep -> xiaohongshu-zero-inventory-store-startup.md, xiaohongshu-operation-playbook.md, xiaohongshu-ecommerce-two-paths.md
 ## [2026-11-13] ingest | 20230613_152_derep -> xiaohongshu-operation-playbook.md
+## [2026-11-13] ingest | 20230613_153_derep -> xiaohongshu-operation-playbook.md, xiaohongshu-monetization-quadrant-and-cases.md, xiaohongshu-tarot-ai-case-feishu-archive.md
