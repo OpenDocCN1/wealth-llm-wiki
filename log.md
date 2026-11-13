@@ -704,3 +704,4 @@
 ## [2026-11-14] ingest | 20230613_198_derep -> community-dating-partner-selection-playbook.md
 ## [2026-11-14] ingest | 20230613_199_derep -> luobu-private-domain-100-tips-feishu-archive.md
 ## [2026-11-14] ingest | 20230613_200_derep -> intimate-relationship-maintenance-framework.md
+## [2026-11-14] ingest | 20230613_201_derep -> ai-yuque-pending-source-archive.md
