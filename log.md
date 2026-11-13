@@ -702,3 +702,4 @@
 ## [2026-11-14] ingest | 20230613_196_derep -> daojie-qixiao-pangye-laxin-feishu-archive.md, zero-resource-newbie-action-startup.md
 ## [2026-11-14] ingest | 20230613_197_derep -> fengxiangbiao-crowding-and-co-creation.md, intel-signal-to-paid-validation.md, zero-resource-newbie-action-startup.md
 ## [2026-11-14] ingest | 20230613_198_derep -> community-dating-partner-selection-playbook.md
+## [2026-11-14] ingest | 20230613_199_derep -> luobu-private-domain-100-tips-feishu-archive.md
