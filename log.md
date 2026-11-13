@@ -721,3 +721,4 @@
 ## [2026-11-14] ingest | 20230613_215_derep -> private-domain-3plus1-co-progression-closing-method.md, friends-circle-auto-conversion-system.md, private-domain-cultivation-operation.md
 ## [2026-11-14] ingest | 20230613_216_derep -> genggeng-video-account-voyage-case-feishu-archive.md
 ## [2026-11-14] ingest | 20230613_217_derep -> (无沉淀)
+## [2026-11-14] ingest | 20230613_218_derep -> viral-content-decomposition-method.md, book-deconstruction-sales-copy.md, hunter-liyinshe-eight-year-pit-record.md
