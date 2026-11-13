@@ -697,3 +697,4 @@
 ## [2026-11-14] ingest | 20230613_191_derep -> yiren-yongcheng-hanghai-launch-video-archive.md
 ## [2026-11-14] ingest | 20230613_192_derep -> money-skills-yuque-pending-source-archive.md
 ## [2026-11-14] ingest | 20230613_193_derep -> money-project-pending-source-archive.md, business-opportunity-intelligence-mining.md
+## [2026-11-14] ingest | 20230613_194_derep -> diy-study-abroad-application-playbook.md
