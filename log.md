@@ -677,3 +677,4 @@
 ## [2026-11-13] ingest | 20230613_171_derep -> wen-teacher-novel-promotion-platform-perspective-feishu-archive.md
 ## [2026-11-13] ingest | 20230613_172_derep -> aigc-anime-ip-popup-event-playbook.md, aigc-pain-point-entry-and-monetization-paths.md, offline-meetup-hosting-experience.md
 ## [2026-11-13] ingest | 20230613_173_derep -> longge-weekly-report-archive.md
+## [2026-11-13] ingest | 20230613_174_derep -> money-cognition-distilled-list.md
