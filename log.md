@@ -674,3 +674,4 @@
 ## [2026-11-13] ingest | 20230613_168_derep -> brc20-vmpx-guateng-practical-review-archive.md, web3-low-barrier-entry.md, web3-start-newbie-entry-archive.md
 ## [2026-11-13] ingest | 20230613_169_derep -> zero-resource-newbie-action-startup.md, qianmo-newbie-startup-archive.md, beginner-to-mentor-growth-loop.md
 ## [2026-11-13] ingest | 20230613_170_derep -> short-drama-paid-media-buying.md, short-drama-cps-splits-and-agent-model.md
+## [2026-11-13] ingest | 20230613_171_derep -> wen-teacher-novel-promotion-platform-perspective-feishu-archive.md
