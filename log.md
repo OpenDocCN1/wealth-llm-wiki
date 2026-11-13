@@ -653,3 +653,4 @@
 ## [2026-11-13] ingest | 20230613_147_derep -> mufeng-zero-inventory-category-validation-feishu-archive.md
 ## [2026-11-13] ingest | 20230613_148_derep -> xiaohongshu-operation-playbook.md, ai-assisted-xiaohongshu-account-positioning.md
 ## [2026-11-13] ingest | 20230613_149_derep -> xiaohongshu-account-throttling-detection.md
+## [2026-11-13] ingest | 20230613_150_derep -> xiaohongshu-zero-inventory-store-startup.md, xiaohongshu-ecommerce-two-paths.md
