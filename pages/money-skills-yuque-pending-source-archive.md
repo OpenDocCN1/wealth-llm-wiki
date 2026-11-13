@@ -1,6 +1,6 @@
 ---
-title: 赚钱技能：从暴富玄学到可逐层修炼的能力系统
-description: 汇总 14 篇可复制赚钱技能实操方法论，强调方法拆解为可执行动作以快速上手变现并形成闭环；将赚钱技能重定义为可逐层修炼的能力系统，以需求识别、价值提供、信任建立、交付闭环为核心动作，通过小切口实战复盘形成可迁移的复利型赚钱技能。
+title: 赚钱技能：语雀 for_lazy 收藏夹合集外链情报源与传播路径归档
+description: 登记语雀 for_lazy 收藏夹下『赚钱技能』合集的外链情报源，固化 14 篇版本与 6 篇历史版本入口，新增 2023-06-13 分享推荐的新引用入口及传播路径，记录待补读状态与核心框架重定义。
 category: agent-engineering
 tags:
 - 赚钱技能
@@ -17,8 +17,9 @@ tags:
 - 待补读
 - 外链入口
 - 语雀
+- 传播路径
 date: 2026-11-09
-updated: '2026-11-12'
+updated: '2026-11-14'
 ---
 
 ## 情报源登记与待补读状态
@@ -27,10 +28,15 @@ updated: '2026-11-12'
 
 核心口径为：整套素材的核心始终围绕一个底层逻辑——把可复制的方法拆解成可执行的动作，让普通人也能快速上手变现，按顺序落地就能形成闭环。
 
-原文入口（更新）：
-`www.yuque.com/for_lazy/thfiu8/premop568xgogne4`
+### 版本入口演进
 
-> 历史入口（6 篇版本）：`www.yuque.com/for_lazy/thfiu8/xdghqoq8hodrxrgh`
+| 版本 | 入口地址 | 篇数 | 备注 |
+|------|----------|------|------|
+| 当前版（14 篇） | `www.yuque.com/for_lazy/thfiu8/premop568xgogne4` | 14 | 最新整理版本 |
+| 历史版（6 篇） | `www.yuque.com/for_lazy/thfiu8/xdghqoq8hodrxrgh` | 6 | 早期版本 |
+| **新增传播入口（2023-06-13 分享）** | `www.yuque.com/for_lazy/thfiu8/cv0eoaautao6spbm` | - | 归档文章推荐的直接访问链接 |
+
+> **传播路径记录**：2023-06-13 归档文章（来源：`20230613_010_derep.md`）以「赚钱技能」为标题推荐该合集，称其为「干货合集」「聚焦真正能落地、能创造收益的实操方法」「把赚钱这件事拆解成可学习、可训练的模块」，并附上上述 `cv0eoaautao6spbm` 入口。该分享构成了该合集在赚钱社群内的一次二次传播节点。
 
 当前归档仅能确认合集的宣称框架与外链入口，14 篇具体方法论的标题、步骤拆解与可执行动作细节未在客户端内展开，方法本体待补读。暂不虚构具体篇目与操作细节。
 
@@ -92,6 +98,8 @@ updated: '2026-11-12'
 ## 来源
 
 - [20230613_010_derep](../sources/20230613_010_derep.md)
-- 语雀合集更新版：`www.yuque.com/for_lazy/thfiu8/premop568xgogne4` （14 篇）
-- 语雀合集历史版：`www.yuque.com/for_lazy/thfiu8/xdghqoq8hodrxrgh` （6 篇）
+- 语雀合集更新版（14 篇）：`www.yuque.com/for_lazy/thfiu8/premop568xgogne4`
+- 语雀合集历史版（6 篇）：`www.yuque.com/for_lazy/thfiu8/xdghqoq8hodrxrgh`
+- 语雀合集传播入口（2023-06-13 分享）：`www.yuque.com/for_lazy/thfiu8/cv0eoaautao6spbm`
 - [20230613_104_derep](../sources/20230613_104_derep.md)
+- [20230613_192_derep](../sources/20230613_192_derep.md)
