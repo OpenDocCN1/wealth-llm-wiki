@@ -669,3 +669,4 @@
 ## [2026-11-13] ingest | 20230613_163_derep -> xiaohongshu-tag-indexing-and-search-traffic.md, xiaohongshu-acquisition-channel-matrix.md, xiaohongshu-qingyimei-search-private-acquisition-yuque-archive.md
 ## [2026-11-13] ingest | 20230613_164_derep -> plain-store-manual-series.md, downward-market-physical-store-playbook.md, business-timing-location-people.md
 ## [2026-11-13] ingest | 20230613_165_derep -> meituan-ranking-gold-medal-playbook.md
+## [2026-11-13] ingest | 20230613_166_derep -> local-matchmaking-meng-teacher-case-study.md
