@@ -665,3 +665,4 @@
 ## [2026-11-13] ingest | 20230613_159_derep -> douyin-local-service-storefront-playbook.md, physical-store-acquisition-ten-rules.md, physical-store-local-short-video-playbook.md
 ## [2026-11-13] ingest | 20230613_160_derep -> offline-physical-pending-source-archive.md
 ## [2026-11-13] ingest | 20230613_161_derep -> physical-store-local-short-video-playbook.md, douyin-local-service-storefront-playbook.md, physical-store-acquisition-ten-rules.md
+## [2026-11-13] ingest | 20230613_162_derep -> food-business-startup-pitfalls-case.md, retail-preopening-due-diligence.md, plain-store-manual-series.md
