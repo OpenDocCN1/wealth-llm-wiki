@@ -715,3 +715,4 @@
 ## [2026-11-14] ingest | 20230613_209_derep -> ai-singing-voice-cloning-tutorial.md, ai-voice-tts-tool-project-playbook.md
 ## [2026-11-14] ingest | 20230613_210_derep -> ai-seo-site-cluster-traffic-model.md, chatgpt-batch-writing-automation-thresholds.md
 ## [2026-11-14] ingest | 20230613_211_derep -> ai-avatar-creation-tutorial-feishu-archive.md
+## [2026-11-14] ingest | 20230613_212_derep -> rpa-chatgpt-content-automation-training-camp-case.md, chatgpt-api-no-code-automation-pipeline.md, ai-cohort-training-delivery.md
