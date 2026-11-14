@@ -786,3 +786,4 @@
 ## [2026-11-14] ingest | 20230613_280_derep -> douyin-book-short-video-paid-traffic-playbook.md
 ## [2026-11-14] ingest | 20230613_281_derep -> gpt-reverse-training-playbook.md, douyin-18-viral-codes-framework.md, chatgpt-role-instruction-framework.md
 ## [2026-11-14] ingest | 20230613_282_derep -> (无沉淀)
+## [2026-11-14] ingest | 20230613_283_derep -> bibi-xiansheng-xiaohongshu-chatgpt-template-feishu-archive.md, xiaohongshu-chatgpt-prompt-template-playbook.md
