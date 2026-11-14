@@ -887,3 +887,4 @@
 ## [2026-11-15] ingest | 20230627_067_derep -> community-contribution-to-trust-and-income.md, growth-anxiety-to-value-creation.md, workplace-personal-ip-monetization-playbook.md
 ## [2026-11-15] ingest | 20230627_068_derep -> money-mindset-11articles-yuque-pending-source-archive.md
 ## [2026-11-15] ingest | 20230627_069_derep -> longge-club-community-values-culture.md
+## [2026-11-15] ingest | 20230627_070_derep -> content-operator-three-start-lessons-and-account-asset.md, content-format-text-vs-video-decision.md, self-media-side-hustle-defense.md
