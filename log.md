@@ -852,3 +852,4 @@
 ## [2026-11-15] ingest | 20230627_032_derep -> ad-placement-pitfalls-practical-guide.md
 ## [2026-11-15] ingest | 20230627_033_derep -> xiaohongshu-paid-acquisition-sop.md, xiaohongshu-ecommerce-two-paths.md, paid-acquisition-unit-economics.md
 ## [2026-11-15] ingest | 20230627_034_derep -> xiaohongshu-yuque-9papers-collection-archive.md
+## [2026-11-15] ingest | 20230627_035_derep -> xiaohongshu-ecommerce-conversion-copywriting.md
