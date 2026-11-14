@@ -1,7 +1,7 @@
 ---
 title: Stable Diffusion 进阶玩法与商业落地实战指南
-description: 系统梳理 Stable Diffusion 进阶玩法与商业落地实战，重点拆解 ControlNet 在换模特、换背景等商业场景的应用、LoRA
-  模型商用限制、与 Midjourney 的优劣对比，以及从零到项目落地的完整思路沉淀。
+description: 整合吴东子 ControlNet 15 模型全测评深度实操，补全部署教程、素材采集、5 大商业落地玩法（动漫转写实、真人转动漫、姿态表情精控、线稿上色、主角一致性）及整合包下载入口，强化
+  SD 进阶商业化能力图谱
 category: agent-engineering
 tags:
 - Stable Diffusion
@@ -14,15 +14,18 @@ tags:
 - 模型微调
 - 提示词工程
 - 工作流沉淀
+- 吴东子
+- 整合包
 date: 2025-01-15
 updated: '2026-11-14'
 ---
 
 ## 概览
 
-本页面沉淀自作者历时两个月的 Stable Diffusion 系统学习与实战复盘，聚焦**进阶玩法**、**商业场景落地**、**工具链对比**与**方法论沉淀**四大维度。核心观点：SD 的核心优势在于**可控性**与**本地化部署**，通过 ControlNet 实现精准的姿态、构图、结构控制，是其区别于 Midjourney 等闭源模型的关键护城河；但 LoRA 训练成果的商用版权仍处灰色地带，落地时需严守合规红线。
+本页面沉淀自作者历时两个月的 Stable Diffusion 系统学习与实战复盘，并**深度整合吴东子「一周深扒，15 款 ControlNet 全部摸透了」实战归档**，聚焦**进阶玩法**、**商业场景落地**、**工具链对比**与**方法论沉淀**四大维度。核心观点：SD 的核心优势在于**可控性**与**本地化部署**，通过 ControlNet 实现精准的姿态、构图、结构控制，是其区别于 Midjourney 等闭源模型的关键护城河；但 LoRA 训练成果的商用版权仍处灰色地带，落地时需严守合规红线。
 
 > **来源说明**：完整图文版与详细操作截图见飞书文档：[https://wx65rrreyex.feishu.cn/docx/SQ8JdLEmroom9WxGtgScIfyinTg](https://wx65rrreyex.feishu.cn/docx/SQ8JdLEmroom9WxGtgScIfyinTg)  
+> 吴东子 ControlNet 15 模型全测评原文归档：[https://ry5hwpuf7b.feishu.cn/docx/NeqIdWC9PovqQ6xruAJcErqHnxc](https://ry5hwpuf7b.feishu.cn/docx/NeqIdWC9PovqQ6xruAJcErqHnxc)  
 > 文中「CN」统指 **ControlNet** 插件；第 6-3 节商业落地的换模特、换背景实现均依赖 ControlNet；**LoRA 模型目前不可商用**，落地前务必确认授权边界。
 
 ---
@@ -50,27 +53,97 @@ updated: '2026-11-14'
 | **进阶（Week 3-6）** | **ControlNet 全系列用法**、**LoRA 训练/推理**、Inpaint/Outpaint、ControlNet+LoRA 组合、X/Y/Z Plot 批量对比 | 掌握「姿态锁定、构图锁定、线稿上色、深度引导」等核心控制能力 | 60-80h |
 | **落地（Week 7-8）** | 真实商业项目拆解：电商换模特、换背景、IP 角色一致性、批量出图流水线、质检 SOP | 产出可交付的标准化工作流文档、素材包、参数模板 | 40-60h |
 
-> **避坑提示**：不要试图一次性学全所有插件。**ControlNet 14 种预处理器只需精通 4-5 种**（OpenPose、Canny、Depth、Lineart、Tile）即可覆盖 90% 商业场景。参见 [[stable-diffusion-beginner-guide]]、[[stable-diffusion-lora-finetuning-playbook]]。
+> **避坑提示**：不要试图一次性学全所有插件。**ControlNet 15 种预处理器只需精通 5-6 种**（OpenPose、Canny、Depth、Lineart、Tile、MLSD）即可覆盖 90% 商业场景。参见 [[stable-diffusion-beginner-guide]]、[[stable-diffusion-lora-finetuning-playbook]]。
 
 ---
 
-## 二、ControlNet：商业落地的「控制中枢」
+## 二、ControlNet 15 模型全景图与部署教程
 
-### 核心预处理器与典型商业场景映射
+### 个模型分类速查表（吴东子实测整理）
 
-| 预处理器 | 输入 | 核心能力 | 典型商业场景 | 关键参数建议 |
-|----------|------|----------|--------------|--------------|
-| **OpenPose** | 人体图 | 骨骼关键点提取，精准控制姿态、手势 | **换模特保持原姿态**、**动作规范化生成**、模特动作迁移 | `control_mode=Balanced`，`weight=1.0`，配合 `openpose_full/hand/face` 选择粒度 |
-| **Canny** | 线稿/边缘图 | 边缘结构保持，线稿上色、草图转实图 | **产品线稿渲染**、**建筑草图出图**、**Logo/图标矢量化** | `low_threshold=50, high_threshold=100`，`weight=0.8-1.0` |
-| **Depth** | 深度图 | 空间结构/景深保持，换背景不塌陷 | **换背景保持主体空间关系**、**室内设计换风格**、**产品放新场景** | `weight=0.8-1.0`，`resize_mode=Scale to Fit` |
-| **Lineart/Lineart_anime** | 线稿 | 更细腻的线条提取，动漫/插画风友好 | **漫画分镜上色**、**插画线稿着色**、**IP 角色线稿批量上色** | `weight=0.9`，配合 `anime` 版本处理二次元风格 |
-| **Tile** | 高分辨率图 | 局部细节增强、高清修复、放大重绘 | **电商主图 4K 放大**、**局部重绘修复**、**细节补全** | `weight=0.6-0.8`，`down_sampling_rate=1`，配合 Ultimate SD Upscale |
+| 类别 | 模型/预处理器 | 核心能力 | 典型输入素材 | 商业落地场景 | 难度 |
+|------|--------------|----------|--------------|--------------|------|
+| **姿态/人体** | **OpenPose** | 骨骼关键点提取，精准控制姿态、手势、面部 | 人体图/视频帧 | 换模特保持姿态、动作规范化生成、模特动作迁移 | ⭐⭐ |
+| | **OpenPose_Full** | 含面部+手部关键点的完整版 | 人体特写 | 精细表情/手势控制、证件照姿态标准化 | ⭐⭐ |
+| | **DW_OpenPose** | 更精准的手部/面部检测 | 高清人像 | 手部动作还原、微表情捕捉 | ⭐⭐⭐ |
+| **结构/边缘** | **Canny** | 边缘结构保持，线稿上色、草图转实图 | 线稿/边缘图/实拍图 | 产品线稿渲染、建筑草图出图、Logo 矢量化 | ⭐ |
+| | **Lineart / Lineart_anime** | 更细腻线条提取，动漫/插画风友好 | 手绘线稿/漫画分镜 | 漫画分镜上色、插画线稿着色、IP 角色线稿批量上色 | ⭐⭐ |
+| | **MLSD** | 直线结构检测，室内/建筑线条敏感 | 室内照片/建筑图 | 室内设计结构保持、建筑线条提取 | ⭐⭐ |
+| **深度/空间** | **Depth / Depth_Anything** | 空间结构/景深保持，换背景不塌陷 | 实拍图/3D渲染图 | 换背景保持空间关系、室内设计换风格、产品放新场景 | ⭐⭐ |
+| | **Normal_Map** | 法线贴图，表面几何细节 | 3D模型渲染/实拍 | 材质细节保持、浮雕/纹理生成 | ⭐⭐⭐ |
+| | **Seg / Seg_UFADE20K** | 语义分割，区域级控制 | 实拍图 | 区域替换、局部重绘、分区域换装 | ⭐⭐ |
+| **特殊控制** | **Tile** | 局部细节增强、高清修复、放大重绘 | 低分辨率图/需放大图 | 电商主图 4K 放大、局部重绘修复、细节补全 | ⭐ |
+| | **Inpaint** | 重绘区域蒙版控制 | 蒙版图 | 局部修改、去水印、物体移除、换装局部 | ⭐⭐ |
+| | **IP-Adapter / Reference_Only** | 图像风格/特征注入（非官方 CN，常配合） | 参考风格图/人脸图 | 风格迁移、人脸身份保持、服装纹理注入 | ⭐⭐ |
+| | **Shuffle** | 打乱图像特征重组 | 任意图像 | 创意变体生成、灵感探索 | ⭐⭐⭐ |
+| | **T2I_Adapter** | 轻量级适配器，多条件融合 | 多类型条件图 | 多控制条件并行、移动端部署 | ⭐⭐⭐ |
+| | **QR_Code / QR_Code_Monster** | 二维码结构保持生成艺术二维码 | 二维码图 | 品牌营销艺术二维码、可扫码海报 | ⭐⭐ |
 
-> **实战口诀**：**「姿态用 OpenPose，结构用 Canny/Depth，线稿用 Lineart，放大用 Tile」**——按需求选预处理器，而非全开。
+> **实战口诀**：**「姿态用 OpenPose，结构用 Canny/Depth/MLSD，线稿用 Lineart，分割用 Seg，放大用 Tile，局部用 Inpaint，风格用 IP-Adapter，二维码用 QR_Code」**——按需求选预处理器，而非全开。
 
-### 商业场景深度拆解：换模特、换背景
+### 本地部署标准化流程（Windows + NVIDIA GPU）
 
-#### 场景 A：电商服装——同一模特换装 / 同一服装换模特
+```
+1. 环境准备
+   - Python 3.10.11（勿用 3.11+，兼容性最稳）
+   - Git for Windows
+   - NVIDIA 驱动 ≥ 530，CUDA 11.8 / 12.1
+   - 显存 ≥ 8GB（跑 SDXL/多 ControlNet 建议 16GB+）
+
+2. WebUI 克隆与启动（推荐 Automatic1111 v1.9+）
+   git clone https://github.com/AUTOMATIC1111/stable-diffusion-webui.git
+   cd stable-diffusion-webui
+   # 编辑 webui-user.bat 添加启动参数：
+   set COMMANDLINE_ARGS=--xformers --enable-insecure-extension-access --api --listen
+   .\webui-user.bat
+
+3. ControlNet 插件安装
+   - 扩展页 → 可用页 → 搜索 "ControlNet" → 安装 "sd-webui-controlnet" (by Mikubill)
+   - 或直接克隆到 extensions 目录：
+     cd extensions
+     git clone https://github.com/Mikubill/sd-webui-controlnet.git
+   - 重启 WebUI，Settings → ControlNet → 勾选 "Allow other script to control this extension"、"Do not append map to output"、"Save detected maps"
+
+4. 15 个预处理器模型下载（约 6.5GB）
+   - 方式 A：首次启用各预处理器时自动下载（需科学上网）
+   - 方式 B：手动下载打包好放入 models/ControlNet/annotators/
+     HuggingFace: lllyasviel/ControlNet-v1-1 (SD1.5) / lllyasviel/ControlNet-v1-1 (SDXL)
+     关键文件：body_pose_model.pth, hand_pose_model.pth, facenet.pth, dpt_hybrid-midas-501f0c75.pt, network-latest.onnx 等
+   - 方式 C：使用吴东子整合包（含全部预处理器模型+常用基座+VAE+Embeddings），下载见文末
+
+5. 验证部署
+   - txt2img 页勾选 ControlNet → 单元 1 → Enable → Preprocessor 选 "openpose_full" → Model 选 "control_v11p_sd15_openpose"
+   - 传入一张人体图 → Generate → 输出骨骼图与生成图同构即成功
+```
+
+> **避坑**：预处理器模型版本必须与 ControlNet 插件版本对应；SD1.5 与 SDXL 模型**不可混用**；显存不足加 `--lowvram --medvram` 启动参数。
+
+---
+
+## 三、素材采集与预处理标准化规范
+
+### 各模型对应的素材准备 SOP
+
+| 模型 | 素材来源 | 采集/制作标准 | 关键质检项 | 批量化工具 |
+|------|----------|--------------|------------|------------|
+| **OpenPose 系列** | 自拍/模特拍摄/视频截帧/动作素材库 | 分辨率≥512、全身/半身/特写分类、光照均匀、背景纯净 | 关键点完整无遮挡、手部可见、面部朝正 | `openpose-cli` 批量跑关键点 JSON、自动裁剪对齐 |
+| **Canny** | 产品线稿/建筑草图/手绘边缘/实拍图转边缘 | 线条闭合清晰、无噪点、分辨率匹配生成分辨率 | 边缘完整度>95%、无断线、线宽一致 | Photoshop Action / `cv2.Canny` 批量脚本 |
+| **Depth** | 实拍场景图/3D渲染深度图/MiDaS 推理生成 | 景深层次分明、主体与背景深度差明显 | 深度图灰度分布合理、无伪影 | MiDaS/Depth-Anything 批量推理脚本 |
+| **Lineart** | 手绘线稿/漫画分镜/矢量图转线稿 | 线条纯净无阴影、闭合区域明确、风格统一 | 线条连续性、无色块残留 | `lineart-anime` 批量转换、Clip Studio 导出 |
+| **MLSD** | 室内全景/建筑立面/结构化场景 | 直线结构丰富、透视正确、无广角畸变 | 直线检测召回率>90% | 手动筛选为主 |
+| **Seg** | 实拍图/分割数据集/自动分割生成 | 语义类别准确、边界贴合、类别数可控 | mIoU>0.85（自测） | SAM/SEEM 自动分割 + 人工修正 |
+| **Tile** | 低分辨率成品图/需放大素材 | 无严重压缩伪影、主体完整 | 原图质量下限：512×512 | 无需额外处理 |
+| **Inpaint** | 需修改区域蒙版（白=重绘，黑=保留） | 蒙版边缘羽化 5-10px、覆盖完整目标区域 | 蒙版与目标对齐、无多余区域 | Photoshop / `cv2.dilate` 自动扩展 |
+| **IP-Adapter / Ref** | 风格参考图/人脸参考图/服装细节图 | 单主体、光照标准、特征显著、分辨率≥512 | 特征可识别度高、无版权风险 | 人工精选 + 批量重命名 |
+| **QR_Code** | 标准二维码图（纠错级 H/最高） | 纯黑白、边距≥4 模块、版本≤10 | 扫码通过率 100%（多设备测试） | `qrcode` 库批量生成标准码 |
+
+> **素材合规红线**：**全链路自查素材版权**——模特肖像需书面授权、产品图需品牌方授权、场景图优先自拍/购买版权/CC0/MJ 付费生成；**严禁**爬虫抓取 Pixiv/ArtStation/Instagram/小红书等平台图片作为训练或 ControlNet 输入素材。
+
+---
+
+## 四、ControlNet 核心商业场景深度拆解
+
+### 场景 A：电商服装——同一模特换装 / 同一服装换模特
 
 ```
 流程标准化链路：
@@ -105,7 +178,7 @@ updated: '2026-11-14'
 > - **肤色/光照不融合** → 加入 `color correction`/`lighting match` 关键词，或后期 PS 曲线统一。
 > - **版权红线**：**严禁使用真实明星/网红/未授权模特面部作为目标模特**，仅限自有版权模特库或合成虚拟面部。参见 [[ai-virtual-model-garment-restoration-limits]]、[[ai-virtual-model-ecommerce-photo-archive]]。
 
-#### 场景 B：产品/家居——换背景、换场景、换光影
+### 场景 B：产品/家居——换背景、换场景、换光影
 
 ```
 流程标准化链路：
@@ -132,21 +205,158 @@ updated: '2026-11-14'
 > - **场景杂物干扰主体** → 用 Inpaint 局部重绘清理，或训练专用 LoRA 学习「干净商业摄影构图」。
 > - **素材版权**：目标场景参考图必须可商用（自拍、购买版权、CC0、MJ 付费用户生成）。参见 [[ai-ecommerce-mj-model-production]]。
 
-### ControlNet 组合拳进阶模式
+---
 
-| 组合模式 | 适用场景 | 典型参数配置 |
-|----------|----------|--------------|
-| **OpenPose + Depth** | 换模特+换背景同时进行，保持姿态与空间关系 | OpenPose w=1.0, Depth w=0.8, Denoising=0.5 |
-| **Canny + Tile** | 线稿上色+高清放大一体化 | Canny w=1.0, Tile w=0.6, Hires. Fix 开启 |
-| **OpenPose + IP-Adapter (FaceID)** | 换模特+指定面部身份（需 FaceID 模型） | OpenPose w=1.0, IP-Adapter FaceID w=0.8 |
-| **Depth + Lineart** | 建筑/室内：保空间结构+保线条风格 | Depth w=0.9, Lineart w=0.7 |
-| **三分支：OpenPose + Depth + Canny** | 最高保真：姿态+空间+轮廓三重锁定 | 权重 1.0/0.8/0.9，显存≥16GB，速度慢 3 倍 |
+## 五、5 大商业落地玩法实操（吴东子实测复现）
 
-> **显存优化**：16GB 显存建议**串行跑双分支**（先跑 OpenPose 出中间图，再送入 Depth），或用 `--lowvram --xformers --medvram` 启动参数。24GB+ 可并行三分支。
+### 玩法 1：动漫风转写实真人（Anime → Photorealistic）
+
+**核心逻辑**：用 **Lineart_anime** 提取线稿结构 + **Depth** 保持空间 + **真实大模型** 重绘写实纹理。
+
+```
+工作流：
+1. 基座模型：ChilloutMix / Realistic Vision V5.1 / Juggernaut XL（SDXL）
+2. ControlNet 双分支：
+   - Unit 0: Preprocessor: lineart_anime → Model: control_v11p_sd15_lineart (w=0.9)
+   - Unit 1: Preprocessor: depth_midas → Model: control_v11f1p_sd15_depth (w=0.7)
+3. Prompt：
+   正向: (masterpiece, best quality, ultra-detailed, 8k, raw photo), photorealistic, [角色描述: 1girl, 面部特征, 发型, 服装], natural skin texture, subsurface scattering, cinematic lighting, depth of field
+   负向: (worst quality:2, low quality:2, normal quality:2), illustration, anime, cartoon, drawing, 2d, flat color, cel shading, bad anatomy
+4. 关键参数：
+   - Denoising: 0.65-0.75（需较大重绘幅度转写实）
+   - CFG: 7-8
+   - Steps: 30-35
+   - Hires. Fix: 4x-UltraSharp, Denoising 0.3, 2x 放大
+5. 后处理：面部微调（Inpaint 仅重绘面部）、肤色统一、去除残留线条感
+```
+
+**商业应用**：动漫 IP 周边写实化、二次元角色真人化营销素材、虚拟偶像实体化预览。
+**避坑**：动漫夸张比例（大眼、细腰）直接转写实会崩坏 → Prompt 加 `realistic proportions, human anatomy`，或先用 `img2img` 低 Denoising 调整比例再上 ControlNet。
 
 ---
 
-## 三、LoRA 训练与商用限制：必须守住的红线
+### 玩法 2：真人照片转动漫风（Photo → Anime Style）
+
+**核心逻辑**：用 **OpenPose** 锁定姿态 + **Canny/Lineart** 锁定轮廓 + **动漫大模型** 重绘风格。
+
+```
+工作流：
+1. 基座模型：Anything V5 / Counterfeit V3 / Animagine XL / NijiJourney 风格 LoRA 合并模型
+2. ControlNet 双分支：
+   - Unit 0: Preprocessor: openpose_full → Model: control_v11p_sd15_openpose (w=1.0)
+   - Unit 1: Preprocessor: lineart_anime → Model: control_v11p_sd15_lineart (w=0.8)
+3. Prompt：
+   正向: (masterpiece, best quality), anime style, [风格关键词: makoto shinkai style / studio ghibli / key visual], 1girl/1boy, [面部特征], [服装], vibrant colors, cel shading, detailed background
+   负向: (worst quality:2, low quality:2), photorealistic, realistic, photo, 3d, 3d render, octane render, ugly, deformed
+4. 关键参数：
+   - Denoising: 0.55-0.65
+   - CFG: 6-7
+   - Steps: 28-32
+   - Clip Skip: 2（动漫模型常需）
+5. 批量化：同一组真人素材跑 5-10 种动漫风格 LoRA（各权重 0.6-0.8），客户选风格定版
+```
+
+**商业应用**：个人动漫头像定制、情侣/全家福动漫化、宠物动漫化、真人角色动漫化 IP 开发。
+**避坑**：真人面部特征过度写实会穿帮 → Denoising 不要太低；手部仍易崩 → 配合 `badhandv4` Embedding + OpenPose hand only 分支。
+
+---
+
+### 玩法 3：精准控制人物姿态与表情（Pose & Expression Control）
+
+**核心逻辑**：**OpenPose_Full / DW_OpenPose** 全关键点控制 + **Inpaint** 面部/手部微调。
+
+```
+工作流：
+1. 素材准备：
+   - 姿态参考图：标准姿势图/动作捕捉数据渲染/自拍指定动作
+   - 表情参考图：目标表情特写（可选，配合 FaceID/IP-Adapter）
+2. ControlNet 三分支（显存允许）：
+   - Unit 0: OpenPose_Full (w=1.0) — 身体+手部+面部关键点
+   - Unit 1: Depth (w=0.6) — 空间透视辅助
+   - Unit 2: IP-Adapter FaceID (w=0.7) — 指定身份面部（可选）
+3. Prompt 精细化：
+   - 姿态词：`standing, arms crossed, looking at viewer, confident smile`
+   - 表情词：`detailed eyes, [表情: smiling/frowning/surprised/winking], perfect teeth`
+   - 手部词：`detailed hands, fingers interlocked, natural hand pose`
+4. 关键参数：
+   - Control Mode: "Balanced" / "My prompt is more important"
+   - Denoising: 0.4-0.5（姿态锁定强，重绘幅度小）
+   - Steps: 30-35
+5. 微调流程：
+   - 首轮出图 → 标记手部/面部问题区域 → Inpaint 蒙版仅覆盖问题区 → Denoising 0.3-0.4 单独重绘 → 合成
+```
+
+**商业应用**：标准化证件照/形象照生成、模特动作规范化、虚拟试衣固定姿态、动作教学示范图生成、游戏/NPC 角色标准动作库。
+**避坑**：复杂体态（扭曲、倒立、遮挡）OpenPose 检测失准 → 需人工修正关键点 JSON 或换用 DW_OpenPose + 多角度参考图融合。
+
+---
+
+### 玩法 4：手稿线稿 AI 自动上色（Lineart → Colored Illustration）
+
+**核心逻辑**：**Lineart / Lineart_anime** 精准提取线条 + **语义分割** 区域控制 + **风格 Prompt** 定调色。
+
+```
+工作流：
+1. 线稿预处理（关键）：
+   - 纯黑线稿、白底、线条闭合、无阴影/网点/色块
+   - 分辨率：1024×1024 或 2048×2048（高清上色）
+   - 多角色/复杂场景建议分层：主体线稿+背景线稿分离
+2. ControlNet 配置：
+   - Unit 0: Preprocessor: lineart_anime → Model: control_v11p_sd15_lineart (w=1.0, Control Mode: ControlNet is more important)
+   - Unit 1 (可选): Preprocessor: seg_ofade20k → Model: control_v11p_sd15_seg (w=0.8) — 区域语义控制
+3. Prompt 模块化：
+   基础: (masterpiece, best quality), anime coloring, cel shading, vibrant colors
+   角色: 1girl, [发色], [瞳色], [服装颜色与材质]
+   光影: [光源方向: rim light / soft light / backlight], subsurface scattering
+   背景: [场景描述], depth of field
+   负向: (worst quality:2, low quality:2), sketch, lineart, monochrome, grayscale, bad anatomy, color bleeding, messy lines
+4. 关键参数：
+   - Denoising: 0.7-0.85（线稿上色需较大重绘自由度）
+   - CFG: 7-9
+   - Steps: 30-40
+   - Sampler: DPM++ 2M Karras / Euler a
+5. 批量化与质检：
+   - 同一线稿跑「日系赛璐珞/美漫平涂/水彩风/厚涂风」4 套风格参数
+   - 质检：线条无色块溢出、分色准确、光影逻辑自洽、无多余肢体
+```
+
+**商业应用**：漫画分镜批量上色、插画线稿商业化着色、儿童涂色书生成、IP 角色多配色方案、设计草图快速效果图。
+**避坑**：线稿未闭合会导致色块溢出 → 必须 PS/AI 修补闭合；复杂阴影线稿会被误判为结构 → 预处理去阴影仅保线条。
+
+---
+
+### 玩法 5：保持主角一致性（Character Consistency Across Scenes）
+
+**核心逻辑**：**IP-Adapter FaceID / Reference Only** 身份锚点 + **OpenPose** 姿态控制 + **LoRA** 角色细节固化。
+
+```
+工作流：
+1. 角色资产包准备（一次性投入）：
+   - 训练角色 LoRA：20-30 张多角度、多表情、多光照高清图 → Rank 32/64 → 触发词 `ohwx_char_name`
+   - 准备 FaceID 参考图：5-10 张正面/侧面高清面部图（纯净背景、光照标准）
+   - 建立角色 Prompt 卡：固定面部特征、发型、服装基础款、身材比例关键词
+2. 单场景生成流程：
+   - 基座：角色 LoRA 合并基座 或 基座+LoRA 推理
+   - ControlNet 双分支：
+     * Unit 0: OpenPose (w=1.0) — 指定场景动作姿态
+     * Unit 1: IP-Adapter FaceID (w=0.8) / Reference Only (w=0.7) — 注入面部身份
+   - Prompt: `ohwx_char_name, [场景动作描述], [环境描述], [服装变体描述], masterpiece, best quality`
+   - Denoising: 0.45-0.55（身份保持强，允许动作/环境变化）
+3. 多场景一致性批量：
+   - X/Y/Z Plot 矩阵：行=姿态(10种)，列=场景(5种)，页=服装(3种) → 单次 150 张
+   - 自动质检脚本：CLIP 面部特征相似度 > 0.85、OpenPose 关键点匹配度 > 0.9
+   - 人工抽检 20% → 通过率 > 90% 交付
+4. 视频/动画一致性（进阶）：
+   - 关键帧用上述流程生成 → 中间帧用 `Deforum` / `AnimateDiff` + ControlNet (OpenPose 视频序列) 插帧
+   - 或用 `Consistent Character Video` 工作流（参考 [[shunxi-quanyuzhou-sd-video-feishu-archive]]）
+```
+
+**商业应用**：IP 角色多场景营销素材库、虚拟主播形象包、游戏角色立绘/宣传图系列、品牌虚拟代言人全套物料、连载漫画/绘本主角一致性。
+**避坑**：LoRA 单独用无法保证动作一致；IP-Adapter 单独用无法保证细节一致（痣、配饰、发丝）；**必须三者组合**；长序列生成需建立「角色圣经」文档固化所有设定细节。
+
+---
+
+## 六、LoRA 训练与商用限制：必须守住的红线
 
 ### LoRA 训练标准化流程（SD1.5/SDXL 通用）
 
@@ -204,7 +414,7 @@ updated: '2026-11-14'
 
 ---
 
-## 四、从零到项目落地：完整思路沉淀
+## 七、从零到项目落地：完整思路沉淀
 
 ### 项目接入判断清单（Go/No-Go）
 
@@ -274,7 +484,23 @@ updated: '2026-11-14'
 
 ---
 
-## 五、工具链与资源导航
+## 八、ControlNet 组合拳进阶模式
+
+| 组合模式 | 适用场景 | 典型参数配置 |
+|----------|----------|--------------|
+| **OpenPose + Depth** | 换模特+换背景同时进行，保持姿态与空间关系 | OpenPose w=1.0, Depth w=0.8, Denoising=0.5 |
+| **Canny + Tile** | 线稿上色+高清放大一体化 | Canny w=1.0, Tile w=0.6, Hires. Fix 开启 |
+| **OpenPose + IP-Adapter (FaceID)** | 换模特+指定面部身份（需 FaceID 模型） | OpenPose w=1.0, IP-Adapter FaceID w=0.8 |
+| **Depth + Lineart** | 建筑/室内：保空间结构+保线条风格 | Depth w=0.9, Lineart w=0.7 |
+| **三分支：OpenPose + Depth + Canny** | 最高保真：姿态+空间+轮廓三重锁定 | 权重 1.0/0.8/0.9，显存≥16GB，速度慢 3 倍 |
+| **Lineart_anime + Depth + Seg** | 漫画分镜上色+空间+分区域控制 | Lineart w=1.0, Depth w=0.6, Seg w=0.7 |
+| **OpenPose + Canny + IP-Adapter** | 虚拟试衣：姿态+服装轮廓+面部身份 | OpenPose 1.0, Canny 0.9, IP-Adapter 0.7 |
+
+> **显存优化**：16GB 显存建议**串行跑双分支**（先跑 OpenPose 出中间图，再送入 Depth），或用 `--lowvram --xformers --medvram` 启动参数。24GB+ 可并行三分支。
+
+---
+
+## 九、工具链与资源导航
 
 ### 核心软件栈（版本锁定建议）
 
@@ -300,19 +526,24 @@ updated: '2026-11-14'
 | **VAE** | `vae-ft-mse-840000` (SD1.5) / `sdxl_vae.safetensors` (SDXL) | 官方发布页 | 不要用「万能 VAE」，按基座匹配 |
 | **Embeddings (负向)** | `EasyNegative` / `badhandv4` / `DeepNegative` | Civitai | 仅作辅助，核心靠 Prompt 工程+ControlNet |
 
+### 吴东子整合包下载入口（含 15 模型预处理器+常用基座+VAE+Embeddings+工作流模板）
+
+> **飞书文档（含下载链接）**：[https://ry5hwpuf7b.feishu.cn/docx/NeqIdWC9PovqQ6xruAJcErqHnxc](https://ry5hwpuf7b.feishu.cn/docx/NeqIdWC9PovqQ6xruAJcErqHnxc)  
+> 包含：ControlNet 15 模型预处理器完整包、SD1.5/SDXL 常用基座模型精选、VAE、负向 Embeddings、5 大玩法参数模板 JSON、批量脚本、素材规范清单、质检表格。
+
 ### 学习与进阶路径推荐
 
 | 目标 | 推荐路径 | 预估周期 |
 |------|----------|----------|
 | **零基础入门** | [[stable-diffusion-beginner-guide]] → B站「秋叶aaaki」/「Nenly」入门系列 → 跑通首张图 | 1-2 周 |
-| **ControlNet 精通** | 官方 Wiki +「ControlNet 14 种预处理器实战」专题 → 仅练 OpenPose/Depth/Canny/Lineart/Tile 5 核心 → 实战 3 个小项目 | 3-4 周 |
+| **ControlNet 精通** | 官方 Wiki +「ControlNet 15 种预处理器实战」专题 → 仅练 OpenPose/Depth/Canny/Lineart/Tile/MLSD 6 核心 → 实战 3 个小项目 | 3-4 周 |
 | **LoRA 训练落地** | [[stable-diffusion-lora-finetuning-playbook]] → Kohya_ss 保姆级教程 → 训 3 个不同类型 LoRA（角色/风格/服装） → 总结参数模板 | 2-3 周 |
 | **商业流水线构建** | ComfyUI 官方教程 → 搭建「txt2img+ControlNet+Upsave+SaveImage」基础图 → 封装 API → 对接自动化脚本 → 落地 1 个真实订单 | 4-6 周 |
 | **提示词工程体系化** | [[ai-art-prompt-reverse-engineering]]、[[ai-art-inspiration-tool-directory]] → 建立个人「风格-参数-模型」三维素材库 → 形成可复用 Prompt 模块库 | 长期积累 |
 
 ---
 
-## 六、常见误区与避坑指南
+## 十、常见误区与避坑指南
 
 | 误区 | 真相 | 正确做法 |
 |------|------|----------|
@@ -322,10 +553,11 @@ updated: '2026-11-14'
 | 「参数抄大神的就能出大神图」 | 参数与**模型、VAE、分辨率、预处理器版本、甚至显存大小**强绑定 | **建立个人参数实验日志**，同条件下单变量对比，沉淀自己的最优参数表 |
 | 「批量出图全自动无需人工」 | 当前成功率 80-90%，**人工质检是兜底**，不可省略 | 设计「自动预筛+人工复核」双轨制，量大再上自动化质检模型 |
 | 「买张 4090 就能接单赚钱」 | 硬件是门槛，**工作流标准化、合规把控、客户沟通、定价交付**才是核心竞争力 | 先跑通「单张生产→质检→交付」最小闭环，再买卡扩产能 |
+| 「15 个模型都要精通」 | 实战高频仅 5-6 个，其余为特定垂类/实验性 | **按项目需求学**，遇到新场景再补对应模型 |
 
 ---
 
-## 七、跨页面引用速查
+## 十一、跨页面引用速查
 
 | 主题 | 关联页面 | 核心关联点 |
 |------|----------|------------|
@@ -340,29 +572,34 @@ updated: '2026-11-14'
 | **MJ 实操手册** | [[midjourney-operation-manual]] | Prompt、Blend、模型版本、命令体系、出图参数、免费时长 |
 | **数字人成本与内容天花板** | [[ai-digital-human-cost-collapse-and-content-ceiling]] | 成本塌陷、渠道分销、内容天花板、1:1 定制祝福合规落地 |
 | **AI 换脸祝福视频全链路** | [[ai-celebrity-blessing-video-playbook]] | ChatGPT 藏头诗 + MJ 分镜 + AI 换脸、合规策略、私域分发、MVP 验证 |
+| **瞬息全宇宙 SD 视频** | [[shunxi-quanyuzhou-sd-video-feishu-archive]] | 穿越之旅/平行宇宙分支、模型包预设复用、百万点赞复刻路径 |
+| **ControlNet 视频生成** | [[shunxi-quanyuzhou-ai-video-playbook]] | SD 插件安装、面板设置、参数复刻、差异化进阶玩法 |
 
 ---
 
-## 八、后续迭代计划（作者自述）
+## 十二、后续迭代计划（作者自述）
 
 1. **术语通俗化重写**：针对读者反馈的专业术语门槛，补充「白话版参数对照表」与「可视化流程图」。
 2. **ComfyUI 迁移指南**：从 A1111 迁移到 ComfyUI 的节点对照、工作流复现、API 部署实战。
 3. **SDXL 商业落地专题**：SDXL 原生分辨率、原生 ControlNet、IP-Adapter v2、LoRA 训练差异。
 4. **自动化质检模型训练**：CLIP 相似度+手部/人脸/纹理专用检测器训练与部署，接入 CI/CD 流水线。
 5. **合规文档模板包**：《模型授权补充协议》、《素材合规承诺函》、《验收清单标准版》开源模板。
+6. **15 模型边缘场景实战库**：收集 QR_Code 营销、Shuffle 创意、T2I_Adapter 移动端等低频高价值场景实录。
 
 ---
 
-## 九、结语
+## 十三、结语
 
 Stable Diffusion 的商业价值不在「会不会用」，而在**能否把「可控生成」变成「标准化产能」**。ControlNet 是杠杆，LoRA 是锚点，工作流是引擎，**合规是护城河**。把每一个商业项目都跑成「需求→参数→批量→质检→交付→复盘」的闭环，把每一次踩坑都沉淀成参数模板与 SOP 文档，才是从「玩家」到「生产力提供者」的必经之路。
+
+吴东子的一周 15 模型全测评，不仅把 ControlNet 的能力边界摸透，更给出了**素材采集标准、参数配置模板、5 大商业玩法可复用流程、整合包一键上手**——这是从「知道有这工具」到「能用这工具接单赚钱」的关键跨越。
 
 > **同路人招募**：若你也在探索 SD 商业落地，欢迎交流工作流、参数模板、避坑清单、定价体系。评论区留下你的核心场景与痛点，我们把「零散经验」拼成「可复用知识库」。
 
 ---
 
-*页面维护：数字知识库策展人 | 最后更新：2025-01-15 | 来源归档：飞书文档 `SQ8JdLEmroom9WxGtgScIfyinTg`*
+*页面维护：数字知识库策展人 | 最后更新：2025-01-15 | 来源归档：飞书文档 `SQ8JdLEmroom9WxGtgScIfyinTg`、吴东子 ControlNet 15 模型全测评 `NeqIdWC9PovqQ6xruAJcErqHnxc`*
 
 ## 来源
 
-- [20230613_275_derep](../sources/20230613_275_derep.md)
+- [20230627_020_derep](../sources/20230627_020_derep.md)
