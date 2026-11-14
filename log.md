@@ -758,3 +758,4 @@
 ## [2026-11-14] ingest | 20230613_252_derep -> physical-store-acquisition-ten-rules.md, physical-store-local-short-video-playbook.md, self-media-amplifies-real-advantages.md
 ## [2026-11-14] ingest | 20230613_253_derep -> money-making-five-levels-framework.md, money-cognition-distilled-list.md, wealth-accumulation-four-stages.md
 ## [2026-11-14] ingest | 20230613_254_derep -> business-model-design-10m-scale.md, knowledge-product-tiered-pricing-strategy.md, growth-stage-discipline-and-traffic-efficiency.md
+## [2026-11-14] ingest | 20230613_255_derep -> ip-unified-id-moat.md, long-term-presence-credibility.md, business-strategy-boundary-and-second-curve.md
