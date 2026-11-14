@@ -814,3 +814,4 @@
 ## [2026-11-14] ingest | 20230613_308_derep -> local-fruit-group-buying-playbook.md, light-start-validation-and-upstream-bet-risk.md, community-offline-meetup-system.md
 ## [2026-11-14] ingest | 20230613_309_derep -> community-offline-meetup-system.md
 ## [2026-11-14] ingest | 20230613_310_derep -> tianya-god-post-thousand-person-camp.md, fengxiangbiao-crowding-and-co-creation.md, longge-club-community-values-culture.md
+## [2026-11-14] ingest | 20230613_311_derep -> jime-cognitive-awakening-monetization-case.md, jime-ai-future-wedding-feishu-archive.md
