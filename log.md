@@ -828,3 +828,4 @@
 ## [2026-11-14] ingest | 20230627_008_derep -> xiaohongshu-houyi-chanxiaohong-data-collection-feishu-archive.md, xiaohongshu-data-tool-viral-model-reverse-engineering.md
 ## [2026-11-14] ingest | 20230627_009_derep -> influencer-bd-live-commerce-playbook.md, influencer-bd-feishu-archive.md, douyin-ecommerce-traffic-playbook.md
 ## [2026-11-14] ingest | 20230627_010_derep -> short-drama-editing-viral-replication-sop.md
+## [2026-11-14] ingest | 20230627_011_derep -> xiaohongshu-hanghai-7day-material-case.md, voyage-success-four-factors-framework.md
