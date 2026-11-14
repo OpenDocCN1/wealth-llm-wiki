@@ -821,3 +821,4 @@
 ## [2026-11-14] ingest | 20230627_001_derep -> longge-weekly-report-archive.md
 ## [2026-11-14] ingest | 20230627_002_derep -> (无沉淀)
 ## [2026-11-14] ingest | 20230627_003_derep -> business-dark-side-and-integrity-line.md
+## [2026-11-14] ingest | 20230627_004_derep -> business-transaction-three-layers.md, knowledge-product-tiered-pricing-strategy.md, fde-first-order-and-client-screening.md
