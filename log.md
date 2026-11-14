@@ -863,3 +863,4 @@
 ## [2026-11-15] ingest | 20230627_043_derep -> xiaohongshu-operation-playbook.md, xiaohongshu-account-throttling-detection.md, xiaohongshu-zero-inventory-store-startup.md
 ## [2026-11-15] ingest | 20230627_044_derep -> xiaohongshu-novel-promotion-playbook.md, xiaohongshu-novel-promotion-feishu-archive.md, xiaohongshu-operation-playbook.md
 ## [2026-11-15] ingest | 20230627_045_derep -> xiaohongshu-ecommerce-conversion-copywriting.md
+## [2026-11-15] ingest | 20230627_046_derep -> other-yuque-third-pending-source-archive.md
