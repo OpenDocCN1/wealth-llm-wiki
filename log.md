@@ -780,3 +780,4 @@
 ## [2026-11-14] ingest | 20230613_274_derep -> chatgpt-plugin-monetization-analysis-hexin.md
 ## [2026-11-14] ingest | 20230613_275_derep -> stable-diffusion-advanced-practical-guide.md
 ## [2026-11-14] ingest | 20230613_276_derep -> (无沉淀)
+## [2026-11-14] ingest | 20230613_277_derep -> douyin-yuque-pending-source-archive-2.md
