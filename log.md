@@ -826,3 +826,4 @@
 ## [2026-11-14] ingest | 20230627_006_derep -> ct8-crazytalk-quote-video-playbook.md, ai-digital-human-cost-collapse-and-content-ceiling.md
 ## [2026-11-14] ingest | 20230627_007_derep -> guo-xiaowen-tuwen-erchuang-daihuo-feishu-archive.md, small-voyage-newbie-single-project-playbook.md
 ## [2026-11-14] ingest | 20230627_008_derep -> xiaohongshu-houyi-chanxiaohong-data-collection-feishu-archive.md, xiaohongshu-data-tool-viral-model-reverse-engineering.md
+## [2026-11-14] ingest | 20230627_009_derep -> influencer-bd-live-commerce-playbook.md, influencer-bd-feishu-archive.md, douyin-ecommerce-traffic-playbook.md
