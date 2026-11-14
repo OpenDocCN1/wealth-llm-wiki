@@ -845,3 +845,5 @@
 ## [2026-11-14] ingest | 20230627_025_derep -> satellite-yuque-3-articles-pending-source-archive.md
 ## [2026-11-14] ingest | 20230627_026_derep -> mini-program-passive-income-archive.md, wechat-account-farm-isolation.md, queen-number-traffic-main-aggregation.md
 ## [2026-11-15] ingest | 20230627_027_derep -> logical-thread-moments-posting.md, li-sinian-moments-warm-ip-feishu-archive.md
+## [2026-11-15] ingest | 20230627_028_derep -> video-account-mixing-editing-launch-guide.md, video-account-hybrid-remix-benchmark-feishu-archive.md
+## [2026-11-15] ingest | 20230627_029_derep -> (无沉淀)
