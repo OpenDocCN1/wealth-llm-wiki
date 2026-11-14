@@ -777,3 +777,4 @@
 ## [2026-11-14] ingest | 20230613_271_derep -> book-yuque-pending-source-archive.md
 ## [2026-11-14] ingest | 20230613_272_derep -> writing-shop-50w-feishu-archive.md, paid-community-co-learning-playbook.md
 ## [2026-11-14] ingest | 20230613_273_derep -> ai-celebrity-blessing-video-playbook.md, ai-digital-human-cost-collapse-and-content-ceiling.md
+## [2026-11-14] ingest | 20230613_274_derep -> chatgpt-plugin-monetization-analysis-hexin.md
