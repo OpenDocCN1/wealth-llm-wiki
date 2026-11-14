@@ -885,3 +885,4 @@
 ## [2026-11-15] ingest | 20230627_065_derep -> consumer-decision-pom-framework.md
 ## [2026-11-15] ingest | 20230627_066_derep -> vertical-ecommerce-store-cluster-three-stage-playbook.md
 ## [2026-11-15] ingest | 20230627_067_derep -> community-contribution-to-trust-and-income.md, growth-anxiety-to-value-creation.md, workplace-personal-ip-monetization-playbook.md
+## [2026-11-15] ingest | 20230627_068_derep -> money-mindset-11articles-yuque-pending-source-archive.md
