@@ -775,3 +775,4 @@
 ## [2026-11-14] ingest | 20230613_269_derep -> paid-community-entry-and-circle-strategy.md, longge-club-community-values-culture.md, multi-platform-auto-publishing-tool-shiren.md
 ## [2026-11-14] ingest | 20230613_270_derep -> money-project-pending-source-archive.md
 ## [2026-11-14] ingest | 20230613_271_derep -> book-yuque-pending-source-archive.md
+## [2026-11-14] ingest | 20230613_272_derep -> writing-shop-50w-feishu-archive.md, paid-community-co-learning-playbook.md
