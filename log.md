@@ -763,3 +763,4 @@
 ## [2026-11-14] ingest | 20230613_257_derep -> money-mindset-three-hearts.md
 ## [2026-11-14] ingest | 20230613_258_derep -> blockchain-c-model-first-million-case.md, content-creation-transferable-meta-skill.md, luck-learning-focus-wealth-framework.md
 ## [2026-11-14] ingest | 20230613_259_derep -> laowu-investment-portfolio-case.md
+## [2026-11-14] ingest | 20230613_260_derep -> xiaohongshu-operation-playbook.md, zero-resource-newbie-action-startup.md, bailong-notes-three-year-case-feishu-archive.md
