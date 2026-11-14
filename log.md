@@ -831,3 +831,4 @@
 ## [2026-11-14] ingest | 20230627_011_derep -> xiaohongshu-hanghai-7day-material-case.md, voyage-success-four-factors-framework.md
 ## [2026-11-14] ingest | 20230627_012_derep -> xianyu-secondhand-book-light-asset-manual-operation.md, xianyu-secondhand-book-publication-license.md
 ## [2026-11-14] ingest | 20230627_013_derep -> private-domain-team-scaling-playbook.md
+## [2026-11-14] ingest | 20230627_014_derep -> trademark-registration-practical-guide.md
