@@ -747,3 +747,4 @@
 ## [2026-11-14] ingest | 20230613_241_derep -> tiktok-shop-affiliate-creator-playbook.md, tiktok-shop-full-management-model.md, tiktok-shop-local-vs-crossborder-strategy.md
 ## [2026-11-14] ingest | 20230613_242_derep -> corporate-welfare-card-arbitrage-playbook.md
 ## [2026-11-14] ingest | 20230613_243_derep -> knowledge-product-tiered-pricing-strategy.md, high-ticket-education-conversion-assets.md, group-sale-launch-playbook.md
+## [2026-11-14] ingest | 20230613_244_derep -> maizi-online-app-laxin-feishu-archive.md
