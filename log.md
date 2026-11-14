@@ -847,3 +847,4 @@
 ## [2026-11-15] ingest | 20230627_027_derep -> logical-thread-moments-posting.md, li-sinian-moments-warm-ip-feishu-archive.md
 ## [2026-11-15] ingest | 20230627_028_derep -> video-account-mixing-editing-launch-guide.md, video-account-hybrid-remix-benchmark-feishu-archive.md
 ## [2026-11-15] ingest | 20230627_029_derep -> (无沉淀)
+## [2026-11-15] ingest | 20230627_030_derep -> douyin-graphic-secondary-creation-ecommerce-playbook.md, douyin-monetization-models-map.md
