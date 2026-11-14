@@ -818,3 +818,4 @@
 ## [2026-11-14] ingest | 20230613_312_derep -> xiaohongshu-ju-guang-placement-feishu-archive.md, xiaohongshu-paid-acquisition-sop.md
 ## [2026-11-14] ingest | 20230613_313_derep -> video-account-custom-product-7day-case.md
 ## [2026-11-14] ingest | 20230627_000_derep -> longge-weekly-report-archive.md
+## [2026-11-14] ingest | 20230627_001_derep -> longge-weekly-report-archive.md
