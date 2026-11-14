@@ -740,3 +740,4 @@
 ## [2026-11-14] ingest | 20230613_234_derep -> xianyu-camping-gear-niche-case.md
 ## [2026-11-14] ingest | 20230613_235_derep -> cloud-laundry-offline-store-case.md, local-home-service-brokerage.md
 ## [2026-11-14] ingest | 20230613_236_derep -> offline-physical-pending-source-archive.md
+## [2026-11-14] ingest | 20230613_237_derep -> chess-room-meituan-private-domain-case.md, meituan-local-life-platform-layout.md, private-domain-cultivation-operation.md
