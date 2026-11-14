@@ -731,3 +731,4 @@
 ## [2026-11-14] ingest | 20230613_225_derep -> xiaohongshu-ecommerce-strategic-reflections.md, xiaohongshu-operation-playbook.md
 ## [2026-11-14] ingest | 20230613_226_derep -> xiaohongshu-reference-material-viral-playbook.md, xiaohongshu-private-message-diversion-playbook.md, xiaohongshu-operation-playbook.md
 ## [2026-11-14] ingest | 20230613_227_derep -> xiaohongshu-tanZhaoDeng-local-life-playbook.md, xiaohongshu-local-group-buying-launch.md, xiaohongshu-merchant-food-power-plan.md
+## [2026-11-14] ingest | 20230613_228_derep -> xiaohongshu-operation-playbook.md, xiaohongshu-store-startup-full-process-feishu-archive.md
