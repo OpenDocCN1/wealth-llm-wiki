@@ -795,3 +795,4 @@
 ## [2026-11-14] ingest | 20230613_289_derep -> xiaohongshu-niche-high-ticket-lead-lpang.md
 ## [2026-11-14] ingest | 20230613_290_derep -> (无沉淀)
 ## [2026-11-14] ingest | 20230613_291_derep -> pinduoduo-short-video-promotion-playbook.md, mengchen-seven-year-earning-case.md
+## [2026-11-14] ingest | 20230613_292_derep -> pinduoduo-video-mcn-operations-playbook.md
