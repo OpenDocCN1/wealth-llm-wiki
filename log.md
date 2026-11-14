@@ -869,3 +869,4 @@
 ## [2026-11-15] ingest | 20230627_049_derep -> physical-store-offline-event-playbook.md, physical-store-offline-event-feishu-archive.md
 ## [2026-11-15] ingest | 20230627_050_derep -> douyin-pinduoduo-food-no-inventory-playbook.md
 ## [2026-11-15] ingest | 20230627_051_derep -> xianyu-laomeng-universal-quickstart-methodology.md, xianyu-beginner-product-selection.md, xianyu-listing-eight-elements.md
+## [2026-11-15] ingest | 20230627_052_derep -> money-mindset-yuque-pending-source-archive.md

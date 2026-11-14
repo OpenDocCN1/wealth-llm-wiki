@@ -1,55 +1,46 @@
 ---
-title: 赚钱心态——语雀 for_lazy 收藏夹外链情报源（待补读）
-description: 登记语雀 for_lazy 收藏夹下《赚钱心态》外链情报源，固化推荐语与访问入口，原文待补读。
+title: 赚钱心态 5 篇合集——语雀 for_lazy 空间外链情报源（待补读）
+description: 登记语雀 for_lazy 空间下《赚钱心态》5 篇合集外链情报源，固化入口地址与待补读状态。
 category: agent-engineering
 tags:
 - 情报源登记
 - 待补读
-- 语雀
 - 外链入口
+- 语雀
 - 赚钱心态
 - for_lazy
 - 归档占位
 - agent-engineering
 date: 2025-08-23
-updated: '2026-11-14'
+updated: '2026-11-15'
 ---
 
 ## 情报源基本信息
 
 - **平台**：语雀
-- **收藏夹**：for_lazy
-- **文章标题**：《赚钱心态》
-- **原文链接**：<https://www.yuque.com/for_lazy/thfiu8/zkm31og2k6dwvcov>
+- **空间/收藏夹**：for_lazy
+- **合集标题**：《赚钱心态》5 篇
+- **原文链接**：<https://www.yuque.com/for_lazy/thfiu8/ihixd486744zb7yg>
 - **登记状态**：空壳条目，原文未读取，待补读
 - **归档日期**：2025-08-23
 
-## 推荐语（归档时固化）
-
-> 同样是想赚钱，为什么有人越来越顺，有人却一直原地打转？
->
-> 最近看到一篇题目很直白的文章——《赚钱心态》，忍不住想分享给你。篇幅不算长，但句句都在点子上。它没有一上来给你灌“速成秘诀”，而是先把赚钱背后那些容易被忽略的心理状态，一寸寸剥开来讲，越往后读越清醒。
->
-> 很多时候，我们不是败给了能力，而是败给了自己的心态。
->
-> 具体内容我不多剧透，好文章值得自己慢慢品。如果你最近也在为赚钱焦虑，或者总觉得使不上劲，那这篇建议花几分钟静下心看看。
-
 ## 待补读边界
 
-- 文章完整正文内容
-- 文中提到的具体心态要点、案例或框架
+- 合集内 5 篇文章的完整标题与正文内容
+- 各篇文章的核心心态要点、案例或框架
 - 作者身份与背景信息
 - 发布时间与更新记录
+- 5 篇文章之间的逻辑关联或递进关系
 
 ## 交叉引用
 
-### 同一收藏夹下的其他待补读情报源
+### 同一空间下的其他待补读情报源
 - [[money-cognition-yuque-pending-source-archive]] ——《赚钱认知》12篇合集
-- [[money-skills-yuque-pending-source-archive]] ——《赚钱技能》14篇合集
-- [[money-project-pending-source-archive]] ——《赚钱项目》外链
+- [[money-skills-yuque-pending-source-archive]] ——《赚钱技能》14篇合集（含历史版本）
+- [[money-project-pending-source-archive]] ——《赚钱项目》外链（含蓝海定位方法论）
 - [[newbie-guide-yuque-pending-source-archive]] ——《新手必读：从零开始的入门指引》
 - [[huati-gushi-yuque-pending-source-archive]] ——《话题故事》8篇合集
-- [[xiaohongshu-yuque-9papers-collection-archive]] ——《📕》9篇运营干货合集
+- [[xiaohongshu-yuque-9papers-collection-archive]] ——《📕》9/10/13篇运营干货合集
 - [[xianyu-pending-source-archive]] ——《闲鱼》主题外链（含四篇合集新入口）
 - [[knowledge-payment-yuque-pending-source-archive]] ——《知识付费》外链
 - [[other-yuque-pending-source-archive]] ——《其他》四条同名外链
@@ -60,6 +51,9 @@ updated: '2026-11-14'
 - [[ai-yuque-pending-source-archive]] ——【AI 相关】6篇合集
 - [[jd-yuque-pending-source-archive]] ——《京东》外链
 - [[zhihu-pending-source-archive]] ——《知乎》外链
+
+### 单篇版本登记（同主题不同入口）
+- [[money-mindset-yuque-pending-source-archive]] —— 单篇《赚钱心态》外链（sygeu486zev8ndx5）
 
 ### 已读取并结构化的同主题页面
 - [[money-mindset-yuque-archive]] —— 已补读的《赚钱心态》复盘：被裁转自媒体月入3.4万，努力≠赚钱、认知决定收入、定价先行、借力抬价等十条要点
@@ -76,16 +70,18 @@ updated: '2026-11-14'
 
 ## 后续处理建议
 
-1. **访问原文**：打开语雀链接阅读全文
-2. **提炼结构化观点**：按心态分类、可执行动作、案例支撑三个维度拆条
-3. **去重合并**：与已有 [[money-mindset-yuque-archive]]、[[money-mindset-four-rewrites]]、[[yuque-money-mindset-three-pillars]] 对比，避免重复入库
-4. **补入关联**：若原文涉及具体项目、工具或社群，补充至对应主题页
-5. **更新状态**：补读完成后将本页状态标记为「已补读」，并将结构化内容并入相关主题页
+1. **访问原文**：打开语雀链接阅读合集全文
+2. **拆解 5 篇标题与梗概**：逐篇记录标题、核心论点、适用场景
+3. **提炼结构化观点**：按心态分类、可执行动作、案例支撑三个维度拆条
+4. **去重合并**：与已有 [[money-mindset-yuque-archive]]、[[money-mindset-four-rewrites]]、[[yuque-money-mindset-three-pillars]] 对比，避免重复入库
+5. **补入关联**：若原文涉及具体项目、工具或社群，补充至对应主题页
+6. **更新状态**：补读完成后将本页状态标记为「已补读」，并将结构化内容并入相关主题页
 
 ## 版本记录
 
-- 2025-08-23：创建空壳条目，固化推荐语与入口，标注待补读状态
+- 2025-08-23：创建空壳条目，固化合集入口与待补读状态
 
 ## 来源
 
 - [20230613_187_derep](../sources/20230613_187_derep.md)
+- [20230627_052_derep](../sources/20230627_052_derep.md)
