@@ -783,3 +783,4 @@
 ## [2026-11-14] ingest | 20230613_277_derep -> douyin-yuque-pending-source-archive-2.md
 ## [2026-11-14] ingest | 20230613_278_derep -> pdca-organic-live-streaming-growth.md
 ## [2026-11-14] ingest | 20230613_279_derep -> ab-script-traffic-diversion-feishu-archive.md, ab-script-traffic-diversion-playbook.md, xiaohongshu-private-message-diversion-playbook.md
+## [2026-11-14] ingest | 20230613_280_derep -> douyin-book-short-video-paid-traffic-playbook.md
