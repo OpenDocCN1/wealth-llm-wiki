@@ -891,3 +891,4 @@
 ## [2026-11-15] ingest | 20230627_071_derep -> longge-club-community-values-culture.md, action-methodology-resonance-framework.md, free-skill-contribution-trust-compounding.md
 ## [2026-11-15] ingest | 20230627_072_derep -> damin-anti-leek-feishu-archive.md, newbie-anti-leek-mindset.md
 ## [2026-11-15] ingest | 20230627_073_derep -> hanghai-stay-at-home-mom-zero-to-first-revenue-case.md, fengxiao-hanghai-virtual-materials-case-feishu-archive.md, virtual-goods-business-selection.md
+## [2026-11-15] ingest | 20230627_074_derep -> ganyu-hanghai-first-result-case.md, newbie-focus-exchange-methodology.md
