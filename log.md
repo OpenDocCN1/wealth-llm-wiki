@@ -750,3 +750,4 @@
 ## [2026-11-14] ingest | 20230613_244_derep -> maizi-online-app-laxin-feishu-archive.md
 ## [2026-11-14] ingest | 20230613_245_derep -> zhihu-ai-seo-baidu-traffic-playbook.md
 ## [2026-11-14] ingest | 20230613_246_derep -> xinjiang-tibet-free-shipping-batch-ecommerce-model.md
+## [2026-11-14] ingest | 20230613_247_derep -> longge-club-japan-offline-meetup.md, japan-market-entry-chinese-entrepreneurs.md, community-overseas-offline-meetup-playbook.md
