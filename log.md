@@ -756,3 +756,4 @@
 ## [2026-11-14] ingest | 20230613_250_derep -> traditional-industry-agency-partnership-model.md
 ## [2026-11-14] ingest | 20230613_251_derep -> content-operator-three-start-lessons-and-account-asset.md, earning-capability-internalization.md, shu-hao-wechat-matrix-first-million.md
 ## [2026-11-14] ingest | 20230613_252_derep -> physical-store-acquisition-ten-rules.md, physical-store-local-short-video-playbook.md, self-media-amplifies-real-advantages.md
+## [2026-11-14] ingest | 20230613_253_derep -> money-making-five-levels-framework.md, money-cognition-distilled-list.md, wealth-accumulation-four-stages.md
