@@ -890,3 +890,4 @@
 ## [2026-11-15] ingest | 20230627_070_derep -> content-operator-three-start-lessons-and-account-asset.md, content-format-text-vs-video-decision.md, self-media-side-hustle-defense.md
 ## [2026-11-15] ingest | 20230627_071_derep -> longge-club-community-values-culture.md, action-methodology-resonance-framework.md, free-skill-contribution-trust-compounding.md
 ## [2026-11-15] ingest | 20230627_072_derep -> damin-anti-leek-feishu-archive.md, newbie-anti-leek-mindset.md
+## [2026-11-15] ingest | 20230627_073_derep -> hanghai-stay-at-home-mom-zero-to-first-revenue-case.md, fengxiao-hanghai-virtual-materials-case-feishu-archive.md, virtual-goods-business-selection.md
