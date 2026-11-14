@@ -801,3 +801,4 @@
 ## [2026-11-14] ingest | 20230613_295_derep -> adult-products-unmanned-store-playbook.md
 ## [2026-11-14] ingest | 20230613_296_derep -> (无沉淀)
 ## [2026-11-14] ingest | 20230613_297_derep -> tiktok-shop-full-management-model.md
+## [2026-11-14] ingest | 20230613_298_derep -> community-cp-economy-viral-event-playbook.md
