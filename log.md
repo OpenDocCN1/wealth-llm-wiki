@@ -879,3 +879,4 @@
 ## [2026-11-15] ingest | 20230627_059_derep -> fengxiangbiao-crowding-and-co-creation.md, longge-club-community-values-culture.md, longge-yuque-archive-20230612-windvane-philosophy.md
 ## [2026-11-15] ingest | 20230627_060_derep -> long-term-presence-credibility.md, daily-writing-compounding-system.md, free-skill-contribution-trust-compounding.md
 ## [2026-11-15] ingest | 20230627_061_derep -> short-drama-cps-industry-chain-analysis.md, short-drama-cps-splits-and-agent-model.md, short-drama-cps-low-barrier-playbook.md
+## [2026-11-15] ingest | 20230627_062_derep -> action-methodology-resonance-framework.md, execution-over-ideas.md
