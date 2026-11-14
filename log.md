@@ -870,3 +870,4 @@
 ## [2026-11-15] ingest | 20230627_050_derep -> douyin-pinduoduo-food-no-inventory-playbook.md
 ## [2026-11-15] ingest | 20230627_051_derep -> xianyu-laomeng-universal-quickstart-methodology.md, xianyu-beginner-product-selection.md, xianyu-listing-eight-elements.md
 ## [2026-11-15] ingest | 20230627_052_derep -> money-mindset-yuque-pending-source-archive.md
+## [2026-11-15] ingest | 20230627_053_derep -> xiaomeng-hanghai-zero-to-first-revenue-feishu-archive.md, hanghai-stay-at-home-mom-zero-to-first-revenue-case.md
