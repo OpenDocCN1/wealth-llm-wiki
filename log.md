@@ -849,3 +849,4 @@
 ## [2026-11-15] ingest | 20230627_029_derep -> (无沉淀)
 ## [2026-11-15] ingest | 20230627_030_derep -> douyin-graphic-secondary-creation-ecommerce-playbook.md, douyin-monetization-models-map.md
 ## [2026-11-15] ingest | 20230627_031_derep -> qianjin-douyin-graphic-ecommerce-feishu-archive.md
+## [2026-11-15] ingest | 20230627_032_derep -> ad-placement-pitfalls-practical-guide.md
