@@ -788,3 +788,4 @@
 ## [2026-11-14] ingest | 20230613_282_derep -> (无沉淀)
 ## [2026-11-14] ingest | 20230613_283_derep -> bibi-xiansheng-xiaohongshu-chatgpt-template-feishu-archive.md, xiaohongshu-chatgpt-prompt-template-playbook.md
 ## [2026-11-14] ingest | 20230613_284_derep -> xiaohongshu-reference-material-viral-playbook.md
+## [2026-11-14] ingest | 20230613_285_derep -> jewelry-private-domain-high-ticket-playbook.md, xiaohongshu-private-message-diversion-playbook.md
