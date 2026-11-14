@@ -873,3 +873,4 @@
 ## [2026-11-15] ingest | 20230627_053_derep -> xiaomeng-hanghai-zero-to-first-revenue-feishu-archive.md, hanghai-stay-at-home-mom-zero-to-first-revenue-case.md
 ## [2026-11-15] ingest | 20230627_054_derep -> longge-club-community-values-culture.md, community-contribution-to-trust-and-income.md, playbook-filter-by-personal-fit.md
 ## [2026-11-15] ingest | 20230627_055_derep -> unmanned-live-stream-matrix.md, college-student-douyin-live-ecommerce-journey.md
+## [2026-11-15] ingest | 20230627_056_derep -> action-methodology-resonance-framework.md, growth-anxiety-to-value-creation.md, execution-over-ideas.md
