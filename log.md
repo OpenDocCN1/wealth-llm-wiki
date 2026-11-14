@@ -808,3 +808,4 @@
 ## [2026-11-14] ingest | 20230613_302_derep -> silver-hair-paid-content-market.md, silver-economy-grandparent-childcare-education.md
 ## [2026-11-14] ingest | 20230613_303_derep -> (无沉淀)
 ## [2026-11-14] ingest | 20230613_304_derep -> wechat-official-account-traffic-playbook.md
+## [2026-11-14] ingest | 20230613_305_derep -> shimo-wind-vane-side-hustle-archive.md, intel-signal-to-paid-validation.md
