@@ -832,3 +832,4 @@
 ## [2026-11-14] ingest | 20230627_012_derep -> xianyu-secondhand-book-light-asset-manual-operation.md, xianyu-secondhand-book-publication-license.md
 ## [2026-11-14] ingest | 20230627_013_derep -> private-domain-team-scaling-playbook.md
 ## [2026-11-14] ingest | 20230627_014_derep -> trademark-registration-practical-guide.md
+## [2026-11-14] ingest | 20230627_015_derep -> knowledge-payment-launch-540k-feishu-archive.md
