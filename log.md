@@ -875,3 +875,4 @@
 ## [2026-11-15] ingest | 20230627_055_derep -> unmanned-live-stream-matrix.md, college-student-douyin-live-ecommerce-journey.md
 ## [2026-11-15] ingest | 20230627_056_derep -> action-methodology-resonance-framework.md, growth-anxiety-to-value-creation.md, execution-over-ideas.md
 ## [2026-11-15] ingest | 20230627_057_derep -> voyage-success-four-factors-framework.md, wechat-official-account-voyage-playbook.md, action-methodology-resonance-framework.md
+## [2026-11-15] ingest | 20230627_058_derep -> money-cognition-8articles-yuque-pending-source-archive.md
