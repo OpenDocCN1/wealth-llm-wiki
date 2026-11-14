@@ -836,3 +836,4 @@
 ## [2026-11-14] ingest | 20230627_016_derep -> ai-9articles-yuque-pending-source-archive.md
 ## [2026-11-14] ingest | 20230627_017_derep -> midjourney-shared-account-monetization-playbook.md, ai-monetization-outlier-case-library-feishu-archive.md
 ## [2026-11-14] ingest | 20230627_018_derep -> ai-writing-side-hustle-practice-case.md
+## [2026-11-14] ingest | 20230627_019_derep -> chatgpt-wordpress-auto-publishing-case.md
