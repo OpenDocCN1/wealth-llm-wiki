@@ -1,6 +1,6 @@
 ---
 title: 赚钱技能：语雀 for_lazy 收藏夹合集外链情报源与传播路径归档
-description: 登记语雀 for_lazy 收藏夹下『赚钱技能』合集的外链情报源，固化 14 篇版本与 6 篇历史版本入口，新增 2023-06-13 分享推荐的新引用入口及传播路径，记录待补读状态与核心框架重定义。
+description: 登记语雀 for_lazy 收藏夹下『赚钱技能』合集的外链情报源，固化 14 篇版本与 6 篇历史版本入口，新增 2023-06-13 分享推荐的新引用入口及传播路径，补充社群推荐视角下的「认知搭建→信息差挖掘→技能产品化→流量获取→承接转化→个人IP打造」完整路径概述，记录待补读状态与核心框架重定义。
 category: agent-engineering
 tags:
 - 赚钱技能
@@ -18,6 +18,12 @@ tags:
 - 外链入口
 - 语雀
 - 传播路径
+- 认知搭建
+- 信息差挖掘
+- 技能产品化
+- 流量获取
+- 承接转化
+- 个人IP打造
 date: 2026-11-09
 updated: '2026-11-14'
 ---
@@ -40,6 +46,28 @@ updated: '2026-11-14'
 > **传播路径记录**：2023-06-13 归档文章（来源：`20230613_010_derep.md`）以「赚钱技能」为标题推荐该合集，称其为「干货合集」「聚焦真正能落地、能创造收益的实操方法」「把赚钱这件事拆解成可学习、可训练的模块」，并附上上述 `cv0eoaautao6spbm` 入口。该分享构成了该合集在赚钱社群内的一次二次传播节点。同期归档文章还直接引用了单篇文章链接 `pahl2hge9mgf7kyg` 作为阅读入口。
 
 当前归档仅能确认合集的宣称框架与外链入口，14 篇具体方法论的标题、步骤拆解与可执行动作细节未在客户端内展开，方法本体待补读。暂不虚构具体篇目与操作细节。
+
+## 社群推荐视角：完整路径概述
+
+归档文章（`20230613_010_derep.md`）从推荐者视角梳理了该合集覆盖的六大模块，形成一条从认知到变现的完整路径：
+
+### 认知搭建
+重塑「赚钱技能」的定义：不是暴富捷径，而是可逐层修炼的能力系统。对标 [[earning-capability-internalization]]「把赚钱转为可刻意练习的四环能力」与 [[money-mindset-yuque-archive]] 赚钱心态转变判断。
+
+### 信息差挖掘
+从身边人被什么问题卡住入手，看见真实卡点再决定出手。呼应 [[aigc-pain-point-entry-and-monetization-paths]]「先把工作里最耗时环节跑通再延展变现」的入口思维，以及 [[business-opportunity-intelligence-mining]]「找需求-验需求-解需求」三步打法。
+
+### 技能产品化
+用专长去解决被识别的问题，把一次小事复盘成可复用步骤。与 [[ai-service-first-deal-loop]]「第一笔订单跑通接单—交付—收款」最小闭环同构，对应 [[ai-workbench-business-pipeline]] 返工点封装与七/四天复盘节奏。
+
+### 流量获取
+通过持续沟通让口碑慢慢变成杠杆。信任累积方式与 [[enterprise-training-trust-credentials]] 交付清单与案例挂名建立可信度相似，更强调个体层面的持续沟通与 [[long-term-presence-credibility]] 持续在场构建信用复利。
+
+### 承接转化
+做完一件小事后复盘成可复用步骤，形成交付闭环。对应 [[three-tier-effort-allocation]] 主力盘护住现金流、试探盘做小验证的逻辑，以及 [[ip-to-paid-ai-service]] 符号复利与可验收结果的交付纪律。
+
+### 个人IP打造
+风口会换，流量会散，唯有长在自己身上的技能永远偷不走、不过期。能力内化与复利视角在 [[earning-capability-internalization]] 与 [[long-term-presence-credibility]] 中均有展开：持续在场、能力凭据沉淀构成不可替代性。
 
 ## 核心重定义
 
@@ -95,6 +123,8 @@ updated: '2026-11-14'
 - 复盘与精力分配：[[three-tier-effort-allocation]]
 - 价值入口与痛点切入：[[aigc-pain-point-entry-and-monetization-paths]]
 - 信任凭证构建：[[enterprise-training-trust-credentials]]
+- 信息差挖掘与商机情报：[[business-opportunity-intelligence-mining]]
+- 个人IP与符号复利：[[ip-to-paid-ai-service]]、[[long-term-presence-credibility]]
 
 ## 来源
 
@@ -106,3 +136,4 @@ updated: '2026-11-14'
 - [20230613_104_derep](../sources/20230613_104_derep.md)
 - [20230613_192_derep](../sources/20230613_192_derep.md)
 - [20230613_263_derep](../sources/20230613_263_derep.md)
+- [20230627_005_derep](../sources/20230627_005_derep.md)
