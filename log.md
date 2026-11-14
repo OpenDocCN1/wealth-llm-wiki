@@ -742,3 +742,4 @@
 ## [2026-11-14] ingest | 20230613_236_derep -> offline-physical-pending-source-archive.md
 ## [2026-11-14] ingest | 20230613_237_derep -> chess-room-meituan-private-domain-case.md, meituan-local-life-platform-layout.md, private-domain-cultivation-operation.md
 ## [2026-11-14] ingest | 20230613_238_derep -> web3going-24h-launch-case.md
+## [2026-11-14] ingest | 20230613_239_derep -> other-yuque-pending-source-archive.md
