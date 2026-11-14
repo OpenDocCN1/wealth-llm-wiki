@@ -749,3 +749,4 @@
 ## [2026-11-14] ingest | 20230613_243_derep -> knowledge-product-tiered-pricing-strategy.md, high-ticket-education-conversion-assets.md, group-sale-launch-playbook.md
 ## [2026-11-14] ingest | 20230613_244_derep -> maizi-online-app-laxin-feishu-archive.md
 ## [2026-11-14] ingest | 20230613_245_derep -> zhihu-ai-seo-baidu-traffic-playbook.md
+## [2026-11-14] ingest | 20230613_246_derep -> xinjiang-tibet-free-shipping-batch-ecommerce-model.md
