@@ -738,3 +738,4 @@
 ## [2026-11-14] ingest | 20230613_232_derep -> xianyu-yuque-pending-source-archive.md
 ## [2026-11-14] ingest | 20230613_233_derep -> qingzhi-xianyu-designer-transition-feishu-archive.md
 ## [2026-11-14] ingest | 20230613_234_derep -> xianyu-camping-gear-niche-case.md
+## [2026-11-14] ingest | 20230613_235_derep -> cloud-laundry-offline-store-case.md, local-home-service-brokerage.md
