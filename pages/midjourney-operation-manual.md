@@ -1,25 +1,24 @@
 ---
-title: Midjourney 基础实操手册：从第一张图到参数与命令体系
-description: 梳理天辉分享的 Midjourney 基础实操手册，围绕跑通第一张图、Prompt、Blend、模型版本、命令体系、出图参数与免费时长展开，并记录“先动手、再共建”的起步心法。
+title: Midjourney 实操手册：从基础入门到商业级产品关键词两大公式
+description: 整合 Midjourney 基础操作、参数命令体系，新增商业级产品关键词两大核心公式（摄影写法/工艺品写法）及精选摄影师、设计师、渲染软件、材质、设计流派清单，补全从
+  Shutterstock 提取关键词到商业定制出图的完整进阶路径。
 category: agent-engineering
 tags:
 - midjourney
 - AI绘画
 - 实操手册
 - prompt
-- blend
-- 模型版本
-- 出图参数
-- 命令体系
-- 免费时长
-- 先动手
-- 共建
+- 商业定制
+- 摄影写法
+- 工艺品写法
+- 关键词公式
+- 电商主图
 - agent-engineering
 date: 2026-04-26
-updated: '2026-11-09'
+updated: '2026-11-14'
 ---
 
-本页以天辉（「AI 绘画联盟」星球创始人、龙哥盟航海家）放出的 Midjourney 基础实操手册为骨架，把“跑通第一张图”到“命令与参数体系”的完整路径沉淀下来；同时记录这份手册背后的行动心法：先动手，好事才有机会上门；再共建，让手册越长越厚。手册源自官方使用手册，叠加天辉的实战经验，全文一万七千多字、配上百张示意图，覆盖 Midjourney 目前所有参数与命令的底层逻辑。
+本页以天辉（「AI 绘画联盟」星球创始人、龙哥盟航海家）放出的 Midjourney 基础实操手册为骨架，叠加饼公子 2023-06-19 在龙哥盟分享的《非科班也能快速搭思路，用 Midjourney 把商品图做出来》实战复盘，把“跑通第一张图”到“命令与参数体系”再到“商业级产品关键词两大公式”的完整路径沉淀下来。同时记录这份手册背后的行动心法：先动手，好事才有机会上门；再共建，让手册越长越厚。
 
 ## 先动手，再共建
 
@@ -27,7 +26,9 @@ updated: '2026-11-09'
 
 他说过一句话：“能帮到人的才叫人脉。”所以他又额外准备了这份 Midjourney 基础攻略，想把人再往前推一步。这里的心法可以对照 [[ai-service-first-deal-loop]] 中的最小成交闭环：先跑通一个动作，再谈更多；也可以对照 [[ai-partner-project-engagement]] 中“持续分享保持可见度”的起步姿态。
 
-## 跑通第一张图
+---
+
+## 一、跑通第一张图
 
 ### 出图核心操作：/imagine
 
@@ -43,7 +44,9 @@ updated: '2026-11-09'
 
 按年订阅可在原价基础上打八折。
 
-## 把描述这件事搞明白：Prompt
+---
+
+## 二、把描述这件事搞明白：Prompt
 
 Prompt 本质是一段很短的文本短语，用来告诉机器你想画出什么。完整的方法论还可参考 [[ai-painting-keyword-control-archive]] 中“把关键词写到位”的提示词写作切口。
 
@@ -69,13 +72,17 @@ Prompt 本质是一段很短的文本短语，用来告诉机器你想画出什�
 
 **6. 学会用修饰词**。指定艺术媒介（颜料、蜡笔、刮板、印刷机、亮片、墨水、彩纸）、精确描述、不同时代的视觉风格、情绪词、颜色、环境，都能大幅改变画面气质。
 
-## Blend：不用写提示词的图像融合
+---
+
+## 三、Blend：不用写提示词的图像融合
 
 Blend 不需要描述词，直接把 2 到 5 张图丢进去，AI 会把它们融合成一张新图。限制是不能在图的基础上再加文字描述；想要一边垫图一边描述，或一次融合超过 5 张图，应使用图生图。为了让融合效果更好，输入的两张图最好保持比例一致。
 
 使用方式：输入 `/blend`，选中后按提示上传图片，点击发送即可。点击 “more” 按钮找到 “dimensions” 可以调整长宽比。
 
-## 模型与分辨率扩大
+---
+
+## 四、模型与分辨率扩大
 
 ### 模型怎么选
 
@@ -102,7 +109,9 @@ Midjourney 先生成一张低分辨率“四宫格”预览图，旁边有按钮
 - **Niji 模型自带 U 阶放大**：专为 `--niji` 动漫模型优化，可加 `--upanime`。
 - **Remaster（重塑）**：把用 v1、v2、v3 模型生成的旧放大图，按 `--test` 与 `--creative` 的逻辑融合原始构图与 test 模型表现力，再次升级。
 
-## 出图命令
+---
+
+## 五、出图命令
 
 命令的触发格式是在聊天框输入 `/` 加英文关键词，常用命令包括：
 
@@ -141,7 +150,9 @@ Midjourney 先生成一张低分辨率“四宫格”预览图，旁边有按钮
 
 用 Job ID 找回并继续编辑历史作品。查找 Job ID 的方法：从个人主页 `midjourney.com/app/` 查找、从图片链接中解析（`jobId=` 后的字符串）、从下载文件名提取、在图片下方发送 📧 表情让机器人返回图片信息。
 
-## 出图参数
+---
+
+## 六、出图参数
 
 当前可用参数：`--ar`、`--chaos`、`--no`、`--q`、`--seed`、`--stop`、`--style`、`--stylize`、`--uplight`、`--upbeta`、`--niji`、`--hd`、`--test`、`--testp`、`--v`、`--creative`、`--iw`、`--sameseed`、`--video`。已弃用参数包括：`--width`/`--w`、`--height`/`--h`（被 `--ar` 取代），`--fast`（被 `--quality` 取代）等。
 
@@ -175,15 +186,167 @@ Midjourney 先生成一张低分辨率“四宫格”预览图，旁边有按钮
 
 在双冒号后加数字可指定相对权重：模型 1、2、3 只接受整数，模型 4 支持小数，未指定时默认为 1。权重看相对比例，例如 `hot::2 dog` 与 `hot::100 dog` 效果相同（只要比例相同）。负权重可移除元素，例如 `red::-.5` 降低红色程度；`--no red` 是等效写法。
 
-## 免费出图时长
+---
+
+## 七、免费出图时长
 
 给图片评分可以赚免费时长：在任何页面点 😊 给你喜欢的画面投票。每天评分排名前 1000 的用户，可获得 1 小时免费 Fast 模式时长；高评分图片会进入社区的 Rank 版块。当赠送时长到账时会收到 Midjourney Bot 的消息提醒。Web 端评分入口：`midjourney.com/app/ranking/`。
 
-## 先别等完全体
+---
+
+## 八、先别等完全体
 
 手册后面还有命令列表、更多参数、图生图进阶、Remix、免费时长等内容会逐步补全，但核心提醒是：先别急着等“完全体”，先把第一张图跑出来，再去感受命令和参数的差异。动手之后，好事才会真的发生。同时也鼓励使用者参与共建：读到某个片段有启发，写下使用心得；发现哪里可补，标上章节号后 @ 天辉，合适的内容会被贴到攻略下方，让手册越长越厚。这种“先手工跑通、再沉淀复用”的思路，与 [[ai-workbench-business-pipeline]] 中“先跑通业务链路再封装成 Skill”的做法一脉相承。
 
-## 电商主图模特生产线补充实操：敏感词规避、U/V迭代与 /image prompt 服装合成
+---
+
+## 九、商业级产品关键词两大公式（核心新增）
+
+> 来源：饼公子 2023-06-19 龙哥盟分享《非科班也能快速搭思路，用 Midjourney 把商品图做出来》
+
+非设计专业的人接到商业定制需求时，第一反应往往是手足无措。临时补设计基础来不及，但可以通过**结构化关键词公式**快速锁定设计方向，用 Midjourney 高效产出商品图。完整进阶路径为：
+
+**Shutterstock 检索品类 → 提取关键词 → 套用公式 → 迭代出图 → 商业定制交付**
+
+### 思路来源：Shutterstock 关键词提取法
+
+**网址**：[https://www.shutterstock.com/zh/](https://www.shutterstock.com/zh/)（需🪜）
+
+**操作路径**：浏览 → 图片 → 选择品类 → 搜索关键词 → 鼠标悬停图片查看浮现关键词 → 点进详情页拉到底获取完整关键词列表 → 切换网页语言为英文 → 复制关键词到 Midjourney 测试
+
+**实操示例（手提包）**：
+- 搜索「手提包」→ 点击单张图 → 获取关键词：「环保米色时尚帆布手提袋隔离在白色背景上。可重复使用的杂货袋和购物。模型的设计模板。正面视图」
+- 调整语序逻辑后丢入 MJ 测试
+- 若想要 LV 风格手提包，搜「棕色牛皮手提包」提取关键词，再按目标调整：保留背景描述则改写非背景部分；突出产品本身则重写产品描述
+
+---
+
+### 公式一：摄影写法（商业广告本质多为摄影作品）
+
+> **核心逻辑**：用商业摄影的逻辑写商品，基本不会出错。
+
+**公式结构**：
+```
+商业摄影/商业美拍 + 摄影师 + 拍摄机位 + 产品主体 + 场景环境 + 光线效果
+```
+
+**关键词对应**：
+- 商业摄影/商业美拍：`Commercial Photography` / `Commercial Beauty Shooting`
+- 拍摄机位：特写、正面、俯视、仰视等
+- 产品主体：具体品名、材质、质感、类型、颜色等
+- 环境：纯色背景、海边、竹林、室内等
+- 光效：自然光、棚拍光、色散、衍射等
+
+#### 精选商业产品摄影师清单（来自 ChatGPT 整理）
+
+| 摄影师 | 国籍/风格 | 擅长领域 | 关键词建议 |
+|--------|-----------|----------|------------|
+| **Hiroshi Nonami (野波浩)** | 日本 | 商业产品摄影，捕捉细节与纹理，作品精致吸睛 | `Hiroshi Nonami style` |
+| **Tom Nagy (汤姆·纳吉)** | 加拿大 | 商业产品摄影，创意与精准技术，质感表现强 | `Tom Nagy style` |
+| **Steven Rothfeld (斯蒂文·罗斯菲尔德)** | 美国 | 食物饮料摄影，光色诱人 | `Steven Rothfeld style` |
+| **Jean Cazals (尚·卡扎尔)** | 法国 | 食物摄影，构图创意与光线控制优秀 | `Jean Cazals style` |
+| **Mitchell Feinberg (米切尔·费恩伯格)** | 美国 | 奢侈品珠宝摄影，注重细节精致感 | `Mitchell Feinberg style` |
+
+#### 实战示例：珠宝设计（摄影写法）
+```
+Commercial Photography, Mitchell Feinberg, close-up shot, diamond necklace, platinum material, intricate pavé setting, white studio background, dramatic studio lighting, volumetric lighting, caustics, 8k, highly detailed --v 5.1 --style raw --ar 3:4
+```
+
+#### 实战示例：沙发设计（摄影写法）
+```
+Commercial Photography, Hiroshi Nonami, front view, modern minimalist sofa, bouclé fabric texture, warm beige color, living room interior, natural window light, soft shadows, 8k, photorealistic --v 5.1 --style raw --ar 3:4
+```
+
+---
+
+### 公式二：工艺品写法（三维渲染/工艺品视角，冲击力更强）
+
+> **核心逻辑**：很多商品用三维工艺/渲染能达到比摄影更棒的效果。
+
+**公式结构**：
+```
+设计师 + 产品主体 + 渲染软件 + 材质 + 场景环境 + 光线效果 + 设计流派
+```
+
+**关键词对应**：
+- 产品主体：品名、质感、工艺、纹理、类型、颜色等
+- 渲染软件：`C4D`、`Maya`、`Blender`、`Unity Engine` 等
+- 材质：金属、石材、宝石、纺织皮革、陶瓷、玻璃等
+- 环境：纯色背景、海边、竹林、室内等
+- 光效：自然光、棚拍光、色散、衍射等
+- 设计流派：见下表
+
+#### 精选工艺品/工业设计大师清单（来自 ChatGPT 整理）
+
+| 设计师 | 国籍/风格 | 擅长领域 | 关键词建议 |
+|--------|-----------|----------|------------|
+| **Philippe Starck (菲利普·史塔克)** | 法国 | 创新感强，涵盖家居、照明、家具等 | `Philippe Starck style` |
+| **Karim Rashid (卡里姆·拉希德)** | 加拿大 | 色彩鲜艳、线条流畅，擅长家居用品 | `Karim Rashid style` |
+| **Patricia Urquiola (帕特里夏·乌尔基奥拉)** | 西班牙 | 融汇传统与现代，擅长家具灯具 | `Patricia Urquiola style` |
+| **Marcel Wanders (马塞尔·万德斯)** | 荷兰 | 风格奇幻浪漫，涉及家居照明餐具 | `Marcel Wanders style` |
+| **Tom Dixon (汤姆·迪克森)** | 英国 | 工业风家居产品代表，擅长灯具家具 | `Tom Dixon style` |
+
+#### 精选渲染软件关键词
+- `Cinema 4D` / `C4D` — 运动图形、产品可视化首选
+- `Maya` — 影视级建模渲染
+- `Blender` — 开源全能，几何节点强
+- `Unreal Engine` / `Unity Engine` — 实时渲染、交互展示
+- `Octane Render` / `Redshift` / `V-Ray` / `Corona Renderer` — 离线渲染器，写实度极高
+
+#### 精选材质关键词库
+| 材质大类 | 细分关键词示例 |
+|----------|----------------|
+| **金属** | `brushed aluminum`、`polished stainless steel`、`brass`、`titanium`、`anodized metal`、`gold plating` |
+| **石材/宝石** | `marble`、`onyx`、`travertine`、`quartz`、`diamond`、`sapphire`、`emerald cut` |
+| **纺织/皮革** | `bouclé fabric`、`nappa leather`、`suede`、`velvet`、`linen`、`woven textile` |
+| **陶瓷/玻璃** | `matte ceramic`、`glazed porcelain`、`frosted glass`、`borosilicate glass`、`crystal glass` |
+| **木材/天然** | `walnut wood`、`oak veneer`、`bamboo`、`rattan`、`cork` |
+
+#### 精选设计流派/风格关键词库
+
+| 设计流派 | 时期/特征 | 适用品类 | 关键词建议 |
+|----------|-----------|----------|------------|
+| **传统手工艺** | 各地文化独有 | 陶瓷、木工、玉石雕刻、纺织、刺绣 | `traditional craftsmanship`、`artisanal` |
+| **Art Nouveau (新艺术运动)** | 19世纪末-20世纪初，自然曲线 | 家具、玻璃、珠宝 | `Art Nouveau`、`organic curves`、`whiplash lines` |
+| **Art Deco (装饰艺术)** | 20-30年代，几何图形、镜面、奢华 | 家居、珠宝 | `Art Deco`、`geometric patterns`、`mirrored surfaces`、`luxury` |
+| **Bauhaus (包豪斯)** | 20世纪初德国，功能与简约 | 家具、灯具、陶瓷 | `Bauhaus`、`functionalism`、`minimalist geometric` |
+| **Mid-century Modern (中世纪现代)** | 50-60年代，简洁流畅线条、有机造型 | 家具、照明 | `Mid-century Modern`、`organic shapes`、`tapered legs` |
+| **Scandinavian Design (北欧设计)** | 简约功能、自然材质 | 家具、陶瓷、玻璃 | `Scandinavian Design`、`hygge`、`light wood`、`neutral palette` |
+| **Pop Art (波普艺术)** | 60年代，大胆色彩与流行文化符号 | 家居装饰 | `Pop Art`、`bold colors`、`graphic patterns`、`halftone` |
+
+#### 实战示例：珠宝设计（工艺品写法）
+```
+Philippe Starck, diamond ring, platinum band, micro-pavé setting, brilliant cut center stone, C4D, Octane Render, precious metal material, gemstone material, black velvet background, dramatic rim lighting, caustics, 8k, masterpiece --v 5.1 --style raw --ar 3:4
+```
+
+#### 实战示例：沙发设计（工艺品写法）
+```
+Karim Rashid, modular sofa, vibrant orange upholstery, molded polyurethane foam, seamless design, Blender, Cycles, plastic polymer material, textile material, minimalist studio background, soft studio lighting, subsurface scattering, 8k, highly detailed --v 5.1 --style raw --ar 3:4
+```
+
+---
+
+### 隐藏玩法：品牌 + 设计师组合拳
+
+除了知名设计师，还能直接调用知名品牌，甚至两者结合，形成**“请某位著名设计师为某个品牌设计产品”**的思路。
+
+#### 玩法一：源自知名品牌的产品
+```
+product design, [品牌名], [产品类别], [材质细节], [环境光效], --v 5.1 --style raw
+```
+示例：`product design, Hermès, handbag, togo leather, saddle stitching, studio lighting, white background`
+
+#### 玩法二：著名设计师操刀的知名品牌产品
+```
+[设计师名] for [品牌名], [产品类别], [材质工艺], [渲染规格], --v 5.1 --style raw
+```
+示例： `Philippe Starck for Kartell, chair, polycarbonate, injection molding, C4D, Octane, studio lighting`
+
+> ⚠️ **提示**：并非所有设计师/品牌都能起效。部分品牌调性太强难以改变，也有些设计师风格未被 MJ 所学习。**侵权风险需自行甄别**，商业交付前务必确认合规边界。
+
+---
+
+## 十、电商主图模特生产线补充实操：敏感词规避、U/V迭代与 /image prompt 服装合成
 
 本节承接 [[ai-ecommerce-mj-model-production]] 中 ChatGPT 生成提示词、Midjourney 生成模特与服装并通过 image prompt 在 MJ 内完成换装合成的电商主图生产线实操复盘，补充归档文章《电商主图里模特也能 AI 来了：从零搭一套可复用的 MJ 模特生产线》里可直接复用的操作细节。
 
@@ -215,10 +378,12 @@ Midjourney 先生成一张低分辨率“四宫格”预览图，旁边有按钮
 
 在输入框输入 `/image prompt`，后面依次拼接：图片链接 + 之前生成模特时用的完整英文描述，末尾加上参数。
 
-归档中的完整指令示例为：
+**归档中的完整指令示例**：
+```
 The 185cm tall male model is wearing a white short sleeved T-shirt made of comfortable textured fabric, highlighting his athletic figure. His arms are very strong, and he is obviously a regular exerciser. The lower body of the male model is also very attractive. You can see him wearing a pair of slim fitting jeans. The close fitting design highlights the lines of his hips and legs. His leg muscles are well defined, indicating that he is strong and athletic. Standing against a white background, the male model looks very fresh and natural, giving a feeling of sunshine and confidence. His posture is very natural, showing confidence and elegance. Overall, this male model is a very charming and charming person with outstanding appearance and temperament. - Upscaled by --v 5 --iw 2
+```
 
-实操经验：衣服上不要带字母或复杂图案，效果更稳定，纯色款最好。--v 指定模型版本，--iw 调节图像提示与文本提示的权重，数值越大参考图存在感越强。此流程与 [[ai-ecommerce-mj-model-production]] 中 image prompt 参数用法及稳定性边界的讨论相呼应。
+**实操经验**：衣服上不要带字母或复杂图案，效果更稳定，纯色款最好。`--v` 指定模型版本，`--iw` 调节图像提示与文本提示的权重，数值越大参考图存在感越强。此流程与 [[ai-ecommerce-mj-model-production]] 中 image prompt 参数用法及稳定性边界的讨论相呼应。
 
 ### 迭代与变现心法
 
@@ -226,6 +391,26 @@ The 185cm tall male model is wearing a white short sleeved T-shirt made of comfo
 
 本生产线与 [[ai-virtual-model-garment-restoration-limits]] 中的服饰还原三条技术路线、命中率与 Photoshop 修补边界共同构成电商模特 AI 影像的能力边界图谱。
 
+---
+
+## 十一、交叉引用速查
+
+| 相关主题 | 页面链接 | 关联点 |
+|----------|----------|--------|
+| AI 绘画关键词写作与定制商单 | [[ai-painting-keyword-control-archive]] | 关键词写到位、敏感词规避、定制商单案例 |
+| 电商主图 MJ 模特生产线 | [[ai-ecommerce-mj-model-production]] | ChatGPT 生成提示词、image prompt 换装、稳定性边界 |
+| AI 虚拟模特服饰还原能力边界 | [[ai-virtual-model-garment-restoration-limits]] | 三条技术路线、命中率、PS 修补边界 |
+| AI 作画工具目录与灵感检索 | [[ai-art-inspiration-tool-directory]] | 提示词反查、风格复现、可视化风格对照 |
+| 提示词反向工程与风格复现 | [[ai-art-prompt-reverse-engineering]] | 从成品图反推参数、单变量迭代 |
+| 白翼撒旦 MJ 风格图鉴合集 | [[baiyi-mj-style-atlas-feishu-archive]] | 可视化风格对照、stop 指令鬼影效果 |
+| AI 工作台业务链路与 Skill 封装 | [[ai-workbench-business-pipeline]] | 先跑通再封装、返工点沉淀 |
+| 内容工作台流水线 | [[content-workbench-pipeline]] | 素材沉淀、选题挖掘、偏好学习、多平台分发 |
+| 首笔 AI 变现最小闭环 | [[ai-service-first-deal-loop]] | 先动手跑通、不挑项目、接单交付收款 |
+
+---
+
 ## 来源
 
 - [20230418_118_derep](../sources/20230418_118_derep.md)
+- 饼公子 2023-06-19 龙哥盟分享《非科班也能快速搭思路，用 Midjourney 把商品图做出来》
+- [20230627_023_derep](../sources/20230627_023_derep.md)
