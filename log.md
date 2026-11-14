@@ -759,3 +759,4 @@
 ## [2026-11-14] ingest | 20230613_253_derep -> money-making-five-levels-framework.md, money-cognition-distilled-list.md, wealth-accumulation-four-stages.md
 ## [2026-11-14] ingest | 20230613_254_derep -> business-model-design-10m-scale.md, knowledge-product-tiered-pricing-strategy.md, growth-stage-discipline-and-traffic-efficiency.md
 ## [2026-11-14] ingest | 20230613_255_derep -> ip-unified-id-moat.md, long-term-presence-credibility.md, business-strategy-boundary-and-second-curve.md
+## [2026-11-14] ingest | 20230613_256_derep -> xianyu-secondhand-book-light-asset-manual-operation.md, xianyu-secondhand-book-project-failure-modes.md, xianyu-platform-traffic-logic.md
