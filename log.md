@@ -772,3 +772,4 @@
 ## [2026-11-14] ingest | 20230613_266_derep -> qianzhuan418-laxin-replay-idolaoxu.md, ordinary-people-team-recruitment-playbook.md, long-cycle-recruitment-rhythm-risk-management.md
 ## [2026-11-14] ingest | 20230613_267_derep -> ma-song-advertising-thinking-relationships.md
 ## [2026-11-14] ingest | 20230613_268_derep -> ai-comprehensive-tool-directory-feishu-archive.md
+## [2026-11-14] ingest | 20230613_269_derep -> paid-community-entry-and-circle-strategy.md, longge-club-community-values-culture.md, multi-platform-auto-publishing-tool-shiren.md
