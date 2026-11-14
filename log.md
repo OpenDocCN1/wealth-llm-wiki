@@ -744,3 +744,4 @@
 ## [2026-11-14] ingest | 20230613_238_derep -> web3going-24h-launch-case.md
 ## [2026-11-14] ingest | 20230613_239_derep -> other-yuque-pending-source-archive.md
 ## [2026-11-14] ingest | 20230613_240_derep -> indie-tool-mvp-passive-income-loop.md, amazon-affiliate-discount-tool-playbook.md
+## [2026-11-14] ingest | 20230613_241_derep -> tiktok-shop-affiliate-creator-playbook.md, tiktok-shop-full-management-model.md, tiktok-shop-local-vs-crossborder-strategy.md
