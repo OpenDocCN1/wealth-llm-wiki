@@ -858,3 +858,4 @@
 ## [2026-11-15] ingest | 20230627_038_derep -> xiaohongshu-baby-naming-virtual-side-hustle.md, virtual-goods-business-selection.md, xiaohongshu-private-message-diversion-playbook.md
 ## [2026-11-15] ingest | 20230627_039_derep -> xiaohongshu-wallpaper-account-feishu-archive.md
 ## [2026-11-15] ingest | 20230627_040_derep -> xiaohongshu-niche-high-ticket-lead-lpang.md, xiaohongshu-private-message-diversion-playbook.md, authority-ip-content-framework-xiaohongshu.md
+## [2026-11-15] ingest | 20230627_041_derep -> xiaohongshu-operation-playbook.md, xiaohongshu-private-message-diversion-playbook.md, ai-content-sponsorship-and-niche.md
