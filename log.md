@@ -768,3 +768,4 @@
 ## [2026-11-14] ingest | 20230613_262_derep -> ganyu-hanghai-first-result-case.md
 ## [2026-11-14] ingest | 20230613_263_derep -> money-skills-yuque-pending-source-archive.md
 ## [2026-11-14] ingest | 20230613_264_derep -> company-registration-free-diy-guide.md
+## [2026-11-14] ingest | 20230613_265_derep -> business-strategy-boundary-and-second-curve.md, career-progression-four-layers.md, information-power-cognitive-framework.md
