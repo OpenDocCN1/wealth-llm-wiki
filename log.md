@@ -766,3 +766,5 @@
 ## [2026-11-14] ingest | 20230613_260_derep -> xiaohongshu-operation-playbook.md, zero-resource-newbie-action-startup.md, bailong-notes-three-year-case-feishu-archive.md
 ## [2026-11-14] ingest | 20230613_261_derep -> ai-hype-participation-decision.md, ai-yuque-pending-source-archive.md
 ## [2026-11-14] ingest | 20230613_262_derep -> ganyu-hanghai-first-result-case.md
+## [2026-11-14] ingest | 20230613_263_derep -> money-skills-yuque-pending-source-archive.md
+## [2026-11-14] ingest | 20230613_264_derep -> company-registration-free-diy-guide.md

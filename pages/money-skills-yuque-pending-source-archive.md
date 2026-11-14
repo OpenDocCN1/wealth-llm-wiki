@@ -35,8 +35,9 @@ updated: '2026-11-14'
 | 当前版（14 篇） | `www.yuque.com/for_lazy/thfiu8/premop568xgogne4` | 14 | 最新整理版本 |
 | 历史版（6 篇） | `www.yuque.com/for_lazy/thfiu8/xdghqoq8hodrxrgh` | 6 | 早期版本 |
 | **新增传播入口（2023-06-13 分享）** | `www.yuque.com/for_lazy/thfiu8/cv0eoaautao6spbm` | - | 归档文章推荐的直接访问链接 |
+| **单篇文章入口（归档文章引用）** | `www.yuque.com/for_lazy/thfiu8/pahl2hge9mgf7kyg` | 1 | 2023-06-13 归档文章直接引用的单篇链接 |
 
-> **传播路径记录**：2023-06-13 归档文章（来源：`20230613_010_derep.md`）以「赚钱技能」为标题推荐该合集，称其为「干货合集」「聚焦真正能落地、能创造收益的实操方法」「把赚钱这件事拆解成可学习、可训练的模块」，并附上上述 `cv0eoaautao6spbm` 入口。该分享构成了该合集在赚钱社群内的一次二次传播节点。
+> **传播路径记录**：2023-06-13 归档文章（来源：`20230613_010_derep.md`）以「赚钱技能」为标题推荐该合集，称其为「干货合集」「聚焦真正能落地、能创造收益的实操方法」「把赚钱这件事拆解成可学习、可训练的模块」，并附上上述 `cv0eoaautao6spbm` 入口。该分享构成了该合集在赚钱社群内的一次二次传播节点。同期归档文章还直接引用了单篇文章链接 `pahl2hge9mgf7kyg` 作为阅读入口。
 
 当前归档仅能确认合集的宣称框架与外链入口，14 篇具体方法论的标题、步骤拆解与可执行动作细节未在客户端内展开，方法本体待补读。暂不虚构具体篇目与操作细节。
 
@@ -101,5 +102,7 @@ updated: '2026-11-14'
 - 语雀合集更新版（14 篇）：`www.yuque.com/for_lazy/thfiu8/premop568xgogne4`
 - 语雀合集历史版（6 篇）：`www.yuque.com/for_lazy/thfiu8/xdghqoq8hodrxrgh`
 - 语雀合集传播入口（2023-06-13 分享）：`www.yuque.com/for_lazy/thfiu8/cv0eoaautao6spbm`
+- 语雀单篇文章入口（归档文章引用）：`www.yuque.com/for_lazy/thfiu8/pahl2hge9mgf7kyg`
 - [20230613_104_derep](../sources/20230613_104_derep.md)
 - [20230613_192_derep](../sources/20230613_192_derep.md)
+- [20230613_263_derep](../sources/20230613_263_derep.md)
