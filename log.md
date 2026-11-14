@@ -798,3 +798,5 @@
 ## [2026-11-14] ingest | 20230613_292_derep -> pinduoduo-video-mcn-operations-playbook.md
 ## [2026-11-14] ingest | 20230613_293_derep -> (无沉淀)
 ## [2026-11-14] ingest | 20230613_294_derep -> adult-products-unmanned-store-playbook.md, adult-products-delivery-business-review.md, adult-products-delivery-operations-playbook.md
+## [2026-11-14] ingest | 20230613_295_derep -> adult-products-unmanned-store-playbook.md
+## [2026-11-14] ingest | 20230613_296_derep -> (无沉淀)
