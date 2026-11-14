@@ -865,3 +865,4 @@
 ## [2026-11-15] ingest | 20230627_045_derep -> xiaohongshu-ecommerce-conversion-copywriting.md
 ## [2026-11-15] ingest | 20230627_046_derep -> other-yuque-third-pending-source-archive.md
 ## [2026-11-15] ingest | 20230627_047_derep -> xiaoyu-entrepreneurship-feishu-archive.md, xiaoyu-entrepreneurship-case-study.md, zero-resource-newbie-action-startup.md
+## [2026-11-15] ingest | 20230627_048_derep -> adult-products-delivery-operations-playbook.md, adult-products-delivery-business-review.md
