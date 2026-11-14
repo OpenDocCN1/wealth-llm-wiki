@@ -771,3 +771,4 @@
 ## [2026-11-14] ingest | 20230613_265_derep -> business-strategy-boundary-and-second-curve.md, career-progression-four-layers.md, information-power-cognitive-framework.md
 ## [2026-11-14] ingest | 20230613_266_derep -> qianzhuan418-laxin-replay-idolaoxu.md, ordinary-people-team-recruitment-playbook.md, long-cycle-recruitment-rhythm-risk-management.md
 ## [2026-11-14] ingest | 20230613_267_derep -> ma-song-advertising-thinking-relationships.md
+## [2026-11-14] ingest | 20230613_268_derep -> ai-comprehensive-tool-directory-feishu-archive.md
