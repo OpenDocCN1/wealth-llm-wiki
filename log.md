@@ -734,3 +734,4 @@
 ## [2026-11-14] ingest | 20230613_228_derep -> xiaohongshu-operation-playbook.md, xiaohongshu-store-startup-full-process-feishu-archive.md
 ## [2026-11-14] ingest | 20230613_229_derep -> xiaohongshu-fatiaocheng-first-month-60k-feishu-archive.md
 ## [2026-11-14] ingest | 20230613_230_derep -> xiaohongshu-tanZhaoDeng-local-life-playbook.md
+## [2026-11-14] ingest | 20230613_231_derep -> xiaohongshu-70s-mom-zero-to-5figures-feishu-archive.md
