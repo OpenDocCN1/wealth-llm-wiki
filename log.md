@@ -811,3 +811,4 @@
 ## [2026-11-14] ingest | 20230613_305_derep -> shimo-wind-vane-side-hustle-archive.md, intel-signal-to-paid-validation.md
 ## [2026-11-14] ingest | 20230613_306_derep -> (无沉淀)
 ## [2026-11-14] ingest | 20230613_307_derep -> aigc-guangzhou-offline-meetup-case.md, offline-meetup-hosting-experience.md, growth-anxiety-to-value-creation.md
+## [2026-11-14] ingest | 20230613_308_derep -> local-fruit-group-buying-playbook.md, light-start-validation-and-upstream-bet-risk.md, community-offline-meetup-system.md
