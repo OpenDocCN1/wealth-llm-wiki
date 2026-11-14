@@ -762,3 +762,4 @@
 ## [2026-11-14] ingest | 20230613_256_derep -> xianyu-secondhand-book-light-asset-manual-operation.md, xianyu-secondhand-book-project-failure-modes.md, xianyu-platform-traffic-logic.md
 ## [2026-11-14] ingest | 20230613_257_derep -> money-mindset-three-hearts.md
 ## [2026-11-14] ingest | 20230613_258_derep -> blockchain-c-model-first-million-case.md, content-creation-transferable-meta-skill.md, luck-learning-focus-wealth-framework.md
+## [2026-11-14] ingest | 20230613_259_derep -> laowu-investment-portfolio-case.md
