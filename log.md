@@ -860,3 +860,4 @@
 ## [2026-11-15] ingest | 20230627_040_derep -> xiaohongshu-niche-high-ticket-lead-lpang.md, xiaohongshu-private-message-diversion-playbook.md, authority-ip-content-framework-xiaohongshu.md
 ## [2026-11-15] ingest | 20230627_041_derep -> xiaohongshu-operation-playbook.md, xiaohongshu-private-message-diversion-playbook.md, ai-content-sponsorship-and-niche.md
 ## [2026-11-15] ingest | 20230627_042_derep -> xiaohongshu-account-throttling-detection.md, xiaohongshu-account-weight-cultivation.md, xiaohongshu-traffic-diagnosis-playbook.md
+## [2026-11-15] ingest | 20230627_043_derep -> xiaohongshu-operation-playbook.md, xiaohongshu-account-throttling-detection.md, xiaohongshu-zero-inventory-store-startup.md
