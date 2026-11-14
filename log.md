@@ -882,3 +882,4 @@
 ## [2026-11-15] ingest | 20230627_062_derep -> action-methodology-resonance-framework.md, execution-over-ideas.md
 ## [2026-11-15] ingest | 20230627_063_derep -> money-cognition-distilled-list.md, money-mindset-three-hearts.md, wealth-accumulation-four-stages.md
 ## [2026-11-15] ingest | 20230627_064_derep -> community-contribution-to-trust-and-income.md, free-skill-contribution-trust-compounding.md, content-sharing-self-doubt-overcoming.md
+## [2026-11-15] ingest | 20230627_065_derep -> consumer-decision-pom-framework.md
