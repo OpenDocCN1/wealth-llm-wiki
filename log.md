@@ -833,3 +833,4 @@
 ## [2026-11-14] ingest | 20230627_013_derep -> private-domain-team-scaling-playbook.md
 ## [2026-11-14] ingest | 20230627_014_derep -> trademark-registration-practical-guide.md
 ## [2026-11-14] ingest | 20230627_015_derep -> knowledge-payment-launch-540k-feishu-archive.md
+## [2026-11-14] ingest | 20230627_016_derep -> ai-9articles-yuque-pending-source-archive.md
