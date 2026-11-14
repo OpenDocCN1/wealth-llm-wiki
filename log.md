@@ -840,3 +840,4 @@
 ## [2026-11-14] ingest | 20230627_020_derep -> stable-diffusion-advanced-practical-guide.md
 ## [2026-11-14] ingest | 20230627_021_derep -> ai-children-picturebook-prompt-feishu-archive.md
 ## [2026-11-14] ingest | 20230627_022_derep -> writing-shop-50w-feishu-archive.md
+## [2026-11-14] ingest | 20230627_023_derep -> midjourney-operation-manual.md, ai-ecommerce-mj-model-production.md, midjourney-commercial-product-prompting.md
