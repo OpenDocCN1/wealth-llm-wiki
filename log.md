@@ -862,3 +862,4 @@
 ## [2026-11-15] ingest | 20230627_042_derep -> xiaohongshu-account-throttling-detection.md, xiaohongshu-account-weight-cultivation.md, xiaohongshu-traffic-diagnosis-playbook.md
 ## [2026-11-15] ingest | 20230627_043_derep -> xiaohongshu-operation-playbook.md, xiaohongshu-account-throttling-detection.md, xiaohongshu-zero-inventory-store-startup.md
 ## [2026-11-15] ingest | 20230627_044_derep -> xiaohongshu-novel-promotion-playbook.md, xiaohongshu-novel-promotion-feishu-archive.md, xiaohongshu-operation-playbook.md
+## [2026-11-15] ingest | 20230627_045_derep -> xiaohongshu-ecommerce-conversion-copywriting.md
