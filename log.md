@@ -843,3 +843,4 @@
 ## [2026-11-14] ingest | 20230627_023_derep -> midjourney-operation-manual.md, ai-ecommerce-mj-model-production.md, midjourney-commercial-product-prompting.md
 ## [2026-11-14] ingest | 20230627_024_derep -> ai-questioning-six-level-framework.md, chatgpt-prompt-calibration-layers.md, chatgpt-six-word-communication-method.md
 ## [2026-11-14] ingest | 20230627_025_derep -> satellite-yuque-3-articles-pending-source-archive.md
+## [2026-11-14] ingest | 20230627_026_derep -> mini-program-passive-income-archive.md, wechat-account-farm-isolation.md, queen-number-traffic-main-aggregation.md
