@@ -725,3 +725,4 @@
 ## [2026-11-14] ingest | 20230613_219_derep -> douyin-food-store-low-price-dropshipping-playbook.md, douyin-food-store-low-price-feishu-archive.md
 ## [2026-11-14] ingest | 20230613_220_derep -> douyin-snack-recipe-live-streaming-playbook.md, douyin-live-private-domain-diversion-paths.md
 ## [2026-11-14] ingest | 20230613_221_derep -> douyin-book-short-video-paid-traffic-playbook.md
+## [2026-11-14] ingest | 20230613_222_derep -> xiaohongshu-operation-playbook.md, xiaohongshu-self-owned-inventory-handmade-case.md
