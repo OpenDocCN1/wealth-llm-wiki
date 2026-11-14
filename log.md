@@ -893,3 +893,4 @@
 ## [2026-11-15] ingest | 20230627_073_derep -> hanghai-stay-at-home-mom-zero-to-first-revenue-case.md, fengxiao-hanghai-virtual-materials-case-feishu-archive.md, virtual-goods-business-selection.md
 ## [2026-11-15] ingest | 20230627_074_derep -> ganyu-hanghai-first-result-case.md, newbie-focus-exchange-methodology.md
 ## [2026-11-15] ingest | 20230627_075_derep -> money-cognition-distilled-list.md, ruin-risk-management-playbook.md, action-methodology-resonance-framework.md
+## [2026-11-15] ingest | 20230627_076_derep -> early-chinese-wangzhuan-emu-origin-story.md
