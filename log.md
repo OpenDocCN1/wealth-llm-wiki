@@ -754,3 +754,4 @@
 ## [2026-11-14] ingest | 20230613_248_derep -> longge-weekly-report-archive.md
 ## [2026-11-14] ingest | 20230613_249_derep -> money-cognition-yuque-pending-source-archive.md
 ## [2026-11-14] ingest | 20230613_250_derep -> traditional-industry-agency-partnership-model.md
+## [2026-11-14] ingest | 20230613_251_derep -> content-operator-three-start-lessons-and-account-asset.md, earning-capability-internalization.md, shu-hao-wechat-matrix-first-million.md
