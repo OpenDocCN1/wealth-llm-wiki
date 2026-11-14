@@ -876,3 +876,4 @@
 ## [2026-11-15] ingest | 20230627_056_derep -> action-methodology-resonance-framework.md, growth-anxiety-to-value-creation.md, execution-over-ideas.md
 ## [2026-11-15] ingest | 20230627_057_derep -> voyage-success-four-factors-framework.md, wechat-official-account-voyage-playbook.md, action-methodology-resonance-framework.md
 ## [2026-11-15] ingest | 20230627_058_derep -> money-cognition-8articles-yuque-pending-source-archive.md
+## [2026-11-15] ingest | 20230627_059_derep -> fengxiangbiao-crowding-and-co-creation.md, longge-club-community-values-culture.md, longge-yuque-archive-20230612-windvane-philosophy.md
