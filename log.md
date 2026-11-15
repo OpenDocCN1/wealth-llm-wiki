@@ -990,3 +990,4 @@
 ## [2026-11-15] ingest | 20230711_034_derep -> douyin-video-downloader-chrome-extension-case.md
 ## [2026-11-15] ingest | 20230711_035_derep -> book-yuque-pending-source-archive.md
 ## [2026-11-15] ingest | 20230711_036_derep -> xiaohongshu-mcn-matrix-ad-monetization-playbook.md, xiaohongshu-monetization-quadrant-and-cases.md
+## [2026-11-15] ingest | 20230711_037_derep -> xiaohongshu-zero-inventory-store-startup.md, xiaohongshu-operation-playbook.md, xiaohongshu-after-sales-service-script-playbook.md
