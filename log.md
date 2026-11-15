@@ -928,3 +928,4 @@
 ## [2026-11-15] ingest | 20230627_108_derep -> book-yuque-pending-source-archive.md
 ## [2026-11-15] ingest | 20230627_109_derep -> xiaohongshu-matrix-heatmap-classification.md, private-domain-high-ticket-conversion-sop.md, content-operation-team-management-system.md
 ## [2026-11-15] ingest | 20230627_110_derep -> xiaohongshu-zero-inventory-store-startup.md
+## [2026-11-15] ingest | 20230627_111_derep -> sanjin-xiaohongshu-allin-feishu-archive.md, xiaohongshu-private-message-diversion-playbook.md
