@@ -913,3 +913,4 @@
 ## [2026-11-15] ingest | 20230627_093_derep -> sd-taobao-model-outfit-change-feishu-archive.md, stable-diffusion-lora-finetuning-playbook.md, ai-virtual-model-garment-restoration-limits.md
 ## [2026-11-15] ingest | 20230627_094_derep -> chatgpt-ecosystem-role-monetization-framework.md, chatgpt-plugin-monetization-analysis-hexin.md
 ## [2026-11-15] ingest | 20230627_095_derep -> ai-monetization-outlier-case-library-feishu-archive.md
+## [2026-11-15] ingest | 20230627_096_derep -> hexin-chatgpt-work-life-integration-wechat-archive.md
