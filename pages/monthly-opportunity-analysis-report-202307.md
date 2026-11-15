@@ -12,7 +12,7 @@ tags:
 - '202307'
 - agent-engineering
 date: 2023-07-31
-updated: '2026-11-15'
+updated: '2026-11-16'
 ---
 
 # 2023年7月龙哥赚钱周报商机全景扫描与情报简报
@@ -88,7 +88,7 @@ updated: '2026-11-15'
 ### 知识付费与课程（高客单标杆，17 条）
 *   **产品形态**：低客单引流款(9.9-199) -> 中客单信任款(999-3980) -> 高客单利润款(1w+陪伴/咨询/训练营/合伙人)。[[knowledge-product-tiered-pricing-strategy]], [[paid-community-co-learning-playbook]], [[group-sale-launch-playbook]]
 *   **交付体系**：社群陪跑/打卡监督/作业点评/直播答疑/资料库/助教体系/免费重修/学员裂变。[[knowledge-payment-delivery-playbook]], [[ai-cohort-training-delivery]], [[community-contribution-to-trust-and-income]]
-*   **获客路径**：公域内容种草(短视频/图文/直播) -> 私域信任沉淀(朋友圈/群/1v1) -> 发售转化(群发售/-webinar/销冠手册) -> 分销裂变(老带新/佣金/期权)。[[high-ticket-education-conversion-assets]], [[private-domain-3plus1-co-progression-closing-method]], [[enterprise-ai-adoption-six-stages]]
+*   **获客路径**：公域内容种草(短视频/图文/直播) -> 私域信任沉淀(朋友圈/群/1v1) -> 发售转化(群发售/webinar/销冠手册) -> 分销裂变(老带新/佣金/期权)。[[high-ticket-education-conversion-assets]], [[private-domain-3plus1-co-progression-closing-method]], [[enterprise-ai-adoption-six-stages]]
 *   **典型赛道**：AI应用教学/提示词工程/自媒体运营/电商实操/副业项目/家庭教育/心理咨询/设计/英语/理财/时间管理。[[baifei-hanghai-lihe-practice]], [[genyuan-knowledge-payment-feishu-archive]], [[qingzhi-designer-knowledge-payment-feishu-archive]], [[finance-course-moments-sales-playbook]], [[time-management-principles-and-practice]]
 
 ---
@@ -182,4 +182,4 @@ updated: '2026-11-15'
 
 ## 来源
 
-- [202307](../sources/202307.md)
+- [20230711_081_derep](../sources/20230711_081_derep.md)
