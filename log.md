@@ -954,3 +954,4 @@
 ## [2026-11-15] ingest | 20230627_134_derep -> qq-card-like-private-domain-playbook.md
 ## [2026-11-15] ingest | 202307 -> monthly-opportunity-analysis-report-202307.md
 ## [2026-11-15] ingest | 20230711_000_derep -> longge-weekly-report-archive.md
+## [2026-11-15] ingest | 20230711_001_derep -> longge-weekly-report-archive.md
