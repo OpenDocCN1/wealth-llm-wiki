@@ -957,3 +957,4 @@
 ## [2026-11-15] ingest | 20230711_001_derep -> longge-weekly-report-archive.md
 ## [2026-11-15] ingest | 20230711_002_derep -> money-cognition-4articles-yuque-pending-source-archive.md
 ## [2026-11-15] ingest | 20230711_003_derep -> xiebuyuan-xiaohongshu-matrix-case.md
+## [2026-11-15] ingest | 20230711_004_derep -> content-creation-transferable-meta-skill.md, english-parenting-booklist-account-playbook.md, beginner-to-mentor-growth-loop.md
