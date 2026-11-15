@@ -979,3 +979,4 @@
 ## [2026-11-15] ingest | 20230711_023_derep -> lingxin-queen-number-private-domain-feishu-archive.md, lingxin-queen-number-precise-conversion-case.md
 ## [2026-11-15] ingest | 20230711_024_derep -> xiaolu-moments-monetization-6modules-playbook.md
 ## [2026-11-15] ingest | 20230711_025_derep -> anyuxuan-self-media-newbie-feishu-archive.md
+## [2026-11-15] ingest | 20230711_026_derep -> wechat-video-content-commercialization.md, video-account-recommendation-mechanism-coldstart.md, video-account-positioning-5step-method.md
