@@ -1030,3 +1030,4 @@
 ## [2026-11-16] ingest | 20230711_074_derep -> l2-data-driven-airdrop-farming-playbook.md
 ## [2026-11-16] ingest | 20230711_075_derep -> douyin-search-seo-playbook.md, hanghai-douyin-search-seo-case.md, douyin-seo-forecast-keyword-guide-archive.md
 ## [2026-11-16] ingest | 20230711_076_derep -> douyin-search-seo-playbook.md, douyin-keyword-roi-business-discovery.md
+## [2026-11-16] ingest | 20230711_077_derep -> douyin-search-seo-playbook.md
