@@ -980,3 +980,4 @@
 ## [2026-11-15] ingest | 20230711_024_derep -> xiaolu-moments-monetization-6modules-playbook.md
 ## [2026-11-15] ingest | 20230711_025_derep -> anyuxuan-self-media-newbie-feishu-archive.md
 ## [2026-11-15] ingest | 20230711_026_derep -> wechat-video-content-commercialization.md, video-account-recommendation-mechanism-coldstart.md, video-account-positioning-5step-method.md
+## [2026-11-15] ingest | 20230711_027_derep -> wechat-official-account-voyage-playbook.md, yi-xiaoliang-queen-number-10k-reads-feishu-archive.md
