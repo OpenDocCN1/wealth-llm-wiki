@@ -899,3 +899,4 @@
 ## [2026-11-15] ingest | 20230627_079_derep -> money-skills-yuque-pending-source-archive.md
 ## [2026-11-15] ingest | 20230627_080_derep -> short-video-cold-start-follower-growth-playbook.md, douyin-silver-haired-booklist-playbook.md
 ## [2026-11-15] ingest | 20230627_081_derep -> business-opportunity-intelligence-mining.md, mufeng-demand-discovery-feishu-archive.md, playbook-filter-by-personal-fit.md
+## [2026-11-15] ingest | 20230627_082_derep -> three-tier-effort-allocation.md, time-management-principles-and-practice.md
