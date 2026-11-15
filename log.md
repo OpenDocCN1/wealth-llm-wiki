@@ -997,3 +997,4 @@
 ## [2026-11-15] ingest | 20230711_041_derep -> xiaohongshu-traffic-diagnosis-playbook.md, xiaohongshu-operation-playbook.md
 ## [2026-11-15] ingest | 20230711_042_derep -> xiaohongshu-taoke-matrix-feishu-archive.md
 ## [2026-11-15] ingest | 20230711_043_derep -> xianyu-yuque-pending-source-archive.md
+## [2026-11-15] ingest | 20230711_044_derep -> xianyu-mingge-secondhand-book-automation-feishu-archive.md, xianyu-secondhand-book-automation-development.md
