@@ -1020,3 +1020,4 @@
 ## [2026-11-16] ingest | 20230711_064_derep -> tcm-scar-repair-specialist-playbook.md
 ## [2026-11-16] ingest | 20230711_065_derep -> saas-tool-account-proxy-monetization-playbook.md, midjourney-shared-account-monetization-playbook.md
 ## [2026-11-16] ingest | 20230711_066_derep -> douyin-live-clip-authorization-ecommerce-playbook.md, xiaojinshu-celebrity-live-clip-channel-feishu-archive.md
+## [2026-11-16] ingest | 20230711_067_derep -> meituan-blue-ocean-virtual-store-playbook.md, meituan-blue-ocean-case-feishu-archive.md, local-life-matrix-account-operation.md
