@@ -969,3 +969,4 @@
 ## [2026-11-15] ingest | 20230711_013_derep -> ai-avatar-creation-tutorial-feishu-archive.md, ai-avatar-customization-monetization-playbook.md
 ## [2026-11-15] ingest | 20230711_014_derep -> artistic-qr-code-sd-controlnet-workflow.md, artistic-qr-code-as-traffic-tool.md
 ## [2026-11-15] ingest | 20230711_015_derep -> windows-copilot-install-feishu-archive.md
+## [2026-11-15] ingest | 20230711_016_derep -> ai-9articles-yuque-pending-source-archive.md
