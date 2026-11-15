@@ -936,3 +936,4 @@
 ## [2026-11-15] ingest | 20230627_116_derep -> xianyu-dunhao-book-lead-gen-feishu-archive.md, xianyu-entrepreneur-lead-funnel.md
 ## [2026-11-15] ingest | 20230627_117_derep -> offline-physical-pending-source-archive.md
 ## [2026-11-15] ingest | 20230627_118_derep -> douyin-local-service-storefront-playbook.md, physical-store-acquisition-ten-rules.md
+## [2026-11-15] ingest | 20230627_119_derep -> xiaohongshu-local-high-ticket-diversion-playbook.md, xiaohongshu-niche-high-ticket-lead-lpang.md, xiaohongshu-account-weight-cultivation.md
