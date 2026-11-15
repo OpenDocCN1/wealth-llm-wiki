@@ -1015,3 +1015,4 @@
 ## [2026-11-16] ingest | 20230711_059_derep -> kuaituantuan-wechat-group-buying-playbook.md, friends-circle-auto-conversion-system.md, xiaohongshu-operation-playbook.md
 ## [2026-11-16] ingest | 20230711_060_derep -> pinduoduo-no-inventory-store-group-feishu-archive.md
 ## [2026-11-16] ingest | 20230711_061_derep -> dewu-single-account-monetization-feishu-archive.md
+## [2026-11-16] ingest | 20230711_062_derep -> douyin-live-clip-authorization-ecommerce-playbook.md, douyin-monetization-models-map.md, douyin-ecommerce-traffic-playbook.md
