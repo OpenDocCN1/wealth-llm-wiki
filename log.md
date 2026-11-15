@@ -962,3 +962,4 @@
 ## [2026-11-15] ingest | 20230711_006_derep -> action-methodology-resonance-framework.md, social-rules-transcendence-framework.md
 ## [2026-11-15] ingest | 20230711_007_derep -> xianyu-secondhand-book-laoqu-zero-to-one-feishu-archive.md
 ## [2026-11-15] ingest | 20230711_008_derep -> money-mindset-3articles-yuque-pending-source-archive.md
+## [2026-11-15] ingest | 20230711_009_derep -> english-parenting-booklist-account-playbook.md, cross-language-content-migration-originality.md, video-account-mixing-editing-launch-guide.md
