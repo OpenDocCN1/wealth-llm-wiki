@@ -1,7 +1,8 @@
 ---
-title: 赚钱技能：语雀 for_lazy 收藏夹合集外链情报源与传播路径归档
+title: 赚钱技能：语雀 for_lazy 收藏夹合集外链情报源与版本迭代记录
 description: 登记语雀 for_lazy 收藏夹下『赚钱技能』合集的外链情报源，固化 14 篇版本与 6 篇历史版本入口，新增 5 篇精华版、2023-06-13
-  分享推荐的新引用入口及传播路径，补充社群推荐视角下的「认知搭建→信息差挖掘→技能产品化→流量获取→承接转化→个人IP打造」完整路径概述，记录待补读状态与核心框架重定义。
+  分享推荐的新引用入口及传播路径，补充社群推荐视角下的「认知搭建→信息差挖掘→技能产品化→流量获取→承接转化→个人IP打造」完整路径概述，记录待补读状态与核心框架重定义。新增
+  2023-06-13 归档文章引用的第 2 个 6 篇版本入口，完善版本迭代谱系。
 category: agent-engineering
 tags:
 - 赚钱技能
@@ -40,14 +41,17 @@ updated: '2026-11-15'
 | 版本 | 入口地址 | 篇数 | 备注 |
 |------|----------|------|------|
 | 当前版（14 篇） | `www.yuque.com/for_lazy/thfiu8/premop568xgogne4` | 14 | 最新整理版本 |
-| 历史版（6 篇） | `www.yuque.com/for_lazy/thfiu8/xdghqoq8hodrxrgh` | 6 | 早期版本 |
+| 历史版（6 篇·旧） | `www.yuque.com/for_lazy/thfiu8/xdghqoq8hodrxrgh` | 6 | 早期版本，首个 6 篇合集 |
+| **历史版（6 篇·新）** | `www.yuque.com/for_lazy/thfiu8/owg7f0mqdxhoegyf` | 6 | 2023-06-13 归档文章引用的第 2 个 6 篇版本，标题为「财富进阶技能」 |
 | **精华版（5 篇）** | `www.yuque.com/for_lazy/thfiu8/fb3ig0t5d59mxgfe` | 5 | 2023-06-13 归档文章引用的精华合集，聚焦变现方法论拆解 |
 | **新增传播入口（2023-06-13 分享）** | `www.yuque.com/for_lazy/thfiu8/cv0eoaautao6spbm` | - | 归档文章推荐的直接访问链接 |
 | **单篇文章入口（归档文章引用）** | `www.yuque.com/for_lazy/thfiu8/pahl2hge9mgf7kyg` | 1 | 2023-06-13 归档文章直接引用的单篇链接 |
 
+> **版本迭代说明**：现存记录显示该合集至少存在两个不同的 6 篇版本（`xdghqoq8hodrxrgh` 与 `owg7f0mqdxhoegyf`），后者在 2023-06-13 归档文章中以「财富进阶技能」标题被推荐，疑为面向社群分享的二次整理版本。14 篇版本为目前最新整理版，5 篇精华版为社群内高频引用的核心子集。
+
 > **传播路径记录**：2023-06-13 归档文章（来源：`20230613_010_derep.md`）以「赚钱技能」为标题推荐该合集，称其为「干货合集」「聚焦真正能落地、能创造收益的实操方法」「把赚钱这件事拆解成可学习、可训练的模块」，并附上上述 `cv0eoaautao6spbm` 入口。该分享构成了该合集在赚钱社群内的一次二次传播节点。同期归档文章还直接引用了单篇文章链接 `pahl2hge9mgf7kyg` 作为阅读入口，并引用了 **5 篇精华版** 入口 `fb3ig0t5d59mxgfe` 作为核心推荐。
 
-当前归档仅能确认合集的宣称框架与外链入口，14 篇、6 篇、5 篇各版本具体方法论的标题、步骤拆解与可执行动作细节未在客户端内展开，方法本体待补读。暂不虚构具体篇目与操作细节。
+当前归档仅能确认合集的宣称框架与外链入口，14 篇、6 篇（两个版本）、5 篇各版本具体方法论的标题、步骤拆解与可执行动作细节未在客户端内展开，方法本体待补读。暂不虚构具体篇目与操作细节。
 
 ## 社群推荐视角：完整路径概述
 
@@ -132,7 +136,8 @@ updated: '2026-11-15'
 
 - [20230613_010_derep](../sources/20230613_010_derep.md)
 - 语雀合集更新版（14 篇）：`www.yuque.com/for_lazy/thfiu8/premop568xgogne4`
-- 语雀合集历史版（6 篇）：`www.yuque.com/for_lazy/thfiu8/xdghqoq8hodrxrgh`
+- 语雀合集历史版·旧（6 篇）：`www.yuque.com/for_lazy/thfiu8/xdghqoq8hodrxrgh`
+- 语雀合集历史版·新（6 篇·财富进阶技能）：`www.yuque.com/for_lazy/thfiu8/owg7f0mqdxhoegyf`
 - 语雀合集精华版（5 篇）：`www.yuque.com/for_lazy/thfiu8/fb3ig0t5d59mxgfe`
 - 语雀合集传播入口（2023-06-13 分享）：`www.yuque.com/for_lazy/thfiu8/cv0eoaautao6spbm`
 - 语雀单篇文章入口（归档文章引用）：`www.yuque.com/for_lazy/thfiu8/pahl2hge9mgf7kyg`
@@ -141,3 +146,4 @@ updated: '2026-11-15'
 - [20230613_263_derep](../sources/20230613_263_derep.md)
 - [20230627_005_derep](../sources/20230627_005_derep.md)
 - [20230627_079_derep](../sources/20230627_079_derep.md)
+- [20230711_011_derep](../sources/20230711_011_derep.md)
