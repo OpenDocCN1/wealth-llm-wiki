@@ -947,3 +947,4 @@
 ## [2026-11-15] ingest | 20230627_127_derep -> eggy-party-assist-traffic-diversion-playbook.md
 ## [2026-11-15] ingest | 20230627_128_derep -> zhihu-answer-repurposing-kernel-refactoring.md, personal-knowledge-management-30-tips.md
 ## [2026-11-15] ingest | 20230627_129_derep -> private-domain-cps-seven-models-playbook.md, kuaituantuan-private-domain-group-buying-leader-and-cashflow-structure.md, douyin-ecommerce-traffic-playbook.md
+## [2026-11-15] ingest | 20230627_130_derep -> kuaishou-unmanned-live-pros-cons-feishu-archive.md
