@@ -904,3 +904,4 @@
 ## [2026-11-15] ingest | 20230627_084_derep -> niche-selection-traffic-customer-value-filter.md, playbook-filter-by-personal-fit.md, traffic-side-business-priority.md
 ## [2026-11-15] ingest | 20230627_085_derep -> guest-qa-yuque-pending-source-archive.md
 ## [2026-11-15] ingest | 20230627_086_derep -> local-information-gap-private-domain-monetization.md
+## [2026-11-15] ingest | 20230627_087_derep -> private-domain-existing-contact-reactivation.md, private-domain-flash-group-live-conversion-playbook.md
