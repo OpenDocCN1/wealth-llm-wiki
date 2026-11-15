@@ -1028,3 +1028,4 @@
 ## [2026-11-16] ingest | 20230711_072_derep -> xianyu-out-of-print-book-arbitrage-playbook.md, old-book-sourcing-and-cross-region-arbitrage.md, xianyu-secondhand-book-light-asset-manual-operation.md
 ## [2026-11-16] ingest | 20230711_073_derep -> xiaohongshu-operation-playbook.md, xiaohongshu-no-inventory-supply-chain-playbook.md, ecommerce-professional-counterfeit-claimant-playbook.md
 ## [2026-11-16] ingest | 20230711_074_derep -> l2-data-driven-airdrop-farming-playbook.md
+## [2026-11-16] ingest | 20230711_075_derep -> douyin-search-seo-playbook.md, hanghai-douyin-search-seo-case.md, douyin-seo-forecast-keyword-guide-archive.md
