@@ -1,7 +1,7 @@
 ---
 title: ChatGPT 辅助写爬虫的小白工作流骨架
 description: 以两天半让 ChatGPT 生成可运行 Python 爬虫的复盘为线索，搭建小白向 ChatGPT 写爬虫的工作流骨架：委派判断、引导抓取、Prompt
-  三轮打磨与复盘总结；原文章结构可确认，具体方法正文缺失，待补读飞书文档。
+  三轮打磨与复盘总结。补入抖音 AI 博主微信号批量采集与自动化加好友的实战案例，作为 ChatGPT 辅助编写爬虫的垂类应用样本。
 category: agent-engineering
 tags:
 - ChatGPT
@@ -14,8 +14,11 @@ tags:
 - 小白
 - Excel合并
 - agent-engineering
+- 抖音采集
+- 微信号提取
+- 自动化加好友
 date: 2023-03-20
-updated: '2026-11-08'
+updated: '2026-11-15'
 ---
 
 ## 两天半的起步样本
@@ -68,6 +71,34 @@ updated: '2026-11-08'
 
 对小白的意义在于：一次两天半的折腾，最终不是只得到一份爬虫脚本，而是一条「以后遇到同类需求可以照做」的路径。
 
+## 垂类应用样本：抖音 AI 博主微信号批量采集与自动化加好友
+
+### 案例背景
+
+作者从事 AI 创业，需大量识别并触达 AI、自媒体、创业等垂类圈层的核心人。观察到真正有干货的从业者多活跃于抖音，且主页常留有微信号（🛰️），但数量达数百上千时，手工逐个搜索添加极不现实。
+
+### 技术路径
+
+整个流程分为两大步，均由 AI 编写代码实现：
+
+1. **批量爬取**：抓取抖音上 AI 相关博主的主页信息。
+2. **清洗识别**：从简介、昵称、背景图等位置提取微信号，覆盖谐音、表情符号、图片嵌入等多种隐蔽形式（「万变不离其宗」）。
+3. **自动化加好友**：配合工具批量发起好友申请。
+
+作者自述：前期的收集与触达完全无需人工操心；加好友成功率受话术与对方通过习惯影响，但基础动作已实现自动化。
+
+### 关键节点与经验
+
+- **方法论来源**：核心操作思路学习自 @乔帮主（[[qiao-bangzhu-tech-monetization-practice-guide-feishu-archive]]），本案例为结合自身需求的复刻与落地。
+- **完整操作文档**：飞书知识库（含代码、配置细节、避坑指南）  
+  https://xjfih5idi1.feishu.cn/wiki/Z4RHwXeEViHX4DkmBgQcPV1pnCb?from=from_copylink
+- **情报源登记页**：[[douyin-ai-blogger-wechat-scraping-feishu-archive]]（固化技术路径、工具链与实操边界）
+
+### 复盘启示
+
+- AI 不仅能写文章、画图，更能接管「重复枯燥的手动活」，形成「需求拆解 → AI 写代码 → 人工验收 → 迭代优化」的通用自动化闭环。
+- 该案例印证了上文「小白工作流骨架」在垂类场景下的可迁移性：委派判断（明确目标字段与输出格式）、引导抓取（应对反爬、解析隐蔽字段）、Prompt 打磨（针对清洗规则反复调优）、复盘总结（沉淀可复用的抓取-清洗-触达模板）。
+
 ## 正文缺失的边界与补读入口
 
 本次归档只收录了文章标题、作者自述、文章结构和评论区反馈；「如何引导抓取」「Prompt 打磨 3.1–3.3」「复盘总结」的具体方法正文均未展开。飞书文档入口：
@@ -83,7 +114,11 @@ https://c5b5kd78s1.feishu.cn/docx/W9bkdxL8Iouy7PxPFBMcSP9qnLh
 - 从对话中提炼可复用指令：[[outline-instruction-rule-distillation]]
 - ChatGPT 参与内容创作时的「人工四成/AI 六成」分工：[[chatgpt-wechat-emotional-viral-writing-six-steps]]
 - 外链登记与待补读状态：[[chatgpt-python-crawler-beginner-archive]]
+- 抖音 AI 博主采集情报源：[[douyin-ai-blogger-wechat-scraping-feishu-archive]]
+- 乔帮主技术变现实践指南（方法论来源）：[[qiao-bangzhu-tech-monetization-practice-guide-feishu-archive]]
 
 ## 来源
 
 - [20230328_119_derep](../sources/20230328_119_derep.md)
+- 抖音 AI 博主微信号批量采集实战分享（飞书文档）https://xjfih5idi1.feishu.cn/wiki/Z4RHwXeEViHX4DkmBgQcPV1pnCb?from=from_copylink
+- [20230711_018_derep](../sources/20230711_018_derep.md)
