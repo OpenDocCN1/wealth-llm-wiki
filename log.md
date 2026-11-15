@@ -989,3 +989,4 @@
 ## [2026-11-15] ingest | 20230711_033_derep -> douyin-book-short-video-paid-traffic-playbook.md, xiaofeng-douyin-booklist-suixin-tui-feishu-archive.md
 ## [2026-11-15] ingest | 20230711_034_derep -> douyin-video-downloader-chrome-extension-case.md
 ## [2026-11-15] ingest | 20230711_035_derep -> book-yuque-pending-source-archive.md
+## [2026-11-15] ingest | 20230711_036_derep -> xiaohongshu-mcn-matrix-ad-monetization-playbook.md, xiaohongshu-monetization-quadrant-and-cases.md
