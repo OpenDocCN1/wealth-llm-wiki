@@ -994,3 +994,4 @@
 ## [2026-11-15] ingest | 20230711_038_derep -> xiaohongshu-operation-playbook.md, xiaohongshu-viral-video-deconstruction-framework.md
 ## [2026-11-15] ingest | 20230711_039_derep -> no-inventory-ecommerce-playbook.md, xiaohongshu-operation-playbook.md
 ## [2026-11-15] ingest | 20230711_040_derep -> xiaohongshu-student-virtual-ecommerce-feishu-archive.md, xiaohongshu-zero-inventory-store-startup.md
+## [2026-11-15] ingest | 20230711_041_derep -> xiaohongshu-traffic-diagnosis-playbook.md, xiaohongshu-operation-playbook.md
