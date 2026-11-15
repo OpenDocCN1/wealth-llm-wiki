@@ -1009,3 +1009,4 @@
 ## [2026-11-16] ingest | 20230711_053_derep -> instore-conversion-and-entry-rate.md, retail-preopening-due-diligence.md
 ## [2026-11-16] ingest | 20230711_054_derep -> overseas-projects-three-articles-archive.md
 ## [2026-11-16] ingest | 20230711_055_derep -> instagram-facebook-cross-border-private-domain-playbook.md, markberg-facebook-cross-border-feishu-archive.md
+## [2026-11-16] ingest | 20230711_056_derep -> overseas-projects-three-articles-archive.md, english-tool-site-mobile-ads-voyage-archive.md, static-water-100k-serial-case-archive.md
