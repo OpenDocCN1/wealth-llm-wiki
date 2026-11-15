@@ -985,3 +985,4 @@
 ## [2026-11-15] ingest | 20230711_029_derep -> queen-number-follower-growth-playbook.md, queen-number-seo-copy-paste-playbook.md
 ## [2026-11-15] ingest | 20230711_030_derep -> douyin-yuque-6-articles-archive.md
 ## [2026-11-15] ingest | 20230711_031_derep -> douyin-weixiao-product-promotion-feishu-archive.md
+## [2026-11-15] ingest | 20230711_032_derep -> douyin-yangsheng-maojia-feishu-archive.md
