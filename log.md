@@ -915,3 +915,4 @@
 ## [2026-11-15] ingest | 20230627_095_derep -> ai-monetization-outlier-case-library-feishu-archive.md
 ## [2026-11-15] ingest | 20230627_096_derep -> hexin-chatgpt-work-life-integration-wechat-archive.md
 ## [2026-11-15] ingest | 20230627_097_derep -> douyin-sales-script-chatgpt-batch-playbook.md, chatgpt-live-streaming-script-feishu-archive.md
+## [2026-11-15] ingest | 20230627_098_derep -> wechat-official-account-voyage-playbook.md, chatgpt-wechat-emotional-viral-writing-six-steps.md
