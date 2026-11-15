@@ -1014,3 +1014,4 @@
 ## [2026-11-16] ingest | 20230711_058_derep -> other-yuque-fifth-pending-source-archive.md
 ## [2026-11-16] ingest | 20230711_059_derep -> kuaituantuan-wechat-group-buying-playbook.md, friends-circle-auto-conversion-system.md, xiaohongshu-operation-playbook.md
 ## [2026-11-16] ingest | 20230711_060_derep -> pinduoduo-no-inventory-store-group-feishu-archive.md
+## [2026-11-16] ingest | 20230711_061_derep -> dewu-single-account-monetization-feishu-archive.md
