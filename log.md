@@ -934,3 +934,4 @@
 ## [2026-11-15] ingest | 20230627_114_derep -> xianyu-no-inventory-advanced-matrix-playbook.md, xianyu-no-inventory-zero-to-one.md, xianyu-laomeng-universal-quickstart-methodology.md
 ## [2026-11-15] ingest | 20230627_115_derep -> xianyu-yuque-pending-source-archive.md
 ## [2026-11-15] ingest | 20230627_116_derep -> xianyu-dunhao-book-lead-gen-feishu-archive.md, xianyu-entrepreneur-lead-funnel.md
+## [2026-11-15] ingest | 20230627_117_derep -> offline-physical-pending-source-archive.md
