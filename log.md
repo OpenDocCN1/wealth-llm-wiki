@@ -907,3 +907,4 @@
 ## [2026-11-15] ingest | 20230627_087_derep -> private-domain-existing-contact-reactivation.md, private-domain-flash-group-live-conversion-playbook.md
 ## [2026-11-15] ingest | 20230627_088_derep -> traffic-side-business-priority.md, non-standard-product-lead-handoff-playbook.md
 ## [2026-11-15] ingest | 20230627_089_derep -> ai-9articles-yuque-pending-source-archive.md
+## [2026-11-15] ingest | 20230627_090_derep -> gpt-freelance-writing-boss-zhipin-playbook.md, ai-writing-side-hustle-practice-case.md, rpa-chatgpt-content-automation-training-camp-case.md
