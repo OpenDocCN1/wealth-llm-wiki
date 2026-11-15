@@ -937,3 +937,4 @@
 ## [2026-11-15] ingest | 20230627_117_derep -> offline-physical-pending-source-archive.md
 ## [2026-11-15] ingest | 20230627_118_derep -> douyin-local-service-storefront-playbook.md, physical-store-acquisition-ten-rules.md
 ## [2026-11-15] ingest | 20230627_119_derep -> xiaohongshu-local-high-ticket-diversion-playbook.md, xiaohongshu-niche-high-ticket-lead-lpang.md, xiaohongshu-account-weight-cultivation.md
+## [2026-11-15] ingest | 20230627_120_derep -> bancang-co-creation-wine-model.md, private-domain-team-scaling-playbook.md
