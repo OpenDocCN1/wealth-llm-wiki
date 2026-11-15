@@ -924,3 +924,4 @@
 ## [2026-11-15] ingest | 20230627_104_derep -> viral-content-decomposition-method.md, douyin-book-short-video-paid-traffic-playbook.md, hunter-liyinshe-eight-year-pit-record.md
 ## [2026-11-15] ingest | 20230627_105_derep -> local-commercial-property-leasing-playbook.md, douyin-local-service-storefront-playbook.md
 ## [2026-11-15] ingest | 20230627_106_derep -> douyin-seo-forecast-keyword-guide-archive.md
+## [2026-11-15] ingest | 20230627_107_derep -> douyin-enterprise-account-matrix-playbook.md, douyin-enterprise-account-matrix-feishu-archive.md, douyin-employee-account-matrix-playbook.md
