@@ -1037,3 +1037,4 @@
 ## [2026-11-16] ingest | 20230711_081_derep -> longge-weekly-report-archive.md, monthly-opportunity-analysis-report-202307.md
 ## [2026-11-16] ingest | 20230711_082_derep -> money-cognition-part6-yuque-pending-source-archive.md
 ## [2026-11-16] ingest | 20230711_083_derep -> ordinary-family-college-major-selection.md
+## [2026-11-16] ingest | 20230711_084_derep -> money-cognition-distilled-list.md, ruin-risk-management-playbook.md, action-methodology-resonance-framework.md
