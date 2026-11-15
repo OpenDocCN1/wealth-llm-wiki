@@ -1024,3 +1024,4 @@
 ## [2026-11-16] ingest | 20230711_068_derep -> ev-charging-pile-feishu-archive.md, ev-charging-pile-business-playbook.md
 ## [2026-11-16] ingest | 20230711_069_derep -> david-headhunting-entrepreneurship-feishu-archive.md
 ## [2026-11-16] ingest | 20230711_070_derep -> solver-vs-definer-mindset.md
+## [2026-11-16] ingest | 20230711_071_derep -> industry-ai-workbench-productization.md, focused-single-point-ai-workbench.md, rag-corpus-processing-playbook.md
