@@ -1040,3 +1040,4 @@
 ## [2026-11-16] ingest | 20230711_084_derep -> money-cognition-distilled-list.md, ruin-risk-management-playbook.md, action-methodology-resonance-framework.md
 ## [2026-11-16] ingest | 20230711_085_derep -> entrepreneurship-tiered-city-strategy.md
 ## [2026-11-16] ingest | 20230711_086_derep -> systematic-cognitive-enhancement-frameworks.md
+## [2026-11-16] ingest | 20230711_087_derep -> cangshu-tom-chu-startup-pitfalls-feishu-archive.md
