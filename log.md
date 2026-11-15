@@ -942,3 +942,4 @@
 ## [2026-11-15] ingest | 20230627_122_derep -> overseas-projects-three-articles-archive.md
 ## [2026-11-15] ingest | 20230627_123_derep -> google-cash-project-feishu-archive.md
 ## [2026-11-15] ingest | 20230627_124_derep -> overseas-live-social-app-monetization-infrastructure.md
+## [2026-11-15] ingest | 20230627_125_derep -> other-yuque-fourth-pending-source-archive.md
