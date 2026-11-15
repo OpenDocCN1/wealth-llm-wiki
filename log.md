@@ -965,3 +965,4 @@
 ## [2026-11-15] ingest | 20230711_009_derep -> english-parenting-booklist-account-playbook.md, cross-language-content-migration-originality.md, video-account-mixing-editing-launch-guide.md
 ## [2026-11-15] ingest | 20230711_010_derep -> libai-3000-to-3m-money-mindsets.md, earning-capability-internalization.md
 ## [2026-11-15] ingest | 20230711_011_derep -> money-skills-yuque-pending-source-archive.md
+## [2026-11-15] ingest | 20230711_012_derep -> beginner-blue-ocean-product-selection-framework.md
