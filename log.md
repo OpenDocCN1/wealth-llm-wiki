@@ -971,3 +971,4 @@
 ## [2026-11-15] ingest | 20230711_015_derep -> windows-copilot-install-feishu-archive.md
 ## [2026-11-15] ingest | 20230711_016_derep -> ai-9articles-yuque-pending-source-archive.md
 ## [2026-11-15] ingest | 20230711_017_derep -> laowang-ai-painting-monetization-feishu-archive.md
+## [2026-11-15] ingest | 20230711_018_derep -> douyin-ai-blogger-wechat-scraping-feishu-archive.md, chatgpt-assisted-crawler-workflow.md, douyin-wechat-id-extraction-auto-add-playbook.md
