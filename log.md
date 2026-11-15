@@ -1012,3 +1012,4 @@
 ## [2026-11-16] ingest | 20230711_056_derep -> overseas-projects-three-articles-archive.md, english-tool-site-mobile-ads-voyage-archive.md, static-water-100k-serial-case-archive.md
 ## [2026-11-16] ingest | 20230711_057_derep -> fingerprint-browser-multi-account-isolation.md
 ## [2026-11-16] ingest | 20230711_058_derep -> other-yuque-fifth-pending-source-archive.md
+## [2026-11-16] ingest | 20230711_059_derep -> kuaituantuan-wechat-group-buying-playbook.md, friends-circle-auto-conversion-system.md, xiaohongshu-operation-playbook.md
