@@ -1035,3 +1035,4 @@
 ## [2026-11-16] ingest | 20230711_079_derep -> stable-diffusion-lora-finetuning-playbook.md
 ## [2026-11-16] ingest | 20230711_080_derep -> xiaohongshu-avatar-wallpaper-monetization-archive.md, ai-novel-illustration-commercial-workflow.md, ai-commercial-applications-practical-assessment.md
 ## [2026-11-16] ingest | 20230711_081_derep -> longge-weekly-report-archive.md, monthly-opportunity-analysis-report-202307.md
+## [2026-11-16] ingest | 20230711_082_derep -> money-cognition-part6-yuque-pending-source-archive.md
