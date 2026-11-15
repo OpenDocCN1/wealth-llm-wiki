@@ -950,3 +950,4 @@
 ## [2026-11-15] ingest | 20230627_130_derep -> kuaishou-unmanned-live-pros-cons-feishu-archive.md
 ## [2026-11-15] ingest | 20230627_131_derep -> ecommerce-photography-resource-integration-playbook.md
 ## [2026-11-15] ingest | 20230627_132_derep -> shoe-flipping-side-hustle-playbook.md
+## [2026-11-15] ingest | 20230627_133_derep -> mobile-game-recharge-cps-playbook.md
