@@ -910,3 +910,4 @@
 ## [2026-11-15] ingest | 20230627_090_derep -> gpt-freelance-writing-boss-zhipin-playbook.md, ai-writing-side-hustle-practice-case.md, rpa-chatgpt-content-automation-training-camp-case.md
 ## [2026-11-15] ingest | 20230627_091_derep -> gpt-heartflow-identity-method.md
 ## [2026-11-15] ingest | 20230627_092_derep -> content-factory-rpa-ai-playbook.md
+## [2026-11-15] ingest | 20230627_093_derep -> sd-taobao-model-outfit-change-feishu-archive.md, stable-diffusion-lora-finetuning-playbook.md, ai-virtual-model-garment-restoration-limits.md
