@@ -1018,3 +1018,4 @@
 ## [2026-11-16] ingest | 20230711_062_derep -> douyin-live-clip-authorization-ecommerce-playbook.md, douyin-monetization-models-map.md, douyin-ecommerce-traffic-playbook.md
 ## [2026-11-16] ingest | 20230711_063_derep -> chan-ge-3day-10k-zero-to-one-feishu-archive.md, batch-video-clip-tool-feishu-archive.md
 ## [2026-11-16] ingest | 20230711_064_derep -> tcm-scar-repair-specialist-playbook.md
+## [2026-11-16] ingest | 20230711_065_derep -> saas-tool-account-proxy-monetization-playbook.md, midjourney-shared-account-monetization-playbook.md
