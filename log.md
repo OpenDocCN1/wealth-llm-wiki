@@ -929,3 +929,4 @@
 ## [2026-11-15] ingest | 20230627_109_derep -> xiaohongshu-matrix-heatmap-classification.md, private-domain-high-ticket-conversion-sop.md, content-operation-team-management-system.md
 ## [2026-11-15] ingest | 20230627_110_derep -> xiaohongshu-zero-inventory-store-startup.md
 ## [2026-11-15] ingest | 20230627_111_derep -> sanjin-xiaohongshu-allin-feishu-archive.md, xiaohongshu-private-message-diversion-playbook.md
+## [2026-11-15] ingest | 20230627_112_derep -> small-voyage-newbie-single-project-playbook.md, xiaohongshu-operation-playbook.md, xiaohongshu-account-weight-cultivation.md
