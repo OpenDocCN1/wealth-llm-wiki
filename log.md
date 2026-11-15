@@ -975,3 +975,4 @@
 ## [2026-11-15] ingest | 20230711_019_derep -> ai-private-deployment-enterprise-case.md, private-llm-enterprise-kb-feishu-archive.md
 ## [2026-11-15] ingest | 20230711_020_derep -> qiao-bangzhu-aigc-three-swords-monetization-feishu-archive.md
 ## [2026-11-15] ingest | 20230711_021_derep -> (无沉淀)
+## [2026-11-15] ingest | 20230711_022_derep -> wechat-official-account-traffic-playbook.md
