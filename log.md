@@ -973,3 +973,4 @@
 ## [2026-11-15] ingest | 20230711_017_derep -> laowang-ai-painting-monetization-feishu-archive.md
 ## [2026-11-15] ingest | 20230711_018_derep -> douyin-ai-blogger-wechat-scraping-feishu-archive.md, chatgpt-assisted-crawler-workflow.md, douyin-wechat-id-extraction-auto-add-playbook.md
 ## [2026-11-15] ingest | 20230711_019_derep -> ai-private-deployment-enterprise-case.md, private-llm-enterprise-kb-feishu-archive.md
+## [2026-11-15] ingest | 20230711_020_derep -> qiao-bangzhu-aigc-three-swords-monetization-feishu-archive.md
