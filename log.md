@@ -920,3 +920,4 @@
 ## [2026-11-15] ingest | 20230627_100_derep -> wechat-channels-wenyiwen-traffic-playbook.md
 ## [2026-11-15] ingest | 20230627_101_derep -> anonymous-letter-sms-monetization.md, anonymous-letter-2023-review-feishu-archive.md
 ## [2026-11-15] ingest | 20230627_102_derep -> wechat-channels-wenyiwen-traffic-playbook.md
+## [2026-11-15] ingest | 20230627_103_derep -> douyin-yuque-4-articles-archive.md
