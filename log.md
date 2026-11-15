@@ -931,3 +931,4 @@
 ## [2026-11-15] ingest | 20230627_111_derep -> sanjin-xiaohongshu-allin-feishu-archive.md, xiaohongshu-private-message-diversion-playbook.md
 ## [2026-11-15] ingest | 20230627_112_derep -> small-voyage-newbie-single-project-playbook.md, xiaohongshu-operation-playbook.md, xiaohongshu-account-weight-cultivation.md
 ## [2026-11-15] ingest | 20230627_113_derep -> xiaohongshu-niche-high-ticket-lead-lpang.md
+## [2026-11-15] ingest | 20230627_114_derep -> xianyu-no-inventory-advanced-matrix-playbook.md, xianyu-no-inventory-zero-to-one.md, xianyu-laomeng-universal-quickstart-methodology.md
