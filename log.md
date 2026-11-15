@@ -905,3 +905,4 @@
 ## [2026-11-15] ingest | 20230627_085_derep -> guest-qa-yuque-pending-source-archive.md
 ## [2026-11-15] ingest | 20230627_086_derep -> local-information-gap-private-domain-monetization.md
 ## [2026-11-15] ingest | 20230627_087_derep -> private-domain-existing-contact-reactivation.md, private-domain-flash-group-live-conversion-playbook.md
+## [2026-11-15] ingest | 20230627_088_derep -> traffic-side-business-priority.md, non-standard-product-lead-handoff-playbook.md
