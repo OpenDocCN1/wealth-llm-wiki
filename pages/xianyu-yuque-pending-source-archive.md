@@ -13,7 +13,7 @@ tags:
 - 闲鱼
 - agent-engineering
 date: 2025-08-15
-updated: '2026-11-14'
+updated: '2026-11-15'
 ---
 
 ## 概况
@@ -23,6 +23,7 @@ updated: '2026-11-14'
 ## 入口地址
 
 - 语雀合集链接：`https://www.yuque.com/for_lazy/xianyu`（原收藏夹入口，具体文章标题与数量以合集页为准）
+- 备用直达链接：`https://www.yuque.com/for_lazy/thfiu8/xozklg3kfmy2p6gb`（归档文章中记录的具体文档地址）
 
 ## 登记说明
 
@@ -56,7 +57,8 @@ updated: '2026-11-14'
 ## 更新记录
 
 - 2025-08-15：新建空壳登记页，固化合集入口与待补读状态
+- 2026-11-14：补全备用直达链接，完善关联页面交叉引用
 
 ## 来源
 
-- [20230613_232_derep](../sources/20230613_232_derep.md)
+- [20230627_115_derep](../sources/20230627_115_derep.md)
