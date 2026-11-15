@@ -977,3 +977,4 @@
 ## [2026-11-15] ingest | 20230711_021_derep -> (无沉淀)
 ## [2026-11-15] ingest | 20230711_022_derep -> wechat-official-account-traffic-playbook.md
 ## [2026-11-15] ingest | 20230711_023_derep -> lingxin-queen-number-private-domain-feishu-archive.md, lingxin-queen-number-precise-conversion-case.md
+## [2026-11-15] ingest | 20230711_024_derep -> xiaolu-moments-monetization-6modules-playbook.md
