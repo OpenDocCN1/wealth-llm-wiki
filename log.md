@@ -926,3 +926,4 @@
 ## [2026-11-15] ingest | 20230627_106_derep -> douyin-seo-forecast-keyword-guide-archive.md
 ## [2026-11-15] ingest | 20230627_107_derep -> douyin-enterprise-account-matrix-playbook.md, douyin-enterprise-account-matrix-feishu-archive.md, douyin-employee-account-matrix-playbook.md
 ## [2026-11-15] ingest | 20230627_108_derep -> book-yuque-pending-source-archive.md
+## [2026-11-15] ingest | 20230627_109_derep -> xiaohongshu-matrix-heatmap-classification.md, private-domain-high-ticket-conversion-sop.md, content-operation-team-management-system.md
