@@ -901,3 +901,4 @@
 ## [2026-11-15] ingest | 20230627_081_derep -> business-opportunity-intelligence-mining.md, mufeng-demand-discovery-feishu-archive.md, playbook-filter-by-personal-fit.md
 ## [2026-11-15] ingest | 20230627_082_derep -> three-tier-effort-allocation.md, time-management-principles-and-practice.md
 ## [2026-11-15] ingest | 20230627_083_derep -> knowledge-planet-fengxiangbiao-push-bot-case.md, fengxiangbiao-crowding-and-co-creation.md
+## [2026-11-15] ingest | 20230627_084_derep -> niche-selection-traffic-customer-value-filter.md, playbook-filter-by-personal-fit.md, traffic-side-business-priority.md
