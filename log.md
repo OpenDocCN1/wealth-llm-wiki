@@ -1003,3 +1003,4 @@
 ## [2026-11-15] ingest | 20230711_047_derep -> xianyu-dunhao-blue-ocean-keyword-feishu-archive.md
 ## [2026-11-15] ingest | 20230711_048_derep -> offline-physical-pending-source-archive.md
 ## [2026-11-15] ingest | 20230711_049_derep -> physical-store-local-short-video-playbook.md
+## [2026-11-15] ingest | 20230711_050_derep -> medical-aesthetics-channel-agent-playbook.md, beauty-salon-medical-aesthetics-partnership.md
