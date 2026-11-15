@@ -1008,3 +1008,4 @@
 ## [2026-11-15] ingest | 20230711_052_derep -> ai-assisted-store-exploration-turnaround.md, physical-store-acquisition-ten-rules.md, local-life-matrix-account-operation.md
 ## [2026-11-16] ingest | 20230711_053_derep -> instore-conversion-and-entry-rate.md, retail-preopening-due-diligence.md
 ## [2026-11-16] ingest | 20230711_054_derep -> overseas-projects-three-articles-archive.md
+## [2026-11-16] ingest | 20230711_055_derep -> instagram-facebook-cross-border-private-domain-playbook.md, markberg-facebook-cross-border-feishu-archive.md
