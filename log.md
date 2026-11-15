@@ -1001,3 +1001,4 @@
 ## [2026-11-15] ingest | 20230711_045_derep -> second-hand-laptop-business-playbook.md
 ## [2026-11-15] ingest | 20230711_046_derep -> xianyu-secondhand-book-laoqu-zero-to-one-feishu-archive.md, xianyu-secondhand-book-automation-development.md, fenglan-xianyu-secondhand-book-automation-feishu-archive.md
 ## [2026-11-15] ingest | 20230711_047_derep -> xianyu-dunhao-blue-ocean-keyword-feishu-archive.md
+## [2026-11-15] ingest | 20230711_048_derep -> offline-physical-pending-source-archive.md
