@@ -987,3 +987,4 @@
 ## [2026-11-15] ingest | 20230711_031_derep -> douyin-weixiao-product-promotion-feishu-archive.md
 ## [2026-11-15] ingest | 20230711_032_derep -> douyin-yangsheng-maojia-feishu-archive.md
 ## [2026-11-15] ingest | 20230711_033_derep -> douyin-book-short-video-paid-traffic-playbook.md, xiaofeng-douyin-booklist-suixin-tui-feishu-archive.md
+## [2026-11-15] ingest | 20230711_034_derep -> douyin-video-downloader-chrome-extension-case.md
