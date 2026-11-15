@@ -959,3 +959,4 @@
 ## [2026-11-15] ingest | 20230711_003_derep -> xiebuyuan-xiaohongshu-matrix-case.md
 ## [2026-11-15] ingest | 20230711_004_derep -> content-creation-transferable-meta-skill.md, english-parenting-booklist-account-playbook.md, beginner-to-mentor-growth-loop.md
 ## [2026-11-15] ingest | 20230711_005_derep -> ai-era-judgment-force-core-competency.md, ai-questioning-six-level-framework.md, action-methodology-resonance-framework.md
+## [2026-11-15] ingest | 20230711_006_derep -> action-methodology-resonance-framework.md, social-rules-transcendence-framework.md
