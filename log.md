@@ -895,3 +895,4 @@
 ## [2026-11-15] ingest | 20230627_075_derep -> money-cognition-distilled-list.md, ruin-risk-management-playbook.md, action-methodology-resonance-framework.md
 ## [2026-11-15] ingest | 20230627_076_derep -> early-chinese-wangzhuan-emu-origin-story.md
 ## [2026-11-15] ingest | 20230627_077_derep -> longge-service-account-novice-entry.md, voyage-success-four-factors-framework.md, action-methodology-resonance-framework.md
+## [2026-11-15] ingest | 20230627_078_derep -> longge-club-community-values-culture.md, longge-club-four-module-gamified-system.md
