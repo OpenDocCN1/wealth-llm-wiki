@@ -1005,3 +1005,4 @@
 ## [2026-11-15] ingest | 20230711_049_derep -> physical-store-local-short-video-playbook.md
 ## [2026-11-15] ingest | 20230711_050_derep -> medical-aesthetics-channel-agent-playbook.md, beauty-salon-medical-aesthetics-partnership.md
 ## [2026-11-15] ingest | 20230711_051_derep -> restaurant-franchise-scam-playbook.md, retail-preopening-due-diligence.md, business-model-canvas-project-breakdown.md
+## [2026-11-15] ingest | 20230711_052_derep -> ai-assisted-store-exploration-turnaround.md, physical-store-acquisition-ten-rules.md, local-life-matrix-account-operation.md
