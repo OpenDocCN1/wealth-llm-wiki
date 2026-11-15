@@ -966,3 +966,4 @@
 ## [2026-11-15] ingest | 20230711_010_derep -> libai-3000-to-3m-money-mindsets.md, earning-capability-internalization.md
 ## [2026-11-15] ingest | 20230711_011_derep -> money-skills-yuque-pending-source-archive.md
 ## [2026-11-15] ingest | 20230711_012_derep -> beginner-blue-ocean-product-selection-framework.md
+## [2026-11-15] ingest | 20230711_013_derep -> ai-avatar-creation-tutorial-feishu-archive.md, ai-avatar-customization-monetization-playbook.md
