@@ -999,3 +999,4 @@
 ## [2026-11-15] ingest | 20230711_043_derep -> xianyu-yuque-pending-source-archive.md
 ## [2026-11-15] ingest | 20230711_044_derep -> xianyu-mingge-secondhand-book-automation-feishu-archive.md, xianyu-secondhand-book-automation-development.md
 ## [2026-11-15] ingest | 20230711_045_derep -> second-hand-laptop-business-playbook.md
+## [2026-11-15] ingest | 20230711_046_derep -> xianyu-secondhand-book-laoqu-zero-to-one-feishu-archive.md, xianyu-secondhand-book-automation-development.md, fenglan-xianyu-secondhand-book-automation-feishu-archive.md
