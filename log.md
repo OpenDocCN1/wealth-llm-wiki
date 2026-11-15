@@ -1031,3 +1031,4 @@
 ## [2026-11-16] ingest | 20230711_075_derep -> douyin-search-seo-playbook.md, hanghai-douyin-search-seo-case.md, douyin-seo-forecast-keyword-guide-archive.md
 ## [2026-11-16] ingest | 20230711_076_derep -> douyin-search-seo-playbook.md, douyin-keyword-roi-business-discovery.md
 ## [2026-11-16] ingest | 20230711_077_derep -> douyin-search-seo-playbook.md
+## [2026-11-16] ingest | 20230711_078_derep -> group-sale-launch-playbook.md, private-domain-flash-group-live-conversion-playbook.md
