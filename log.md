@@ -1067,3 +1067,4 @@
 ## [2026-11-16] ingest | 20230711_111_derep -> xiaohongshu-operation-playbook.md
 ## [2026-11-16] ingest | 20230711_112_derep -> xiaohongshu-no-inventory-full-loop-playbook.md, xiaohongshu-no-inventory-supply-chain-playbook.md, xiaohongshu-operation-playbook.md
 ## [2026-11-16] ingest | 20230711_113_derep -> xiaohongshu-operation-playbook.md, xiaohongshu-no-inventory-full-loop-playbook.md
+## [2026-11-16] ingest | 20230711_114_derep -> xiaohongshu-monetization-pitfalls.md, xiaohongshu-monetization-quadrant-and-cases.md
