@@ -1150,3 +1150,4 @@
 ## [2026-11-17] ingest | 20230718_056_derep -> youtube-monetization-8methods-feishu-archive.md
 ## [2026-11-17] ingest | 20230718_057_derep -> data-thinking-methodology-enterprise-digital-transformation.md
 ## [2026-11-17] ingest | 20230718_058_derep -> other-yuque-fourth-pending-source-archive.md
+## [2026-11-17] ingest | 20230718_059_derep -> kuaishou-commercial-order-video-live-playbook.md, kuaishou-magnet-star-monetization-playbook.md, action-methodology-resonance-framework.md
