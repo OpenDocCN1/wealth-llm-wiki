@@ -1103,3 +1103,4 @@
 ## [2026-11-16] ingest | 20230718_009_derep -> solopreneur-one-person-company-playbook.md, playbook-filter-by-personal-fit.md, entrepreneur-inner-game-and-confidence.md
 ## [2026-11-16] ingest | 20230718_010_derep -> tarde-imitation-laws-combinatorial-innovation.md
 ## [2026-11-16] ingest | 20230718_011_derep -> xiaohongshu-working-mom-voyage-feishu-archive.md, small-voyage-newbie-single-project-playbook.md
+## [2026-11-16] ingest | 20230718_012_derep -> jigou-zongdu-kuaishou-douyin-cold-start-feishu-archive.md
