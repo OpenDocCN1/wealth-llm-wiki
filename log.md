@@ -1123,3 +1123,4 @@
 ## [2026-11-16] ingest | 20230718_029_derep -> private-domain-course-selling-song-teacher-case.md, private-domain-high-ticket-conversion-sop.md, song-teacher-private-domain-course-feishu-archive.md
 ## [2026-11-16] ingest | 20230718_030_derep -> voyage-success-four-factors-framework.md, fengxiangbiao-crowding-and-co-creation.md, video-account-single-product-live-playbook.md
 ## [2026-11-16] ingest | 20230718_031_derep -> paid-observation-group-playbook.md, friends-circle-auto-conversion-system.md
+## [2026-11-16] ingest | 20230718_032_derep -> video-account-single-product-live-playbook.md, video-account-yuque-disposable-live-source-archive.md
