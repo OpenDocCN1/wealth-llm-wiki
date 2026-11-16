@@ -1147,3 +1147,4 @@
 ## [2026-11-16] ingest | 20230718_053_derep -> static-water-100k-serial-case-archive.md
 ## [2026-11-16] ingest | 20230718_054_derep -> southeast-asia-cross-border-evolution-playbook.md, southeast-asia-premium-seller-operations.md, tiktok-shop-southeast-asia-content-brand-playbook.md
 ## [2026-11-17] ingest | 20230718_055_derep -> tiktok-entertainment-live-monetization-playbook.md, tiktok-wild-guild-operation-model.md, tiktok-entertainment-live-to-private-domain-loop.md
+## [2026-11-17] ingest | 20230718_056_derep -> youtube-monetization-8methods-feishu-archive.md
