@@ -1104,3 +1104,4 @@
 ## [2026-11-16] ingest | 20230718_010_derep -> tarde-imitation-laws-combinatorial-innovation.md
 ## [2026-11-16] ingest | 20230718_011_derep -> xiaohongshu-working-mom-voyage-feishu-archive.md, small-voyage-newbie-single-project-playbook.md
 ## [2026-11-16] ingest | 20230718_012_derep -> jigou-zongdu-kuaishou-douyin-cold-start-feishu-archive.md
+## [2026-11-16] ingest | 20230718_013_derep -> money-skills-yuque-pending-source-archive.md
