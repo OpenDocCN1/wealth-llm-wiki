@@ -1183,3 +1183,4 @@
 ## [2026-11-17] ingest | 20230718_089_derep -> liu-run-business-methodology.md, business-model-design-10m-scale.md, daily-writing-compounding-system.md
 ## [2026-11-17] ingest | 20230718_090_derep -> money-mindset-8articles-yuque-pending-source-archive.md
 ## [2026-11-17] ingest | 20230718_091_derep -> gaokao-369-to-qs19-reversal-case.md, dadao-study-abroad-feishu-archive.md
+## [2026-11-17] ingest | 20230718_092_derep -> execution-over-ideas.md
