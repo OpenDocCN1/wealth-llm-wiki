@@ -1127,3 +1127,4 @@
 ## [2026-11-16] ingest | 20230718_033_derep -> private-domain-consumer-psychology-framework.md, private-domain-high-ticket-conversion-sop.md, friends-circle-auto-conversion-system.md
 ## [2026-11-16] ingest | 20230718_034_derep -> xiaohongshu-yuque-9papers-collection-archive.md
 ## [2026-11-16] ingest | 20230718_035_derep -> xiaohongshu-private-message-diversion-playbook.md, sanjin-xiaohongshu-allin-feishu-archive.md
+## [2026-11-16] ingest | 20230718_036_derep -> xiaohongshu-sumu-one-year-no-inventory-feishu-archive.md, xiaohongshu-no-inventory-full-loop-playbook.md
