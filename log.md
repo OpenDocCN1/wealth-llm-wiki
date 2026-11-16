@@ -1145,3 +1145,4 @@
 ## [2026-11-16] ingest | 20230718_051_derep -> xianyu-no-inventory-zero-to-one.md, xianyu-listing-eight-elements.md, xianyu-beginner-product-selection.md
 ## [2026-11-16] ingest | 20230718_052_derep -> overseas-projects-5-articles-yuque-pending-source-archive.md
 ## [2026-11-16] ingest | 20230718_053_derep -> static-water-100k-serial-case-archive.md
+## [2026-11-16] ingest | 20230718_054_derep -> southeast-asia-cross-border-evolution-playbook.md, southeast-asia-premium-seller-operations.md, tiktok-shop-southeast-asia-content-brand-playbook.md
