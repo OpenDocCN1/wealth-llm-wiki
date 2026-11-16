@@ -1077,3 +1077,4 @@
 ## [2026-11-16] ingest | 20230711_121_derep -> tiktok-ai-storytelling-playbook.md, d-id-image-digital-human-playbook.md
 ## [2026-11-16] ingest | 20230711_122_derep -> instagram-facebook-cross-border-private-domain-playbook.md, instagram-facebook-private-domain-2000usd-feishu-archive.md
 ## [2026-11-16] ingest | 20230711_123_derep -> google-ads-account-suspension-appeal-playbook.md
+## [2026-11-16] ingest | 20230711_124_derep -> other-yuque-sixth-pending-source-archive.md
