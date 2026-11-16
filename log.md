@@ -1115,3 +1115,5 @@
 ## [2026-11-16] ingest | 20230718_021_derep -> ai-instruction-engineering-commercialization.md, xiaohongshu-chatgpt-prompt-template-playbook.md, community-contribution-to-trust-and-income.md
 ## [2026-11-16] ingest | 20230718_022_derep -> lishusheng-prompt-engineering-classification-feishu-archive.md, ai-instruction-engineering-commercialization.md
 ## [2026-11-16] ingest | 20230718_023_derep -> multi-agent-mental-model-router.md, chatgpt-role-instruction-framework.md, focused-single-point-ai-workbench.md
+## [2026-11-16] ingest | 20230718_024_derep -> chatgpt-assisted-ai-drawing-guide.md
+## [2026-11-16] ingest | 20230718_025_derep -> video-account-yuque-8-articles-archive.md
