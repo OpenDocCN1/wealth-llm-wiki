@@ -1078,3 +1078,4 @@
 ## [2026-11-16] ingest | 20230711_122_derep -> instagram-facebook-cross-border-private-domain-playbook.md, instagram-facebook-private-domain-2000usd-feishu-archive.md
 ## [2026-11-16] ingest | 20230711_123_derep -> google-ads-account-suspension-appeal-playbook.md
 ## [2026-11-16] ingest | 20230711_124_derep -> other-yuque-sixth-pending-source-archive.md
+## [2026-11-16] ingest | 20230711_125_derep -> xiaohongshu-32w-knowledge-account-momanshi-feishu-archive.md, personal-ip-trust-monetization-principles.md
