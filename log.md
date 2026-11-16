@@ -1112,3 +1112,4 @@
 ## [2026-11-16] ingest | 20230718_018_derep -> career-progression-four-layers.md, xiaobao-career-positioning-feishu-archive.md
 ## [2026-11-16] ingest | 20230718_019_derep -> ai-5articles-yuque-pending-source-archive.md
 ## [2026-11-16] ingest | 20230718_020_derep -> ai-content-factory-rpa-ai-playbook.md, chen-sicheng-ai-ecommerce-new-media-feishu-archive.md
+## [2026-11-16] ingest | 20230718_021_derep -> ai-instruction-engineering-commercialization.md, xiaohongshu-chatgpt-prompt-template-playbook.md, community-contribution-to-trust-and-income.md
