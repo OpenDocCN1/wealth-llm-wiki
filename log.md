@@ -1092,3 +1092,4 @@
 ## [2026-11-16] ingest | 20230711_136_derep -> stable-diffusion-advanced-practical-guide.md, stable-diffusion-beginner-guide.md, sd-voyage-monetization-case-studies.md
 ## [2026-11-16] ingest | 20230711_137_derep -> douyin-search-seo-playbook.md
 ## [2026-11-16] ingest | 20230718_000_derep -> longge-weekly-report-archive.md
+## [2026-11-16] ingest | 20230718_001_derep -> longge-weekly-report-archive.md
