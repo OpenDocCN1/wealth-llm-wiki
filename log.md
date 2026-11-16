@@ -1044,3 +1044,4 @@
 ## [2026-11-16] ingest | 20230711_088_derep -> money-as-helping-others-value-exchange.md, community-contribution-to-trust-and-income.md, private-domain-existing-contact-reactivation.md
 ## [2026-11-16] ingest | 20230711_089_derep -> yuque-money-mindset-three-pillars.md, money-mindset-three-hearts.md
 ## [2026-11-16] ingest | 20230711_090_derep -> fanfan-newbie-30x-ticket-feishu-archive.md, fanfan-money-circle-newbie-30x-roi-case.md
+## [2026-11-16] ingest | 20230711_091_derep -> action-methodology-resonance-framework.md, daily-writing-compounding-system.md, long-term-presistence-credibility.md
