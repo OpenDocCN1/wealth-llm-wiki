@@ -1,8 +1,8 @@
 ---
 title: Stable Diffusion 进阶玩法与商业落地实战指南
-description: 整合吴东子 ControlNet 15 模型全测评深度实操，补全部署教程、素材采集、5 大商业落地玩法（动漫转写实、真人转动漫、姿态表情精控、线稿上色、主角一致性）及整合包下载入口，强化
-  SD 进阶商业化能力图谱；新增航海分享实战变现案例（帆布袋/头像/四维彩超/历史人物还原）、ControlNet 预处理器中文本地化技巧、CivitAI 模型与
-  LoRA 推荐库、抠图工具链对接实物变现完整流程
+description: 整合吴东子 ControlNet 15 模型全测评深度实操，补全部署教程、素材采集、6 大商业落地玩法（动漫转写实、真人转动漫、姿态表情精控、线稿上色、主角一致性、AI
+  创意字）及整合包下载入口，强化 SD 进阶商业化能力图谱；新增航海分享实战变现案例（帆布袋/头像/四维彩超/历史人物还原）、ControlNet 预处理器中文本地化技巧、CivitAI
+  模型与 LoRA 推荐库、抠图工具链对接实物变现完整流程
 category: agent-engineering
 tags:
 - Stable Diffusion
@@ -20,8 +20,13 @@ tags:
 - 变现案例
 - 预处理器本地化
 - 抠图工具链
+- AI创意字
+- 光影字
+- 镶嵌字
+- 隐形字
+- 海报字
 date: 2025-01-15
-updated: '2026-11-16'
+updated: '2026-11-17'
 ---
 
 ## 概览
@@ -30,6 +35,7 @@ updated: '2026-11-16'
 
 > **来源说明**：完整图文版与详细操作截图见飞书文档：[https://wx65rrreyex.feishu.cn/docx/SQ8JdLEmroom9WxGtgScIfyinTg](https://wx65rrreyex.feishu.cn/docx/SQ8JdLEmroom9WxGtgScIfyinTg)  
 > 吴东子 ControlNet 15 模型全测评原文归档：[https://ry5hwpuf7b.feishu.cn/docx/NeqIdWC9PovqQ6xruAJcErqHnxc](https://ry5hwpuf7b.feishu.cn/docx/NeqIdWC9PovqQ6xruAJcErqHnxc)  
+> 吴东子 AI 创意字完整拆解课归档：[https://ry5hwpuf7b.feishu.cn/docx/VfbzdxsF6orYgSxE7tXcRWyMnBf](https://ry5hwpuf7b.feishu.cn/docx/VfbzdxsF6orYgSxE7tXcRWyMnBf)  
 > 航海分享实战案例来源：大刘《SD 工具的实操方法和案例应用分享》2023-06-28  
 > 文中「CN」统指 **ControlNet** 插件；第 6-3 节商业落地的换模特、换背景实现均依赖 ControlNet；**LoRA 模型目前不可商用**，落地前务必确认授权边界。
 
@@ -46,17 +52,17 @@ updated: '2026-11-16'
 | **迭代速度** | 秒级出图，支持批量、流水线自动化 | 受队列限制，批量需开多账号或用第三方工具 |
 | **商用风险** | 模型权重开源（SD1.5/SDXL），但衍生 LoRA/Checkpoint 版权复杂 | 官方声明付费用户拥有商用权，但不提供模型资产所有权 |
 | **学习曲线** | 陡峭：需懂参数、插件、模型管理、显存优化 | 平缓：自然语言 Prompt 即可上手 |
-| **适用场景** | **标准化、可复现、需精准控制的商业流水线**（电商模特、建筑渲染、IP 角色一致性） | **探索期、灵感期、非标准化创意输出**（概念图、插画、情绪板） |
+| **适用场景** | **标准化、可复现、需精准控制的商业流水线**（电商模特、建筑渲染、IP 角色一致性、AI 创意字） | **探索期、灵感期、非标准化创意输出**（概念图、插画、情绪板） |
 
-> **关键判断**：SD 不是 MJ 的「平替」，而是**工业级生产工具**与**创意探索工具**的分野。商业落地若需「同一模特换 50 套服装、同一场景换 20 个角度、同一姿态生成 100 张一致性角色」，SD + ControlNet 是唯一可规模化的方案。参见 [[midjourney-operation-manual]]、[[ai-ecommerce-mj-model-production]]。
+> **关键判断**：SD 不是 MJ 的「平替」，而是**工业级生产工具**与**创意探索工具**的分野。商业落地若需「同一模特换 50 套服装、同一场景换 20 个角度、同一姿态生成 100 张一致性角色、文字融入光影/纹理/场景中形成创意海报」，SD + ControlNet 是唯一可规模化的方案。参见 [[midjourney-operation-manual]]、[[ai-ecommerce-mj-model-production]]。
 
 ### 两个月学习曲线的关键拐点
 
 | 阶段 | 核心任务 | 产出物 | 耗时参考 |
 |------|----------|--------|----------|
 | **入门（Week 1-2）** | 本地部署/WebUI 操作、基础参数、Prompt 语法、常用模型下载 | 能跑通 txt2img/img2img，出可用图 | 20-30h |
-| **进阶（Week 3-6）** | **ControlNet 全系列用法**、**LoRA 训练/推理**、Inpaint/Outpaint、ControlNet+LoRA 组合、X/Y/Z Plot 批量对比 | 掌握「姿态锁定、构图锁定、线稿上色、深度引导」等核心控制能力 | 60-80h |
-| **落地（Week 7-8）** | 真实商业项目拆解：电商换模特、换背景、IP 角色一致性、批量出图流水线、质检 SOP | 产出可交付的标准化工作流文档、素材包、参数模板 | 40-60h |
+| **进阶（Week 3-6）** | **ControlNet 全系列用法**、**LoRA 训练/推理**、Inpaint/Outpaint、ControlNet+LoRA 组合、X/Y/Z Plot 批量对比 | 掌握「姿态锁定、构图锁定、线稿上色、深度引导、文字融合」等核心控制能力 | 60-80h |
+| **落地（Week 7-8）** | 真实商业项目拆解：电商换模特、换背景、IP 角色一致性、批量出图流水线、质检 SOP、AI 创意字定制 | 产出可交付的标准化工作流文档、素材包、参数模板 | 40-60h |
 
 > **避坑提示**：不要试图一次性学全所有插件。**ControlNet 15 种预处理器只需精通 5-6 种**（OpenPose、Canny、Depth、Lineart、Tile、MLSD）即可覆盖 90% 商业场景。参见 [[stable-diffusion-beginner-guide]]、[[stable-diffusion-lora-finetuning-playbook]]。
 
@@ -64,27 +70,27 @@ updated: '2026-11-16'
 
 ## 二、ControlNet 15 模型全景图与部署教程
 
-### 个模型分类速查表（吴东子实测整理）
+### 模型分类速查表（吴东子实测整理）
 
 | 类别 | 模型/预处理器 | 核心能力 | 典型输入素材 | 商业落地场景 | 难度 |
 |------|--------------|----------|--------------|--------------|------|
 | **姿态/人体** | **OpenPose** | 骨骼关键点提取，精准控制姿态、手势、面部 | 人体图/视频帧 | 换模特保持姿态、动作规范化生成、模特动作迁移 | ⭐⭐ |
 | | **OpenPose_Full** | 含面部+手部关键点的完整版 | 人体特写 | 精细表情/手势控制、证件照姿态标准化 | ⭐⭐ |
 | | **DW_OpenPose** | 更精准的手部/面部检测 | 高清人像 | 手部动作还原、微表情捕捉 | ⭐⭐⭐ |
-| **结构/边缘** | **Canny** | 边缘结构保持，线稿上色、草图转实图 | 线稿/边缘图/实拍图 | 产品线稿渲染、建筑草图出图、Logo 矢量化 | ⭐ |
-| | **Lineart / Lineart_anime** | 更细腻线条提取，动漫/插画风友好 | 手绘线稿/漫画分镜 | 漫画分镜上色、插画线稿着色、IP 角色线稿批量上色 | ⭐⭐ |
-| | **MLSD** | 直线结构检测，室内/建筑线条敏感 | 室内照片/建筑图 | 室内设计结构保持、建筑线条提取 | ⭐⭐ |
-| **深度/空间** | **Depth / Depth_Anything** | 空间结构/景深保持，换背景不塌陷 | 实拍图/3D渲染图 | 换背景保持空间关系、室内设计换风格、产品放新场景 | ⭐⭐ |
+| **结构/边缘** | **Canny** | 边缘结构保持，线稿上色、草图转实图 | 线稿/边缘图/实拍图 | 产品线稿渲染、建筑草图出图、Logo 矢量化、**隐形字边缘控制** | ⭐ |
+| | **Lineart / Lineart_anime** | 更细腻线条提取，动漫/插画风友好 | 手绘线稿/漫画分镜 | 漫画分镜上色、插画线稿着色、IP 角色线稿批量上色、**海报字线条控制** | ⭐⭐ |
+| | **MLSD** | 直线结构检测，室内/建筑线条敏感 | 室内照片/建筑图 | 室内设计结构保持、建筑线条提取、**镶嵌字几何结构控制** | ⭐⭐ |
+| **深度/空间** | **Depth / Depth_Anything** | 空间结构/景深保持，换背景不塌陷 | 实拍图/3D渲染图 | 换背景保持空间关系、室内设计换风格、产品放新场景、**光影字立体感控制** | ⭐⭐ |
 | | **Normal_Map** | 法线贴图，表面几何细节 | 3D模型渲染/实拍 | 材质细节保持、浮雕/纹理生成 | ⭐⭐⭐ |
 | | **Seg / Seg_UFADE20K** | 语义分割，区域级控制 | 实拍图 | 区域替换、局部重绘、分区域换装 | ⭐⭐ |
-| **特殊控制** | **Tile** | 局部细节增强、高清修复、放大重绘 | 低分辨率图/需放大图 | 电商主图 4K 放大、局部重绘修复、细节补全 | ⭐ |
-| | **Inpaint** | 重绘区域蒙版控制 | 蒙版图 | 局部修改、去水印、物体移除、换装局部 | ⭐⭐ |
-| | **IP-Adapter / Reference_Only** | 图像风格/特征注入（非官方 CN，常配合） | 参考风格图/人脸图 | 风格迁移、人脸身份保持、服装纹理注入 | ⭐⭐ |
+| **特殊控制** | **Tile** | 局部细节增强、高清修复、放大重绘 | 低分辨率图/需放大图 | 电商主图 4K 放大、局部重绘修复、细节补全、**创意字高清放大** | ⭐ |
+| | **Inpaint** | 重绘区域蒙版控制 | 蒙版图 | 局部修改、去水印、物体移除、换装局部、**创意字局部微调** | ⭐⭐ |
+| | **IP-Adapter / Reference_Only** | 图像风格/特征注入（非官方 CN，常配合） | 参考风格图/人脸图 | 风格迁移、人脸身份保持、服装纹理注入、**创意字风格一致性** | ⭐⭐ |
 | | **Shuffle** | 打乱图像特征重组 | 任意图像 | 创意变体生成、灵感探索 | ⭐⭐⭐ |
 | | **T2I_Adapter** | 轻量级适配器，多条件融合 | 多类型条件图 | 多控制条件并行、移动端部署 | ⭐⭐⭐ |
 | | **QR_Code / QR_Code_Monster** | 二维码结构保持生成艺术二维码 | 二维码图 | 品牌营销艺术二维码、可扫码海报 | ⭐⭐ |
 
-> **实战口诀**：**「姿态用 OpenPose，结构用 Canny/Depth/MLSD，线稿用 Lineart，分割用 Seg，放大用 Tile，局部用 Inpaint，风格用 IP-Adapter，二维码用 QR_Code」**——按需求选预处理器，而非全开。
+> **实战口诀**：**「姿态用 OpenPose，结构用 Canny/Depth/MLSD，线稿用 Lineart，分割用 Seg，放大用 Tile，局部用 Inpaint，风格用 IP-Adapter，二维码用 QR_Code，创意字用 Depth+Canny+Lineart+Tile 组合拳」**——按需求选预处理器，而非全开。
 
 ### 本地部署标准化流程（Windows + NVIDIA GPU）
 
@@ -141,8 +147,9 @@ updated: '2026-11-16'
 | **Inpaint** | 需修改区域蒙版（白=重绘，黑=保留） | 蒙版边缘羽化 5-10px、覆盖完整目标区域 | 蒙版与目标对齐、无多余区域 | Photoshop / `cv2.dilate` 自动扩展 |
 | **IP-Adapter / Ref** | 风格参考图/人脸参考图/服装细节图 | 单主体、光照标准、特征显著、分辨率≥512 | 特征可识别度高、无版权风险 | 人工精选 + 批量重命名 |
 | **QR_Code** | 标准二维码图（纠错级 H/最高） | 纯黑白、边距≥4 模块、版本≤10 | 扫码通过率 100%（多设备测试） | `qrcode` 库批量生成标准码 |
+| **创意字专用底图** | 文字矢量图/设计稿/手绘草图 | **纯黑文字透明底、边缘锐利、无描边、分辨率≥1024** | 文字识别度 100%、无断笔、笔画粗细均匀 | Illustrator/PS 导出 PNG、批量重命名脚本 |
 
-> **素材合规红线**：**全链路自查素材版权**——模特肖像需书面授权、产品图需品牌方授权、场景图优先自拍/购买版权/CC0/MJ 付费生成；**严禁**爬虫抓取 Pixiv/ArtStation/Instagram/小红书等平台图片作为训练或 ControlNet 输入素材。
+> **素材合规红线**：**全链路自查素材版权**——模特肖像需书面授权、产品图需品牌方授权、场景图优先自拍/购买版权/CC0/MJ 付费生成；**严禁**爬虫抓取 Pixiv/ArtStation/Instagram/小红书等平台图片作为训练或 ControlNet 输入素材。创意字底图文字部分建议使用**无版权字体**（思源黑体、站酷快乐体、得意黑等）或**自购商用字体授权**。
 
 ---
 
@@ -389,7 +396,7 @@ AI 生成图 → 抠图透明底 → 套版到产品模型图（PS/可画/即时
 
 ---
 
-## 九、5 大商业落地玩法实操（吴东子实测复现）
+## 九、6 大商业落地玩法实操（吴东子实测复现）
 
 ### 玩法 1：动漫风转写实真人（Anime → Photorealistic）
 
@@ -538,6 +545,286 @@ AI 生成图 → 抠图透明底 → 套版到产品模型图（PS/可画/即时
 
 ---
 
+### 玩法 6：AI 创意字商业化落地（第六大玩法——新增）
+
+> **核心来源**：吴东子《肝了整整七天！AI 创意字完整拆解课，光影字、隐形字、镶嵌字、海报字四种手法通透讲清！》2023-07-18  
+> **完整归档**：[https://ry5hwpuf7b.feishu.cn/docx/VfbzdxsF6orYgSxE7tXcRWyMnBf](https://ry5hwpuf7b.feishu.cn/docx/VfbzdxsF6orYgSxE7tXcRWyMnBf)  
+> **模型打包下载**：文末网盘地址含全部所需模型文件
+
+**核心方法论四步法**：
+```
+底图准备 → 主模型选择 → 关键词编写 → ControlNet 参数调优
+```
+
+四大形态覆盖**品牌视觉、广告海报、包装设计、IP 周边、社交媒体内容**等高客单商业场景，单条定制订单 200-2000 元，批量模板化产出可做素材站/订阅制变现。
+
+---
+
+#### 光影文字——用光影勾勒文字轮廓，自带立体质感与氛围感
+
+**适用场景**：品牌 Logo 升级、高端海报主视觉、新媒体封面图、灯光装置设计稿
+
+**核心 ControlNet 配置**：
+| 单元 | 预处理器 | 模型 | 权重 | 关键作用 |
+|------|----------|------|------|----------|
+| Unit 0 | **Depth / Depth_Anything** | `control_v11f1p_sd15_depth` | **1.0-1.2** | 文字立体深度、光影落点空间逻辑 |
+| Unit 1 | **Canny** | `control_v11p_sd15_canny` | **0.6-0.8** | 文字边缘轮廓硬度控制 |
+| Unit 2 | **Normal_Map**（可选） | `control_v11p_sd15_normalbae` | **0.4-0.6** | 表面材质细节、浮雕质感增强 |
+
+**底图制作标准**：
+- 纯黑文字透明底 PNG，分辨率 1024×1024 或 2048×2048
+- 字体推荐：无衬线粗体（思源黑体 Heavy、站酷快乐体、得意黑）
+- 笔画粗细均匀，避免极细笔画（<4px 易断），留白边距 ≥ 10% 画幅
+
+**核心提示词模板**：
+```
+正向：
+(masterpiece, best quality, ultra-detailed, 8k), 
+[材质关键词: volumetric lighting / neon glow / bioluminescence / caustics / god rays / rim light], 
+[环境关键词: dark studio / cyberpunk city / underwater / forest / cosmic space], 
+[文字形态: 3d typography / floating letters / carved stone / glass sculpture / metal forging], 
+cinematic composition, octane render, unreal engine 5, ray tracing, subsurface scattering
+
+负向：
+(worst quality:2, low quality:2, normal quality:2), flat, 2d, paper, cardboard, 
+blurry, low contrast, overexposed, underexposed, noise, grain, 
+watermark, text, logo, signature, username, bad anatomy, distorted letters
+```
+
+**关键参数**：
+- **Denoising**: 0.55-0.7（需重绘幅度产生光影，但保留文字骨架）
+- **CFG**: 7-9
+- **Steps**: 30-40
+- **Sampler**: DPM++ 2M Karras / Euler a
+- **Control Mode**: "Balanced" 或 "ControlNet is more important"
+- **Hires. Fix**: 2x 放大 + 4x-UltraSharp，Denoising 0.25
+
+**进阶技巧**：
+1. **多光源叠加**：Prompt 写 `multiple light sources, key light + fill light + rim light`
+2. **材质实验**：跑矩阵测试 `glass / liquid metal / marble / jade / ice / fire / hologram`
+3. **动态光影**：配合 AnimateDiff 生成呼吸光效/流动光纹短视频
+
+**变现路径**：
+- 单条定制：品牌方主视觉 500-2000 元/组（含 3-5 角度变体）
+- 模板订阅：光影字风格包（10+ 材质×5 环境）月费 99-299 元
+- 教程售卖：保姆级参数包 + 底图库 + 避坑指南 199-399 元
+
+---
+
+#### 镶嵌文字——将文字融入物体纹理/结构中，如木纹、石纹、金属、织物、植物脉络
+
+**适用场景**：包装设计（茶叶/酒/化妆品）、材质样板图、工业设计概念图、IP 联名周边
+
+**核心 ControlNet 配置**：
+| 单元 | 预处理器 | 模型 | 权重 | 关键作用 |
+|------|----------|------|------|----------|
+| Unit 0 | **MLSD** | `control_v11p_sd15_mlsd` | **1.0** | 几何结构线条、文字骨架几何化 |
+| Unit 1 | **Canny** | `control_v11p_sd15_canny` | **0.8** | 纹理边缘融合、材质过渡自然度 |
+| Unit 2 | **Depth** | `control_v11f1p_sd15_depth` | **0.6** | 凹凸起伏、层次厚度感 |
+| Unit 3 | **IP-Adapter / Reference_Only**（关键） | `ip-adapter-plus_sd15` | **0.7-0.9** | 注入目标材质风格（木纹/大理石/碳纤维/织物） |
+
+**底图制作标准**：
+- 文字矢量化导出 SVG → AI 中「拆分为网格/图案」或「混合工具」生成几何化线条骨架
+- 或直接用纯黑粗体文字，依赖 MLSD 提取几何结构
+- 推荐加入**基础几何图元**（圆角矩形、六边形、三角形网格）作为文字背板，增强结构感
+
+**核心提示词模板**：
+```
+正向：
+(masterpiece, best quality, 8k, ultra-realistic), 
+[材质关键词: wood grain / marble texture / brushed metal / carbon fiber / knitted fabric / leaf venation / cracked earth / circuit board], 
+[融合方式: inlaid / embedded / carved / etched / embossed / woven into], 
+[文字形态: geometric typography / structural letters / modular letters], 
+macro photography, product photography, 85mm lens, f/2.8, focus stacking, 
+subsurface scattering, displacement mapping, micro detail
+
+负向：
+(worst quality:2, low quality:2), flat, sticker, label, printed, 
+paper texture, low resolution, blurry, noise, 
+watermark, text, logo, signature, username, 
+floating, detached, separate, layer, overlay, photoshop
+```
+
+**关键参数**：
+- **Denoising**: 0.5-0.65（材质融合需自由度，结构锁定需控制）
+- **CFG**: 6-8
+- **Steps**: 30-35
+- **Control Mode**: Unit 0/1 "ControlNet is more important"，Unit 3 "Balanced"
+- **Hires. Fix**: 2x + 4x-UltraSharp，Denoising 0.2
+
+**进阶技巧**：
+1. **材质库建立**：收集 50+ 高清材质参考图（Poliigon / Quixel / 实拍），建立 IP-Adapter 材质索引库
+2. **多材质融合**：同一幅图不同文字用不同材质 → 分区域 Inpaint + 不同 Reference 图
+3. **可制造性验证**：输出图送 3D 建模/渲染验证 CNC/注塑/刺绣工艺可行性
+
+**变现路径**：
+- 包装设计单：单款 1000-5000 元（含 3 材质方案+展开图+工艺备注）
+- 材质字库订阅：20 材质×全字库 年费 2999 元/企业
+- 设计师工具包：预训练 ControlNet 模型+参数表+材质参考包 599 元
+
+---
+
+#### 隐形文字——文字隐藏在场景细节/纹理/光影中，近看是纹理远看是文字，或需特定角度/光线才可见
+
+**适用场景**：高端防伪设计、AR 交互海报、密室逃脱线索、品牌隐藏彩蛋、社交媒体互动内容
+
+**核心 ControlNet 配置**：
+| 单元 | 预处理器 | 模型 | 权重 | 关键作用 |
+|------|----------|------|------|----------|
+| Unit 0 | **Canny** | `control_v11p_sd15_canny` | **0.9-1.1** | 文字边缘融入背景纹理，边缘模糊度精控 |
+| Unit 1 | **Depth** | `control_v11f1p_sd15_depth` | **0.7-0.9** | 场景空间深度、文字在景深中的位置关系 |
+| Unit 2 | **Seg** | `control_v11p_sd15_seg` | **0.6-0.8** | 语义区域控制：文字仅出现在特定材质区域（如仅树叶/仅水面/仅墙面） |
+| Unit 3 | **Tile**（关键） | `control_v11f1e_sd15_tile` | **0.4-0.6** | 微观纹理细节注入，使文字与背景纹理频域一致 |
+
+**底图制作标准**：
+- **双层底图法**：
+  - Layer A：场景全景图（作为 img2img 基础图 + Depth/Seg 参考）
+  - Layer B：纯黑文字透明底（作为 Canny/Tile 参考），**文字透明度 15%-30% 叠加到 Layer A 上**生成融合底图
+- 文字字体：笔画简单、识别度高的无衬线体，**避免装饰性字体**
+- 文字大小：占画幅 15%-25%，过大易被识破，过小失去隐藏意义
+
+**核心提示词模板**：
+```
+正向：
+(masterpiece, best quality, 8k, photorealistic), 
+[场景描述: ancient forest / rainy street / textured wall / water surface / sand dunes / starry sky], 
+[隐藏方式: camouflaged in texture / visible only at angle / revealed by polarizer / visible in reflection / appears in shadow], 
+[文字状态: subtle / faint / ghosted / embedded in micro texture], 
+natural lighting, microscopic detail, high frequency texture, 
+frequency domain matching, perceptual invisibility
+
+负向：
+(worst quality:2, low quality:2), obvious, clear, readable, bold, 
+high contrast, outline, stroke, border, highlight, 
+watermark, text, logo, signature, username, 
+floating, separate layer, digital artifact, glitch
+```
+
+**关键参数**：
+- **Denoising**: 0.65-0.8（需较大重绘幅度让文字「消融」进纹理）
+- **CFG**: 5-7（较低 CFG 减少模型强行生成清晰文字的倾向）
+- **Steps**: 35-45
+- **Control Mode**: "My prompt is more important"（提示词主导隐藏语义）
+- **Hires. Fix**: 必开，2x 放大保微观纹理细节
+
+**验证标准（交付前必测）**：
+1. **常规观察**（50cm 距离）：文字不可见，场景自然
+2. **近距离/放大观察**：隐约可见文字轮廓，像纹理一部分
+3. **特定条件**：偏振镜/手机屏幕偏光/特定角度侧光/长曝光照片 → 文字清晰显现
+4. **扫码/OCR 测试**：隐形二维码需在特定条件下 100% 识别通过
+
+**变现路径**：
+- AR 互动海报：单项目 3000-10000 元（含隐形字生成+AR 触发逻辑+H5 落地页）
+- 防伪设计咨询：按 SKU 收费 500-2000 元/款
+- 互动内容运营：品牌方购买「隐形字+社群裂变玩法」整包 2-5 万/季度
+
+---
+
+#### 海报文字——文字作为海报主视觉核心，与画面元素深度融合，构图张力强、信息传达清晰
+
+**适用场景**：商业海报主视觉、展览 KV、专辑封面、书籍封面、活动主视觉、新媒体长图首图
+
+**核心 ControlNet 配置**：
+| 单元 | 预处理器 | 模型 | 权重 | 关键作用 |
+|------|----------|------|------|----------|
+| Unit 0 | **Lineart / Lineart_anime** | `control_v11p_sd15_lineart` | **1.0** | 文字线条结构、排版骨架绝对锁定 |
+| Unit 1 | **Depth** | `control_v11f1p_sd15_depth` | **0.7-0.9** | 画面空间层次、文字与主体前后遮挡关系 |
+| Unit 2 | **Canny** | `control_v11p_sd15_canny` | **0.6-0.8** | 图形元素边缘、文字与图形融合边界 |
+| Unit 3 | **IP-Adapter / Reference_Only** | `ip-adapter-plus_sd15` | **0.5-0.7** | 整体风格统一（赛博朋克/国风/极简/未来感/复古） |
+
+**底图制作标准**：
+- **排版先行**：在 PS/AI/Figma 中完成文字排版、字号层级、字间距、行间距、对齐方式
+- **导出三层**：
+  1. 纯文字层（黑字透明底）→ Lineart 参考
+  2. 排版草图（含占位图形/色块/引导线）→ Canny/Depth 参考
+  3. 风格情绪板（3-5 张参考图）→ IP-Adapter 参考
+- **安全区**：文字距边缘 ≥ 8% 画幅，避免关键笔画被裁切
+
+**核心提示词模板**：
+```
+正向：
+(masterpiece, best quality, 8k, typography poster), 
+[风格关键词: swiss style / bauhaus / cyberpunk / guochao / minimal / brutalist / vaporwave / editorial design], 
+[构图关键词: dynamic layout / grid system / asymmetrical balance / visual hierarchy / focal point], 
+[文字处理: expressive typography / kinetic type / dimensional type / experimental layout], 
+[主体融合: text interacting with subject / text as texture / text forming shape], 
+professional graphic design, art direction, behance, pinterest, award winning
+
+负向：
+(worst quality:2, low quality:2), amateur, messy, cluttered, 
+bad composition, unbalanced, poor hierarchy, 
+illegible, unreadable, font soup, 
+watermark, logo, signature, username, 
+generic, template, stock photo, clipart
+```
+
+**关键参数**：
+- **Denoising**: 0.5-0.65（风格重绘与排版保持平衡）
+- **CFG**: 7-9
+- **Steps**: 30-40
+- **Control Mode**: Unit 0 "ControlNet is more important"，其余 "Balanced"
+- **宽高比**：按海报规格设定（如 3:4、2:3、1:1.5、9:16），**非 1:1 必须在生成时指定**
+
+**批量化产出 SOP**：
+```
+1. 建立「海报字模板库」：20+ 经典排版模板（网格/自由/径向/模块化）+ 10+ 风格 LoRA
+2. 客户给文案+风格偏好 → 选模板+选风格 LoRA → 套用参数模板 → 单次生成 5-10 版本
+3. 设计师 15 分钟微调（PS 修字形/调层级/补细节） → 交付定稿
+4. 单海报交付周期：30 分钟以内，定价 300-800 元/张
+```
+
+**变现路径**：
+- 单张海报定制：300-2000 元（含 3 版本+源文件+字体授权说明）
+- 月度包海报服务：8-20 张/月，月费 5000-15000 元
+- 模板包售卖：50+ 排版模板+参数表+风格 LoRA 推荐 399-999 元
+- 企业内训：设计团队「AI 海报字 3 天速成」培训 2-5 万/场
+
+---
+
+#### 四大形态通用参数对照表（速查版）
+
+| 参数 | 光影字 | 镶嵌字 | 隐形字 | 海报字 |
+|------|--------|--------|--------|--------|
+| **核心 ControlNet** | Depth(1.2)+Canny(0.7) | MLSD(1.0)+Canny(0.8)+IP-Adapter(0.8) | Canny(1.0)+Depth(0.8)+Seg(0.7)+Tile(0.5) | Lineart(1.0)+Depth(0.8)+Canny(0.7) |
+| **Denoising** | 0.55-0.7 | 0.5-0.65 | **0.65-0.8** | 0.5-0.65 |
+| **CFG** | 7-9 | 6-8 | **5-7** | 7-9 |
+| **Steps** | 30-40 | 30-35 | 35-45 | 30-40 |
+| **Control Mode** | Balanced | 结构锁定/风格平衡 | 提示词主导 | 线条锁定/其余平衡 |
+| **Hires Fix** | 必开 2x | 必开 2x | **必开 2x+细节保持** | 按规格开启 |
+| **关键避坑** | 光影过曝/文字断裂 | 材质贴图感/结构崩塌 | 文字过显/过隐/识别率 | 排版崩坏/字形变形/层级混乱 |
+
+---
+
+#### AI 创意字商业项目标准化交付包结构
+
+```
+AI创意字项目交付包/
+├── 00_需求确认书.md           # 形态选择、文字内容、风格偏好、应用场景、验收标准
+├── 01_底图规范/
+│   ├── 文字矢量源文件.ai/.svg # 可编辑源文件
+│   ├── 底图导出规范.md        # 分辨率/透明度/边距/字体授权证明
+│   └── 合规承诺函.md          # 字体/素材版权合规确认
+├── 02_生成参数模板/
+│   ├── controlnet_参数表.json # 4单元完整配置
+│   ├── prompt_模块库.md       # 材质/环境/风格/构图模块化Prompt
+│   ├── x_y_z_矩阵.csv         # 批量测试矩阵（材质×环境×光影×风格）
+│   └── 负向词库.md            # 通用+形态专用负向词
+├── 03_工作流文档/
+│   ├── WebUI_操作SOP.pdf      # 步骤截图+关键节点+常见报错对策
+│   ├── ComfyUI_工作流.json    # 可直接加载的流水线（进阶交付）
+│   └── 质检清单.xlsx          # 逐项：文字识别度/材质融合度/光影合理性/构图平衡/合规性
+├── 04_成品交付/
+│   ├── 定稿图/                # PNG/JPG/WEBP，按规格命名
+│   ├── 多规格导出/            # 印刷版(300dpi CMYK)/屏幕版(72dpi sRGB)/社媒版(各平台规格)
+│   ├── 过程文件/              # ControlNet预处理图/中间迭代图（可选）
+│   └── 对比参考图/            # 底图vs生成图/多版本对比
+├── 05_字体授权与使用指南.md    # 所用字体商用授权证明/替代免费字体建议/使用边界
+├── 06_复盘与迭代建议.md       # 成功模式/失败模式/参数优化方向/下期建议
+├── 07_发票与验收单.pdf
+```
+
+---
+
 ## 十、LoRA 训练与商用限制：必须守住的红线
 
 ### LoRA 训练标准化流程（SD1.5/SDXL 通用）
@@ -603,13 +890,13 @@ AI 生成图 → 抠图透明底 → 套版到产品模型图（PS/可画/即时
 | 判断维度 | 关键问题 | 通过标准 |
 |------------|----------|----------|
 | **需求确定性** | 客户能否提供标准化输入（素材规格、参考图、验收标准）？ | 有详细《需求规格书》或愿意配合 1-2 轮需求澄清 |
-| **可控性匹配** | 核心需求是否为「姿态/结构/构图/身份一致性」等 ControlNet 强项？ | ≥80% 核心需求可由 ControlNet/Inpaint/IP-Adapter 解决 |
-| **合规可行** | 素材来源、生成内容、交付形态是否全链路合规？ | 素材可溯源、无真人肖像风险、交付不含模型权重 |
+| **可控性匹配** | 核心需求是否为「姿态/结构/构图/身份一致性/文字融合」等 ControlNet 强项？ | ≥80% 核心需求可由 ControlNet/Inpaint/IP-Adapter 解决 |
+| **合规可行** | 素材来源、生成内容、交付形态是否全链路合规？ | 素材可溯源、无真人肖像风险、交付不含模型权重、字体授权齐全 |
 | **算力成本** | 预估单张生成成本（显存/时间/电费/人工质检）是否低于客户预算？ | 单张成本 < 报价 30%，留足利润与返工缓冲 |
 | **交付形态** | 客户要图、要工作流、要模型、要 API、要部署？ | 明确边界：**仅交付成品图+参数模板+SOP文档**，模型/部署/单独报价 |
 | **迭代预期** | 客户预期修改轮次、响应时效？ | 合同约定「含 2 轮修改，超出按 ¥XXX/轮」，交付后 7 天免费微调 |
 
-> **拒单信号**：客户说「帮我训个某明星 LoRA」「把这张网图里的人换成我老板」「要源文件随便改」「预算 500 元做 1000 张精修图」。
+> **拒单信号**：客户说「帮我训个某明星 LoRA」「把这张网图里的人换成我老板」「要源文件随便改」「预算 500 元做 1000 张精修图」「用某大师风格做海报字不给授权」。
 
 ### 标准化交付包结构
 
@@ -618,7 +905,7 @@ AI 生成图 → 抠图透明底 → 套版到产品模型图（PS/可画/即时
 ├── 00_项目确认书.md           # 范围、验收标准、时间节点、付款节点、双方签名
 ├── 01_素材规范/
 │   ├── 输入素材标准.md        # 分辨率、命名、角度、光照、背景要求
-│   └── 合规承诺函.md          # 客户确认素材版权/肖像权合规
+│   └── 合规承诺函.md          # 客户确认素材版权/肖像权/字体授权合规
 ├── 02_生成参数模板/
 │   ├── txt2img_参数表.json    # 采样器、Steps、CFG、Denoising、Hires Fix 等
 │   ├── controlnet_参数表.json # 各预处理器权重、模式、Resize Mode
@@ -627,7 +914,7 @@ AI 生成图 → 抠图透明底 → 套版到产品模型图（PS/可画/即时
 ├── 03_工作流文档/
 │   ├── WebUI_操作SOP.pdf      # 步骤截图+关键节点说明
 │   ├── 批量脚本/              # Python/Shell 自动化脚本（可选增项）
-│   └── 质检清单.xlsx          # 逐项打勾：纹理/手部/光影/构图/合规
+│   └── 质检清单.xlsx          # 逐项打勾：纹理/手部/光影/构图/合规/文字识别度
 ├── 04_成品交付/
 │   ├── 精修图/                # 最终交付图（命名规范：SKU_角度_版本.png）
 │   ├── 中间产物/              # ControlNet 预处理图、Inpaint 蒙版图（可选）
@@ -664,6 +951,23 @@ AI 生成图 → 抠图透明底 → 套版到产品模型图（PS/可画/即时
 | 产品材质细节高（织物纹理、木纹、金属拉丝） | **Tile + Ultimate SD Upscale** 两阶段：首先生成 1024，再 Tile 重绘至 4K 保细节 |
 | 客户有 3D 模型源文件 | 优先用 Blender/C4D 渲染标准透视图 → SD 仅做材质写实化+环境融合，成功率从 70%→95% |
 
+#### 案例 3：品牌方「双十一主视觉 AI 创意字海报」—— 光影字+海报字组合，5 组主视觉+20 张延展物料
+
+| 环节 | 耗时 | 关键动作 | 产出 |
+|------|------|----------|------|
+| 需求澄清 | 0.5 天 | 确认主标语/副标语、品牌色规范、应用场景（线上/线下/户外大屏/包装）、验收标准（文字识别度 100%、品牌色 ΔE<2、构图符合设计规范） | 需求规格书、品牌规范文件 |
+| 底图制作 | 1 天 | 设计师完成排版草图、文字矢量源文件、风格情绪板（3 张）、材质参考图（5 张） | 标准化底图包 |
+| 参数调优 | 1.5 天 | 光影字跑材质矩阵（5 材质×3 光影），海报字跑排版矩阵（3 模板×4 风格），设计师抽检选定版 | 定版参数+风格 LoRA 索引 |
+| 批量生成 | 1 天 | 主视觉 5 组×4 版本=20 张，延展物料 20 张（不同规格/裁切/配色），日产 100+ | 40 张初版 |
+| 设计师精修 | 1 天 | PS 级微调：字形光学修正/品牌色校准/细节补全/构图微调，单张 15-30 分钟 | 40 张定稿 |
+| 多规格导出 | 0.5 天 | 按清单导出：KV(300dpi)/社媒(1080×1440)/户外(72dpi 大尺寸)/包装展开图 | 交付包 |
+| 交付验收 | 0.5 天 | 设计总监/品牌方逐项验收，签收 | 验收单、尾款到账 |
+
+**核心复盘**：
+- **设计师介入是质量跃迁关键**：AI 生成 85% 完成度，设计师 15% 微调决定商业交付质量
+- **参数模板复用率极高**：同品牌下一季仅需替换文案/色板，参数模板 90% 复用
+- **定价锚点**：主视觉单组 ¥5000-15000，全包 ¥3-8万，毛利率 60-75%
+
 ---
 
 ## 十二、ControlNet 组合拳进阶模式
@@ -677,8 +981,12 @@ AI 生成图 → 抠图透明底 → 套版到产品模型图（PS/可画/即时
 | **三分支：OpenPose + Depth + Canny** | 最高保真：姿态+空间+轮廓三重锁定 | 权重 1.0/0.8/0.9，显存≥16GB，速度慢 3 倍 |
 | **Lineart_anime + Depth + Seg** | 漫画分镜上色+空间+分区域控制 | Lineart w=1.0, Depth w=0.6, Seg w=0.7 |
 | **OpenPose + Canny + IP-Adapter** | 虚拟试衣：姿态+服装轮廓+面部身份 | OpenPose 1.0, Canny 0.9, IP-Adapter 0.7 |
+| **Depth + Canny + Normal_Map** | **光影字**：立体深度+边缘轮廓+材质法线 | Depth 1.2, Canny 0.7, Normal_Map 0.5 |
+| **MLSD + Canny + IP-Adapter** | **镶嵌字**：几何结构+纹理边缘+材质风格 | MLSD 1.0, Canny 0.8, IP-Adapter 0.8 |
+| **Canny + Depth + Seg + Tile** | **隐形字**：边缘融合+空间深度+语义区域+微观纹理 | Canny 1.0, Depth 0.8, Seg 0.7, Tile 0.5 |
+| **Lineart + Depth + Canny + IP-Adapter** | **海报字**：排版骨架+空间层次+图形边界+整体风格 | Lineart 1.0, Depth 0.8, Canny 0.7, IP-Adapter 0.6 |
 
-> **显存优化**：16GB 显存建议**串行跑双分支**（先跑 OpenPose 出中间图，再送入 Depth），或用 `--lowvram --xformers --medvram` 启动参数。24GB+ 可并行三分支。
+> **显存优化**：16GB 显存建议**串行跑双分支**（先跑 OpenPose 出中间图，再送入 Depth），或用 `--lowvram --xformers --medvram` 启动参数。24GB+ 可并行三分支。创意字四分支建议 24GB+ 或串行推理。
 
 ---
 
@@ -707,11 +1015,13 @@ AI 生成图 → 抠图透明底 → 套版到产品模型图（PS/可画/即时
 | **ControlNet 预处理器模型** | HuggingFace `lllyasviel/ControlNet-v1-1` / `controlnet-aux` | 官方 GitHub Release | 版本必须与 ControlNet 插件版本对应 |
 | **VAE** | `vae-ft-mse-840000` (SD1.5) / `sdxl_vae.safetensors` (SDXL) | 官方发布页 | 不要用「万能 VAE」，按基座匹配 |
 | **Embeddings (负向)** | `EasyNegative` / `badhandv4` / `DeepNegative` | Civitai | 仅作辅助，核心靠 Prompt 工程+ControlNet |
+| **创意字专用模型包** | 吴东子整合包（文末网盘） | 自行组合下载 | 含：15预处理器模型+常用基座+VAE+Embeddings+IP-Adapter模型+5大玩法参数模板+创意字专用工作流 |
 
-### 吴东子整合包下载入口（含 15 模型预处理器+常用基座+VAE+Embeddings+工作流模板）
+### 吴东子整合包下载入口（含 15 模型预处理器+常用基座+VAE+Embeddings+IP-Adapter+创意字工作流）
 
-> **飞书文档（含下载链接）**：[https://ry5hwpuf7b.feishu.cn/docx/NeqIdWC9PovqQ6xruAJcErqHnxc](https://ry5hwpuf7b.feishu.cn/docx/NeqIdWC9PovqQ6xruAJcErqHnxc)  
-> 包含：ControlNet 15 模型预处理器完整包、SD1.5/SDXL 常用基座模型精选、VAE、负向 Embeddings、5 大玩法参数模板 JSON、批量脚本、素材规范清单、质检表格。
+> **ControlNet 15 模型全测评飞书文档（含下载链接）**：[https://ry5hwpuf7b.feishu.cn/docx/NeqIdWC9PovqQ6xruAJcErqHnxc](https://ry5hwpuf7b.feishu.cn/docx/NeqIdWC9PovqQ6xruAJcErqHnxc)  
+> **AI 创意字完整拆解课飞书文档（含模型打包下载）**：[https://ry5hwpuf7b.feishu.cn/docx/VfbzdxsF6orYgSxE7tXcRWyMnBf](https://ry5hwpuf7b.feishu.cn/docx/VfbzdxsF6orYgSxE7tXcRWyMnBf)  
+> 包含：ControlNet 15 模型预处理器完整包、SD1.5/SDXL 常用基座模型精选、VAE、负向 Embeddings、IP-Adapter 模型、6 大玩法参数模板 JSON、批量脚本、素材规范清单、质检表格、ComfyUI 工作流文件。
 
 ### 学习与进阶路径推荐
 
@@ -719,9 +1029,10 @@ AI 生成图 → 抠图透明底 → 套版到产品模型图（PS/可画/即时
 |------|----------|----------|
 | **零基础入门** | [[stable-diffusion-beginner-guide]] → B站「秋叶aaaki」/「Nenly」入门系列 → 跑通首张图 | 1-2 周 |
 | **ControlNet 精通** | 官方 Wiki +「ControlNet 15 种预处理器实战」专题 → 仅练 OpenPose/Depth/Canny/Lineart/Tile/MLSD 6 核心 → 实战 3 个小项目 | 3-4 周 |
-| **LoRA 训练落地** | [[stable-diffusion-lora-finetuning-playbook]] → Kohya_ss 保姆级教程 → 训 3 个不同类型 LoRA（角色/风格/服装） → 总结参数模板 | 2-3 周 |
+| **LoRA 训练落地** | [[stable-diffusion-lora-finetuning-playbook]] → Kohya_ss 保姆级教程 → 训 3 个不同类型 LoRA（角色/风格/服装/创意字风格） → 总结参数模板 | 2-3 周 |
 | **商业流水线构建** | ComfyUI 官方教程 → 搭建「txt2img+ControlNet+Upsave+SaveImage」基础图 → 封装 API → 对接自动化脚本 → 落地 1 个真实订单 | 4-6 周 |
 | **提示词工程体系化** | [[ai-art-prompt-reverse-engineering]]、[[ai-art-inspiration-tool-directory]] → 建立个人「风格-参数-模型」三维素材库 → 形成可复用 Prompt 模块库 | 长期积累 |
+| **AI 创意字专项** | 吴东子创意字课程 → 跑通 4 形态基础参数 → 建立材质/风格/排版模板库 → 接 1 单真实商业项目 | 2-3 周 |
 
 ---
 
@@ -729,13 +1040,14 @@ AI 生成图 → 抠图透明底 → 套版到产品模型图（PS/可画/即时
 
 | 误区 | 真相 | 正确做法 |
 |------|------|----------|
-| 「SD 比 MJ 难，不如直接用 MJ」 | 两者定位不同：MJ 适合**发散**，SD 适合**收敛/量产** | 业务分层：创意探索用 MJ，标准化生产用 SD，互为补充 |
-| 「ControlNet 全开效果最好」 | 多 ControlNet 会相互冲突、显存爆炸、推理极慢 | **按需单开/双开**，权重分层，串行推理 |
-| 「训 LoRA 就能随心所欲生成」 | LoRA 只学分布，**不保证组合泛化**；过拟合会死记硬背训练图 | LoRA 仅作「身份/风格锚点」，核心控制仍靠 ControlNet+Prompt |
+| 「SD 比 MJ 难，不如直接用 MJ」 | 两者定位不同：MJ 适合**发散**，SD 适合**收敛/量产/精控** | 业务分层：创意探索用 MJ，标准化生产用 SD，互为补充 |
+| 「ControlNet 全开效果最好」 | 多 ControlNet 会相互冲突、显存爆炸、推理极慢 | **按需单开/双开/三开**，权重分层，串行推理 |
+| 「训 LoRA 就能随心所欲生成」 | LoRA 只学分布，**不保证组合泛化**；过拟合会死记硬背训练图 | LoRA 仅作「身份/风格/材质锚点」，核心控制仍靠 ControlNet+Prompt |
 | 「参数抄大神的就能出大神图」 | 参数与**模型、VAE、分辨率、预处理器版本、甚至显存大小**强绑定 | **建立个人参数实验日志**，同条件下单变量对比，沉淀自己的最优参数表 |
 | 「批量出图全自动无需人工」 | 当前成功率 80-90%，**人工质检是兜底**，不可省略 | 设计「自动预筛+人工复核」双轨制，量大再上自动化质检模型 |
 | 「买张 4090 就能接单赚钱」 | 硬件是门槛，**工作流标准化、合规把控、客户沟通、定价交付**才是核心竞争力 | 先跑通「单张生产→质检→交付」最小闭环，再买卡扩产能 |
 | 「15 个模型都要精通」 | 实战高频仅 5-6 个，其余为特定垂类/实验性 | **按项目需求学**，遇到新场景再补对应模型 |
+| 「创意字就是套个模板」 | 创意字核心是**材质理解+光影逻辑+排版设计+工程参数**四维能力 | 懂设计原理+懂工程参数，双轮驱动才能稳定商业交付 |
 
 ---
 
@@ -758,6 +1070,7 @@ AI 生成图 → 抠图透明底 → 套版到产品模型图（PS/可画/即时
 | **ControlNet 视频生成** | [[shunxi-quanyuzhou-ai-video-playbook]] | SD 插件安装、面板设置、参数复刻、差异化进阶玩法 |
 | **AI 头像定制变现** | [[ai-avatar-customization-monetization-playbook]] | MJ 环境搭建、客户照片转化、内容分发、接单交付完整闭环 |
 | **AI 绘画变现异常值案例** | [[ai-monetization-outlier-case-library-feishu-archive]] | 10 个副业案例、Midjourney 共享账号淘宝变现复盘 |
+| **AI 创意字实操手册** | [[ai-creative-typography-playbook]] | 四大形态完整制作流程、应用场景、变现思路、模型文件打包下载 |
 
 ---
 
@@ -766,9 +1079,10 @@ AI 生成图 → 抠图透明底 → 套版到产品模型图（PS/可画/即时
 1. **术语通俗化重写**：针对读者反馈的专业术语门槛，补充「白话版参数对照表」与「可视化流程图」。
 2. **ComfyUI 迁移指南**：从 A1111 迁移到 ComfyUI 的节点对照、工作流复现、API 部署实战。
 3. **SDXL 商业落地专题**：SDXL 原生分辨率、原生 ControlNet、IP-Adapter v2、LoRA 训练差异。
-4. **自动化质检模型训练**：CLIP 相似度+手部/人脸/纹理专用检测器训练与部署，接入 CI/CD 流水线。
-5. **合规文档模板包**：《模型授权补充协议》、《素材合规承诺函》、《验收清单标准版》开源模板。
+4. **自动化质检模型训练**：CLIP 相似度+手部/人脸/纹理/文字识别专用检测器训练与部署，接入 CI/CD 流水线。
+5. **合规文档模板包**：《模型授权补充协议》、《素材合规承诺函》、《验收清单标准版》、《字体授权确认函》开源模板。
 6. **15 模型边缘场景实战库**：收集 QR_Code 营销、Shuffle 创意、T2I_Adapter 移动端等低频高价值场景实录。
+7. **创意字风格 LoRA 训练专题**：材质 LoRA/排版 LoRA/光影 LoRA 训练实战与商用合规路径。
 
 ---
 
@@ -776,14 +1090,14 @@ AI 生成图 → 抠图透明底 → 套版到产品模型图（PS/可画/即时
 
 Stable Diffusion 的商业价值不在「会不会用」，而在**能否把「可控生成」变成「标准化产能」**。ControlNet 是杠杆，LoRA 是锚点，工作流是引擎，**合规是护城河**。把每一个商业项目都跑成「需求→参数→批量→质检→交付→复盘」的闭环，把每一次踩坑都沉淀成参数模板与 SOP 文档，才是从「玩家」到「生产力提供者」的必经之路。
 
-吴东子的一周 15 模型全测评，不仅把 ControlNet 的能力边界摸透，更给出了**素材采集标准、参数配置模板、5 大商业玩法可复用流程、整合包一键上手**；大刘的航海分享则从变现需求倒推，给出了**帆布袋/头像/四维彩超/历史人物还原**四大实战变现案例、**ControlNet 中文本地化**、**CivitAI 模型库精选**、**抠图工具链到实物变现**的完整最小闭环——这是从「知道有这工具」到「能用这工具接单赚钱」的关键跨越。
+吴东子的一周 15 模型全测评，不仅把 ControlNet 的能力边界摸透，更给出了**素材采集标准、参数配置模板、6 大商业玩法可复用流程、整合包一键上手**；大刘的航海分享则从变现需求倒推，给出了**帆布袋/头像/四维彩超/历史人物还原**四大实战变现案例、**ControlNet 中文本地化**、**CivitAI 模型库精选**、**抠图工具链到实物变现**的完整最小闭环；吴东子的创意字课程则补全了**光影/镶嵌/隐形/海报**四类高客单文字设计的**全流程工程化方法论**——这是从「知道有这工具」到「能用这工具接单赚钱」的关键跨越。
 
 > **同路人招募**：若你也在探索 SD 商业落地，欢迎交流工作流、参数模板、避坑清单、定价体系。评论区留下你的核心场景与痛点，我们把「零散经验」拼成「可复用知识库」。
 
 ---
 
-*页面维护：数字知识库策展人 | 最后更新：2025-01-15 | 来源归档：飞书文档 `SQ8JdLEmroom9WxGtgScIfyinTg`、吴东子 ControlNet 15 模型全测评 `NeqIdWC9PovqQ6xruAJcErqHnxc`、大刘航海分享 2023-06-28*
+*页面维护：数字知识库策展人 | 最后更新：2025-01-15 | 来源归档：飞书文档 `SQ8JdLEmroom9WxGtgScIfyinTg`、吴东子 ControlNet 15 模型全测评 `NeqIdWC9PovqQ6xruAJcErqHnxc`、吴东子 AI 创意字完整拆解 `VfbzdxsF6orYgSxE7tXcRWyMnBf`、大刘航海分享 2023-06-28*
 
 ## 来源
 
-- [20230711_136_derep](../sources/20230711_136_derep.md)
+- [20230718_099_derep](../sources/20230718_099_derep.md)
