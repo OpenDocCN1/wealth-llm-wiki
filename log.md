@@ -1121,3 +1121,4 @@
 ## [2026-11-16] ingest | 20230718_027_derep -> meizi-finance-community-feishu-archive.md, paid-community-co-learning-playbook.md
 ## [2026-11-16] ingest | 20230718_028_derep -> video-account-single-product-live-playbook.md, xiao-xiao-video-account-single-product-feishu-archive.md
 ## [2026-11-16] ingest | 20230718_029_derep -> private-domain-course-selling-song-teacher-case.md, private-domain-high-ticket-conversion-sop.md, song-teacher-private-domain-course-feishu-archive.md
+## [2026-11-16] ingest | 20230718_030_derep -> voyage-success-four-factors-framework.md, fengxiangbiao-crowding-and-co-creation.md, video-account-single-product-live-playbook.md
