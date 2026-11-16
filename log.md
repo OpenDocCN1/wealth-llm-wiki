@@ -1129,3 +1129,4 @@
 ## [2026-11-16] ingest | 20230718_035_derep -> xiaohongshu-private-message-diversion-playbook.md, sanjin-xiaohongshu-allin-feishu-archive.md
 ## [2026-11-16] ingest | 20230718_036_derep -> xiaohongshu-sumu-one-year-no-inventory-feishu-archive.md, xiaohongshu-no-inventory-full-loop-playbook.md
 ## [2026-11-16] ingest | 20230718_037_derep -> xiaohongshu-50-tips-ecommerce-playbook.md
+## [2026-11-16] ingest | 20230718_038_derep -> xiaohongshu-manigai-avatar-feishu-archive.md, xiaohongshu-avatar-wallpaper-monetization-archive.md
