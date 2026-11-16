@@ -1083,3 +1083,4 @@
 ## [2026-11-16] ingest | 20230711_127_derep -> blind-box-dating-project-feishu-archive.md, blind-box-dating-project-playbook.md
 ## [2026-11-16] ingest | 20230711_128_derep -> recruitment-info-short-video-traffic-diversion-playbook.md, matrix-content-platform-seeding-selection.md, douyin-graphic-secondary-creation-ecommerce-playbook.md
 ## [2026-11-16] ingest | 20230711_129_derep -> xianyu-mobile-game-skin-gifting-playbook.md
+## [2026-11-16] ingest | 20230711_130_derep -> paid-observation-group-feishu-archive.md
