@@ -1,7 +1,8 @@
 ---
-title: Stable Diffusion 变现导向入门指南：从 img2img + ControlNet 最小闭环跑通工具服务变现
-description: 面向新手的 Stable Diffusion 极简入门页，聚焦「工具服务变现」选型心法与「图生图 + ControlNet」核心最小闭环，以降低随机出图与账号依赖的认知负担，快速跑通从出图到交付的变现路径。新增隐藏光影图、隐形文字引流图作为
-  ControlNet 亮度模型的两大实战微项目，强化『工具服务变现』选型心法与『图生图+ControlNet』最小闭环的可复用性。
+title: Stable Diffusion 变现导向入门指南：从「六脉神剑」全景认知到 img2img + ControlNet 最小闭环跑通工具服务变现
+description: 面向新手的 Stable Diffusion 极简入门页，先以「六脉神剑」六大核心维度建立全景方位感，再聚焦「工具服务变现」选型心法与「图生图
+  + ControlNet」核心最小闭环，以降低随机出图与账号依赖的认知负担，快速跑通从出图到交付的变现路径。新增隐藏光影图、隐形文字引流图作为 ControlNet
+  亮度模型的两大实战微项目，强化『工具服务变现』选型心法与『图生图+ControlNet』最小闭环的可复用性。
 category: agent-engineering
 tags:
 - Stable Diffusion
@@ -12,6 +13,8 @@ tags:
 - 工具服务变现
 - 最小闭环
 - 新手指南
+- 六脉神剑
+- 全景认知
 - 艺术二维码
 - 隐藏光影图
 - 隐形文字引流图
@@ -25,12 +28,54 @@ updated: '2026-11-17'
 
 ## 概述
 
-本页沉淀自 2023-06-28 大刘在龙哥盟航海分享的《SD 工具的实操方法和案例应用分享》、2023 年侠狼分享的《别再被 AI 绘画教程劝退了！低成本快速上手 Stable Diffusion，隐藏光影图轻松做》，以及 2023-07-17 玉米分享的《【技术图文教学】新手零基础用 SD 做📕抖音引流隐文图》，定位为**新手从零跑通变现路径的极简入口**。不同于面面俱到的百科式教程，本页只保留两条核心主线：
+本页沉淀自 2023-06-28 大刘在龙哥盟航海分享的《SD 工具的实操方法和案例应用分享》、2023 年侠狼分享的《别再被 AI 绘画教程劝退了！低成本快速上手 Stable Diffusion，隐藏光影图轻松做》、2023-07-17 玉米分享的《【技术图文教学】新手零基础用 SD 做📕抖音引流隐文图》，以及 Chris LEN 2023-07-20 整理的《穿透 Stable Diffusion 的六大核心，新手入门捷径》（「六脉神剑」全景认知框架），定位为**新手从零跑通变现路径的极简入口**。
 
-1. **工具服务变现选型心法**：工具无贵贱，能用顺手且服务变现的才是好工具；先想清楚变现路径，技术只是出图手段。
-2. **图生图 + ControlNet 最小闭环**：所有演示案例（帆布袋实物、头像壁纸、四维彩超风格、历史人物还原、**艺术二维码**、**隐藏光影图**、**隐形文字引流图**）本质上都是同一套 `img2img + ControlNet` 参数组合的微调复用。
+不同于面面俱到的百科式教程，本页分两层设计：
+1. **前置导航——「六脉神剑」全景认知框架**：先建立方位感，搞清环境、参数、模组、脚本、插件/扩展、提示词六大核心维度各自负责什么、怎么相互配合，避免陷入细节迷宫。
+2. **核心主线——最小可行闭环**：只保留两条核心主线：
+   - **工具服务变现选型心法**：工具无贵贱，能用顺手且服务变现的才是好工具；先想清楚变现路径，技术只是出图手段。
+   - **图生图 + ControlNet 最小闭环**：所有演示案例（帆布袋实物、头像壁纸、四维彩超风格、历史人物还原、**艺术二维码**、**隐藏光影图**、**隐形文字引流图**）本质上都是同一套 `img2img + ControlNet` 参数组合的微调复用。
 
-配合既有页面 [[stable-diffusion-advanced-practical-guide]]（进阶商业化能力图谱）、[[stable-diffusion-lora-finetuning-playbook]]（LoRA 炼丹与真人模特定制）、[[artistic-qr-code-sd-controlnet-workflow]]（艺术二维码 SOP）、[[stable-diffusion-colab-batch]]（Colab 云端批量部署）形成「入门→进阶→定制→场景化→云端批量」完整学习链路。
+配合既有页面 [[stable-diffusion-architecture-overview]]（架构总览页）、[[stable-diffusion-advanced-practical-guide]]（进阶商业化能力图谱）、[[stable-diffusion-lora-finetuning-playbook]]（LoRA 炼丹与真人模特定制）、[[artistic-qr-code-sd-controlnet-workflow]]（艺术二维码 SOP）、[[stable-diffusion-colab-batch]]（Colab 云端批量部署）形成「全景认知→入门→进阶→定制→场景化→云端批量」完整学习链路。
+
+---
+
+## 全景认知框架：六脉神剑（新手入门前的方位地图）
+
+> **「如果你正处于 Stable Diffusion 的入门阶段，这张导航图能帮你迅速定位自己目前在整体体系中的位置。废话不多说，直接进入主题。」** —— Chris LEN
+
+Stable Diffusion 的整体架构可以拆解成 6 个关键维度，姑且称之为**「六脉神剑」**。要学好 Stable Diffusion，第一步就是要搞清楚这 6 个维度各自指什么、相互怎么配合。下面逐一展开，**每维度后标注本页或关联页的深入锚点**，读完即知去哪里细读。
+
+| 脉络 | 核心职责 | 关键决策点 | 本页/关联页深入锚点 |
+|------|----------|------------|---------------------|
+| **1️⃣ 环境** | 硬件（显存/内存/硬盘）+ 软件（Python/Git/梯子/整合包） | 本地部署 vs Colab/云端 vs 网吧突击；显存≥4G 还是 0 显存 | 本页「环境就绪」阶段、[[stable-diffusion-colab-batch]]、[[artistic-qr-code-sd-controlnet-workflow#零基础网吧突击实证]] |
+| **2️⃣ 参数** | 采样器、步数、CFG、重绘幅度、分辨率、高清修复等 | 哪些参数必须懂、哪些用默认、如何组合成可复用预设 | 本页「关键参数速查表」、[[stable-diffusion-advanced-practical-guide#参数与采样器]] |
+| **3️⃣ 模组** | Checkpoint、LoRA、Embedding、Hypernetwork、VAE 五大类模型的下载、存放、组合调用 | 大模型决定画风底色、LoRA 做微调、Embedding 修细节；怎么建个人模型库 | 本页「商用模型库与爆款风格参数表」、[[stable-diffusion-lora-finetuning-playbook]] |
+| **4️⃣ 脚本** | 给生成结果「附魔」的按指令办事员：X/Y/Z 图表、连环漫画、Prompt Matrix 等 | 哪些脚本是变现必备、怎么把脚本固化进 SOP | [[stable-diffusion-advanced-practical-guide#脚本与自动化]] |
+| **5️⃣ 插件/扩展** | 给 SD 系统「附魔」：ControlNet、ADetailer、Regional Prompter、Ultimate SD Upscale 等 | **ControlNet 是变现核心插件**，其余按需装；怎么管理版本与冲突 | 本页「ControlNet 预处理器选择速查」、[[stable-diffusion-advanced-practical-guide#ControlNet-15-模型全测评]] |
+| **6️⃣ 提示词** | 正向/反向提示词、权重语法、风格词汇、通配符、提示词模板库 | 怎么写、怎么管、怎么从成品图反推（反查） | [[ai-art-prompt-reverse-engineering]]、[[ai-art-inspiration-tool-directory]] |
+
+### 六脉神剑的协作关系（一张图看懂）
+
+```mermaid
+graph TD
+    A[环境: 硬件+软件底座] --> B[模组: 大模型+LoRA+Embedding]
+    A --> C[插件: ControlNet+ADetailer+...]
+    B --> D[参数: 采样器/CFG/步数/重绘幅度]
+    C --> D
+    D --> E[脚本: X_Y_Z/漫画/批量]
+    E --> F[提示词: 正向+反向+权重]
+    F --> G[出图]
+    G --> H[后处理/抠图/合成/验证]
+    H --> I[交付/变现]
+```
+
+> **新手阅读建议**：
+> 1. 先通读本表建立「六脉神剑」心智地图，知晓每个维度在流水线中的位置。
+> 2. 带着地图跳转到下方「最小可行闭环」与三大微项目，**只关注闭环里真正用到的那几个维度**（环境→模组→插件/ControlNet→参数→提示词），其余维度「用到再查」。
+> 3. 等跑通第一笔变现后，再按需补齐脚本自动化、模型库管理、提示词反查等进阶技能。
+
+---
 
 ## 核心心法：工具服务变现选型
 
@@ -54,6 +99,8 @@ updated: '2026-11-17'
 - **零基础、无显卡、想最快跑通一个可变现项目** → **用 Colab/云端部署，按「隐藏光影图 SOP」或「艺术二维码 SOP」或「隐形文字引流图 SOP」一步步跑通**，这是本页新增的最短验证路径（见下文三大微项目对比）
 
 > ⚠️ **Colab 风控提示**：归档评论区明确指出 Google Colab 对 SD 相关代码管控收紧，继续使用有封号风险。**实操纪律：最好别用主力号，买渠道靠谱的小号，号便宜、关键是买渠道靠谱**。此纪律与 [[wechat-account-farm-isolation]]、[[fingerprint-browser-multi-account-isolation]] 中的账号隔离思想一致。
+
+---
 
 ## 最小可行闭环：img2img + ControlNet
 
@@ -84,6 +131,8 @@ graph LR
 | **采样器/步数** | DPM++ 2M Karras / 20~35 步 | 兼顾速度质量的通用配置 |
 
 > **实操口诀**：想快 → 重绘幅度 0.6~0.9，出几张选一版；想稳 → 重绘幅度 0.2，小步多次迭代，结果放回参考区继续推。此口诀与 [[stable-diffusion-advanced-practical-guide#姿态表情精控]] 中的迭代策略一致。
+
+---
 
 ## 三大 ControlNet 亮度模型实战微项目对比
 
@@ -484,6 +533,7 @@ graph LR
 
 | 需求 | 目标页面 | 核心价值 |
 |------|----------|----------|
+| **全景架构总览（六脉神剑对应的完整维度拆解）** | [[stable-diffusion-architecture-overview]] | 系统拆解环境、参数、模组、脚本、插件/扩展、提示词六大核心维度，为新手建立全景认知地图 |
 | 进阶商业化能力图谱（ControlNet 15 模型/LoRA 训练/工作流沉淀） | [[stable-diffusion-advanced-practical-guide]] | 从入门到商单的完整进阶地图 |
 | LoRA 炼丹/真人模特定制/单件服装训练/过拟合策略 | [[stable-diffusion-lora-finetuning-playbook]] | 让 SD 从玩具变工具的核心技能 |
 | 艺术二维码 SOP（brightness + qrcode_monster） | [[artistic-qr-code-sd-controlnet-workflow]] | 可直接接单的低门槛引流工具 |
@@ -528,6 +578,7 @@ graph LR
 > **「工具无贵贱，能用顺手且服务变现的才是好工具。技术流大佬随意。」**
 
 本页只给你一张**「能跑通变现的最小地图」**：
+- 先用 **「六脉神剑」全景认知框架** 建立方位感，知晓环境、参数、模组、脚本、插件、提示词六大维度在流水线中的位置。
 - 选工具看「能否服务变现」，别陷入参数调优兔子洞
 - 所有商单本质都是 `img2img + ControlNet` 同一闭环的参数微调
 - **新手最强验证路径 A（零门槛、最快变现）：打开玉米飞书教程，跑通「隐形文字引流图」——调亮度即读出隐形文字，无需本地部署、无需显卡、几分钟上手、📕/抖音双平台实测流量红利期、单图 15 万+ 曝光实证**
@@ -537,14 +588,6 @@ graph LR
 
 把这页存下来，按「最短路径建议」一步步做，**第一笔钱到手前，别看别的教程**。
 
----
-
 ## 来源
 
-- [20230711_136_derep](../sources/20230711_136_derep.md)
-- [20230320_艺术二维码_吉果](../sources/20230320_艺术二维码_吉果.md)
-- [20230718_017_derep](../sources/20230718_017_derep.md)
-- 侠狼飞书教程：https://vchmk6v2g8.feishu.cn/docx/GvF7drKbaoxkrsxnwFNc51whn0K
-- 玉米飞书教程：https://txtvyc0oe3h.feishu.cn/docx/U1eDdWarPojv4dxyscXcIpZunG4
-- [20230718_103_derep](../sources/20230718_103_derep.md)
-- [20230718_104_derep](../sources/20230718_104_derep.md)
+- [20230718_110_derep](../sources/20230718_110_derep.md)

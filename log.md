@@ -1201,3 +1201,4 @@
 ## [2026-11-17] ingest | 20230718_107_derep -> ai-4articles-yuque-pending-source-archive.md
 ## [2026-11-17] ingest | 20230718_108_derep -> ai-instruction-engineering-commercialization.md
 ## [2026-11-17] ingest | 20230718_109_derep -> ai-enterprise-training-business-loop.md
+## [2026-11-17] ingest | 20230718_110_derep -> stable-diffusion-architecture-overview.md, stable-diffusion-beginner-guide.md
