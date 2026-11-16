@@ -1188,3 +1188,4 @@
 ## [2026-11-17] ingest | 20230718_094_derep -> xiaosage-video-account-500k-feishu-archive.md, video-account-newbie-douyin-loss-turnaround-case.md
 ## [2026-11-17] ingest | 20230718_095_derep -> yeye-gallup-strengths-self-acceptance.md, jime-cognitive-awakening-monetization-case.md, gallup-strengths-sales-community-playbook.md
 ## [2026-11-17] ingest | 20230718_096_derep -> shusheng-10day-community-ip-feishu-archive.md, voyage-success-four-factors-framework.md, community-contribution-to-trust-and-income.md
+## [2026-11-17] ingest | 20230718_097_derep -> cbt-emotional-journaling-irrational-beliefs.md, xiaobao-cbt-emotional-journal-feishu-archive.md, writing-exposure-trauma-healing.md
