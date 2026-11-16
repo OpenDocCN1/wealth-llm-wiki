@@ -1064,3 +1064,4 @@
 ## [2026-11-16] ingest | 20230711_108_derep -> ai-fetal-4d-prediction-case.md, fengxiangbiao-crowding-and-co-creation.md, voyage-success-four-factors-framework.md
 ## [2026-11-16] ingest | 20230711_109_derep -> douyin-search-seo-playbook.md
 ## [2026-11-16] ingest | 20230711_110_derep -> xiaohongshu-yuque-4-articles-archive.md
+## [2026-11-16] ingest | 20230711_111_derep -> xiaohongshu-operation-playbook.md
