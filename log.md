@@ -1096,3 +1096,4 @@
 ## [2026-11-16] ingest | 20230718_002_derep -> money-cognition-part6-yuque-pending-source-archive.md
 ## [2026-11-16] ingest | 20230718_003_derep -> book-publishing-strategic-asset-playbook.md, ip-unified-id-moat.md, knowledge-payment-format-selection-framework.md
 ## [2026-11-16] ingest | 20230718_004_derep -> tencent-game-organizational-model.md, mihoyo-product-first-philosophy.md
+## [2026-11-16] ingest | 20230718_005_derep -> commercial-ip-mascot-design-methodology.md
