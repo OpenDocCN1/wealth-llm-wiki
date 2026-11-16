@@ -1094,3 +1094,4 @@
 ## [2026-11-16] ingest | 20230718_000_derep -> longge-weekly-report-archive.md
 ## [2026-11-16] ingest | 20230718_001_derep -> longge-weekly-report-archive.md
 ## [2026-11-16] ingest | 20230718_002_derep -> money-cognition-part6-yuque-pending-source-archive.md
+## [2026-11-16] ingest | 20230718_003_derep -> book-publishing-strategic-asset-playbook.md, ip-unified-id-moat.md, knowledge-payment-format-selection-framework.md
