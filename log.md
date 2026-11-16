@@ -1136,3 +1136,4 @@
 ## [2026-11-16] ingest | 20230718_042_derep -> xiaohongshu-yaowen-ecommerce-coach-playbook.md, xiaohongshu-yaowen-coach-feishu-archive.md
 ## [2026-11-16] ingest | 20230718_043_derep -> xiaohongshu-knowledge-oral-cold-start-formula.md, short-video-cold-start-follower-growth-playbook.md
 ## [2026-11-16] ingest | 20230718_044_derep -> ai-xiaofei-xiaohongshu-vote-diversion-feishu-archive.md
+## [2026-11-16] ingest | 20230718_045_derep -> xiaohongshu-beauty-skincare-matrix-playbook.md
