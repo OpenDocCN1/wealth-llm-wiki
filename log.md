@@ -1154,3 +1154,4 @@
 ## [2026-11-17] ingest | 20230718_060_derep -> jd-taobao-cps-alliance-beginner-feishu-archive.md, jd-taobao-cps-alliance-operation-playbook.md
 ## [2026-11-17] ingest | 20230718_061_derep -> douyin-bluev-free-certification-feishu-archive.md, douyin-bluev-zero-fans-free-playbook.md
 ## [2026-11-17] ingest | 20230718_062_derep -> douyin-kuaishou-cross-platform-paid-traffic-case.md, short-video-ecommerce-material-sourcing-playbook.md, growth-stage-discipline-and-traffic-efficiency.md
+## [2026-11-17] ingest | 20230718_063_derep -> appliance-proxy-order-token-price-resale.md, home-service-appliance-formaldehyde-combo-playbook.md, san-su-home-service-combo-feishu-archive.md
