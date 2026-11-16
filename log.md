@@ -1110,3 +1110,4 @@
 ## [2026-11-16] ingest | 20230718_016_derep -> hand-drawn-short-video-traffic-playbook.md, hand-drawn-short-video-traffic-feishu-archive.md
 ## [2026-11-16] ingest | 20230718_017_derep -> artistic-qr-code-sd-controlnet-workflow.md, stable-diffusion-beginner-guide.md, artistic-qr-code-beginner-practice-feishu-archive.md
 ## [2026-11-16] ingest | 20230718_018_derep -> career-progression-four-layers.md, xiaobao-career-positioning-feishu-archive.md
+## [2026-11-16] ingest | 20230718_019_derep -> ai-5articles-yuque-pending-source-archive.md
