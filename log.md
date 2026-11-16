@@ -1091,3 +1091,4 @@
 ## [2026-11-16] ingest | 20230711_135_derep -> liang-kaopu-gallup-earning-case.md, gallup-strengths-sales-community-playbook.md
 ## [2026-11-16] ingest | 20230711_136_derep -> stable-diffusion-advanced-practical-guide.md, stable-diffusion-beginner-guide.md, sd-voyage-monetization-case-studies.md
 ## [2026-11-16] ingest | 20230711_137_derep -> douyin-search-seo-playbook.md
+## [2026-11-16] ingest | 20230718_000_derep -> longge-weekly-report-archive.md
