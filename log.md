@@ -1169,3 +1169,4 @@
 ## [2026-11-17] ingest | 20230718_075_derep -> li-shanyou-stuck-three-types.md, execution-over-ideas.md
 ## [2026-11-17] ingest | 20230718_076_derep -> xiaohongshu-content-positioning-north-star-strategy.md
 ## [2026-11-17] ingest | 20230718_077_derep -> jensen-huang-leadership-eliminate-commodity-work.md
+## [2026-11-17] ingest | 20230718_078_derep -> education-dual-logic-training-top-vs-remedial.md
