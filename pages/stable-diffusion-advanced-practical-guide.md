@@ -1,7 +1,8 @@
 ---
 title: Stable Diffusion 进阶玩法与商业落地实战指南
 description: 整合吴东子 ControlNet 15 模型全测评深度实操，补全部署教程、素材采集、5 大商业落地玩法（动漫转写实、真人转动漫、姿态表情精控、线稿上色、主角一致性）及整合包下载入口，强化
-  SD 进阶商业化能力图谱
+  SD 进阶商业化能力图谱；新增航海分享实战变现案例（帆布袋/头像/四维彩超/历史人物还原）、ControlNet 预处理器中文本地化技巧、CivitAI 模型与
+  LoRA 推荐库、抠图工具链对接实物变现完整流程
 category: agent-engineering
 tags:
 - Stable Diffusion
@@ -16,16 +17,20 @@ tags:
 - 工作流沉淀
 - 吴东子
 - 整合包
+- 变现案例
+- 预处理器本地化
+- 抠图工具链
 date: 2025-01-15
-updated: '2026-11-14'
+updated: '2026-11-16'
 ---
 
 ## 概览
 
-本页面沉淀自作者历时两个月的 Stable Diffusion 系统学习与实战复盘，并**深度整合吴东子「一周深扒，15 款 ControlNet 全部摸透了」实战归档**，聚焦**进阶玩法**、**商业场景落地**、**工具链对比**与**方法论沉淀**四大维度。核心观点：SD 的核心优势在于**可控性**与**本地化部署**，通过 ControlNet 实现精准的姿态、构图、结构控制，是其区别于 Midjourney 等闭源模型的关键护城河；但 LoRA 训练成果的商用版权仍处灰色地带，落地时需严守合规红线。
+本页面沉淀自作者历时两个月的 Stable Diffusion 系统学习与实战复盘，并**深度整合吴东子「一周深扒，15 款 ControlNet 全部摸透了」实战归档**，同时**补入航海分享（大刘 2023-06-28）中的变现导向 SD 实战案例**，聚焦**进阶玩法**、**商业场景落地**、**工具链对比**与**方法论沉淀**四大维度。核心观点：SD 的核心优势在于**可控性**与**本地化部署**，通过 ControlNet 实现精准的姿态、构图、结构控制，是其区别于 Midjourney 等闭源模型的关键护城河；但 LoRA 训练成果的商用版权仍处灰色地带，落地时需严守合规红线。
 
 > **来源说明**：完整图文版与详细操作截图见飞书文档：[https://wx65rrreyex.feishu.cn/docx/SQ8JdLEmroom9WxGtgScIfyinTg](https://wx65rrreyex.feishu.cn/docx/SQ8JdLEmroom9WxGtgScIfyinTg)  
 > 吴东子 ControlNet 15 模型全测评原文归档：[https://ry5hwpuf7b.feishu.cn/docx/NeqIdWC9PovqQ6xruAJcErqHnxc](https://ry5hwpuf7b.feishu.cn/docx/NeqIdWC9PovqQ6xruAJcErqHnxc)  
+> 航海分享实战案例来源：大刘《SD 工具的实操方法和案例应用分享》2023-06-28  
 > 文中「CN」统指 **ControlNet** 插件；第 6-3 节商业落地的换模特、换背景实现均依赖 ControlNet；**LoRA 模型目前不可商用**，落地前务必确认授权边界。
 
 ---
@@ -141,7 +146,184 @@ updated: '2026-11-14'
 
 ---
 
-## 四、ControlNet 核心商业场景深度拆解
+## 四、航海分享实战变现案例（大刘 2023-06-28 复盘）
+
+> **核心理念**：工具无贵贱，能用顺手且服务变现的才是好工具。技术只是出图手段，先想清楚变现路径，真有需求再深入研究也不迟。
+
+### 案例 1：AI 画作变现到线下实物——帆布袋定制
+
+**需求背景**：将 AI 生成的画作印制到帆布袋、T恤、外包装、宣传海报、鼠标垫等实物周边。
+
+**操作流程**：
+```
+网页写描述词 → 生成图片 → 发给商家制作 → 等货
+```
+
+**实战参数**：
+- **正向提示词**：`A beautiful painting of a building full of sakura, bridge, clouds, sunset, fairy tale, distant town, light effect, dream, Josan Gonzalez, artstation, 8k`
+- **核心逻辑**：此类需求对随机性容忍度高，只需会基础 txt2img 操作即可
+- **变现路径**：直接对接印刷厂/礼品定制商家，单品利润取决于供应链议价能力
+
+**延展思路**：同款图可复用至 T 恤、手机壳、帆布鞋、抱枕等多品类，建立「图-品」映射表批量上架。
+
+---
+
+### 案例 2：头像、壁纸快速制作——二次元/三次元互转
+
+**核心组合**：**图生图 + ControlNet**
+
+#### 动漫转真人（二次元 → 三次元）
+- **ControlNet 配置**：预处理器 `lineart_coarse`，模型 `canny`
+- **大模型**：真人向模型（如 ChilloutMix、Realistic Vision）
+- **关键技巧**：
+  - **勾选面部修复**（动漫转真人建议开启，真人转动漫不要开，否则脸易崩）
+  - **重绘幅度两种打法**：
+    - 快速转换：设 0.6-0.9，出几张选一版
+    - 精细控制：小步多次，重绘幅度每次 0.2，生成后把结果放回参考区继续迭代
+
+#### 历史人物还原——韩愈复原案例
+- **输入**：网上找的韩愈老照片
+- **参数配置**：
+  - **正向标签**：`(Best quality, masterpiece), ultra high res, (photorealistic), raw photo, 1 old man, solo, male focus, facial hair, Red phoenix eye, mustache, beard, hanfu, (raised eyebrows), hat, simple background, black hair, black eyes, upper body`
+  - **负向标签**：`lineart, motion lines`
+  - **底模**：`chilloutmix_NiPrunedFp32Fix`
+  - **重绘幅度**：0.63
+  - **ControlNet 预处理器**：`lineart_realistic` 模型 `canny`
+- **效果**：大部分特征保留，不必完全一致，反而流量更好
+- **变现路径**：📕/抖音头像定制单、历史人物还原内容号、教程售卖
+
+---
+
+### 案例 3：四维彩超风格宝宝预测图
+
+**需求背景**：孕妈/准父母想看宝宝长相，四维彩超风格真实感强，客单价高、复购率高。
+
+**操作要点**：
+- **模式**：图生图，无插件
+- **底模**：`braBeautifulRealistic_v40`
+- **懒人正向标签**：
+  ```
+  (Best quality, masterpiece), ultra high res, (photorealistic), raw photo,
+  a newborn baby who has just been born is sleeping peacefully. The photo is realistic 
+  and captured through photography with a simple background. There are numerous 
+  authentic details in the photo, including the pores on the baby's skin, realistic hair, 
+  and the use of natural lighting or artificial lighting through a daylight-simulating bulb, 
+  highlighting the baby's features. The photo has no black borders, providing a full view 
+  of the baby and its surroundings.
+  ```
+- **重绘幅度**：0.6
+- **Steps**: 31
+- **采样器**：DPM++ 2M Karras
+
+**商业化延展**：
+- 对接孕妈社群/母婴群引流
+- 单单 30-100 元，配合「生成+修图+打印寄送」全链路服务
+- 可做成小程序/网页自助下单，实现半自动化交付
+
+---
+
+### 案例 4：爆款风格模仿——治愈系插画风
+
+**核心逻辑**：看到好风格想复刻，核心是找到对应**底模 + LoRA 组合**。
+
+**实战复刻参数**：
+- **底模**：`revAnimated_v11`
+- **LoRA 组合**：`墨心` + `吉卜力`
+- **变现路径**：📕壁纸号、头像定制、插画周边、教程售卖
+
+---
+
+## 五、ControlNet 预处理器中文本地化技巧
+
+**痛点**：ControlNet 频繁更新，预处理器名称全英文，新手难以对应功能。
+
+**解决方案**（秋叶包/星空包通用）：
+```
+1. 复制汉化文件到：extensions\stable-diffusion-webui-localization-zh_CN\localizations 目录
+2. 重启 WebUI
+3. 预处理器下拉框即显示中文名称（如：线稿提取、直线线条、openpose 姿态等）
+```
+
+**选择逻辑参考**：[官方文档 annotator.md](https://github.com/lllyasviel/ControlNet-v1-1-nightly/blob/main/github_docs/annotator.md)
+
+**常用类型中文对照**：
+- 线稿提取 → `lineart` 系列
+- 直线线条 → `MLSD`  
+- 姿态检测 → `OpenPose` 系列
+- 最新 `tile` 作者尚未完成汉化
+
+---
+
+## 六、CivitAI 模型与 LoRA 推荐库（实战高频）
+
+> **选模原则**：大模型决定整体画风，LoRA 在大模型基础上针对人物或风格做精细化训练。熟练玩家会准备一套模型库，按场景切换。
+
+### 3D 写实大模型
+| 模型 | CivitAI 链接 | 适用场景 |
+|------|-------------|----------|
+| **ChilloutMix** | https://civitai.com/models/6424?modelVersionId=11745 | 亚洲真人面部、证件照、头像定制 |
+| **Realistic Vision V2.0** | https://civitai.com/models/4201?modelVersionId=29460 | 欧美真人、时尚大片、商业摄影 |
+| **majicMIX realistic** | https://civitai.com/models/43331?modelVersionId=48289 | 混合真实感、通用性强 |
+
+### 2D 动漫/插画大模型
+| 模型 | CivitAI 链接 | 适用场景 |
+|------|-------------|----------|
+| **Anything** | https://civitai.com/models/9409?modelVersionId=30163 | 通用二次元、角色扮演 |
+| **Counterfeit** | https://civitai.com/models/4468?modelVersionId=57618 | 赛璐珞风格、动漫截帧感 |
+| **ReV Animated** | https://civitai.com/models/7371?modelVersionId=46846 | 2.5D、半写实、治愈系 |
+
+### 高频 LoRA 推荐
+| LoRA | CivitAI 链接 | 适用场景 |
+|------|-------------|----------|
+| **盲盒风格** | https://civitai.com/models/25995/blindbox | 盲盒手办风、IP 周边设计 |
+| **Studio Ghibli 吉卜力** | https://civitai.com/models/6526/studio-ghibli-style-lora | 吉卜力动画风格、治愈系插画 |
+| **墨心 MoXin** | https://civitai.com/models/12597/moxinhanfu | 国风、汉服、古风人物 |
+| **汉服** | https://civitai.com/models/15365/hanfu | 专门强化汉服细节 |
+
+**模型切换操作**：
+- 底模切换：左上角下拉菜单 → 点击下方刷新按钮（新模型无需重启即可加载）
+- LoRA 使用：在提示词输入区下方展开 LoRA 面板 → 点击对应 LoRA 自动插入触发词 → 调整权重（建议 0.6-0.8）
+
+---
+
+## 七、抠图工具链对接实物变现完整流程
+
+**核心原则**：关键是选熟悉且能解决问题的工具，不想学 PS 可用以下网页/轻量工具。
+
+### 推荐工具对比
+
+| 工具 | 形式 | 免费额度 | 适用场景 | 官网 |
+|------|------|----------|----------|------|
+| **佐糖** | 网页版 | 首次登录免费，有额度限制 | 批量抠图、电商白底图、证件照换底 | https://picwish.cn/ |
+| **美图秀秀** | APP/网页 | 基础功能免费 | 人像精细抠图、换背景、美颜 | - |
+| **可画** | 网页版 | 免费额度 | 设计师常用、支持 PSD 导出 | - |
+| **即时设计** | 网页版 | 个人免费 | 专业设计工具、支持协作、抠图插件丰富 | - |
+| **MasterGo** | 网页版 | 个人免费 | 类 Figma、设计交接友好、插件生态 | - |
+
+### 佐糖网页版实操 SOP（以帆布袋/周边制作为例）
+
+```
+1. 打开 https://picwish.cn/ → 首次需登录
+2. 上传 AI 生成的成品图
+3. 自动跳转处理页，等待进度条 100%
+4. 关键：立即下载可忽略，等进度条 100% 后会弹出保存框，自行选择路径
+5. 下载透明背景 PNG → 发给印刷厂/导入设计软件排版
+```
+
+### 实物变现闭环设计
+
+```
+AI 生成图 → 抠图透明底 → 套版到产品模型图（PS/可画/即时设计） → 出效果图 → 
+发📕/抖音/视频号引流 → 私域成交 → 对接供应链发货 → 售后复购
+```
+
+**引流技巧**：建议出「成品图」（图片与产品结合），让用户更直观。比如加到包装袋、杯子、T恤模型图上，可自由发挥。
+
+**参考教程**：航海手册章节 7.2 刘楚宾教练内容，详细演示了从抠图到实物变现的完整操作。
+
+---
+
+## 八、ControlNet 核心商业场景深度拆解（进阶）
 
 ### 场景 A：电商服装——同一模特换装 / 同一服装换模特
 
@@ -207,7 +389,7 @@ updated: '2026-11-14'
 
 ---
 
-## 五、5 大商业落地玩法实操（吴东子实测复现）
+## 九、5 大商业落地玩法实操（吴东子实测复现）
 
 ### 玩法 1：动漫风转写实真人（Anime → Photorealistic）
 
@@ -256,7 +438,7 @@ updated: '2026-11-14'
 5. 批量化：同一组真人素材跑 5-10 种动漫风格 LoRA（各权重 0.6-0.8），客户选风格定版
 ```
 
-**商业应用**：个人动漫头像定制、情侣/全家福动漫化、宠物动漫化、真人角色动漫化 IP 开发。
+**商业应用**：个人动漫头像定制、情侣/全家福动漫化、宠物动漫化、真人角色动漫化 IP 开发。关联 [[ai-avatar-customization-monetization-playbook]]。
 **避坑**：真人面部特征过度写实会穿帮 → Denoising 不要太低；手部仍易崩 → 配合 `badhandv4` Embedding + OpenPose hand only 分支。
 
 ---
@@ -320,7 +502,7 @@ updated: '2026-11-14'
    - 质检：线条无色块溢出、分色准确、光影逻辑自洽、无多余肢体
 ```
 
-**商业应用**：漫画分镜批量上色、插画线稿商业化着色、儿童涂色书生成、IP 角色多配色方案、设计草图快速效果图。
+**商业应用**：漫画分镜批量上色、插画线稿商业化着色、儿童涂色书生成、IP 角色多配色方案、设计草图快速效果图。关联 [[ai-children-picturebook-prompt-feishu-archive]]。
 **避坑**：线稿未闭合会导致色块溢出 → 必须 PS/AI 修补闭合；复杂阴影线稿会被误判为结构 → 预处理去阴影仅保线条。
 
 ---
@@ -356,7 +538,7 @@ updated: '2026-11-14'
 
 ---
 
-## 六、LoRA 训练与商用限制：必须守住的红线
+## 十、LoRA 训练与商用限制：必须守住的红线
 
 ### LoRA 训练标准化流程（SD1.5/SDXL 通用）
 
@@ -414,7 +596,7 @@ updated: '2026-11-14'
 
 ---
 
-## 七、从零到项目落地：完整思路沉淀
+## 十一、从零到项目落地：完整思路沉淀
 
 ### 项目接入判断清单（Go/No-Go）
 
@@ -484,7 +666,7 @@ updated: '2026-11-14'
 
 ---
 
-## 八、ControlNet 组合拳进阶模式
+## 十二、ControlNet 组合拳进阶模式
 
 | 组合模式 | 适用场景 | 典型参数配置 |
 |----------|----------|--------------|
@@ -500,7 +682,7 @@ updated: '2026-11-14'
 
 ---
 
-## 九、工具链与资源导航
+## 十三、工具链与资源导航
 
 ### 核心软件栈（版本锁定建议）
 
@@ -543,7 +725,7 @@ updated: '2026-11-14'
 
 ---
 
-## 十、常见误区与避坑指南
+## 十四、常见误区与避坑指南
 
 | 误区 | 真相 | 正确做法 |
 |------|------|----------|
@@ -557,7 +739,7 @@ updated: '2026-11-14'
 
 ---
 
-## 十一、跨页面引用速查
+## 十五、跨页面引用速查
 
 | 主题 | 关联页面 | 核心关联点 |
 |------|----------|------------|
@@ -574,10 +756,12 @@ updated: '2026-11-14'
 | **AI 换脸祝福视频全链路** | [[ai-celebrity-blessing-video-playbook]] | ChatGPT 藏头诗 + MJ 分镜 + AI 换脸、合规策略、私域分发、MVP 验证 |
 | **瞬息全宇宙 SD 视频** | [[shunxi-quanyuzhou-sd-video-feishu-archive]] | 穿越之旅/平行宇宙分支、模型包预设复用、百万点赞复刻路径 |
 | **ControlNet 视频生成** | [[shunxi-quanyuzhou-ai-video-playbook]] | SD 插件安装、面板设置、参数复刻、差异化进阶玩法 |
+| **AI 头像定制变现** | [[ai-avatar-customization-monetization-playbook]] | MJ 环境搭建、客户照片转化、内容分发、接单交付完整闭环 |
+| **AI 绘画变现异常值案例** | [[ai-monetization-outlier-case-library-feishu-archive]] | 10 个副业案例、Midjourney 共享账号淘宝变现复盘 |
 
 ---
 
-## 十二、后续迭代计划（作者自述）
+## 十六、后续迭代计划（作者自述）
 
 1. **术语通俗化重写**：针对读者反馈的专业术语门槛，补充「白话版参数对照表」与「可视化流程图」。
 2. **ComfyUI 迁移指南**：从 A1111 迁移到 ComfyUI 的节点对照、工作流复现、API 部署实战。
@@ -588,18 +772,18 @@ updated: '2026-11-14'
 
 ---
 
-## 十三、结语
+## 十七、结语
 
 Stable Diffusion 的商业价值不在「会不会用」，而在**能否把「可控生成」变成「标准化产能」**。ControlNet 是杠杆，LoRA 是锚点，工作流是引擎，**合规是护城河**。把每一个商业项目都跑成「需求→参数→批量→质检→交付→复盘」的闭环，把每一次踩坑都沉淀成参数模板与 SOP 文档，才是从「玩家」到「生产力提供者」的必经之路。
 
-吴东子的一周 15 模型全测评，不仅把 ControlNet 的能力边界摸透，更给出了**素材采集标准、参数配置模板、5 大商业玩法可复用流程、整合包一键上手**——这是从「知道有这工具」到「能用这工具接单赚钱」的关键跨越。
+吴东子的一周 15 模型全测评，不仅把 ControlNet 的能力边界摸透，更给出了**素材采集标准、参数配置模板、5 大商业玩法可复用流程、整合包一键上手**；大刘的航海分享则从变现需求倒推，给出了**帆布袋/头像/四维彩超/历史人物还原**四大实战变现案例、**ControlNet 中文本地化**、**CivitAI 模型库精选**、**抠图工具链到实物变现**的完整最小闭环——这是从「知道有这工具」到「能用这工具接单赚钱」的关键跨越。
 
 > **同路人招募**：若你也在探索 SD 商业落地，欢迎交流工作流、参数模板、避坑清单、定价体系。评论区留下你的核心场景与痛点，我们把「零散经验」拼成「可复用知识库」。
 
 ---
 
-*页面维护：数字知识库策展人 | 最后更新：2025-01-15 | 来源归档：飞书文档 `SQ8JdLEmroom9WxGtgScIfyinTg`、吴东子 ControlNet 15 模型全测评 `NeqIdWC9PovqQ6xruAJcErqHnxc`*
+*页面维护：数字知识库策展人 | 最后更新：2025-01-15 | 来源归档：飞书文档 `SQ8JdLEmroom9WxGtgScIfyinTg`、吴东子 ControlNet 15 模型全测评 `NeqIdWC9PovqQ6xruAJcErqHnxc`、大刘航海分享 2023-06-28*
 
 ## 来源
 
-- [20230627_020_derep](../sources/20230627_020_derep.md)
+- [20230711_136_derep](../sources/20230711_136_derep.md)
