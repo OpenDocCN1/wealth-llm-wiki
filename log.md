@@ -1057,3 +1057,4 @@
 ## [2026-11-16] ingest | 20230711_101_derep -> ai-4articles-yuque-pending-source-archive.md
 ## [2026-11-16] ingest | 20230711_102_derep -> ai-digital-human-cost-collapse-and-content-ceiling.md
 ## [2026-11-16] ingest | 20230711_103_derep -> ps-generative-fill-practical-playbook.md, ai-ecommerce-mj-model-production.md, content-factory-rpa-ai-playbook.md
+## [2026-11-16] ingest | 20230711_104_derep -> chatgpt-role-instruction-framework.md
