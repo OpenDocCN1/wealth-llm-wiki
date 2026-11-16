@@ -1161,3 +1161,4 @@
 ## [2026-11-17] ingest | 20230718_067_derep -> trademark-registration-practical-guide.md
 ## [2026-11-17] ingest | 20230718_068_derep -> star-collection-yuque-pending-source-archive.md
 ## [2026-11-17] ingest | 20230718_069_derep -> money-cognition-distilled-list.md
+## [2026-11-17] ingest | 20230718_070_derep -> chatgpt-panorama-product-business-wechat-archive.md
