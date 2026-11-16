@@ -1074,3 +1074,4 @@
 ## [2026-11-16] ingest | 20230711_118_derep -> physical-store-acquisition-ten-rules.md, private-domain-high-ticket-conversion-sop.md, offline-store-online-refined-operations-playbook.md
 ## [2026-11-16] ingest | 20230711_119_derep -> community-group-buying-3dot0-team-store-playbook.md, kuaituantuan-wechat-group-buying-playbook.md
 ## [2026-11-16] ingest | 20230711_120_derep -> overseas-projects-3-articles-source-archive.md
+## [2026-11-16] ingest | 20230711_121_derep -> tiktok-ai-storytelling-playbook.md, d-id-image-digital-human-playbook.md
