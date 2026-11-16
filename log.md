@@ -1108,3 +1108,4 @@
 ## [2026-11-16] ingest | 20230718_014_derep -> short-video-ecommerce-material-sourcing-playbook.md, xiaohongshu-no-inventory-full-loop-playbook.md, douyin-graphic-secondary-creation-ecommerce-playbook.md
 ## [2026-11-16] ingest | 20230718_015_derep -> company-registration-free-diy-guide.md
 ## [2026-11-16] ingest | 20230718_016_derep -> hand-drawn-short-video-traffic-playbook.md, hand-drawn-short-video-traffic-feishu-archive.md
+## [2026-11-16] ingest | 20230718_017_derep -> artistic-qr-code-sd-controlnet-workflow.md, stable-diffusion-beginner-guide.md, artistic-qr-code-beginner-practice-feishu-archive.md
