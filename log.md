@@ -1118,3 +1118,4 @@
 ## [2026-11-16] ingest | 20230718_024_derep -> chatgpt-assisted-ai-drawing-guide.md
 ## [2026-11-16] ingest | 20230718_025_derep -> video-account-yuque-8-articles-archive.md
 ## [2026-11-16] ingest | 20230718_026_derep -> wechat-official-account-wenyiwen-traffic-playbook.md, wechat-channels-wenyiwen-traffic-playbook.md, wechat-official-account-traffic-playbook.md
+## [2026-11-16] ingest | 20230718_027_derep -> meizi-finance-community-feishu-archive.md, paid-community-co-learning-playbook.md
