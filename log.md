@@ -1208,3 +1208,4 @@
 ## [2026-11-17] ingest | 20230718_114_derep -> wechat-channels-wenyiwen-traffic-playbook.md
 ## [2026-11-17] ingest | 20230718_115_derep -> video-account-fan-ye-violent-single-product-50k-feishu-archive.md
 ## [2026-11-17] ingest | 20230718_116_derep -> tietu-traffic-master-monetization.md, wechat-official-account-traffic-playbook.md, xianfu-ai-drawing-wechat-traffic-master-feishu-archive.md
+## [2026-11-17] ingest | 20230718_117_derep -> video-account-first-live-preparation-playbook.md
