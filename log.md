@@ -1202,3 +1202,4 @@
 ## [2026-11-17] ingest | 20230718_108_derep -> ai-instruction-engineering-commercialization.md
 ## [2026-11-17] ingest | 20230718_109_derep -> ai-enterprise-training-business-loop.md
 ## [2026-11-17] ingest | 20230718_110_derep -> stable-diffusion-architecture-overview.md, stable-diffusion-beginner-guide.md
+## [2026-11-17] ingest | 20230718_111_derep -> chatgpt-novel-promotion-opening-rewrite-playbook.md, chatgpt-novel-promotion-opening-feishu-archive.md, xiaohongshu-novel-promotion-playbook.md
