@@ -1198,3 +1198,4 @@
 ## [2026-11-17] ingest | 20230718_104_derep -> sd-hidden-text-traffic-diversion-playbook.md, stable-diffusion-beginner-guide.md, xiaohongshu-private-message-diversion-playbook.md
 ## [2026-11-17] ingest | 20230718_105_derep -> ai-singing-voice-cloning-tutorial.md
 ## [2026-11-17] ingest | 20230718_106_derep -> d-id-image-digital-human-playbook.md, d-id-emotional-quotes-feishu-archive.md
+## [2026-11-17] ingest | 20230718_107_derep -> ai-4articles-yuque-pending-source-archive.md
