@@ -1088,3 +1088,4 @@
 ## [2026-11-16] ingest | 20230711_132_derep -> personal-knowledge-management-30-tips.md
 ## [2026-11-16] ingest | 20230711_133_derep -> minimalist-action-management-guide.md, time-management-principles-and-practice.md
 ## [2026-11-16] ingest | 20230711_134_derep -> wechat-emotional-account-cold-start-case.md, wechat-official-account-traffic-playbook.md, queen-number-follower-growth-playbook.md
+## [2026-11-16] ingest | 20230711_135_derep -> liang-kaopu-gallup-earning-case.md, gallup-strengths-sales-community-playbook.md
