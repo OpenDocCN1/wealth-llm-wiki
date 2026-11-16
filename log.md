@@ -1166,3 +1166,4 @@
 ## [2026-11-17] ingest | 20230718_072_derep -> human-nature-talent-cognitive-bias-decision-formula.md
 ## [2026-11-17] ingest | 20230718_073_derep -> traffic-cognition-four-points.md
 ## [2026-11-17] ingest | 20230718_074_derep -> toxic-positivity-depression-risk.md
+## [2026-11-17] ingest | 20230718_075_derep -> li-shanyou-stuck-three-types.md, execution-over-ideas.md
