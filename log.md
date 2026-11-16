@@ -1079,3 +1079,4 @@
 ## [2026-11-16] ingest | 20230711_123_derep -> google-ads-account-suspension-appeal-playbook.md
 ## [2026-11-16] ingest | 20230711_124_derep -> other-yuque-sixth-pending-source-archive.md
 ## [2026-11-16] ingest | 20230711_125_derep -> xiaohongshu-32w-knowledge-account-momanshi-feishu-archive.md, personal-ip-trust-monetization-principles.md
+## [2026-11-16] ingest | 20230711_126_derep -> auto-novel-promotion-anime-video-feishu-archive.md, auto-novel-promotion-anime-video-playbook.md
