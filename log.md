@@ -1048,3 +1048,4 @@
 ## [2026-11-16] ingest | 20230711_092_derep -> ai-era-job-to-task-shift.md, career-progression-four-layers.md
 ## [2026-11-16] ingest | 20230711_093_derep -> xianyu-parttime-gig-diversion-playbook.md, kuaishou-commercial-order-video-live-playbook.md, action-methodology-resonance-framework.md
 ## [2026-11-16] ingest | 20230711_094_derep -> xianyu-secondhand-book-automation-development.md, xianyu-yuque-pending-source-archive.md
+## [2026-11-16] ingest | 20230711_095_derep -> d-id-image-digital-human-playbook.md, ct8-crazytalk-quote-video-playbook.md, ai-digital-human-cost-collapse-and-content-ceiling.md
