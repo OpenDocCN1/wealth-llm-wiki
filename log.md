@@ -1050,3 +1050,4 @@
 ## [2026-11-16] ingest | 20230711_094_derep -> xianyu-secondhand-book-automation-development.md, xianyu-yuque-pending-source-archive.md
 ## [2026-11-16] ingest | 20230711_095_derep -> d-id-image-digital-human-playbook.md, ct8-crazytalk-quote-video-playbook.md, ai-digital-human-cost-collapse-and-content-ceiling.md
 ## [2026-11-16] ingest | 20230711_096_derep -> short-drama-cps-low-barrier-playbook.md, douyin-collection-batch-downloader-feishu-archive.md
+## [2026-11-16] ingest | 20230711_097_derep -> offline-meetup-attendee-icebreaking-playbook.md, social-anxiety-offline-meetup-participation.md
