@@ -1062,3 +1062,4 @@
 ## [2026-11-16] ingest | 20230711_106_derep -> wechat-official-account-traffic-playbook.md, wechat-official-account-voyage-playbook.md, yibei-qianhao-4500-feishu-archive.md
 ## [2026-11-16] ingest | 20230711_107_derep -> douyin-yuque-4-articles-archive-v2.md
 ## [2026-11-16] ingest | 20230711_108_derep -> ai-fetal-4d-prediction-case.md, fengxiangbiao-crowding-and-co-creation.md, voyage-success-four-factors-framework.md
+## [2026-11-16] ingest | 20230711_109_derep -> douyin-search-seo-playbook.md
