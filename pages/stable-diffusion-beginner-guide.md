@@ -1,6 +1,6 @@
 ---
 title: Stable Diffusion 变现导向入门指南：从 img2img + ControlNet 最小闭环跑通工具服务变现
-description: 面向新手的 Stable Diffusion 极简入门页，聚焦「工具服务变现」选型心法与「图生图 + ControlNet」核心最小闭环，以降低随机出图与账号依赖的认知负担，快速跑通从出图到交付的变现路径。新增艺术二维码作为验证「工具服务变现」与「最小闭环」的实战新手项目样本，覆盖从零配置到可交付成品的完整学习路径与变现切入点。
+description: 面向新手的 Stable Diffusion 极简入门页，聚焦「工具服务变现」选型心法与「图生图 + ControlNet」核心最小闭环，以降低随机出图与账号依赖的认知负担，快速跑通从出图到交付的变现路径。新增隐藏光影图制作作为新手可直接上手的ControlNet亮度模型实战微项目，强化『工具服务变现』选型心法与『图生图+ControlNet』最小闭环的可复用性。
 category: agent-engineering
 tags:
 - Stable Diffusion
@@ -12,20 +12,23 @@ tags:
 - 最小闭环
 - 新手指南
 - 艺术二维码
+- 隐藏光影图
 - ControlNet亮度模型
 - qrcode_monster
+- brightness
+- 侠狼
 date: 2026-03-05
-updated: '2026-11-16'
+updated: '2026-11-17'
 ---
 
 ## 概述
 
-本页沉淀自 2023-06-28 大刘在龙哥盟航海分享的《SD 工具的实操方法和案例应用分享》，定位为**新手从零跑通变现路径的极简入口**。不同于面面俱到的百科式教程，本页只保留两条核心主线：
+本页沉淀自 2023-06-28 大刘在龙哥盟航海分享的《SD 工具的实操方法和案例应用分享》以及 2023 年侠狼分享的《别再被 AI 绘画教程劝退了！低成本快速上手 Stable Diffusion，隐藏光影图轻松做》，定位为**新手从零跑通变现路径的极简入口**。不同于面面俱到的百科式教程，本页只保留两条核心主线：
 
 1. **工具服务变现选型心法**：工具无贵贱，能用顺手且服务变现的才是好工具；先想清楚变现路径，技术只是出图手段。
-2. **图生图 + ControlNet 最小闭环**：所有演示案例（帆布袋实物、头像壁纸、四维彩超风格、历史人物还原、**艺术二维码**）本质上都是同一套 `img2img + ControlNet` 参数组合的微调复用。
+2. **图生图 + ControlNet 最小闭环**：所有演示案例（帆布袋实物、头像壁纸、四维彩超风格、历史人物还原、**艺术二维码**、**隐藏光影图**）本质上都是同一套 `img2img + ControlNet` 参数组合的微调复用。
 
-配合既有页面 [[stable-diffusion-advanced-practical-guide]]（进阶商业化能力图谱）、[[stable-diffusion-lora-finetuning-playbook]]（LoRA 炼丹与真人模特定制）、[[artistic-qr-code-sd-controlnet-workflow]]（艺术二维码 SOP）形成「入门→进阶→定制→场景化」完整学习链路。
+配合既有页面 [[stable-diffusion-advanced-practical-guide]]（进阶商业化能力图谱）、[[stable-diffusion-lora-finetuning-playbook]]（LoRA 炼丹与真人模特定制）、[[artistic-qr-code-sd-controlnet-workflow]]（艺术二维码 SOP）、[[stable-diffusion-colab-batch]]（Colab 云端批量部署）形成「入门→进阶→定制→场景化→云端批量」完整学习链路。
 
 ## 核心心法：工具服务变现选型
 
@@ -39,14 +42,14 @@ updated: '2026-11-16'
 | **可控性** | 有限（参数少） | 满（ControlNet/LoRA/脚本） | 视封装程度而定 |
 | **账号依赖** | 强（付费/共享号风控） | 无（本地/自有服务器） | 弱（Colab 封号风险） |
 | **批量/自动化** | 弱 | 强（API/脚本/工作流） | 中（Colab 多实例并行） |
-| **适合变现场景** | 快速出概念图、风格探索 | 定制服务、电商主图、批量交付、需精确控制的商单、**艺术二维码** | 零门槛测试、小批量引流素材、无 GPU 设备用户 |
+| **适合变现场景** | 快速出概念图、风格探索 | 定制服务、电商主图、批量交付、需精确控制的商单、**艺术二维码**、**隐藏光影图** | 零门槛测试、小批量引流素材、无 GPU 设备用户 |
 
 ### 新手选型建议
 
-- **有显卡、想做定制服务/电商主图/批量交付/艺术二维码** → 直接本地部署 SD WebUI（参考 [[stable-diffusion-advanced-practical-guide#本地部署与整合包]]）
+- **有显卡、想做定制服务/电商主图/批量交付/艺术二维码/隐藏光影图** → 直接本地部署 SD WebUI（参考 [[stable-diffusion-advanced-practical-guide#本地部署与整合包]]）
 - **无显卡、想先跑通流程验证需求** → 用 Colab/云端部署（参考 [[stable-diffusion-colab-batch]]），但注意账号隔离风险
 - **只需少量风格探索、不想折腾环境** → 先用 MJ 或网页小工具跑通变现闭环，再决定是否投入 SD
-- **零基础、无显卡、想最快跑通一个可变现项目** → **去网吧/借台有卡电脑，按「艺术二维码 SOP」一步步跑通**，这是本页新增的最短验证路径（见下文「艺术二维码：新手验证最小闭环的最佳样本」）
+- **零基础、无显卡、想最快跑通一个可变现项目** → **用 Colab/云端部署，按「隐藏光影图 SOP」或「艺术二维码 SOP」一步步跑通**，这是本页新增的最短验证路径（见下文「隐藏光影图：新手验证最小闭环的零门槛样本」与「艺术二维码：新手验证最小闭环的最佳样本」）
 
 > ⚠️ **Colab 风控提示**：归档评论区明确指出 Google Colab 对 SD 相关代码管控收紧，继续使用有封号风险。**实操纪律：最好别用主力号，买渠道靠谱的小号，号便宜、关键是买渠道靠谱**。此纪律与 [[wechat-account-farm-isolation]]、[[fingerprint-browser-multi-account-isolation]] 中的账号隔离思想一致。
 
@@ -56,13 +59,13 @@ updated: '2026-11-16'
 
 ```mermaid
 graph LR
-    A[参考图/二维码] --> B[img2img 重绘]
+    A[参考图/二维码/光影底图] --> B[img2img 重绘]
     A --> C[ControlNet 预处理器]
     C --> D[线稿/深度/姿态/分块/亮度/QR码模板]
     B --> E[大模型 + 提示词]
     D --> E
     E --> F[输出图]
-    F --> G[抠图/后处理/扫码验证]
+    F --> G[抠图/后处理/扫码验证/光影验证]
     G --> H[实物/数字交付]
 ```
 
@@ -71,14 +74,72 @@ graph LR
 | 参数 | 常用区间 | 说明 |
 |------|----------|------|
 | **重绘幅度** | 0.6~0.9（快速转换）<br>0.2×多次（精细控制） | 越大越接近提示词，越小越保留原图结构 |
-| **ControlNet 预处理器** | `lineart_coarse`/`lineart_realistic`（线稿）<br>`canny`（边缘）<br>`openpose`（姿态）<br>`depth`（深度）<br>`tile`（高清修复/局部重绘）<br>`brightness`（亮度/二维码专用） | 决定「保留原图什么结构」；详见 [[stable-diffusion-advanced-practical-guide#ControlNet-15-模型全测评]] |
-| **ControlNet 模型** | 对应预处理器的 `.pth` 模型<br>**二维码专用：`control_v1p_sd15_brightness`、`qrcode_monster`** | 如 `control_v11p_sd15_canny`、`control_v11p_sd15_lineart` 等 |
+| **ControlNet 预处理器** | `lineart_coarse`/`lineart_realistic`（线稿）<br>`canny`（边缘）<br>`openpose`（姿态）<br>`depth`（深度）<br>`tile`（高清修复/局部重绘）<br>`brightness`（亮度/二维码/隐藏光影专用） | 决定「保留原图什么结构」；详见 [[stable-diffusion-advanced-practical-guide#ControlNet-15-模型全测评]] |
+| **ControlNet 模型** | 对应预处理器的 `.pth` 模型<br>**二维码/隐藏光影专用：`control_v1p_sd15_brightness`、`qrcode_monster`** | 如 `control_v11p_sd15_canny`、`control_v11p_sd15_lineart` 等 |
 | **大模型** | 见下文「商用模型库」 | 决定整体画风基调 |
 | **LoRA** | 0.6~1.0 权重 | 风格/人物/服饰微调；详见 [[stable-diffusion-lora-finetuning-playbook]] |
 | **面部修复** | 动漫→真人：开<br>真人→动漫：关 | 避免真人转动漫时脸部崩坏 |
-| **采样器/步数** | DPM++ 2M Karras / 20~35 步 | 兼顾速度与质量的通用配置 |
+| **采样器/步数** | DPM++ 2M Karras / 20~35 步 | 兼顾速度质量的通用配置 |
 
 > **实操口诀**：想快 → 重绘幅度 0.6~0.9，出几张选一版；想稳 → 重绘幅度 0.2，小步多次迭代，结果放回参考区继续推。此口诀与 [[stable-diffusion-advanced-practical-guide#姿态表情精控]] 中的迭代策略一致。
+
+## 隐藏光影图：新手验证「最小闭环」与「工具服务变现」的零门槛样本
+
+> **「无需本地部署、Colab云端跑通、ControlNet亮度模型实操隐藏光影效果，隐藏光影图是验证『工具服务变现』与『最小闭环』的完美新手微项目：零门槛、反馈快、可视化验证、可直接引流变现。」**
+
+### 为什么选隐藏光影图做第一个实战微项目
+
+| 维度 | 说明 |
+|------|------|
+| **技术复用度** | 纯 `img2img + ControlNet(brightness)`，零 LoRA、零训练、零额外模型，仅需 brightness 预处理器与对应模型 |
+| **验证标准客观** | **换角度/打光后能否浮现隐藏图案**是唯一硬指标，主观审美次之，新手不易自我欺骗 |
+| **变现路径清晰** | 朋友圈/小红书/抖音发图引流 → 私域接单定制 → 单价 9.9~99 元/条，或做成「隐藏光影生成小工具」批量售卖，或作为引流钩子卖高客单服务 |
+| **学习曲线极短** | **无需本地显卡**，Colab/云端几分钟部署，按教程 10~30 分钟可跑通第一张可用图（实证：侠狼飞书教程「打开就能用，整个过程几分钟就能搞定」） |
+| **可迁移性强** | 掌握 `brightness` 控制逻辑后，直接迁移到 `lineart`/`canny`/`openpose`/`depth`/`tile`/`qrcode_monster` 等所有 ControlNet 场景，包括艺术二维码 |
+
+### 实战复盘：侠狼零基础 Colab 云端教程（来源：归档文章）
+
+- **背景**：Stable Diffusion 对电脑配置要求高，大多数新手机器跑不起来，连第一步都迈不过去
+- **解法**：**不用在自己电脑上折腾，不用下载任何模型，打开 Colab 链接就能用，整个过程几分钟搞定，成本几块钱**
+- **核心参数组合**：
+  - 大模型：任意风格模型（如 `revAnimated`、`ChilloutMix`、`Anything`、教程内置模型）
+  - ControlNet 单元：预处理器 `brightness`，模型 `control_v1p_sd15_brightness`，权重 0.8~1.0，引导结束 0.8
+  - 重绘幅度：0.6~0.75（平衡艺术性与隐藏效果）
+  - 提示词：常规风格提示词 + `masterpiece, best quality, highres` + 隐藏内容描述
+  - **输入图**：一张普通图片（作为正常显示内容）+ 一张黑白图案图（作为隐藏内容，通过 brightness 编码进亮度通道）
+- **产出**：一张看起来正常的图片，手机手电筒照射/换角度/调亮度后浮现隐藏图案/文字
+- **关键心得**：**「隐藏效果可验证性是工艺底线，创意内容是溢价空间」**
+
+> 📎 **完整教程与 Colab 链接**：[飞书文档](https://vchmk6v2g8.feishu.cn/docx/GvF7drKbaoxkrsxnwFNc51whn0K)——含分步演示、参数模板、Colab 部署链接、成功/失败对比、批量生成脚本
+
+### 隐藏光影图专用参数速查表（直接复用）
+
+| 参数 | 推荐值 | 说明 |
+|------|--------|------|
+| **大模型** | 教程内置模型 / `revAnimated_v11`（插画风）、`ChilloutMix`（真人/写实风）、`Anything_V5`（二次元风） | 决定正常显示时的艺术风格基调 |
+| **ControlNet 单元** | 预处理器：`brightness`<br>模型：`control_v1p_sd15_brightness`<br>权重：0.85~1.0<br>引导开始：0.0<br>引导结束：0.8 | **核心控制单元**，将隐藏图案编码进亮度通道 |
+| **重绘幅度** | 0.6~0.75 | 越低越像原图（隐藏效果弱），越高越艺术（隐藏效果强但正常图可能变形） |
+| **采样器/步数** | DPM++ 2M Karras / 25~30 步 | 平衡速度质量 |
+| **分辨率** | 512×512 / 768×768 / 1024×1024 | 正方形最稳，后续可高清修复 |
+| **输入图准备** | 1) 正常显示图：任意风格图片<br>2) 隐藏内容图：高对比度黑白图案/文字，白底黑字/黑底白字均可，建议 512px+ | 隐藏内容图即作为 ControlNet 的 brightness 输入源 |
+
+### 从「跑通隐藏效果」到「可交付变现」的最短动作清单
+
+| 步骤 | 动作 | 产出 | 耗时 |
+|------|------|------|------|
+| 1 | 打开教程 Colab 链接，按步骤运行单元格（无需注册/登录/下载） | 可用的 SD WebUI 云端实例 | 3~5 分钟 |
+| 2 | 准备一张「正常图」+ 一张「隐藏内容黑白图」 | 两张输入图 | 5 分钟 |
+| 3 | 按参数表填入 ControlNet brightness 设置，上传两图，生成 5~10 张 | 1~3 张隐藏效果明显的成品 | 10~20 分钟 |
+| 4 | 手机手电筒照射/调屏幕亮度/换角度验证隐藏内容浮现 | **验证通过的成品图** | 1 分钟 |
+| 5 | 用美图秀秀/可画/佐糖合成「对比展示图」（正常态 vs 手电筒照射态） | 成品图 + 对比演示图/视频 | 5 分钟 |
+| 6 | 发小红书/朋友圈/抖音/视频号：配文「手电筒照一下/隐藏彩蛋」 | 首批种子流量/咨询 | 5 分钟 |
+| 7 | 接第一单：确认客户需求的正常图+隐藏内容 → 复用参数出图 → 交付 | **第一笔收入** | 15~30 分钟/单 |
+
+> **变现切入点参考**：
+> - 单条定制 9.9~29.9 元（闲鱼/淘宝/小红书私信/抖音私信）
+> - 批量包装 99~299 元/10 条（企业名片隐藏码、活动物料、婚礼请柬彩蛋）
+> - 引流私域卖高客单服务（AI 头像、AI 绘画教学、社群会员、定制周边）——见 [[artistic-qr-code-as-traffic-tool#圈层杠杆与表达者红利]]
+> - 做成「一键生成」小工具/网页/小程序/Colab 封装，收会员费/单次费——见 [[ai-voice-tts-tool-project-playbook#工具化项目变现逻辑]]
 
 ## 艺术二维码：新手验证「最小闭环」与「工具服务变现」的最佳样本
 
@@ -174,8 +235,8 @@ graph LR
 | **2D/插画/动漫** | Anything V5 | https://civitai.com/models/9409 | 通用二次元、角色扮演 |
 | | Counterfeit XL | https://civitai.com/models/4468 | 扁平插画、轻小说封面 |
 | | ReV Animated | https://civitai.com/models/7371 | 治愈系、吉卜力风、半写实插画 |
-| **艺术二维码友好** | revAnimated_v11 | https://civitai.com/models/7371 | 插画风二维码、治愈风二维码 |
-| | DreamShaper 8 | https://civitai.com/models/4384 | 通用性强、兼容多风格二维码 |
+| **艺术二维码/隐藏光影友好** | revAnimated_v11 | https://civitai.com/models/7371 | 插画风二维码、治愈风二维码、隐藏光影图 |
+| | DreamShaper 8 | https://civitai.com/models/4384 | 通用性强、兼容多风格二维码/隐藏光影 |
 
 > **模型切换操作**：左上角下拉选模型 → 点右侧刷新按钮（无需重启）。LoRA 在下方 `LoRA` 标签页勾选，自动填入提示词格式 `<lora:名称:权重>`。
 
@@ -225,13 +286,21 @@ graph LR
 | 二次元→三次元 | ChilloutMix / Realistic Vision | `lineart_realistic` / `lineart_coarse` | `canny` | **开** | 0.6~0.9 |
 | 三次元→二次元 | Anything / Counterfeit / ReV Animated | `lineart_coarse` | `canny` | **关** | 0.6~0.9 |
 
-#### ⑤ 艺术二维码通用模板（新增）
+#### ⑤ 艺术二维码通用模板
 | 风格 | 大模型 | ControlNet 单元 1 | ControlNet 单元 2 | 重绘幅度 | 备注 |
 |------|--------|-------------------|-------------------|----------|------|
 | 插画/治愈风 | revAnimated_v11 | brightness + control_v1p_sd15_brightness (0.85) | qrcode_monster (0.7) | 0.65 | 最稳、识别率最高 |
 | 写实/真人风 | ChilloutMix | brightness + control_v1p_sd15_brightness (0.9) | qrcode_monster (0.75) | 0.7 | 需多跑几张筛选 |
 | 二次元/动漫风 | Anything_V5 | brightness + control_v1p_sd15_brightness (0.8) | qrcode_monster (0.65) | 0.6 | 线条感强、易识别 |
 | 暗黑/赛博朋克 | DreamShaper 8 | brightness + control_v1p_sd15_brightness (0.85) | qrcode_monster (0.7) | 0.7 | 高对比度风格识别率较好 |
+
+#### ⑥ 隐藏光影图通用模板（新增）
+| 风格 | 大模型 | ControlNet 单元 | 重绘幅度 | 备注 |
+|------|--------|-----------------|----------|------|
+| 插画/治愈风 | revAnimated_v11 | brightness + control_v1p_sd15_brightness (0.85) | 0.65 | 正常图美观、隐藏效果稳 |
+| 写实/真人风 | ChilloutMix | brightness + control_v1p_sd15_brightness (0.9) | 0.7 | 适合人像类隐藏 |
+| 二次元/动漫风 | Anything_V5 | brightness + control_v1p_sd15_brightness (0.8) | 0.6 | 线条感强、隐藏轮廓清晰 |
+| 暗黑/赛博朋克 | DreamShaper 8 | brightness + control_v1p_sd15_brightness (0.85) | 0.7 | 高对比度、隐藏效果强 |
 
 ## ControlNet 预处理器选择速查（更新版）
 
@@ -248,8 +317,8 @@ graph LR
 | `tile` | `control_v11f1e_sd15_tile` | 高频细节/局部 | 高清修复、局部重绘、纹理增强（见 [[stable-diffusion-advanced-practical-guide#高清修复与局部重绘]]） |
 | `mlsd` | `control_v11p_sd15_mlsd` | 直线/几何结构 | 室内/建筑线框、家具边缘 |
 | `seg` / `seg_ofade20k` | `control_v11p_sd15_seg` | 语义分割区域 | 区域级控制、换天空/换地面/局部替换 |
-| **`brightness`** | **`control_v1p_sd15_brightness`** | **亮度/二维码模块** | **艺术二维码核心控制**（新增） |
-| **`none` + `qrcode_monster`** | **`qrcode_monster`（外部模型）** | **二维码几何结构** | **艺术二维码增强识别率**（新增） |
+| **`brightness`** | **`control_v1p_sd15_brightness`** | **亮度/二维码模块/隐藏图案** | **艺术二维码核心控制、隐藏光影图核心控制** |
+| **`none` + `qrcode_monster`** | **`qrcode_monster`（外部模型）** | **二维码几何结构** | **艺术二维码增强识别率** |
 
 > **中文汉化包**：秋叶包用户可把汉化文件复制到 `extensions\stable-diffusion-webui-localization-zh_CN\localizations` 目录，预处理器列表即显示中文名。
 
@@ -288,16 +357,17 @@ graph LR
 - 头像/壁纸类：直接发高清大图 + 水印/签名
 - 实物定制类：**必须产出「实物合成图/实拍图」** → 发小红书/朋友圈/视频号 → 私域成交
 - 艺术二维码类：**必须录制/截图「真机扫码通过」视频/图** → 发内容引流 → 私域成交（见 [[artistic-qr-code-as-traffic-tool#扫码可用性的工艺底线]]）
+- 隐藏光影图类：**必须录制/截图「手电筒照射/换角度浮现隐藏内容」视频/图** → 发内容引流 → 私域成交（核心卖点即「反差感」）
 - 合成实物图可用 PS/可画/即时设计套模板，或用 [[ai-ecommerce-mj-model-production]] 中的 `PS 创成式填充` 一键换背景/调比例
 
 ## 从入门到接单的最短路径建议（更新版）
 
 | 阶段 | 目标 | 关键动作 | 预估耗时 | 对应页面 |
 |------|------|----------|----------|----------|
-| **0. 环境就绪** | 能稳定出图 | 本地部署/Colab/网吧跑通 WebUI，装好 ControlNet、汉化包、常用大模型 3~5 个、**下载 brightness/qrcode_monster 模型** | 0.5~2 天 | [[stable-diffusion-advanced-practical-guide#本地部署与整合包]]、[[stable-diffusion-colab-batch]] |
-| **1. 闭环跑通** | 完成 4 个不同风格的「参考图→成品图」 | 按本页「四大案例」（帆布袋、头像壁纸、四维彩超、**艺术二维码**）各复刻 1 遍，产出成品图并尝试抠图/合成实物图/**扫码验证** | 1~3 天 | 本页案例复刻区、[[artistic-qr-code-sd-controlnet-workflow]] |
-| **2. 风格定型** | 拿得出手的 1~2 个招牌风格 | 用「三步复刻法」锁定 2 套「模型+LoRA+参数」组合，建立参数卡片（**必须含 1 套艺术二维码参数**） | 3~7 天 | [[ai-art-prompt-reverse-engineering]]、本页参数表 |
-| **3. 最小变现** | 收到第一笔钱 | 发成品图引流（小红书/闲鱼/朋友圈），接 1~3 单低价定制（9.9~99 元），跑通「沟通需求→出图→修图→交付→收款」全流程（**推荐先接艺术二维码单，验证最快**） | 1~4 周 | [[ai-service-first-deal-loop]]、[[xiaohongshu-avatar-wallpaper-monetization-archive]]、[[artistic-qr-code-as-traffic-tool]] |
+| **0. 环境就绪** | 能稳定出图 | **Colab/云端零门槛启动**（推荐新手首选）或本地部署/网吧跑通 WebUI，装好 ControlNet、汉化包、常用大模型 3~5 个、**下载 brightness/qrcode_monster 模型** | 0.5~2 天 | [[stable-diffusion-colab-batch]]、[[stable-diffusion-advanced-practical-guide#本地部署与整合包]] |
+| **1. 闭环跑通** | 完成 4 个不同风格的「参考图→成品图」 | 按本页「四大案例」（帆布袋、头像壁纸、四维彩超、**艺术二维码**、**隐藏光影图**）各复刻 1 遍，产出成品图并尝试抠图/合成实物图/**扫码验证**/**手电筒验证** | 1~3 天 | 本页案例复刻区、[[artistic-qr-code-sd-controlnet-workflow]]、侠狼飞书教程 |
+| **2. 风格定型** | 拿得出手的 1~2 个招牌风格 | 用「三步复刻法」锁定 2 套「模型+LoRA+参数」组合，建立参数卡片（**必须含 1 套艺术二维码参数 + 1 套隐藏光影图参数**） | 3~7 天 | [[ai-art-prompt-reverse-engineering]]、本页参数表 |
+| **3. 最小变现** | 收到第一笔钱 | 发成品图/验证视频引流（小红书/闲鱼/朋友圈/抖音/视频号），接 1~3 单低价定制（9.9~99 元），跑通「沟通需求→出图→修图→交付→收款」全流程（**推荐先接隐藏光影图/艺术二维码单，验证最快、门槛最低**） | 1~4 周 | [[ai-service-first-deal-loop]]、[[xiaohongshu-avatar-wallpaper-monetization-archive]]、[[artistic-qr-code-as-traffic-tool]] |
 | **4. 标准化/放大** | 稳定接单/招学徒/做课 | 沉淀 SOP、训练专属 LoRA（真人模特/单品服饰）、上 ControlNet 进阶（姿态/分块/高清修复/亮度/二维码） | 持续 | [[stable-diffusion-lora-finetuning-playbook]]、[[stable-diffusion-advanced-practical-guide]]、[[artistic-qr-code-sd-controlnet-workflow]] |
 
 ## 与既有知识库的交叉引用速查（更新版）
@@ -308,6 +378,7 @@ graph LR
 | LoRA 炼丹/真人模特定制/单件服装训练/过拟合策略 | [[stable-diffusion-lora-finetuning-playbook]] | 让 SD 从玩具变工具的核心技能 |
 | 艺术二维码 SOP（brightness + qrcode_monster） | [[artistic-qr-code-sd-controlnet-workflow]] | 可直接接单的低门槛引流工具 |
 | 艺术二维码作为引流工具的商业化路径 | [[artistic-qr-code-as-traffic-tool]] | 圈层杠杆、表达者红利、扫码可用性底线、系统化做课 |
+| Colab 云端部署/批量出图/零门槛工作流 | [[stable-diffusion-colab-batch]] | 无显卡/低配电脑也能跑通的云端实操 |
 | AI 电商模特/换装生产线 | [[ai-ecommerce-mj-model-production]]、[[ai-virtual-model-garment-restoration-limits]] | 服饰还原边界与技术路线对照 |
 | 提示词反推/风格复现方法论 | [[ai-art-prompt-reverse-engineering]] | 从成品图反推可复现参数的标准化路径 |
 | 灵感检索/提示词组装/工具清单 | [[ai-art-inspiration-tool-directory]] | 素材库与组装器的分工协作 |
@@ -315,8 +386,9 @@ graph LR
 | 首单成交/最小成交闭环 | [[ai-service-first-deal-loop]] | 先跑通「接单-交付-收款」再考虑放大 |
 | 内容工作台/素材沉淀/多平台分发 | [[content-workbench-pipeline]] | 从出图到分发的完整生产链路 |
 | 零基础网吧突击实证/硬件受限变通 | [[artistic-qr-code-sd-controlnet-workflow#零基础网吧突击实证]] | 无显卡/低配电脑也能跑通的实操变通 |
+| 隐藏光影图 Colab 零门槛教程 | 侠狼飞书文档 | 无需本地部署、打开即用的最短验证路径 |
 
-## 常见卡点 FAQ（源自归档评论区与实战复盘，新增艺术二维码专项）
+## 常见卡点 FAQ（源自归档评论区与实战复盘，新增艺术二维码/隐藏光影专项）
 
 | 问题 | 成因 | 解决方案 |
 |------|------|----------|
@@ -329,6 +401,9 @@ graph LR
 | **艺术二维码扫不出来/识别率极低** | 重绘幅度过高/brightness 权重过低/二维码源图纠错级不够/未用 qrcode_monster 增强 | 1) 重绘幅度降到 0.6 以下 2) brightness 权重拉到 0.9+ 3) 二维码源图用 H 级纠错、400px+ 4) 必须加 qrcode_monster 单元 5) 真机微信+支付宝双测 |
 | **艺术二维码出图全黑/全白/成噪点** | 模型与 brightness 不兼容/预处理器选错/CN 版本过旧 | 1) 换 DreamShaper/revAnimated 等兼容模型 2) 确认预处理器选 `brightness` 而非 `canny`/`lineart` 3) 更新 ControlNet 到最新版 |
 | **局部二维码/局部融合怎么做** | 想只让画面一部分是二维码、其余部分自由发挥 | 用 `Inpaint`/`ControlNet tile`/PS 合成：先生成全图二维码 → PS 抠出二维码区域 → 其余区域用 img2img 重绘 → 合成；或用 [[stable-diffusion-advanced-practical-guide#高清修复与局部重绘]] 中的局部重绘工作流 |
+| **隐藏光影图隐藏内容完全看不出来** | 重绘幅度过高/brightness 权重过低/隐藏内容图对比度不够/正常图过于复杂干扰 | 1) 重绘幅度降到 0.55~0.65 2) brightness 权重拉到 0.9~1.0 3) 隐藏内容图用纯黑白、高对比度、线条粗细适中 4) 正常图选大色块简单构图、避免细节过多 5) 手机手电筒近距离直照/调屏幕最高亮度验证 |
+| **隐藏光影图正常态图片变形严重/崩坏** | 重绘幅度过高/大模型与 brightness 冲突/提示词过强 | 1) 重绘幅度降到 0.5~0.6 2) 换 revAnimated/DreamShaper 等兼容性好的模型 3) 提示词简化，只保留风格词、质量词 4) brightness 引导结束调到 0.7~0.75，让后段步数回归提示词主导 |
+| **Colab 运行报错/显存不足/模型下载失败** | 免费版 Colab 显存限制/网络不通 HuggingFace/运行时断连 | 1) 选 `Runtime → Change runtime type → T4 GPU` 2) 教程内置模型优先，避免自行下载 3) 运行前先跑「检查显存/挂载硬盘」单元格 4) 备用方案：用 AutoDL/阿里云/Featurize 等国内 GPU 平台，单价 0.5~1 元/小时 |
 
 ## 结语
 
@@ -337,8 +412,9 @@ graph LR
 本页只给你一张**「能跑通变现的最小地图」**：
 - 选工具看「能否服务变现」，别陷入参数调优兔子洞
 - 所有商单本质都是 `img2img + ControlNet` 同一闭环的参数微调
-- **新手最强验证路径：去网吧/借台电脑，跑通「艺术二维码」——扫码能用即通过，不可用即调参，反馈最快、变现最直接**
-- 先跑通 4 个案例（含艺术二维码） → 锁定 2 套招牌参数 → 发成品图/扫码视频引流 → 接第一单 → 再沉淀 SOP/训练 LoRA/上进阶
+- **新手最强验证路径 A（零门槛）：打开侠狼 Colab 教程，跑通「隐藏光影图」——手电筒一照浮现隐藏内容即通过，无需本地部署、无需显卡、几分钟上手、反馈最快**
+- **新手最强验证路径 B（本地/网吧）：去网吧/借台电脑，跑通「艺术二维码」——扫码能用即通过，不可用即调参，反馈最快、变现最直接**
+- 先跑通 4 个案例（含艺术二维码、隐藏光影图） → 锁定 2 套招牌参数 → 发成品图/验证视频引流 → 接第一单 → 再沉淀 SOP/训练 LoRA/上进阶
 
 把这页存下来，按「最短路径建议」一步步做，**第一笔钱到手前，别看别的教程**。
 
@@ -347,3 +423,5 @@ graph LR
 - [20230711_136_derep](../sources/20230711_136_derep.md)
 - [20230320_艺术二维码_吉果](../sources/20230320_艺术二维码_吉果.md)
 - [20230718_017_derep](../sources/20230718_017_derep.md)
+- 侠狼飞书教程：https://vchmk6v2g8.feishu.cn/docx/GvF7drKbaoxkrsxnwFNc51whn0K
+- [20230718_103_derep](../sources/20230718_103_derep.md)
