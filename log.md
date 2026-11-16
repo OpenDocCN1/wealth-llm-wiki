@@ -1193,3 +1193,4 @@
 ## [2026-11-17] ingest | 20230718_099_derep -> ai-creative-typography-playbook.md, stable-diffusion-advanced-practical-guide.md
 ## [2026-11-17] ingest | 20230718_100_derep -> writing-argumentation-three-standards.md
 ## [2026-11-17] ingest | 20230718_101_derep -> yuque-zheng-han-free-traffic-methodology-pending-source-archive.md
+## [2026-11-17] ingest | 20230718_102_derep -> d-id-image-digital-human-playbook.md, youtube-celebrity-quote-ai-tutorial-feishu-archive.md
