@@ -1085,3 +1085,4 @@
 ## [2026-11-16] ingest | 20230711_129_derep -> xianyu-mobile-game-skin-gifting-playbook.md
 ## [2026-11-16] ingest | 20230711_130_derep -> paid-observation-group-feishu-archive.md
 ## [2026-11-16] ingest | 20230711_131_derep -> time-management-principles-and-practice.md, energy-based-task-scheduling.md, three-tier-effort-allocation.md
+## [2026-11-16] ingest | 20230711_132_derep -> personal-knowledge-management-30-tips.md
