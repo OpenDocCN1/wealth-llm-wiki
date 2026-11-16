@@ -1046,3 +1046,4 @@
 ## [2026-11-16] ingest | 20230711_090_derep -> fanfan-newbie-30x-ticket-feishu-archive.md, fanfan-money-circle-newbie-30x-roi-case.md
 ## [2026-11-16] ingest | 20230711_091_derep -> action-methodology-resonance-framework.md, daily-writing-compounding-system.md, long-term-presistence-credibility.md
 ## [2026-11-16] ingest | 20230711_092_derep -> ai-era-job-to-task-shift.md, career-progression-four-layers.md
+## [2026-11-16] ingest | 20230711_093_derep -> xianyu-parttime-gig-diversion-playbook.md, kuaishou-commercial-order-video-live-playbook.md, action-methodology-resonance-framework.md
