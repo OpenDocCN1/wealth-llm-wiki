@@ -1159,3 +1159,4 @@
 ## [2026-11-17] ingest | 20230718_065_derep -> personal-pension-promotion-feishu-archive.md
 ## [2026-11-17] ingest | 20230718_066_derep -> phone-rental-business-playbook.md
 ## [2026-11-17] ingest | 20230718_067_derep -> trademark-registration-practical-guide.md
+## [2026-11-17] ingest | 20230718_068_derep -> star-collection-yuque-pending-source-archive.md
