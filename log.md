@@ -1101,3 +1101,4 @@
 ## [2026-11-16] ingest | 20230718_007_derep -> qiao-bangzhu-tech-monetization-practice-guide-feishu-archive.md, cofounder-selection-framework.md, qiao-bangzhu-partner-recruitment-feishu-archive.md
 ## [2026-11-16] ingest | 20230718_008_derep -> money-mindset-four-part-reflection.md
 ## [2026-11-16] ingest | 20230718_009_derep -> solopreneur-one-person-company-playbook.md, playbook-filter-by-personal-fit.md, entrepreneur-inner-game-and-confidence.md
+## [2026-11-16] ingest | 20230718_010_derep -> tarde-imitation-laws-combinatorial-innovation.md
