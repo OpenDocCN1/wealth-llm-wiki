@@ -1153,3 +1153,4 @@
 ## [2026-11-17] ingest | 20230718_059_derep -> kuaishou-commercial-order-video-live-playbook.md, kuaishou-magnet-star-monetization-playbook.md, action-methodology-resonance-framework.md
 ## [2026-11-17] ingest | 20230718_060_derep -> jd-taobao-cps-alliance-beginner-feishu-archive.md, jd-taobao-cps-alliance-operation-playbook.md
 ## [2026-11-17] ingest | 20230718_061_derep -> douyin-bluev-free-certification-feishu-archive.md, douyin-bluev-zero-fans-free-playbook.md
+## [2026-11-17] ingest | 20230718_062_derep -> douyin-kuaishou-cross-platform-paid-traffic-case.md, short-video-ecommerce-material-sourcing-playbook.md, growth-stage-discipline-and-traffic-efficiency.md
