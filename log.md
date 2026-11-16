@@ -1093,3 +1093,4 @@
 ## [2026-11-16] ingest | 20230711_137_derep -> douyin-search-seo-playbook.md
 ## [2026-11-16] ingest | 20230718_000_derep -> longge-weekly-report-archive.md
 ## [2026-11-16] ingest | 20230718_001_derep -> longge-weekly-report-archive.md
+## [2026-11-16] ingest | 20230718_002_derep -> money-cognition-part6-yuque-pending-source-archive.md

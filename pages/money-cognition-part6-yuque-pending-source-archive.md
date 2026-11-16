@@ -12,13 +12,13 @@ tags:
 - 思维模型
 - for_lazy
 - agent-engineering
-date: '2025-01-15'
+date: '2023-07-11'
 updated: '2026-11-16'
 ---
 
 ## 概览
 
-本页面登记语雀 `for_lazy` 空间收藏的 **《赚钱认知》第6辑** 合集外链。该合集归属「赚钱认知」系列，旨在沉淀认知升级与思维模型层面的核心素材。因原文内容未直接获取，现阶段仅固化入口地址与待补读标记，后续补读完毕后将拆解观点并入 [[money-cognition-distilled-list]] 等结构化主题页。
+本页面登记语雀 `for_lazy` 空间收藏的 **《赚钱认知》第6辑** 合集外链。该合集归属「赚钱认知」系列，旨在沉淀认知升级与思维模型层面的核心素材。原文为一键收藏入口，未展开单篇标题与方法论，现阶段仅固化入口地址与待补读标记，后续补读完毕后将拆解观点并入 [[money-cognition-distilled-list]] 等结构化主题页。
 
 ## 情报源基本信息
 
@@ -26,15 +26,16 @@ updated: '2026-11-16'
 |------|------|
 | **来源平台** | 语雀 |
 | **空间/作者** | `for_lazy` |
-| **合集标题** | 《赚钱认知》第6辑 |
-| **内容形态** | 文章合集（篇数待核） |
+| **合集标题** | 《赚钱认知》第6辑（6 篇） |
+| **内容形态** | 文章合集（6 篇） |
 | **核心主题** | 赚钱认知、认知升级、思维模型 |
 | **登记状态** | 🟡 待补读（原文未展开） |
+| **原文链接** | <https://www.yuque.com/for_lazy/thfiu8/musdlzv99z7gltea> |
 | **关联系列** | 第4辑 `[[money-cognition-4articles-yuque-pending-source-archive]]`、第8辑 `[[money-cognition-8articles-yuque-pending-source-archive]]`、12篇总合集 `[[money-cognition-yuque-pending-source-archive]]` |
 
 ## 待补读事项
 
-1. **获取原文链接**：在语雀 `for_lazy` 空间定位「赚钱认知」第6辑合集，确认具体文章列表与可访问性。
+1. **获取原文链接**：在语雀 `for_lazy` 空间定位「赚钱认知」第6辑合集，确认具体 6 篇文章列表与可访问性。
 2. **逐篇阅读与摘录**：提取各篇核心观点、思维模型、案例引用，按「模型-层级-资产-资源-规则-概率」六维框架（参考 [[money-cognition-distilled-list]]）分类入库。
 3. **交叉引用建立**：将可复用的认知卡片链接至 [[money-making-five-levels-framework]]、[[action-methodology-resonance-framework]]、[[wealth-accumulation-four-stages]] 等既有页面。
 4. **版本对齐**：对比第4/6/8/12辑内容重叠与增量，形成版本迭代谱系说明。
@@ -58,3 +59,4 @@ updated: '2026-11-16'
 ## 来源
 
 - [20230711_082_derep](../sources/20230711_082_derep.md)
+- [20230718_002_derep](../sources/20230718_002_derep.md)
