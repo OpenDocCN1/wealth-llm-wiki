@@ -1132,3 +1132,4 @@
 ## [2026-11-16] ingest | 20230718_038_derep -> xiaohongshu-manigai-avatar-feishu-archive.md, xiaohongshu-avatar-wallpaper-monetization-archive.md
 ## [2026-11-16] ingest | 20230718_039_derep -> xiaohongshu-college-student-resource-powder-playbook.md, xiaohongshu-private-message-diversion-playbook.md, xiaohongshu-account-weight-cultivation.md
 ## [2026-11-16] ingest | 20230718_040_derep -> xiaohongshu-mcn-matrix-ad-monetization-playbook.md, pinduoduo-short-video-promotion-playbook.md, xiaohongshu-pinduoduo-cross-platform-repurposing-playbook.md
+## [2026-11-16] ingest | 20230718_041_derep -> xiaohongshu-mcn-matrix-ad-monetization-playbook.md, pinduoduo-video-mcn-operations-playbook.md, xiaohongshu-pinduoduo-cross-platform-repurposing-playbook.md
