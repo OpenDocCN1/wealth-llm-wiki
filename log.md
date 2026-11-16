@@ -1191,3 +1191,4 @@
 ## [2026-11-17] ingest | 20230718_097_derep -> cbt-emotional-journaling-irrational-beliefs.md, xiaobao-cbt-emotional-journal-feishu-archive.md, writing-exposure-trauma-healing.md
 ## [2026-11-17] ingest | 20230718_098_derep -> money-skills-yuque-pending-source-archive.md
 ## [2026-11-17] ingest | 20230718_099_derep -> ai-creative-typography-playbook.md, stable-diffusion-advanced-practical-guide.md
+## [2026-11-17] ingest | 20230718_100_derep -> writing-argumentation-three-standards.md
