@@ -1210,3 +1210,5 @@
 ## [2026-11-17] ingest | 20230718_116_derep -> tietu-traffic-master-monetization.md, wechat-official-account-traffic-playbook.md, xianfu-ai-drawing-wechat-traffic-master-feishu-archive.md
 ## [2026-11-17] ingest | 20230718_117_derep -> video-account-first-live-preparation-playbook.md
 ## [2026-11-17] ingest | 20230718_118_derep -> fengxiangbiao-crowding-and-co-creation.md, fengxiangbiao-douyin-topic-case-feishu-archive.md
+## [2026-11-17] ingest | 20230718_119_derep -> shishang-nainai-tuan-ip-private-domain-case.md
+## [2026-11-17] ingest | 20230718_120_derep -> (无沉淀)
