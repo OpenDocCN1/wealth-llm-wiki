@@ -1144,3 +1144,4 @@
 ## [2026-11-16] ingest | 20230718_050_derep -> xianyu-hainan-publication-ban-crisis-response.md, xianyu-secondhand-book-project-failure-modes.md, xianyu-secondhand-book-laoqu-zero-to-one-feishu-archive.md
 ## [2026-11-16] ingest | 20230718_051_derep -> xianyu-no-inventory-zero-to-one.md, xianyu-listing-eight-elements.md, xianyu-beginner-product-selection.md
 ## [2026-11-16] ingest | 20230718_052_derep -> overseas-projects-5-articles-yuque-pending-source-archive.md
+## [2026-11-16] ingest | 20230718_053_derep -> static-water-100k-serial-case-archive.md
