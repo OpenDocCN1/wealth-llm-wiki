@@ -1165,3 +1165,4 @@
 ## [2026-11-17] ingest | 20230718_071_derep -> douyin-silver-haired-100-account-research.md, silver-haired-content-audience-and-tips.md
 ## [2026-11-17] ingest | 20230718_072_derep -> human-nature-talent-cognitive-bias-decision-formula.md
 ## [2026-11-17] ingest | 20230718_073_derep -> traffic-cognition-four-points.md
+## [2026-11-17] ingest | 20230718_074_derep -> toxic-positivity-depression-risk.md
