@@ -1105,3 +1105,4 @@
 ## [2026-11-16] ingest | 20230718_011_derep -> xiaohongshu-working-mom-voyage-feishu-archive.md, small-voyage-newbie-single-project-playbook.md
 ## [2026-11-16] ingest | 20230718_012_derep -> jigou-zongdu-kuaishou-douyin-cold-start-feishu-archive.md
 ## [2026-11-16] ingest | 20230718_013_derep -> money-skills-yuque-pending-source-archive.md
+## [2026-11-16] ingest | 20230718_014_derep -> short-video-ecommerce-material-sourcing-playbook.md, xiaohongshu-no-inventory-full-loop-playbook.md, douyin-graphic-secondary-creation-ecommerce-playbook.md
