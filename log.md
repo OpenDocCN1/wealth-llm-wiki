@@ -1047,3 +1047,4 @@
 ## [2026-11-16] ingest | 20230711_091_derep -> action-methodology-resonance-framework.md, daily-writing-compounding-system.md, long-term-presistence-credibility.md
 ## [2026-11-16] ingest | 20230711_092_derep -> ai-era-job-to-task-shift.md, career-progression-four-layers.md
 ## [2026-11-16] ingest | 20230711_093_derep -> xianyu-parttime-gig-diversion-playbook.md, kuaishou-commercial-order-video-live-playbook.md, action-methodology-resonance-framework.md
+## [2026-11-16] ingest | 20230711_094_derep -> xianyu-secondhand-book-automation-development.md, xianyu-yuque-pending-source-archive.md
