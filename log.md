@@ -1174,3 +1174,4 @@
 ## [2026-11-17] ingest | 20230718_080_derep -> measurement-prerequisite-growth.md
 ## [2026-11-17] ingest | 20230718_081_derep -> cant-hurt-me-pain-reframing.md, entrepreneur-inner-game-and-confidence.md
 ## [2026-11-17] ingest | 20230718_082_derep -> entrepreneur-inner-game-and-confidence.md
+## [2026-11-17] ingest | 20230718_083_derep -> depression-selfhelp-yuque-pending-source-archive.md
