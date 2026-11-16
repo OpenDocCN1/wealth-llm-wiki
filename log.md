@@ -1178,3 +1178,4 @@
 ## [2026-11-17] ingest | 20230718_084_derep -> longge-weekly-report-archive.md
 ## [2026-11-17] ingest | 20230718_085_derep -> money-cognition-4articles-yuque-pending-source-archive.md
 ## [2026-11-17] ingest | 20230718_086_derep -> jtbd-substitute-threat-analysis.md, business-strategy-boundary-and-second-curve.md
+## [2026-11-17] ingest | 20230718_087_derep -> word-of-mouth-generation-formula.md
