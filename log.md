@@ -1212,3 +1212,4 @@
 ## [2026-11-17] ingest | 20230718_118_derep -> fengxiangbiao-crowding-and-co-creation.md, fengxiangbiao-douyin-topic-case-feishu-archive.md
 ## [2026-11-17] ingest | 20230718_119_derep -> shishang-nainai-tuan-ip-private-domain-case.md
 ## [2026-11-17] ingest | 20230718_120_derep -> (无沉淀)
+## [2026-11-17] ingest | 20230718_121_derep -> douyin-local-service-storefront-playbook.md, douyin-tuan-gou-side-hustle-playbook.md
