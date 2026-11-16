@@ -1070,3 +1070,4 @@
 ## [2026-11-16] ingest | 20230711_114_derep -> xiaohongshu-monetization-pitfalls.md, xiaohongshu-monetization-quadrant-and-cases.md
 ## [2026-11-16] ingest | 20230711_115_derep -> offline-physical-pending-source-archive.md
 ## [2026-11-16] ingest | 20230711_116_derep -> offline-low-price-traffic-product-playbook.md, physical-store-acquisition-ten-rules.md
+## [2026-11-16] ingest | 20230711_117_derep -> food-business-startup-pitfalls-case.md, light-meal-delivery-feishu-archive.md, light-meal-delivery-operations-playbook.md
