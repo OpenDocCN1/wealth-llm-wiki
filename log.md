@@ -1080,3 +1080,4 @@
 ## [2026-11-16] ingest | 20230711_124_derep -> other-yuque-sixth-pending-source-archive.md
 ## [2026-11-16] ingest | 20230711_125_derep -> xiaohongshu-32w-knowledge-account-momanshi-feishu-archive.md, personal-ip-trust-monetization-principles.md
 ## [2026-11-16] ingest | 20230711_126_derep -> auto-novel-promotion-anime-video-feishu-archive.md, auto-novel-promotion-anime-video-playbook.md
+## [2026-11-16] ingest | 20230711_127_derep -> blind-box-dating-project-feishu-archive.md, blind-box-dating-project-playbook.md
