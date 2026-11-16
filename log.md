@@ -1140,3 +1140,4 @@
 ## [2026-11-16] ingest | 20230718_046_derep -> xiaohongshu-live-streaming-underlying-logic-and-traffic.md
 ## [2026-11-16] ingest | 20230718_047_derep -> homestay-matrix-affiliate-playbook.md
 ## [2026-11-16] ingest | 20230718_048_derep -> xianyu-yuque-pending-source-archive.md
+## [2026-11-16] ingest | 20230718_049_derep -> xianyu-secondhand-book-refined-operations-playbook.md
