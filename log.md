@@ -1171,3 +1171,4 @@
 ## [2026-11-17] ingest | 20230718_077_derep -> jensen-huang-leadership-eliminate-commodity-work.md
 ## [2026-11-17] ingest | 20230718_078_derep -> education-dual-logic-training-top-vs-remedial.md
 ## [2026-11-17] ingest | 20230718_079_derep -> gaoshan-academy-2023-reading-list-wechat-archive.md
+## [2026-11-17] ingest | 20230718_080_derep -> measurement-prerequisite-growth.md
