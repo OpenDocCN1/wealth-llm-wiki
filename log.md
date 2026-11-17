@@ -1358,3 +1358,4 @@
 ## [2026-11-18] ingest | 20230808_05_derep -> zhilan-community-business-value-playbook.md, knowledge-payment-zhilan-bottom-logic.md, private-domain-high-ticket-conversion-sop.md
 ## [2026-11-18] ingest | 20230808_06_derep -> kuaituantuan-high-ticket-top1-case.md, project-success-rate-7methods-framework.md, playbook-filter-by-personal-fit.md
 ## [2026-11-18] ingest | 20230808_07_derep -> community-copycat-failure-multi-dimensional-moat.md, vertical-niche-community-strategy-explosive-video-library.md, resource-gap-monopoly-monetization.md
+## [2026-11-18] ingest | 20230808_08_derep -> xianyu-secondhand-book-laoqu-zero-to-one-feishu-archive.md, corporate-to-freelance-transition-playbook.md
