@@ -1229,3 +1229,4 @@
 ## [2026-11-17] ingest | 20230718_135_derep -> xianyu-laotu-offline-chain-arbitrage-feishu-archive.md
 ## [2026-11-17] ingest | 20230718_136_derep -> overseas-projects-3-articles-yuque-for-lazy-pending-source-archive.md
 ## [2026-11-17] ingest | 20230718_137_derep -> static-water-100k-serial-case-archive.md
+## [2026-11-17] ingest | 20230718_138_derep -> youtube-platform-assessment-entry-strategy.md
