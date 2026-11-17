@@ -1299,3 +1299,4 @@
 ## [2026-11-17] ingest | 20230718_205_derep -> xiaohongshu-yuque-9papers-collection-archive.md
 ## [2026-11-17] ingest | 20230718_206_derep -> xiaohongshu-keyword-tool-viral-topic-selection.md, chatgpt-assisted-crawler-workflow.md
 ## [2026-11-17] ingest | 20230718_207_derep -> xiaohongshu-newbie-pitfalls-analysis.md, xiaohongshu-newbie-diagnosis-feishu-archive.md
+## [2026-11-17] ingest | 20230718_208_derep -> xiaofei-xiaohongshu-traffic-human-touch-feishu-archive.md, xiaohongshu-traffic-diagnosis-playbook.md, xiaohongshu-no-inventory-full-loop-playbook.md
