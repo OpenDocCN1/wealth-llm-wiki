@@ -1273,3 +1273,4 @@
 ## [2026-11-17] ingest | 20230718_179_derep -> hangyi-two-year-online-monetization-retrospective.md, community-contribution-to-trust-and-income.md, personal-ip-trust-monetization-principles.md
 ## [2026-11-17] ingest | 20230718_180_derep -> qianxing-xiaohongshu-food-store-case-feishu-archive.md
 ## [2026-11-17] ingest | 20230718_181_derep -> money-skills-yuque-pending-source-archive.md
+## [2026-11-17] ingest | 20230718_182_derep -> artistic-qr-code-sd-controlnet-workflow.md

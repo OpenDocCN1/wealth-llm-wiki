@@ -1,6 +1,7 @@
 ---
 title: 艺术二维码生产全流程：Stable Diffusion + ControlNet 双模型参数调优 SOP
-description: 融合零基础新手从网吧电脑突击入门、硬件受限变通、提示词与参数实战调优的完整艺术二维码生产实录，补强面向小白的可复现 SOP 与飞书详细案例库引用
+description: 融合零基础新手从网吧电脑突击入门、硬件受限变通、提示词与参数实战调优的完整艺术二维码生产实录，补强面向小白的可复现 SOP 与飞书详细案例库引用；新增明月进阶实操方案：高质量艺术二维码
+  SD 制作全流程，含参数调优、稳定性保障与飞书完整版文档入口
 category: agent-engineering
 tags:
 - Stable Diffusion
@@ -17,8 +18,11 @@ tags:
 - 网吧电脑突击
 - 硬件受限变通
 - 飞书案例库
+- 明月
+- 进阶实操
+- 稳定性保障
 date: 2025-08-15
-updated: '2026-11-16'
+updated: '2026-11-17'
 ---
 
 ## 核心价值定位
@@ -36,8 +40,25 @@ updated: '2026-11-16'
 - **零基础入门**：从「完全不会 SD」到跑通完整流程，依赖社区大佬经验帖 + 手把手飞书文档
 - **时间压缩**：集中数小时突击，形成「先跑通流程、再微调参数」的最小闭环心法
 
-**飞书详细案例库**：[https://i2iygt5qes.feishu.cn/docx/UfoMdnVv7o6E0YxdUcuchWQnnfd](https://i2iygt5qes.feishu.cn/docx/UfoMdnVv7o6E0YxdUcuchWQnnfd)  
+**飞书详细案例库（原始版）**：[https://i2iygt5qes.feishu.cn/docx/UfoMdnVv7o6E0YxdUcuchWQnnfd](https://i2iygt5qes.feishu.cn/docx/UfoMdnVv7o6E0YxdUcuchWQnnfd)  
 含全程配图演示、分步参数截图、数百张出图案例对比、常见失败模式排查指南。
+
+## 明月进阶实操方案：高质量艺术二维码 SD 制作全流程
+
+> **来源**：明月 2023-07-11 发布《一文讲透如何用 SD 制作出来高质量艺术二维码》
+> **飞书完整版文档**：[https://hdjmn9shgs.feishu.cn/docx/OUYOdKSwzoHS8pxpeRNcRcdqnHh](https://hdjmn9shgs.feishu.cn/docx/OUYOdKSwzoHS8pxpeRNcRcdqnHh)
+> **注**：作者已修复链接访问问题，现可正常打开。
+
+### 方案定位
+- **面向人群**：有一定 AI 绘画基础的进阶实操者
+- **核心诉求**：出图观感不错、稳定性有保障、可复现的进阶参数方案
+- **差异化**：区别于网上大多数「离理想效果差点意思」的教学，提供经过实战验证的高质量参数组合
+
+### 关键技术点预告
+明月方案在双 ControlNet 协同基础上，重点解决：
+1. **参数调优的稳定性边界**——给出具体的权重区间与步数配比，减少「抽卡」随机性
+2. **扫码成功率与美观度的工程化平衡**——而非靠运气出图
+3. **完整版文档沉淀**——飞书文档包含分步演示、参数模板、案例库、避坑指南
 
 ## 完整生产流程七步法
 
@@ -160,6 +181,7 @@ updated: '2026-11-16'
 | [[stable-diffusion-beginner-guide]] | 本地/Colab 部署、基础参数拆解、Lora 炼丹整合包 | 新手必读环境准备 |
 | [[artistic-qr-code-as-traffic-tool]] | 艺术二维码作为朋友圈引流杠杆的实战复盘 | 理解商业化场景与流量转化逻辑 |
 | [[artistic-qr-code-traffic-case-archive]] | 吉果朋友圈爆火案例原始情报源 | 追溯案例一手资料 |
+| [[artistic-qr-code-beginner-practice-feishu-archive]] | 零基础入门飞书文档情报源登记 | 补读入门级完整案例库 |
 | [[ai-art-prompt-reverse-engineering]] | 从成品图反推提示词、风格复现方法论 | 将本流程出图风格化为可复用风格库 |
 | [[midjourney-operation-manual]] | MJ 商业级关键词公式、摄影/工艺品双写法 | 对照 MJ 路线在提示词层面的异同 |
 | [[ai-ecommerce-mj-model-production]] | ChatGPT 生成提示词 → MJ 出图 → Image Prompt 换装 | 理解另一条商业落地主线的工程化思维 |
@@ -171,6 +193,7 @@ updated: '2026-11-16'
 |------|------|----------|--------|
 | v1.0 | 2025-08-15 | 初版：结构化七步法、双路参数表、避坑指南、交叉引用 | 知识库策展人 |
 | v1.1 | 2026-11-15 | 融入零基础网吧突击实录、飞书案例库引用、硬件受限变通策略、社区反馈佐证 | 知识库策展人 |
+| v1.2 | 2026-11-16 | **新增明月进阶实操方案**：高质量艺术二维码 SD 制作全流程、参数调优稳定性保障、飞书完整版文档入口、链接修复说明 | 知识库策展人 |
 
 ## 附录：最小可执行检查清单（交付前自检）
 
@@ -195,8 +218,10 @@ updated: '2026-11-16'
 ---
 
 **来源归档**：[20230711_014_derep](../sources/20230711_014_derep.md)  
-**飞书完整案例库**：[https://i2iygt5qes.feishu.cn/docx/UfoMdnVv7o6E0YxdUcuchWQnnfd](https://i2iygt5qes.feishu.cn/docx/UfoMdnVv7o6E0YxdUcuchWQnnfd)
+**飞书完整案例库（原始版）**：[https://i2iygt5qes.feishu.cn/docx/UfoMdnVv7o6E0YxdUcuchWQnnfd](https://i2iygt5qes.feishu.cn/docx/UfoMdnVv7o6E0YxdUcuchWQnnfd)  
+**明月进阶实操飞书文档**：[https://hdjmn9shgs.feishu.cn/docx/OUYOdKSwzoHS8pxpeRNcRcdqnHh](https://hdjmn9shgs.feishu.cn/docx/OUYOdKSwzoHS8pxpeRNcRcdqnHh)
 
 ## 来源
 
 - [20230718_017_derep](../sources/20230718_017_derep.md)
+- [20230718_182_derep](../sources/20230718_182_derep.md)
