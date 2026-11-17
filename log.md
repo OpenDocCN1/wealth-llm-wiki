@@ -1314,3 +1314,4 @@
 ## [2026-11-17] ingest | 20230718_220_derep -> wind-vane-signal-processing-playbook.md
 ## [2026-11-17] ingest | 20230718_221_derep -> game-account-rental-playbook.md
 ## [2026-11-17] ingest | 20230718_222_derep -> midjourney-shared-account-monetization-playbook.md, ai-monetization-outlier-case-library-feishu-archive.md
+## [2026-11-17] ingest | 20230718_223_derep -> xiaohongshu-sim-card-sourcing-guide.md
