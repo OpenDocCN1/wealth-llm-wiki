@@ -1261,3 +1261,4 @@
 ## [2026-11-17] ingest | 20230718_167_derep -> xianyu-university-english-activation-code-playbook.md, virtual-goods-business-selection.md, xianyu-entrepreneur-lead-funnel.md
 ## [2026-11-17] ingest | 20230718_168_derep -> longge-weekly-report-archive.md
 ## [2026-11-17] ingest | 20230718_169_derep -> money-cognition-8articles-yuque-pending-source-archive.md
+## [2026-11-17] ingest | 20230718_170_derep -> longge-yuque-archive-20230612-windvane-philosophy.md
