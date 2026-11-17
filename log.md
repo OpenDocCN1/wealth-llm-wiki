@@ -1329,3 +1329,4 @@
 ## [2026-11-17] ingest | 20230718_235_derep -> strategy-and-loss-prevention-playbook.md, failure-postmortem-stop-doing-list.md
 ## [2026-11-17] ingest | 20230718_236_derep -> discriminating-mind-self-judgment-anxiety.md
 ## [2026-11-17] ingest | 20230718_237_derep -> personal-knowledge-management-30-tips.md
+## [2026-11-17] ingest | 20230718_238_derep -> content-strategic-evolution.md
