@@ -1223,3 +1223,4 @@
 ## [2026-11-17] ingest | 20230718_129_derep -> xiaohongshu-keyword-tool-viral-topic-selection.md
 ## [2026-11-17] ingest | 20230718_130_derep -> offline-physical-pending-source-archive.md
 ## [2026-11-17] ingest | 20230718_131_derep -> taiwan-kenting-cultural-cafe-brand-case.md, commercial-ip-mascot-design-methodology.md, plain-store-manual-series.md
+## [2026-11-17] ingest | 20230718_132_derep -> xinjiang-naan-mvp-scaling-case.md, growth-stage-discipline-and-traffic-efficiency.md
