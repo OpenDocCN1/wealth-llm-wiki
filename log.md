@@ -1347,3 +1347,4 @@
 ## [2026-11-18] ingest | 20230718_253_derep -> physical-store-acquisition-ten-rules.md, offline-store-online-refined-operations-playbook.md
 ## [2026-11-18] ingest | 20230718_254_derep -> personal-strengths-mining-voyage-playbook.md, gallup-strengths-sales-community-playbook.md
 ## [2026-11-18] ingest | 20230718_255_derep -> gallup-strengths-sales-community-playbook.md, personal-strengths-mining-voyage-playbook.md, gallup-strengths-talent-behavior-patterns.md
+## [2026-11-18] ingest | 20230718_256_derep -> queen-number-seo-copy-paste-playbook.md, queen-number-traffic-main-aggregation.md, wechat-traffic-master-throttling-recovery.md
