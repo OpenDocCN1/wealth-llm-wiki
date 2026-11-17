@@ -1267,3 +1267,4 @@
 ## [2026-11-17] ingest | 20230718_173_derep -> fengxiangbiao-crowding-and-co-creation.md, wind-vane-signal-processing-playbook.md
 ## [2026-11-17] ingest | 20230718_174_derep -> startup-capital-allocation-discipline.md
 ## [2026-11-17] ingest | 20230718_175_derep -> knowledge-payment-partnership-commission-guide.md
+## [2026-11-17] ingest | 20230718_176_derep -> ma-song-marketing-4p-channel-promotion.md
