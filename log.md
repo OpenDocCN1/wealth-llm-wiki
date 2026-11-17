@@ -1303,3 +1303,4 @@
 ## [2026-11-17] ingest | 20230718_209_derep -> xiaohongshu-operation-playbook.md, xiaohongshu-50-tips-ecommerce-playbook.md, xiaohongshu-traffic-diagnosis-playbook.md
 ## [2026-11-17] ingest | 20230718_210_derep -> xiaohongshu-graphic-cover-design-playbook.md
 ## [2026-11-17] ingest | 20230718_211_derep -> xiaohongshu-mcn-matrix-ad-monetization-playbook.md
+## [2026-11-17] ingest | 20230718_212_derep -> xiaohongshu-no-inventory-full-loop-playbook.md, xiaohongshu-private-message-diversion-playbook.md, xiaohongshu-adult-products-no-inventory-playbook.md
