@@ -1290,3 +1290,4 @@
 ## [2026-11-17] ingest | 20230718_196_derep -> li-baiwan-video-account-120k-feishu-archive.md, li-baiwan-video-account-zero-to-120k-playbook.md
 ## [2026-11-17] ingest | 20230718_197_derep -> tudouma-home-community-playbook.md, community-operations-long-term-playbook.md, paid-community-entry-and-circle-strategy.md
 ## [2026-11-17] ingest | 20230718_198_derep -> douyin-yuque-6-articles-archive.md
+## [2026-11-17] ingest | 20230718_199_derep -> miaomiao-ai-4d-ultrasound-douyin-feishu-archive.md, ai-fetal-4d-prediction-case.md, voyage-success-four-factors-framework.md
