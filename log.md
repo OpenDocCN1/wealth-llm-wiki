@@ -1231,3 +1231,4 @@
 ## [2026-11-17] ingest | 20230718_137_derep -> static-water-100k-serial-case-archive.md
 ## [2026-11-17] ingest | 20230718_138_derep -> youtube-platform-assessment-entry-strategy.md
 ## [2026-11-17] ingest | 20230718_139_derep -> mediabuy-googleads-pitfalls-feishu-archive.md
+## [2026-11-17] ingest | 20230718_140_derep -> other-yuque-fourth-pending-source-archive.md
