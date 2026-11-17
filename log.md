@@ -1321,3 +1321,4 @@
 ## [2026-11-17] ingest | 20230718_227_derep -> wangpan-laxin-project-playbook.md
 ## [2026-11-17] ingest | 20230718_228_derep -> bond-subscription-playbook.md, bond-subscription-feishu-archive.md
 ## [2026-11-17] ingest | 20230718_229_derep -> taobao-live-niche-category-opportunity.md
+## [2026-11-17] ingest | 20230718_230_derep -> longge-yuque-15-articles-collection-archive.md
