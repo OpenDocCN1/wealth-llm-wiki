@@ -1325,3 +1325,4 @@
 ## [2026-11-17] ingest | 20230718_231_derep -> essence-grasping-4step-framework.md
 ## [2026-11-17] ingest | 20230718_232_derep -> japan-niche-growth-under-macro-contraction.md
 ## [2026-11-17] ingest | 20230718_233_derep -> longge-bookshelf-gods-philosophy-series.md
+## [2026-11-17] ingest | 20230718_234_derep -> medium-first-content-distribution.md, content-format-text-vs-video-decision.md, art-educator-creation-principles.md
