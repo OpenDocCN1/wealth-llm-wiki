@@ -1345,3 +1345,4 @@
 ## [2026-11-17] ingest | 20230718_251_derep -> queen-number-follower-growth-playbook.md, wechat-emotional-account-cold-start-case.md, douyin-comment-emotional-story-mining.md
 ## [2026-11-17] ingest | 20230718_252_derep -> web3going-24h-launch-case.md, web3-airdrop-research-archive.md, web3-newbie-disk-sense-methodology.md
 ## [2026-11-18] ingest | 20230718_253_derep -> physical-store-acquisition-ten-rules.md, offline-store-online-refined-operations-playbook.md
+## [2026-11-18] ingest | 20230718_254_derep -> personal-strengths-mining-voyage-playbook.md, gallup-strengths-sales-community-playbook.md
