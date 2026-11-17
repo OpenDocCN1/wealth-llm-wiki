@@ -1256,3 +1256,4 @@
 ## [2026-11-17] ingest | 20230718_162_derep -> short-video-cold-start-follower-growth-playbook.md
 ## [2026-11-17] ingest | 20230718_163_derep -> ai-agents-paradigm-shift-software-2.md
 ## [2026-11-17] ingest | 20230718_164_derep -> platform-business-five-barriers-zhangchuan.md, business-strategy-boundary-and-second-curve.md
+## [2026-11-17] ingest | 20230718_165_derep -> long-term-presistence-credibility.md
