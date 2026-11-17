@@ -1343,3 +1343,4 @@
 ## [2026-11-17] ingest | 20230718_249_derep -> xianyu-secondhand-book-refined-operations-playbook.md, xianyu-listing-eight-elements.md, damin-anti-leek-feishu-archive.md
 ## [2026-11-17] ingest | 20230718_250_derep -> xiaohongshu-operation-playbook.md
 ## [2026-11-17] ingest | 20230718_251_derep -> queen-number-follower-growth-playbook.md, wechat-emotional-account-cold-start-case.md, douyin-comment-emotional-story-mining.md
+## [2026-11-17] ingest | 20230718_252_derep -> web3going-24h-launch-case.md, web3-airdrop-research-archive.md, web3-newbie-disk-sense-methodology.md
