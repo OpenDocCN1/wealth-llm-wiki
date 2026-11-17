@@ -1242,3 +1242,4 @@
 ## [2026-11-17] ingest | 20230718_148_derep -> reward-based-interactive-ad-model.md, interactive-ad-platform-operational-playbook.md
 ## [2026-11-17] ingest | 20230718_149_derep -> ershu-industry-overview.md, ershu-low-cost-cold-start-playbook.md, private-domain-high-ticket-conversion-sop.md
 ## [2026-11-17] ingest | 20230718_150_derep -> yr-yuque-favorites-pending-source-archive.md
+## [2026-11-17] ingest | 20230718_151_derep -> derek-sivers-how-to-live-conflicting-advice.md, systematic-cognitive-enhancement-frameworks.md
