@@ -1214,3 +1214,4 @@
 ## [2026-11-17] ingest | 20230718_120_derep -> (无沉淀)
 ## [2026-11-17] ingest | 20230718_121_derep -> douyin-local-service-storefront-playbook.md, douyin-tuan-gou-side-hustle-playbook.md
 ## [2026-11-17] ingest | 20230718_122_derep -> douyin-unmanned-live-minigame-promotion-feishu-archive.md, douyin-unmanned-live-minigame-promotion-playbook.md
+## [2026-11-17] ingest | 20230718_123_derep -> douyin-pinduoduo-food-no-inventory-playbook.md, ruonian-pinduoduo-food-no-inventory-feishu-archive.md
