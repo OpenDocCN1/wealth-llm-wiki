@@ -1302,3 +1302,4 @@
 ## [2026-11-17] ingest | 20230718_208_derep -> xiaofei-xiaohongshu-traffic-human-touch-feishu-archive.md, xiaohongshu-traffic-diagnosis-playbook.md, xiaohongshu-no-inventory-full-loop-playbook.md
 ## [2026-11-17] ingest | 20230718_209_derep -> xiaohongshu-operation-playbook.md, xiaohongshu-50-tips-ecommerce-playbook.md, xiaohongshu-traffic-diagnosis-playbook.md
 ## [2026-11-17] ingest | 20230718_210_derep -> xiaohongshu-graphic-cover-design-playbook.md
+## [2026-11-17] ingest | 20230718_211_derep -> xiaohongshu-mcn-matrix-ad-monetization-playbook.md
