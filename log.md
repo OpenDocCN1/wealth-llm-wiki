@@ -1279,3 +1279,4 @@
 ## [2026-11-17] ingest | 20230718_185_derep -> artistic-qr-code-as-traffic-tool.md, artistic-qr-code-sd-controlnet-workflow.md
 ## [2026-11-17] ingest | 20230718_186_derep -> keyword-centric-content-efficiency-tool-case.md, search-quotient-framework.md
 ## [2026-11-17] ingest | 20230718_187_derep -> taobao-pinduoduo-virtual-blue-ocean-selection.md
+## [2026-11-17] ingest | 20230718_188_derep -> workplace-personal-ip-monetization-playbook.md, xiaonvwu-xinxin-sales-ip-feishu-archive.md
