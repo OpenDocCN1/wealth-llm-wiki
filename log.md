@@ -1335,3 +1335,4 @@
 ## [2026-11-17] ingest | 20230718_241_derep -> time-management-principles-and-practice.md
 ## [2026-11-17] ingest | 20230718_242_derep -> innovation-idea-generation-framework.md
 ## [2026-11-17] ingest | 20230718_243_derep -> product-advantage-whole-niche.md
+## [2026-11-17] ingest | 20230718_244_derep -> pyramid-thinking-trap-and-emergent-cognition.md
