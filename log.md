@@ -1276,3 +1276,4 @@
 ## [2026-11-17] ingest | 20230718_182_derep -> artistic-qr-code-sd-controlnet-workflow.md
 ## [2026-11-17] ingest | 20230718_183_derep -> d-id-image-digital-human-playbook.md
 ## [2026-11-17] ingest | 20230718_184_derep -> ai-xiaofei-xiaohongshu-product-testing-feishu-archive.md, xiaohongshu-no-inventory-full-loop-playbook.md
+## [2026-11-17] ingest | 20230718_185_derep -> artistic-qr-code-as-traffic-tool.md, artistic-qr-code-sd-controlnet-workflow.md
