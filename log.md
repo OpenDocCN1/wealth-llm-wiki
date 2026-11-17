@@ -1298,3 +1298,4 @@
 ## [2026-11-17] ingest | 20230718_204_derep -> short-video-viral-deconstruction-5step-method.md, viral-content-decomposition-method.md, short-video-cold-start-follower-growth-playbook.md
 ## [2026-11-17] ingest | 20230718_205_derep -> xiaohongshu-yuque-9papers-collection-archive.md
 ## [2026-11-17] ingest | 20230718_206_derep -> xiaohongshu-keyword-tool-viral-topic-selection.md, chatgpt-assisted-crawler-workflow.md
+## [2026-11-17] ingest | 20230718_207_derep -> xiaohongshu-newbie-pitfalls-analysis.md, xiaohongshu-newbie-diagnosis-feishu-archive.md
