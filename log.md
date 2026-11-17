@@ -1285,3 +1285,4 @@
 ## [2026-11-17] ingest | 20230718_191_derep -> ai-programming-tutor-prompt-playbook.md, wei-ye-ai-teacher-prompt-feishu-archive.md
 ## [2026-11-17] ingest | 20230718_192_derep -> tai-feng-gpt-magic-master-feishu-archive.md, chatgpt-brtr-prompt-framework.md
 ## [2026-11-17] ingest | 20230718_193_derep -> chrome-extension-multi-platform-keyword-content-automation.md, keyword-centric-content-efficiency-tool-case.md, chatgpt-browser-extension-ecosystem.md
+## [2026-11-17] ingest | 20230718_194_derep -> ai-agents-paradigm-shift-software-2.md, multi-agent-mental-model-router.md, chatgpt-role-instruction-framework.md
