@@ -1254,3 +1254,4 @@
 ## [2026-11-17] ingest | 20230718_160_derep -> strategic-decoding-essence.md
 ## [2026-11-17] ingest | 20230718_161_derep -> parenting-role-model-over-methods.md
 ## [2026-11-17] ingest | 20230718_162_derep -> short-video-cold-start-follower-growth-playbook.md
+## [2026-11-17] ingest | 20230718_163_derep -> ai-agents-paradigm-shift-software-2.md
