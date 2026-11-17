@@ -1248,3 +1248,4 @@
 ## [2026-11-17] ingest | 20230718_154_derep -> highly-sensitive-people-survival-guide.md
 ## [2026-11-17] ingest | 20230718_155_derep -> survivorship-bias-mental-model.md
 ## [2026-11-17] ingest | 20230718_156_derep -> content-creation-strategic-framework.md, ip-unified-id-moat.md, personal-ip-trust-monetization-principles.md
+## [2026-11-17] ingest | 20230718_157_derep -> rensheng-shijiang-life-wisdom-source-archive.md
