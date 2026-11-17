@@ -1221,3 +1221,4 @@
 ## [2026-11-17] ingest | 20230718_127_derep -> xiaohongshu-low-risk-diversion-feishu-archive.md, xiaohongshu-private-message-diversion-playbook.md
 ## [2026-11-17] ingest | 20230718_128_derep -> xiaohongshu-store-startup-full-process-feishu-archive.md, xiaohongshu-36-store-matrix-operation-playbook.md
 ## [2026-11-17] ingest | 20230718_129_derep -> xiaohongshu-keyword-tool-viral-topic-selection.md
+## [2026-11-17] ingest | 20230718_130_derep -> offline-physical-pending-source-archive.md
