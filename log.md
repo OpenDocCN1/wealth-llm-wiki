@@ -1361,3 +1361,4 @@
 ## [2026-11-18] ingest | 20230808_08_derep -> xianyu-secondhand-book-laoqu-zero-to-one-feishu-archive.md, corporate-to-freelance-transition-playbook.md
 ## [2026-11-18] ingest | 20230808_09_derep -> viral-content-decomposition-method.md, chinese-hero-archetypes-viral-content.md, medium-first-content-distribution.md
 ## [2026-11-18] ingest | 20230808_10_derep -> voyage-practice-gamification-design.md, longge-club-four-module-gamified-system.md, game-thinking-business-decision-making.md
+## [2026-11-18] ingest | 20230808_11_derep -> money-mindset-6articles-yuque-pending-source-archive.md
