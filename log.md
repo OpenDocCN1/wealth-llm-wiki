@@ -1357,3 +1357,4 @@
 ## [2026-11-18] ingest | 20230808_04_derep -> dedao-quality-control-manual-012n-framework.md, knowledge-payment-delivery-playbook.md, content-operation-team-management-system.md
 ## [2026-11-18] ingest | 20230808_05_derep -> zhilan-community-business-value-playbook.md, knowledge-payment-zhilan-bottom-logic.md, private-domain-high-ticket-conversion-sop.md
 ## [2026-11-18] ingest | 20230808_06_derep -> kuaituantuan-high-ticket-top1-case.md, project-success-rate-7methods-framework.md, playbook-filter-by-personal-fit.md
+## [2026-11-18] ingest | 20230808_07_derep -> community-copycat-failure-multi-dimensional-moat.md, vertical-niche-community-strategy-explosive-video-library.md, resource-gap-monopoly-monetization.md
