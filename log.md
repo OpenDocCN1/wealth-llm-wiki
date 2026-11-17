@@ -1295,3 +1295,4 @@
 ## [2026-11-17] ingest | 20230718_201_derep -> xiaoyu-koubo-chuangyehao-qihao-feishu-archive.md
 ## [2026-11-17] ingest | 20230718_202_derep -> douyin-book-short-video-paid-traffic-playbook.md, xiaofeng-douyin-booklist-suixin-tui-feishu-archive.md
 ## [2026-11-17] ingest | 20230718_203_derep -> douyin-factory-live-streaming-failure-case.md, douyin-factory-live-failure-feishu-archive.md, douyin-ecommerce-traffic-playbook.md
+## [2026-11-17] ingest | 20230718_204_derep -> short-video-viral-deconstruction-5step-method.md, viral-content-decomposition-method.md, short-video-cold-start-follower-growth-playbook.md
