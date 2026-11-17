@@ -1310,3 +1310,4 @@
 ## [2026-11-17] ingest | 20230718_216_derep -> xianyu-secondhand-book-laoqu-zero-to-one-feishu-archive.md
 ## [2026-11-17] ingest | 20230718_217_derep -> overseas-projects-2-articles-yuque-pending-source-archive.md
 ## [2026-11-17] ingest | 20230718_218_derep -> enterprise-credit-repair-service-playbook.md, wind-vane-signal-processing-playbook.md, resource-inventory-project-selection.md
+## [2026-11-17] ingest | 20230718_219_derep -> other-yuque-13-articles-pending-source-archive.md
