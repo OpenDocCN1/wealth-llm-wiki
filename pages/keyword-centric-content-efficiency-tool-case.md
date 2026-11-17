@@ -1,6 +1,6 @@
 ---
-title: 关键词驱动的多平台内容效率工具实战案例
-description: 记录开发者小解将「搜索词」作为核心切入点，构建覆盖词库建设、长尾问答挖掘、种草社区采集、短视频采集四大模块的内容效率工具实战案例，验证关键词驱动的多平台内容生产闭环
+title: 关键词驱动的多平台内容效率工具实战案例库
+description: 汇总开发者小解与技术老baby两大自研工具实证，系统验证「搜索词为核心切入点」驱动多平台内容生产闭环的可行性，覆盖词库建设、长尾问答挖掘、种草社区采集、短视频采集、多站点联想词聚合、大模型批量撰稿、采集改写发布七大核心能力模块
 category: agent-engineering
 tags:
 - 关键词驱动
@@ -13,19 +13,37 @@ tags:
 - 开发者实战
 - 第三方数据服务
 - 付费小产品
+- 多站点联想词聚合
+- 大模型批量撰稿
+- 采集改写发布
+- Chrome扩展
+- 技术老baby
 date: 2025-01-15
 updated: '2026-11-17'
 ---
 
 ## 概览
 
-**小解**（35+ 开发老兵）在「赚钱」社群沉淀 3 年后，将长期服务内容创作者的操作流程产品化，推出收费小产品 **「赚钱效率工具」**。其核心主张：**做内容的关键入口是「词」，把一个行业里的搜索词摸透了，事情基本就成了一半**。工具围绕「搜索词」单一核心，构建了覆盖 **词库建设、长尾问答挖掘、种草社区采集、短视频采集** 四大模块的内容生产全链路能力，验证了 **关键词驱动的多平台内容生产闭环** 可行性。
+本页面沉淀 **两位开发者自研的关键词驱动内容效率工具实证样本**，共同验证：**做内容的关键入口是「词」，把一个行业里的搜索词摸透了，事情基本就成了一半**。
 
-> **核心洞察**：很多问题看起来复杂，但抓住那个最核心的卡点——「搜索词」，80% 的难题都会松动。
+| 维度 | **案例一：小解「赚钱效率工具」**（桌面端/SaaS） | **案例二：技术老baby「搜索推荐词采集与内容生成助手」**（Chrome扩展） |
+|------|-----------------------------------------------|-------------------------------------------------------------------|
+| **开发者画像** | 35+ 开发老兵，服务内容创作者 3 年后产品化 | 技术老baby，结合日常操盘习惯自研 |
+| **核心主张** | 搜索词 = 需求坐标系，词库建设 = 需求地图绘制 | 一键汇总多站联想词 + 大模型批量撰稿 + 采集改写发布 |
+| **产品形态** | 付费桌面端工具/私有化部署 | Chrome 浏览器扩展（个人使用为主） |
+| **技术路线** | 对接第三方数据服务商 API，非逆向、非直爬 | 浏览器端原生调用平台联想接口 + ChatGPT 3.5 API |
+| **验证阶段** | 冷启动验证期 → 规模化推广期过渡期 | 个人实战验证，社群反馈 42 赞，评论区真实追问 |
+| **核心差异化** | 单一核心词驱动全链路，专注「采集-清洗-结构化」上游 | 三大能力一体化闭环：联想词聚合 → 批量撰稿 → 采集改写发布 |
 
-## 四大模块功能全景
+> **核心洞察**：两个独立开发者从不同技术路线（桌面端聚合 API vs 浏览器扩展原生调用）趋同于 **「关键词为唯一核心驱动因子」**，印证该方法论的鲁棒性与可复用性。
 
-### 一、词库建设——从「零」到「体系」的完整工程化流程
+---
+
+## 案例一：小解「赚钱效率工具」—— 词库建设全链路工程化
+
+### 四大模块功能全景
+
+#### 一、词库建设——从「零」到「体系」的完整工程化流程（10 步 SOP）
 
 | 编号 | 功能点 | 核心作用 |
 |------|--------|----------|
@@ -42,14 +60,14 @@ updated: '2026-11-17'
 
 > **方法论沉淀**：这 10 步把「关键词研究」从经验主义转变为 **可复用、可审计、可迭代的标准化 SOP**，可直接对标 [[douyin-search-seo-playbook]] 中的「关键词库分层管理」与 [[xiaohongshu-tag-indexing-and-search-traffic]] 的「关键词三次覆盖」策略。
 
-### 二、长尾问答挖掘——低竞争、高潜力的选题雷达
+#### 二、长尾问答挖掘——低竞争、高潜力的选题雷达
 
 - **单一入口**：输入核心搜索词
 - **自动输出**：「提问量少但潜在流量不错」的低竞争问题清单
 - **应用场景**：知乎/百度/小红书/视频号等平台的 **选题冷启动**、FAQ 库建设、长尾 SEO 布局
 - **关联实证**：与 [[douyin-search-seo-playbook]] 的「四大信号判读」「关键词 ROI 估算」、[[zhihu-hotspot-keyword-hijack-playbook]] 的「长尾关键词霸屏」形成互补验证
 
-### 三、种草社区内容采集——以小红书为主的结构化素材库建设
+#### 三、种草社区内容采集——以小红书为主的结构化素材库建设（8 能力项）
 
 | 编号 | 能力项 | 业务价值 |
 |------|--------|----------|
@@ -64,7 +82,7 @@ updated: '2026-11-17'
 
 > **交叉引用**：能力项 03/04/05 直接支撑 [[xiaohongshu-funnel-selection-method]] 的「竞品拆解样本库构建」；项 08 印证 [[xiaohongshu-comment-mining-demand-signal]] 的「评论区四象限需求挖掘」实操范式。
 
-### 四、短视频内容采集——抖音/视频号/快手等平台的素材供给侧
+#### 四、短视频内容采集——抖音/视频号/快手等平台的素材供给侧（3 能力项）
 
 | 编号 | 能力项 | 典型落地场景 |
 |------|--------|--------------|
@@ -74,102 +92,202 @@ updated: '2026-11-17'
 
 > **关联页面**：与 [[batch-video-production-tool-capabilities]] 的「批量剪辑/字幕/配音/尺寸」四项能力、**[[short-video-ecommerce-material-sourcing-playbook]]** 的「跨平台素材复用六大渠道」、[[douyin-graphic-secondary-creation-ecommerce-playbook]] 的「零成本素材获取」形成 **采集→清洗→二创→分发** 完整工具链闭环。
 
-## 技术架构与数据来源
+---
 
-- **非逆向、非直爬**：全部对接 **第三方数据服务商 API**，规避平台反爬风控与账号安全风险
-- **工程化封装**：将碎片化 API 聚合为统一交互界面，屏蔽底层接口差异
-- **文档交付**：完整操作手册、演示视频、参数说明托管于个人主页在线文档（权限已开放）
+## 案例二：技术老baby「搜索推荐词采集与内容生成助手」—— Chrome 扩展三大核心能力
 
-> **对照参考**：[[chatgpt-api-no-code-automation-pipeline]] 中的「Webhook/IFTTT 无代码编排」、[[ai-content-factory-rpa-ai-playbook]] 的「RPA+GPT+指纹浏览器三件套」展示了不同技术路线在同一业务目标下的取舍。
+### 三大功能要点
 
-## 业务模式与定位
+#### 一键汇总多站点搜索联想词（多站点联想词聚合）
 
-| 维度 | 说明 |
-|------|------|
-| 产品形态 | 面向内容创作者/运营团队的 **付费 SaaS/桌面端工具** |
-| 定价策略 | 低客单、高复购、走量（具体价格见文档/主页） |
-| 核心用户 | 自媒体个人、MCN 运营、品牌内容团队、SEO 从业者 |
-| 变现验证 | 已实现「赚零花钱、认识同路人」的最小闭环，处于 **冷启动验证期 → 规模化推广期** 过渡期 |
-| 竞品差异化 | **单一核心词驱动全链路**，而非功能堆砌；不做账号管理、不做发布分发，专注 **「采集-清洗-结构化」上游环节** |
+- **覆盖平台**：📕（小红书）、抖音、B 站、知乎、百度、Google 等 6 大主流内容/搜索平台
+- **操作模式**：仅需填入「主议题/种子词」，工具自动并发拉取各平台搜索框联想建议
+- **效率提升**：省去手动逐平台翻查、复制粘贴的繁琐步骤，**联想词获取效率大幅提升**
+- **核心价值**：**多平台联想词差异 = 用户需求分层差异 = 选题/选品的跨平台验证信号**
 
-## 方法论迁移与复用路径
+> **交叉引用**：直接支撑 [[search-quotient-framework]]「多平台素材采集」、[[xiaohongshu-pinduoduo-cross-platform-repurposing-playbook]]「双轨跨平台搬运变现」、[[douyin-kuaishou-cross-platform-paid-traffic-case]]「素材低成本迁移」的前置情报采集环节。
 
-### 关键词即「需求坐标系」
-- 将「搜索词」视为 **用户显性/隐性需求的向量表示**
-- 词库建设 = 需求地图绘制；长尾挖掘 = 需求缺口发现；社区/视频采集 = 需求满足样本收集
-- 可复用至：[[business-opportunity-intelligence-mining]]「六维模型排序」、[[competitor-deconstruction-project-discovery]]「评论区话术挖需求」
+#### 利用大模型批量撰稿并直达 WordPress（大模型批量撰稿）
+
+- **模型选择**：当前使用 **ChatGPT 3.5（免费版）**，可扩展至 GPT-4/其他 LLM
+- **生产流程**：输入主题方向 → 扩展自动调用 API 产出多篇草稿 → 一键推送至自有 WordPress 站点
+- **节奏变化**：站点更新频率显著加快，内容生产节奏从「手工逐篇」转为「批量流水线」
+- **技术细节**：基于浏览器扩展的 `background script` 管理 API 密钥、请求频控、错误重试与结果回填
+
+> **对照参考**：[[chatgpt-batch-writing-automation-thresholds]] 中的「超级 SEO 助手」实现 CMS 多平台自动发布；[[chatgpt-api-no-code-automation-pipeline]] 的「Webhook/IFTTT 无代码编排」展示了不同技术路线在同一业务目标下的取舍。
+
+#### 输入网址后自动爬取正文并净化发布（采集改写发布一体化）
+
+- **预置规则**：先设定抓取规则标签（CSS 选择器/XPath），定位目标页面主体内容区域
+- **自动化链路**：提交目标链接 → 扩展自动打开页面 → 提取主体内容 → 清洗处理（去广告/格式化/去重） → 结合 ChatGPT 改写（伪原创/风格迁移/SEO 优化） → 一键发布至 WordPress
+- **应用场景**：竞品文章二创、热门内容快速改写分发、素材库常态化更新
+
+> **关联实证**：与 [[ai-writing-to-software-service-migration]]「Skill 生成商业需求文档、非标交付判断」、[[chatgpt-six-step-writing-workflow]]「六步写作流程：资料卡→分轮改稿」形成 **采集→清洗→改写→发布** 完整 SOP 闭环。
+
+---
+
+## 技术架构对比与选型启示
+
+| 维度 | 小解「赚钱效率工具」 | 技术老baby Chrome 扩展 | 选型启示 |
+|------|---------------------|------------------------|----------|
+| **运行环境** | 桌面端独立进程/服务端部署 | 浏览器扩展进程 | 扩展零安装、跨平台、自带登录态；桌面端适合高并发/长任务 |
+| **数据获取** | 聚合第三方数据服务商 API | 直接调用平台前端联想接口 | API 稳定但有成本；前端接口零成本但易变、需维护选择器 |
+| **账号风控** | 纯只读采集，物理隔离环境 | 复用浏览器登录态，需注意频控 | 扩展方案需内置「人类行为模拟/随机延迟/IP 轮换」 |
+| **大模型调用** | 服务端统一代理，支持多模型切换 | 扩展前端直连 API，密钥本地存储 | 前端直连简化架构但密钥暴露风险；生产建议走后端代理 |
+| **发布分发** | 不做发布，专注上游 | 集成 WordPress REST API 一键发布 | 「采集-清洗-结构化」与「发布分发」解耦更利于复用 |
+| **扩展性** | 插件化架构，支持私有化部署 | Manifest V3 限制，长任务需 offscreen document | 复杂流水线建议桌面端/服务端；轻量高频操作扩展更优 |
+
+---
+
+## 业务模式与验证阶段对比
+
+| 维度 | 小解工具 | 技术老baby 扩展 |
+|------|----------|-----------------|
+| **产品形态** | 付费 SaaS/桌面端工具/私有化部署 | Chrome 扩展（主要个人使用，社群分享） |
+| **定价策略** | 低客单、高复购、走量 | 免费分享，验证实用性为主 |
+| **核心用户** | 自媒体个人、MCN 运营、品牌内容团队、SEO 从业者 | 个人操盘手、社群圈友、技术爱好者 |
+| **变现验证** | 已跑通「赚零花钱、认识同路人」最小闭环 | 42 赞 + 评论区真实追问（密钥配置/乱码/自动化写稿卡点） |
+| **竞品差异化** | 单一核心词驱动全链路，不做账号管理/发布分发 | **三大能力一体化闭环**：联想词聚合 → 批量撰稿 → 采集改写发布 |
+
+---
+
+## 方法论迁移与复用路径（双样本互证）
+
+### 关键词即「需求坐标系」—— 双样本共识
+
+- **小解视角**：词库建设 = 需求地图绘制；长尾挖掘 = 需求缺口发现；社区/视频采集 = 需求满足样本收集
+- **技术老baby视角**：多站点联想词 = 用户显性需求的实时投影；联想词差异 = 平台用户画像/意图分层差异
+- **可复用至**：[[business-opportunity-intelligence-mining]]「六维模型排序」、[[competitor-deconstruction-project-discovery]]「评论区话术挖需求」、[[search-quotient-framework]]「词库构建→长尾挖掘→多平台采集」完整链路
 
 ### 采集标准化 → 二创工业化
-- 结构化采集字段（标题、正文、标签、作者、互动量、发布时间、链接）直接喂入 **二创 SOP**
-- 对标 [[short-drama-editing-viral-replication-sop]]「场景切割+字幕逻辑标准化」、[[xiaohongshu-no-inventory-full-loop-playbook]]「三阶段测品流程」
 
-### 多平台同构采集 → 跨平台选品验证
-- 同一关键词在小红书/抖音/视频号/快手的 **内容形态差异、互动分布差异** = 选品/选题的跨平台验证信号
-- 印证 [[xiaohongshu-pinduoduo-cross-platform-repurposing-playbook]]「双轨跨平台搬运变现」、[[douyin-kuaishou-cross-platform-paid-traffic-case]]「素材低成本迁移」
+- **结构化字段对齐**：两工具均输出「标题、正文、标签、作者、互动量、发布时间、链接」标准字段
+- **直接喂入二创 SOP**：对标 [[short-drama-editing-viral-replication-sop]]「场景切割+字幕逻辑标准化」、[[xiaohongshu-no-inventory-full-loop-playbook]]「三阶段测品流程」
+- **技术老baby 扩展优势**：内置「清洗+ChatGPT 改写」一键完成，缩短「采集→可用素材」周期
+
+### 多平台同构采集 → 跨平台选品/选题验证
+
+- **同一关键词在 6 大平台的内容形态差异、互动分布差异** = 跨平台验证信号
+- **印证案例**：[[xiaohongshu-pinduoduo-cross-platform-repurposing-playbook]]「双轨跨平台搬运变现」、[[douyin-kuaishou-cross-platform-paid-traffic-case]]「素材低成本迁移」、[[short-video-ecommerce-material-sourcing-playbook]]「跨平台素材复用六大渠道」
 
 ### 开发者视角的「工具即样品」
-- 先用工具跑通自己的内容生产链路，**工具是样品、定制才是生意**（参照 [[focused-single-point-ai-workbench]]「工具是样品、定制才是生意」）
-- 后续可延展：定制化采集规则、私有化部署、API 白标、垂类选题雷达订阅
 
-## 关键风控与边界
+- **小解实践**：先用工具跑通自己的内容生产链路，**工具是样品、定制才是生意**（参照 [[focused-single-point-ai-workbench]]）
+- **技术老baby 实践**：受 @沐风 干货启发，结合日常操盘习惯自研，**先解决自己的痛点再开放社群**
+- **后续延展方向**：
+  - 定制化采集规则/私有化部署/API 白标（小解规划中）
+  - 垂类选题雷达订阅/多模型切换/发布分发多平台适配（技术老baby 迭代方向）
 
-| 风险点 | 应对策略 |
-|--------|----------|
-| 平台接口变更/限流 | 多服务商冗余、降级策略、本地缓存兜底 |
-| 数据合规/版权 | 仅采集公开内容、不存储用户隐私字段、提供来源溯源链接 |
-| 账号关联封禁 | 不提供登录/发布能力、纯只读采集、物理隔离运行环境 |
-| 单一付费模式天花板 | 规划「采集+清洗+二创 SOP+分发」全链路订阅制、企业版私有化部署 |
+---
+
+## 关键风控与边界（合并视角）
+
+| 风险点 | 小解应对 | 技术老baby 应对/建议 | 通用建议 |
+|--------|----------|---------------------|----------|
+| 平台接口变更/限流 | 多服务商冗余、降级策略、本地缓存兜底 | 选择器维护机制、随机延迟、频控阈值 | 建立「接口健康度监控 + 自动降级 + 告警」体系 |
+| 数据合规/版权 | 仅采集公开内容、不存隐私、提供溯源链接 | 同，仅采集公开联想词/公开页面内容 | 明确「仅作内部分析/二创参考，不直接商用原文」 |
+| 账号关联封禁 | 纯只读、物理隔离 | 复用登录态需谨慎，**建议：专用小号/隐身模式/指纹浏览器隔离** | [[fingerprint-browser-multi-account-isolation]] 环境隔离最佳实践 |
+| 单一付费模式天花板 | 规划全链路订阅制/企业版私有化部署 | 可切入「垂类雷达订阅/定制化采集规则/技术咨询」 | 从「卖工具」转向「卖工具+卖方法论+卖数据洞察」 |
+| 大模型成本/稳定性 | 服务端代理多模型切换 | 当前用免费 3.5，**建议：本地模型/Ollama/私有化部署降本** | [[ai-private-deployment-enterprise-case]]、[[open-source-llm-private-deployment-case]] |
+
+---
+
+## 实操清单：把「搜索词」吃透的 5 个起手动作（双工具通用）
+
+1. **建种子词表**：用小解工具 01/02/05 或技术老baby 扩展「一键汇总」跑出行业 Top 200 核心词 + 长尾词 + 多平台联想词差异
+2. **跑竞品全量**：用小解工具 03/04/05/06 拉取头部 20 账号近 6 个月全量内容入库
+3. **挖低竞问答**：用小解模块二输出 50 条「低提问高流量」问题，做选题备选池
+4. **跨平台对标**：同一关键词在小红书/抖音/视频号/B站/知乎/百度/Google 分别跑采集/联想词，对比内容形态与互动分布
+5. **周度刷新机制**：设定定时任务/扩展定时触发，每周增量更新词库、竞品库、问答库、联想词库，形成 **活的需求雷达**
+
+---
+
+## 后续演进方向（合并规划）
+
+| 方向 | 说明 | 主导方 | 关联既有页面 |
+|------|------|--------|--------------|
+| AI 自动拆解/改写 | 接入 LLM 对采集内容做结构化摘要、二创初稿、合规预审 | 双方均规划 | [[chatgpt-six-step-writing-workflow]]、[[ai-writing-preference-loop]]、[[chatgpt-wechat-emotional-viral-writing-six-steps]] |
+| 选题评分模型 | 基于历史数据训练「选题爆款概率评分」，辅助人工决策 | 小解规划 | [[viral-content-decomposition-method]]、[[douyin-18-viral-codes-framework]] |
+| 企业版私有化部署 | 支持内网部署、自定义采集规则、数据不出域 | 小解规划 | [[ai-private-deployment-enterprise-case]]、[[open-source-llm-private-deployment-case]] |
+| 垂类雷达订阅 | 面向母婴/美妆/3C/教培等垂类，推「周度选题雷达」轻量化信息产品 | 双方均可 | [[paid-community-co-learning-playbook]]、[[knowledge-payment-launch-540k-feishu-archive]] |
+| 多模型网关/降本 | 支持 GPT-4/Claude/本地模型/Ollama 智能路由，按任务复杂度分流 | 技术老baby 迭代重点 | [[multi-agent-mental-model-router]]、[[chatgpt-role-instruction-framework]] |
+| 发布分发多平台适配 | 从 WordPress 扩展至 📕/抖音/视频号/公众号/小绿书等平台草稿箱/直发 | 技术老baby 迭代重点 | [[multi-platform-draft-publishing]]、[[multi-platform-auto-publishing-tool-shiren]] |
+
+---
 
 ## 交叉引用知识图谱
 
 ```mermaid
 graph LR
-    A[关键词驱动内容效率工具] --> B[词库建设 10 步 SOP]
-    A --> C[长尾问答挖掘]
-    A --> D[种草社区采集 8 能力]
-    A --> E[短视频采集 3 能力]
+    subgraph 核心方法论
+        A[关键词驱动内容生产闭环]
+    end
     
-    B --> F[[douyin-search-seo-playbook::关键词库分层管理]]
-    B --> G[[xiaohongshu-tag-indexing-and-search-traffic::关键词三次覆盖]]
-    C --> H[[zhihu-hotspot-keyword-hijack-playbook::长尾霸屏]]
-    C --> I[[business-opportunity-intelligence-mining::六维模型]]
-    D --> J[[xiaohongshu-funnel-selection-method::竞品样本库]]
-    D --> K[[xiaohongshu-comment-mining-demand-signal::评论区四象限]]
-    E --> L[[batch-video-production-tool-capabilities::四项批产能力]]
-    E --> M[[short-video-ecommerce-material-sourcing-playbook::六大素材渠道]]
-    E --> N[[douyin-graphic-secondary-creation-ecommerce-playbook::零成本素材]]
+    subgraph 案例一_小解工具
+        B1[词库建设 10 步 SOP]
+        C1[长尾问答挖掘]
+        D1[种草社区采集 8 能力]
+        E1[短视频采集 3 能力]
+    end
     
-    A --> O[[ai-content-factory-rpa-ai-playbook::RPA+GPT 三件套]]
-    A --> P[[chatgpt-api-no-code-automation-pipeline::无代码编排]]
-    A --> Q[[focused-single-point-ai-workbench::工具即样品]]
-    A --> R[[ai-workbench-business-pipeline::业务链路先跑通]]
+    subgraph 案例二_技术老baby扩展
+        B2[多站点联想词聚合 6 平台]
+        C2[大模型批量撰稿 ChatGPT3.5]
+        D2[采集改写发布一体化]
+    end
+    
+    A --> B1 & C1 & D1 & E1
+    A --> B2 & C2 & D2
+    
+    B1 --> F[[douyin-search-seo-playbook::关键词库分层管理]]
+    B1 --> G[[xiaohongshu-tag-indexing-and-search-traffic::关键词三次覆盖]]
+    C1 --> H[[zhihu-hotspot-keyword-hijack-playbook::长尾霸屏]]
+    C1 --> I[[business-opportunity-intelligence-mining::六维模型]]
+    D1 --> J[[xiaohongshu-funnel-selection-method::竞品样本库]]
+    D1 --> K[[xiaohongshu-comment-mining-demand-signal::评论区四象限]]
+    E1 --> L[[batch-video-production-tool-capabilities::四项批产能力]]
+    E1 --> M[[short-video-ecommerce-material-sourcing-playbook::六大素材渠道]]
+    E1 --> N[[douyin-graphic-secondary-creation-ecommerce-playbook::零成本素材]]
+    
+    B2 --> O[[search-quotient-framework::多平台素材采集]]
+    B2 --> P[[xiaohongshu-pinduoduo-cross-platform-repurposing-playbook::双轨跨平台]]
+    B2 --> Q[[douyin-kuaishou-cross-platform-paid-traffic-case::素材迁移]]
+    C2 --> R[[chatgpt-batch-writing-automation-thresholds::CMS自动发布]]
+    C2 --> S[[chatgpt-api-no-code-automation-pipeline::无代码编排]]
+    D2 --> T[[ai-writing-to-software-service-migration::Skill生成文档]]
+    D2 --> U[[chatgpt-six-step-writing-workflow::六步写作流程]]
+    
+    A --> V[[ai-content-factory-rpa-ai-playbook::RPA+GPT 三件套]]
+    A --> W[[focused-single-point-ai-workbench::工具即样品]]
+    A --> X[[ai-workbench-business-pipeline::业务链路先跑通]]
 ```
 
-## 实操清单：把「搜索词」吃透的 5 个起手动作
-
-1. **建种子词表**：用工具 01/02/05 跑出行业 Top 200 核心词 + 长尾词
-2. **跑竞品全量**：用 03/04/05/06 拉取头部 20 账号近 6 个月全量内容入库
-3. **挖低竞问答**：用模块二输出 50 条「低提问高流量」问题，做选题备选池
-4. **跨平台对标**：同一关键词在小红书/抖音/视频号分别跑采集，对比内容形态与互动分布
-5. **周度刷新机制**：设定定时任务，每周增量更新词库、竞品库、问答库，形成 **活的需求雷达**
-
-## 后续演进方向（规划中）
-
-| 方向 | 说明 | 关联既有页面 |
-|------|------|--------------|
-| AI 自动拆解/改写 | 接入 LLM 对采集内容做结构化摘要、二创初稿、合规预审 | [[chatgpt-six-step-writing-workflow]]、[[ai-writing-preference-loop]] |
-| 选题评分模型 | 基于历史数据训练「选题爆款概率评分」，辅助人工决策 | [[viral-content-decomposition-method]]、[[douyin-18-viral-codes-framework]] |
-| 企业版私有化部署 | 支持内网部署、自定义采集规则、数据不出域 | [[ai-private-deployment-enterprise-case]]、[[open-source-llm-private-deployment-case]] |
-| 垂类雷达订阅 | 面向母婴/美妆/3C/教培等垂类，推「周度选题雷达」轻量化信息产品 | [[paid-community-co-learning-playbook]]、[[knowledge-payment-launch-540k-feishu-archive]] |
+---
 
 ## 文档与联系入口
 
+### 小解「赚钱效率工具」
 - **在线文档**：个人主页简介处已开放权限，含全功能演示、参数配置、常见问题
 - **技术路线确认**：第三方数据服务聚合，非逆向、非直爬
 - **适用人群**：有内容生产规模化需求、愿为「采集效率」付费的个人/团队
 
-> **一句话复盘**：**把「搜索词」做透，内容生产的上游就稳了**——这是一个开发者用工程思维重写内容运营 SOP 的最小可行性验证，也是「关键词驱动多平台内容闭环」在工具层的首个结构化落地样本。
+### 技术老baby「搜索推荐词采集与内容生成助手」
+- **完整说明与演示视频**：[知识星球文章](https://articles.zsxq.com/id_v6vkcorzqexl.html) | [飞书文档](https://av5n4p2l2z1.feishu.cn/docx/FqqhdQBE5oFvolxq6vfc4lgwnhb)
+- **GitHub 地址**：可能需要网络环境支持，建议加个人首页沟通获取
+- **已知问题与交流**：
+  - 密钥配置后无反应 → 检查网络/密钥有效性/频控限制
+  - 下载乱码 → GitHub Raw 链接编码问题，尝试克隆仓库
+  - ChatGPT 自动化写稿不生效 → 确认模型版本/提示词结构/返回值解析
+- **技术路线**：浏览器扩展原生调用平台前端联想接口 + ChatGPT 3.5 API 直连 + WordPress REST API 发布
+
+---
+
+## 一句话复盘
+
+**把「搜索词」做透，内容生产的上游就稳了**——这是**两位开发者从不同技术路线（桌面端聚合 API / 浏览器扩展原生调用）独立趋同**的方法论验证，共同构成了「关键词驱动多平台内容闭环」在工具层的**双样本结构化落地证据**。
 
 ## 来源
 
-- [20230718_186_derep](../sources/20230718_186_derep.md)
+- [20230718_186_derep](../sources/20230718_186_derep.md) — 小解「赚钱效率工具」原始归档
+- [20230711_技术老baby_Chrome扩展](../sources/20230711_技术老baby_Chrome扩展.md) — 技术老baby Chrome 扩展原始归档（本次新增）
+- [20230718_193_derep](../sources/20230718_193_derep.md)
