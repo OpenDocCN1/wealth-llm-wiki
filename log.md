@@ -1281,3 +1281,4 @@
 ## [2026-11-17] ingest | 20230718_187_derep -> taobao-pinduoduo-virtual-blue-ocean-selection.md
 ## [2026-11-17] ingest | 20230718_188_derep -> workplace-personal-ip-monetization-playbook.md, xiaonvwu-xinxin-sales-ip-feishu-archive.md
 ## [2026-11-17] ingest | 20230718_189_derep -> ai-5articles-yuque-pending-source-archive.md
+## [2026-11-17] ingest | 20230718_190_derep -> baijiahao-dynamic-chatgpt-monetization-playbook.md, yi-yi-baijiahao-dynamic-feishu-archive.md, baijiahao-oral-video-monetization-playbook.md
