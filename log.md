@@ -1304,3 +1304,4 @@
 ## [2026-11-17] ingest | 20230718_210_derep -> xiaohongshu-graphic-cover-design-playbook.md
 ## [2026-11-17] ingest | 20230718_211_derep -> xiaohongshu-mcn-matrix-ad-monetization-playbook.md
 ## [2026-11-17] ingest | 20230718_212_derep -> xiaohongshu-no-inventory-full-loop-playbook.md, xiaohongshu-private-message-diversion-playbook.md, xiaohongshu-adult-products-no-inventory-playbook.md
+## [2026-11-17] ingest | 20230718_213_derep -> xiaohongshu-private-message-diversion-playbook.md, xiaohongshu-face-rating-diversion-playbook.md
