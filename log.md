@@ -1220,3 +1220,4 @@
 ## [2026-11-17] ingest | 20230718_126_derep -> xiaohongshu-no-inventory-full-loop-playbook.md, xiaohongshu-matrix-amoeba-team-model.md, short-video-ecommerce-material-sourcing-playbook.md
 ## [2026-11-17] ingest | 20230718_127_derep -> xiaohongshu-low-risk-diversion-feishu-archive.md, xiaohongshu-private-message-diversion-playbook.md
 ## [2026-11-17] ingest | 20230718_128_derep -> xiaohongshu-store-startup-full-process-feishu-archive.md, xiaohongshu-36-store-matrix-operation-playbook.md
+## [2026-11-17] ingest | 20230718_129_derep -> xiaohongshu-keyword-tool-viral-topic-selection.md
