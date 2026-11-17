@@ -1218,3 +1218,4 @@
 ## [2026-11-17] ingest | 20230718_124_derep -> xiaohongshu-yuque-7-articles-archive.md
 ## [2026-11-17] ingest | 20230718_125_derep -> xiaohongshu-dry-goods-ad-monetization-playbook.md, xiaohongshu-wangduowei-dry-goods-feishu-archive.md
 ## [2026-11-17] ingest | 20230718_126_derep -> xiaohongshu-no-inventory-full-loop-playbook.md, xiaohongshu-matrix-amoeba-team-model.md, short-video-ecommerce-material-sourcing-playbook.md
+## [2026-11-17] ingest | 20230718_127_derep -> xiaohongshu-low-risk-diversion-feishu-archive.md, xiaohongshu-private-message-diversion-playbook.md
