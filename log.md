@@ -1288,3 +1288,4 @@
 ## [2026-11-17] ingest | 20230718_194_derep -> ai-agents-paradigm-shift-software-2.md, multi-agent-mental-model-router.md, chatgpt-role-instruction-framework.md
 ## [2026-11-17] ingest | 20230718_195_derep -> video-account-yuque-6-articles-archive.md
 ## [2026-11-17] ingest | 20230718_196_derep -> li-baiwan-video-account-120k-feishu-archive.md, li-baiwan-video-account-zero-to-120k-playbook.md
+## [2026-11-17] ingest | 20230718_197_derep -> tudouma-home-community-playbook.md, community-operations-long-term-playbook.md, paid-community-entry-and-circle-strategy.md
