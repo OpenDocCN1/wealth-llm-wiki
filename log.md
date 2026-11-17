@@ -1259,3 +1259,4 @@
 ## [2026-11-17] ingest | 20230718_165_derep -> long-term-presistence-credibility.md
 ## [2026-11-17] ingest | 20230718_166_derep -> xiaohongshu-funnel-selection-method.md, competitor-deconstruction-project-discovery.md, douyin-to-xiaohongshu-project-replication.md
 ## [2026-11-17] ingest | 20230718_167_derep -> xianyu-university-english-activation-code-playbook.md, virtual-goods-business-selection.md, xianyu-entrepreneur-lead-funnel.md
+## [2026-11-17] ingest | 20230718_168_derep -> longge-weekly-report-archive.md
