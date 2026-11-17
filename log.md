@@ -1274,3 +1274,4 @@
 ## [2026-11-17] ingest | 20230718_180_derep -> qianxing-xiaohongshu-food-store-case-feishu-archive.md
 ## [2026-11-17] ingest | 20230718_181_derep -> money-skills-yuque-pending-source-archive.md
 ## [2026-11-17] ingest | 20230718_182_derep -> artistic-qr-code-sd-controlnet-workflow.md
+## [2026-11-17] ingest | 20230718_183_derep -> d-id-image-digital-human-playbook.md
