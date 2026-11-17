@@ -1350,3 +1350,4 @@
 ## [2026-11-18] ingest | 20230718_256_derep -> queen-number-seo-copy-paste-playbook.md, queen-number-traffic-main-aggregation.md, wechat-traffic-master-throttling-recovery.md
 ## [2026-11-18] ingest | 20230718_257_derep -> nft-paradigm-shift-post-pfp.md, web3-gaming-gamefi-2-playbook.md, nft-technical-infrastructure-evolution.md
 ## [2026-11-18] ingest | 202308 -> monthly-opportunity-analysis-report-202308.md
+## [2026-11-18] ingest | 20230808_00_derep -> longge-weekly-report-archive.md, monthly-opportunity-analysis-report-202308.md
