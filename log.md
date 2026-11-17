@@ -1264,3 +1264,4 @@
 ## [2026-11-17] ingest | 20230718_170_derep -> longge-yuque-archive-20230612-windvane-philosophy.md
 ## [2026-11-17] ingest | 20230718_171_derep -> paid-acquisition-unit-economics.md, growth-stage-discipline-and-traffic-efficiency.md, business-model-paid-traffic-amplifier.md
 ## [2026-11-17] ingest | 20230718_172_derep -> execution-over-ideas.md
+## [2026-11-17] ingest | 20230718_173_derep -> fengxiangbiao-crowding-and-co-creation.md, wind-vane-signal-processing-playbook.md
