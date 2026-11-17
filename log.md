@@ -1319,3 +1319,4 @@
 ## [2026-11-17] ingest | 20230718_225_derep -> reading-notes-monetization-practical-case.md
 ## [2026-11-17] ingest | 20230718_226_derep -> weibo-traffic-seo-playbook.md
 ## [2026-11-17] ingest | 20230718_227_derep -> wangpan-laxin-project-playbook.md
+## [2026-11-17] ingest | 20230718_228_derep -> bond-subscription-playbook.md, bond-subscription-feishu-archive.md
