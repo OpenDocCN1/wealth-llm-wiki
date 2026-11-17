@@ -1337,3 +1337,4 @@
 ## [2026-11-17] ingest | 20230718_243_derep -> product-advantage-whole-niche.md
 ## [2026-11-17] ingest | 20230718_244_derep -> pyramid-thinking-trap-and-emergent-cognition.md
 ## [2026-11-17] ingest | 20230718_245_derep -> comux-thinking-yuque-pending-source-archive.md
+## [2026-11-17] ingest | 20230718_246_derep -> video-account-natural-flow-ecommerce-complete-playbook.md, video-account-mixing-editing-launch-guide.md, wechat-video-content-commercialization.md
