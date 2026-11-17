@@ -1354,3 +1354,4 @@
 ## [2026-11-18] ingest | 20230808_01_derep -> longge-weekly-report-archive.md
 ## [2026-11-18] ingest | 20230808_02_derep -> money-cognition-8articles-yuque-pending-source-archive.md
 ## [2026-11-18] ingest | 20230808_03_derep -> longge-club-community-values-culture.md, longge-paid-community-zero-to-one-playbook.md
+## [2026-11-18] ingest | 20230808_04_derep -> dedao-quality-control-manual-012n-framework.md, knowledge-payment-delivery-playbook.md, content-operation-team-management-system.md
