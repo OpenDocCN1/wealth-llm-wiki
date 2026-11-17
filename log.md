@@ -1308,3 +1308,4 @@
 ## [2026-11-17] ingest | 20230718_214_derep -> xiaohongshu-precision-interception-entrepreneurial-fans-feishu-archive.md
 ## [2026-11-17] ingest | 20230718_215_derep -> xianyu-yuque-pending-source-archive.md
 ## [2026-11-17] ingest | 20230718_216_derep -> xianyu-secondhand-book-laoqu-zero-to-one-feishu-archive.md
+## [2026-11-17] ingest | 20230718_217_derep -> overseas-projects-2-articles-yuque-pending-source-archive.md
