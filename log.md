@@ -1245,3 +1245,4 @@
 ## [2026-11-17] ingest | 20230718_151_derep -> derek-sivers-how-to-live-conflicting-advice.md, systematic-cognitive-enhancement-frameworks.md
 ## [2026-11-17] ingest | 20230718_152_derep -> business-strategy-boundary-and-second-curve.md
 ## [2026-11-17] ingest | 20230718_153_derep -> chen-qizong-sustainable-real-estate-yuque-archive.md
+## [2026-11-17] ingest | 20230718_154_derep -> highly-sensitive-people-survival-guide.md
