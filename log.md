@@ -1270,3 +1270,4 @@
 ## [2026-11-17] ingest | 20230718_176_derep -> ma-song-marketing-4p-channel-promotion.md
 ## [2026-11-17] ingest | 20230718_177_derep -> limited-partnership-tax-distribution-principle.md
 ## [2026-11-17] ingest | 20230718_178_derep -> money-mindset-3articles-yuque-pending-source-archive.md
+## [2026-11-17] ingest | 20230718_179_derep -> hangyi-two-year-online-monetization-retrospective.md, community-contribution-to-trust-and-income.md, personal-ip-trust-monetization-principles.md
