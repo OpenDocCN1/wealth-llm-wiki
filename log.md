@@ -1327,3 +1327,4 @@
 ## [2026-11-17] ingest | 20230718_233_derep -> longge-bookshelf-gods-philosophy-series.md
 ## [2026-11-17] ingest | 20230718_234_derep -> medium-first-content-distribution.md, content-format-text-vs-video-decision.md, art-educator-creation-principles.md
 ## [2026-11-17] ingest | 20230718_235_derep -> strategy-and-loss-prevention-playbook.md, failure-postmortem-stop-doing-list.md
+## [2026-11-17] ingest | 20230718_236_derep -> discriminating-mind-self-judgment-anxiety.md
