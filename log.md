@@ -1240,3 +1240,4 @@
 ## [2026-11-17] ingest | 20230718_146_derep -> fanqie-novel-minigame-ad-farming-playbook.md
 ## [2026-11-17] ingest | 20230718_147_derep -> ershu-industry-overview.md, private-domain-high-ticket-conversion-sop.md, ershu-low-cost-cold-start-playbook.md
 ## [2026-11-17] ingest | 20230718_148_derep -> reward-based-interactive-ad-model.md, interactive-ad-platform-operational-playbook.md
+## [2026-11-17] ingest | 20230718_149_derep -> ershu-industry-overview.md, ershu-low-cost-cold-start-playbook.md, private-domain-high-ticket-conversion-sop.md
