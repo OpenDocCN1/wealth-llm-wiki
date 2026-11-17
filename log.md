@@ -1283,3 +1283,4 @@
 ## [2026-11-17] ingest | 20230718_189_derep -> ai-5articles-yuque-pending-source-archive.md
 ## [2026-11-17] ingest | 20230718_190_derep -> baijiahao-dynamic-chatgpt-monetization-playbook.md, yi-yi-baijiahao-dynamic-feishu-archive.md, baijiahao-oral-video-monetization-playbook.md
 ## [2026-11-17] ingest | 20230718_191_derep -> ai-programming-tutor-prompt-playbook.md, wei-ye-ai-teacher-prompt-feishu-archive.md
+## [2026-11-17] ingest | 20230718_192_derep -> tai-feng-gpt-magic-master-feishu-archive.md, chatgpt-brtr-prompt-framework.md
