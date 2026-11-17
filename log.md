@@ -1331,3 +1331,4 @@
 ## [2026-11-17] ingest | 20230718_237_derep -> personal-knowledge-management-30-tips.md
 ## [2026-11-17] ingest | 20230718_238_derep -> content-strategic-evolution.md
 ## [2026-11-17] ingest | 20230718_239_derep -> longge-seven-cognitive-laws-wechat-archive.md
+## [2026-11-17] ingest | 20230718_240_derep -> dn-yucun-digital-nomad-base.md
