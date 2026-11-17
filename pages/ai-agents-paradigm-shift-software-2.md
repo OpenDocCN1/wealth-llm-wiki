@@ -1,6 +1,7 @@
 ---
 title: AI Agents 重塑软件范式：从确定性执行走向可能性探索的 Software 2.0 战略全景
-description: 系统梳理 AI Agents 如何将大语言模型从内容生成工具升级为通用问题求解器，推动软件从「确定性执行」向「可能性探索」演进的核心逻辑、技术路线与商业化落地图谱。
+description: 系统梳理 AI Agents 如何将大语言模型从内容生成工具升级为通用问题求解器，推动软件从「确定性执行」向「可能性探索」演进的核心逻辑、技术路线与商业化落地图谱。补充
+  AI Agent 调度型与执行型双分类、Router Assistant 任务编排模式及 ChatPAN 多助手协同的工程化落地实证。
 category: agent-engineering
 tags:
 - AI Agents
@@ -11,6 +12,11 @@ tags:
 - 任务规划
 - 人机协作
 - 自动化流水线
+- Router Assistant
+- ChatPAN
+- 调度型智能体
+- 执行型智能体
+- 多助手协同
 date: 2025-01-15
 updated: '2026-11-17'
 ---
@@ -46,11 +52,53 @@ updated: '2026-11-17'
 ### 从「单一模型」到「异构智能体协作」
 单模型受限于上下文窗口、专业知识盲区、推理深度。多 Agent 体系引入 **角色分工**（Planner / Executor / Critic / Retriever 等）、**通信协议**（结构化消息总线）、**共享记忆库**（向量检索 + 知识图谱），实现 **专业化分工与并行求解**。
 
-> 相关实践：[[multi-agent-mental-model-router]] 中的「分析型助手检索模型库 → 执行型助手并行求解 → 结果汇聚层结构化输出」即为典型双智能体协作范式。
+> 相关实践：[[multi-agent-mental-model-router]] 中的「分析型助手检索模型库 → 执行型助手并行求解 → 结果汇聚层结构化输出」即为典型双智能体协作范式；[[multi-agent-cross-device-orchestration]] 验证了跨设备、会话隔离的多智能体转述协作。
 
 ---
 
-## 二、Software 2.0 的技术栈分层
+## 二、Agent 核心分类：调度型与执行型双轨架构
+
+基于 ChatPAN 等工程化实践的沉淀，Agent 在协作体系中可划分为两大核心角色，分别对应「大脑」与「手脚」：
+
+### 调度型智能体—— 任务编排中枢
+**核心职责**：目标理解 → 任务拆解 → 子任务分发 → 结果校验 → 策略迭代。
+**三大核心能力**：
+1. **任务规划**：将模糊意图转化为可执行的有序步骤序列（支持并行/串行/条件分支）。
+2. **记忆管理**：短期上下文窗口维护 + 长期向量/图谱记忆读写，支撑跨轮次状态一致性。
+3. **工具/助手调度**：维护可用能力注册表，根据任务类型动态选择、组合、序列化调用下游执行单元。
+
+**典型实现—— Router Assistant 模式**：
+- **入口统一**：用户请求首先由 Router Assistant 接管，结合房间级背景设定生成初步执行计划。
+- **能力感知**：聚合房间内所有注册助手的 `description/summary` 作为工具元数据，供模型推理选型。
+- **闭环校验**：每步执行结果回传 Router，由其判定「通过/重试/重规划/终止」，形成 ReAct 风格的自我纠错回路。
+- **记忆复用**：长期记忆（用户偏好、业务规则、历史案例）由平台层统一提供，Router 仅做检索与注入。
+
+> 该模式在 ChatPAN 中已落地验证：一个 Room 可挂载多个 Assistant，界面仅露出单一入口，后台由 Router 统筹调度，实现「用户单轮交互、后台多轮协同」的体验分离。
+
+### 执行型智能体—— 领域专用作业单元
+**核心职责**：接收结构化指令 → 调用专用工具/模型 → 产出标准化输出。
+**设计原则**：
+- **单一职责**：每个 Assistant 仅解决一类明确子问题（如：订单查询、退款规则解读、物流轨迹抓取、话术生成）。
+- **标准化契约**：输入输出均定义 Schema（自然语言或 JSON），支持串行流水线与并行聚合两种编排模式。
+- **无状态/弱状态**：不持有跨任务上下文，便于复用、替换、并行扩展。
+
+**ChatPAN Work Assistant 定义范式**：
+```json
+{
+  "assistants": [
+    { "assistant_uuid": "order_lookup", "summary": "根据订单号查询订单详情" },
+    { "assistant_uuid": "refund_policy", "summary": "解读退款政策并给出可执行建议" },
+    { "assistant_uuid": "logistics_track", "summary": "抓取物流轨迹并生成用户可读摘要" }
+  ]
+}
+```
+- `assistant_uuid` 映射平台侧已注册的原子能力单元。
+- `summary` 即 Router 选型时的语义描述，**文档即代码**，降低维护成本。
+- 支持「自然语言输入 → 结构化输出 → 下游 Assistant 输入」的类型安全流转。
+
+---
+
+## 三、Software 2.0 的技术栈分层
 
 ```
 ┌─────────────────────────────────────┐
@@ -69,23 +117,55 @@ updated: '2026-11-17'
 | 组件 | 作用 | 典型实现 |
 |------|------|----------|
 | **模型网关** | 统一接入多模型、成本控制、策略路由 | LiteLLM, Portkey, 自建 Router |
-| **工具注册表** | 标准化 Tool Schema（OpenAPI/JSON Schema）、版本管理、权限控制 | MCP (Model Context Protocol), 自建 Registry |
-| **记忆系统** | 短期上下文（对话窗口）+ 长期记忆（向量库/图谱/结构化 KV） | Mem0, LangMem, 自建 RAG + Graph |
-| **编排引擎** | 有向图/状态机执行、人工介入点、检查点、回放 | LangGraph, Temporal, 自建 DAG Engine |
+| **工具/助手注册表** | 标准化 Schema（OpenAPI/JSON Schema）、版本管理、权限控制、语义描述 | MCP (Model Context Protocol), ChatPAN Assistant Registry, 自建 Registry |
+| **记忆系统** | 短期上下文（对话窗口）+ 长期记忆（向量库/图谱/结构化 KV） | Mem0, LangMem, ChatPAN Memory, 自建 RAG + Graph |
+| **编排引擎** | 有向图/状态机执行、人工介入点、检查点、回放、Router 闭环 | LangGraph, Temporal, ChatPAN Orchestrator, 自建 DAG Engine |
 | **评测与观测** | 轨迹追踪、指标看板、A/B 实验、在线评估 | LangSmith, Phoenix, Weights & Biases |
 
-> 落地参考：[[industry-ai-workbench-productization]] 采用「Embedding + 向量检索 + 可配置扩展体系」验证企业微信侧边栏问答、CRM 接单等场景；[[focused-single-point-ai-workbench]] 强调「单一职责原则：核心仅做语料处理，其余能力走扩展接口」。
+> 落地参考：[[industry-ai-workbench-productization]] 采用「Embedding + 向量检索 + 可配置扩展体系」验证企业微信侧边栏问答、CRM 接单等场景；[[focused-single-point-ai-workbench]] 强调「单一职责原则：核心仅做语料处理，其余能力走扩展接口」；[[agent-peer-bridge-shared-workbench]] 实现团队共用、记忆不搬运、会话隔离的跨设备协作。
 
 ---
 
-## 三、Agent 落地的四大核心场景图谱
+## 四、ChatPAN 多助手协同的工程化落地实证
+
+### 架构全景
+ChatPAN 将「调度-执行」双轨架构产品化，核心组件包括：
+1. **Room（房间）**：逻辑隔离单元，内含一组 Assistant 与共享 Memory。
+2. **Router Assistant（调度助手）**：Room 级唯一入口，持有 Room 背景Prompt与Assistant列表，执行 Planning→Dispatch→Verify 循环。
+3. **Work Assistants（执行助手集）**：按业务颗粒度注册的原子能力，通过 UUID 解耦，支持版本灰度与权限控制。
+4. **Memory Layer**：对话级短期记忆 + 用户级长期偏好/知识库，Router 与 Executor 共享读写。
+
+### 关键工程化决策
+
+| 决策点 | 方案 | 研判依据 |
+|--------|------|----------|
+| **入口统一 vs 多入口** | 单一 Router 入口，UI 隐藏 Assistant 列表 | 降低用户认知负荷；避免用户误选错误 Assistant 导致任务失败 |
+| **Assistant 描述维护** | `summary` 字段双作用：给 Router 选型、给开发者文档 | 文档即代码，强制同步更新；支持中英文双语描述适配多语言模型 |
+| **输入输出契约** | 支持 `text` / `json` 双模式，内部自动转换 | 兼容人类可读与机器可解析两种下游需求；减少格式转换胶水代码 |
+| **执行模式** | 串行流水线（默认）+ 并行聚合（显式声明） | 串行保证因果顺序；并行缩短长链路延迟，由 Router 合并结果 |
+| **异常处理** | Router 拦截 Executor 抛出的结构化错误码，触发「重试/降级/人工介入」三级兜底 | 避免单点故障阻塞全链路；结构化错误码便于自动化决策 |
+| **权限分级** | 调度层只读业务规则，执行层按 Assistant 粒度授权写权限 | [[agent-permission-release-tiers]] 实践：常规查询自主，收费/改权益/不可逆操作弹回人工 |
+
+### 实战验证：复杂客服场景
+- **场景**：多系统联查（订单/物流/退款/优惠券）、多轮澄清、政策兜底、工单流转。
+- **编排**：Router 按意图拆解为 4-6 个子任务，串行/并行混合调度 3-5 个 Work Assistant。
+- **效果**：
+  - 单次交互轮次从人工 8-12 轮压缩至 Agent 自主 2-3 轮（含内部循环）。
+  - 准确率对齐资深客服水平（经黄金集回归测试验证）。
+  - 新增技能上线仅需注册 Assistant + 补 Summary，零代码变更，小时级交付。
+
+> 该架构复用了 [[ai-workbench-business-pipeline]] 中「先手工跑通、再封装 Skill、再自动化」的演进纪律，并延展了 [[human-assist-first-ai_entry]]「人工协助优先、Codex 深度带练」的验证路径。
+
+---
+
+## 五、Agent 落地的四大核心场景图谱
 
 ### 研发与工程自动化
 - **代码生成 / 重构 / 迁移**：从 Copilot 进化为自主完成 Issue → PR 的编码 Agent（如 Devin, Cursor Agent, Codex）
 - **测试生成与缺陷定位**：结合静态分析、动态执行反馈，闭环「改代码 → 跑测试 → 修复失败」循环
 - **文档与知识同步**：代码变更自动更新 API 文档、架构决策记录（ADR）、运维手册
 
-> 实战纪律：[[ai-coding-session-discipline]] 固化「五要素报错模板、两试换面、存档点、五环节定位、只读排查」执行纪律；[[codex-remotion-video-pipeline]] 将 CPS 带货剪辑改造为 Codex 编排 + Remotion 代码化渲染流水线。
+> 实战纪律：[[ai-coding-session-discipline]] 固化「五要素报错模板、两试换面、存档点、五环节定位、只读排查」执行纪律；[[codex-remotion-video_pipeline]] 将 CPS 带货剪辑改造为 Codex 编排 + Remotion 代码化渲染流水线。
 
 ### 知识密集型专业服务
 - **法务/合规**：合同审查、尽调报告生成、法条检索与适用性分析
@@ -110,25 +190,25 @@ updated: '2026-11-17'
 
 ---
 
-## 四、从「可用」到「好用」的工程化关键跃迁
+## 六、从「可用」到「好用」的工程化关键跃迁
 
 ### 规划与推理的可控性
 - **思维链显性化**：强制模型输出结构化推理步骤（JSON/Markdown），便于审计与干预
 - **外部验证器**：引入规则引擎、类型检查、单元测试、业务约束校验，拦截幻觉动作
 - **人审关口**：在不可逆操作（付费、发布、删除、权限变更）前强制人工确认
 
-> 权限分级实践：[[agent-permission-release-tiers]] 梳理「常规修改/排查/可回退发布由模型自主；收费/权益调整/规则重写/不可逆损失弹回负责人」。
+> 权限分级实践：[[agent-permission-release_tiers]] 梳理「常规修改/排查/可回退发布由模型自主；收费/权益调整/规则重写/不可逆损失弹回负责人」；ChatPAN Router 层内置「三级兜底」机制。
 
 ### 上下文工程与记忆管理
 - **分层上下文**：系统提示词（不可变）+ 任务上下文（可变）+ 相关知识（检索增强）+ 执行历史（压缩/摘要）
 - **长期记忆写入策略**：仅写入「可复用知识、纠错案例、用户偏好、业务规则」，避免噪声污染
 - **记忆隔离与共享**：多租户/多项目间的记忆边界控制，支持团队级知识沉淀
 
-> 实践：[[ai-long-running-case-file-handoff]] 用 Codex 导出几百轮旧对话分层存放（原始材料/AI判断），五类标签标记，矛盾并排不揉合，按新料增量刷新时间线；[[ai-writing-preference-loop]] 将人工修改转化为写作偏好规则逐步逼近个人文风。
+> 实践：[[ai-long-running-case-file-handoff]] 用 Codex 导出几百轮旧对话分层存放（原始材料/AI判断），五类标签标记，矛盾并排不揉合，按新料增量刷新时间线；[[ai-writing-preference_loop]] 将人工修改转化为写作偏好规则逐步逼近个人文风；ChatPAN Room 级 Memory 实现「用户画像跨会话持久化、业务规则版本化管理」。
 
 ### 工具生态与标准化
 - **MCP (Model Context Protocol)** 统一工具描述、发现、调用、认证、流式返回
-- **工具组合与原子化**：将粗粒度 API 封装为语义清晰、幂等、可撤销的原子工具
+- **工具组合与原子化**：将粗粒度 API 封装为语义清晰、幂等、可撤销的原子工具/Assistant
 - **沙箱执行环境**：代码执行、文件操作、网络请求的隔离与资源限额
 
 ### 评测驱动开发
@@ -138,7 +218,7 @@ updated: '2026-11-17'
 
 ---
 
-## 五、商业化落地的三条主线与避坑指南
+## 七、商业化落地的三条主线与避坑指南
 
 ### 三条主线
 
@@ -148,83 +228,83 @@ updated: '2026-11-17'
 | **垂类 Agent 替代 SaaS** | 用「目标导向+工具调用」替代「表单+工作流」 | 代码生成、客服、法务审查、财税、招聘、销售 SDR | 任务完成率、人工介入率、单任务成本、客户 NPS |
 | **服务化交付（FDE/陪跑）** | 先自用跑通，再以「陪跑+交付」变现 | 企业内训、私有化部署、定制开发、流程重构 | 首单回本周期、交付毛利、复购/续费率、标杆案例数 |
 
-> 验证样本：[[ai-enterprise-training-business_loop]] 非技术讲师切入企业内训闭环；[[ai-private-deployment-enterprise-case]] 私有化部署商业化验证链路；[[custom-software-fde-delivery]] 三万元漫剧工作台 + 48 小时连谈三拨甲方。
+> 验证样本：[[ai-enterprise-training-business_loop]] 非技术讲师切入企业内训闭环；[[ai-private-deployment-enterprise-case]] 私有化部署商业化验证链路；[[custom-software-fde_delivery]] 三万元漫剧工作台 + 48 小时连谈三拨甲方；ChatPAN 以「Router + Assistant Registry」为核心资产，输出垂类客服/销售/运营解决方案。
 
 ### 四大避坑红线
 
 1. **把 Agent 当「更聪明的 RPA」卖** —— 客户买的是**业务结果**，不是技术架构；若无法承诺「任务完成率 > 阈值」且「异常兜底机制清晰」，无法成交高客单。
 2. **忽视「人审关口」设计** —— 无人工兜底的全自动在合规、资金、法律场景是伪命题；必须显性化「哪些节点必须人工确认、确认界面长什么样、SLA 多少」。
 3. **用「Prompt 工程」掩盖「工程能力不足」** —— Prompt 易变、难版本控制、难测试；核心逻辑必须下沉为**代码化 Skill/Function/Workflow**，Prompt 仅作参数化配置。
-4. **单点突破缺乏「复用资产」沉淀** —— 每个客户全重写、全定制，毛利随规模下降。必须沉淀：**行业知识库、标准化 Skill、评测基准、交付 SOP、定价模版**。
+4. **单点突破缺乏「复用资产」沉淀** —— 每个客户全重写、全定制，毛利随规模下降。必须沉淀：**行业知识库、标准化 Skill/Assistant、评测基准、交付 SOP、定价模版**。
 
-> 封装标准：[[ai-workbench-encapsulation标准]]「资料先备好、作业链路先接好、模型网络参数封在底层、背后有人答疑陪跑；前台只保留复制/粘贴/选风格三步」。
+> 封装标准：[[ai-workbench-encapsulation标准]]「资料先备好、作业链路先接好、模型网络参数封在底层、背后有人答疑陪跑；前台只保留复制/粘贴/选风格三步」；ChatPAN 以 Assistant Registry 为最小复用单元，支撑跨项目、跨客户的能力复制。
 
 ---
 
-## 六、组织与人才模型的重构
+## 八、组织与人才模型的重构
 
 ### 新角色定义
 | 角色 | 核心职责 | 能力画像 |
 |------|----------|----------|
 | **Agent Architect** | 系统分层、模型选型、工具链设计、评测体系 | 后端架构 + LLM 评测 + 领域建模 |
-| **Prompt/Skill Engineer** | 结构化提示词、Function 定义、少样本优化、回归测试 | 语言学直觉 + 软件工程 + 领域知识 |
+| **Prompt/Skill Engineer** | 结构化提示词、Function/Assistant 定义、少样本优化、回归测试 | 语言学直觉 + 软件工程 + 领域知识 |
 | **Human-in-the-loop Operator** | 异常处理、质检、边缘案例标注、偏好标注 | 业务专家 + 标准化作业能力 |
 | **Agent Product Manager** | 任务边界定义、验收标准、迭代优先级、商业化包装 | 产品思维 + 技术理解 + 商业判断 |
 
 ### 协作范式迁移
 - **从「需求文档 → 开发 → 测试 → 上线」迁移至「目标样本 → 技能迭代 → 影子验证 → 灰度放量」**
-- **研发与运营合流**：运营同学直接配置 Skill、调 Prompt、补样本，研发负责底座稳定性与扩展性
+- **研发与运营合流**：运营同学直接配置 Skill/Assistant、调 Prompt、补样本，研发负责底座稳定性与扩展性
 - **外包/众包标注 → 内部专家标注**：高质量偏好数据、纠错轨迹是核心护城河，不能外包
 
 > 团队实践：[[ai-cohort-training-delivery]] 70 人特训营交付复盘（首期 20 天 49 次远程支持、856 条答疑）；[[community-operations-long-term-playbook]] 固定节奏邀请分享、沉淀精华、付费转化。
 
 ---
 
-## 七、战略判断：OpenAI 与生态的下一步博弈
+## 九、战略判断：OpenAI 与生态的下一步博弈
 
 | 维度 | 可能方向 | 对创业者的启示 |
 |------|----------|----------------|
 | **模型能力** | o1 类长链路推理原生化、多模态统一、上下文窗口百万级 | 不要在「单点推理能力」上与模型厂商硬刚；押注「编排、工具、记忆、评测、垂类知識」 |
-| **工具生态** | 推动 MCP 成为事实标准、官方工具市场、收入分成 | 早期接入 MCP、向官方市场供给高质量垂类工具、构建工具组合护城河 |
+| **工具生态** | 推动 MCP 成为事实标准、官方工具市场、收入分成 | 早期接入 MCP、向官方市场供给高质量垂类工具/Assistant、构建工具组合护城河 |
 | **企业级服务** | ChatGPT Enterprise 深化、私有化部署合作伙伴计划、合规认证 | 若走私有化/合规路线，尽早拿认证、做标杆、进目录；若走应用层，避开平台直接竞争的红海 |
 | **消费端入口** | 桌面客户端、手机端、浏览器插件、操作系统级集成 | 消费端分发成本极高，B2B2C（通过企业/社群触达最终用户）性价比更高 |
 
 ---
 
-## 八、最小可行性起步清单（给想入场的团队）
+## 十、最小可行性起步清单（给想入场的团队）
 
 | 阶段 | 目标 | 关键动作 | 通过标准 |
 |------|------|----------|----------|
-| **0→1 验证期** | 跑通单一高价值任务闭环 | 选定 1 个高频、高痛点、有标准答案的任务；人工写 20 条黄金轨迹；搭最简编排（LangGraph/自建）；上线影子模式跑 2 周 | 任务完成率 ≥ 80%，人工介入率 ≤ 20%，单任务成本 ≤ 人工 1/3 |
-| **1→10 标准化期** | 沉淀可复用资产，组建最小交付团队 | 抽取 Skill/Function 库、建评测集、写交付 SOP、定价模版；招 1 名 Skill Engineer + 1 名 Operator | 交付新客户从「周级」缩短至「天级」，毛利 ≥ 60% |
+| **0→1 验证期** | 跑通单一高价值任务闭环 | 选定 1 个高频、高痛点、有标准答案的任务；人工写 20 条黄金轨迹；搭最简编排（LangGraph/自建/ChatPAN）；上线影子模式跑 2 周 | 任务完成率 ≥ 80%，人工介入率 ≤ 20%，单任务成本 ≤ 人工 1/3 |
+| **1→10 标准化期** | 沉淀可复用资产，组建最小交付团队 | 抽取 Skill/Assistant 库、建评测集、写交付 SOP、定价模版；招 1 名 Skill Engineer + 1 名 Operator | 交付新客户从「周级」缩短至「天级」，毛利 ≥ 60% |
 | **10→100 放大期** | 产品化/平台化，建立护城河 | 发布垂类 Agent 产品或开放平台；建立开发者生态/渠道合伙人；做行业标杆案例营销 | ARR 破百万，净收入留存率 ≥ 100%，单客 LTV/CAC ≥ 3 |
 
-> 启动心法：[[ai-service-first-deal_loop]]「起步阶段不挑项目、有人买单就上，用第一笔订单跑通接单—交付—收款最小闭环」；[[light-start-validation-and-upstream-bet-risk]]「轻启动、强制复盘、三类信号调整、学费工具费沟通返工工时一并算进账」。
+> 启动心法：[[ai-service-first-deal_loop]]「起步阶段不挑项目、有人买单就上，用第一笔订单跑通接单—交付—收款最小闭环」；[[light-start-validation_and_upstream-bet-risk]]「轻启动、强制复盘、三类信号调整、学费工具费沟通返工工时一并算进账」。
 
 ---
 
-## 九、关键交叉引用索引（本库既有页面）
+## 十一、关键交叉引用索引（本库既有页面）
 
 ### 智能体编排与协作
 - [[multi-agent-cross-device-orchestration]] 多智能体跨设备编排（agent-peer-bridge 实践）
 - [[multi-agent-mental-model-router]] 双智能体思维模型路由（ChatPAN 实践）
 - [[agent-peer-bridge-shared-workbench]] 团队共用智能体工作台
-- [[agent-permission-release-tiers]] 放行尺度与权限分级
+- [[agent-permission-release_tiers]] 放行尺度与权限分级
 
 ### 工程化纪律与工作台
 - [[ai-coding-session-discipline]] AI 结对编程执行纪律
 - [[focused-single-point-ai-workbench]] 单点工作台（Unix 哲学、单一职责）
 - [[industry-ai-workbench-productization]] 行业 AI 工作台产品化
-- [[ai-workbench-business-pipeline]] AI 工作台业务链路与 Skill 封装
+- [[ai-workbench-business_pipeline]] AI 工作台业务链路与 Skill 封装
 - [[ai-workbench-encapsulation标准]] 封装与交付验收标准
-- [[human-assist-first-ai-entry]] 人工协助优先、Codex 深度带练
+- [[human-assist-first-ai_entry]] 人工协助优先、Codex 深度带练
 
 ### 典型落地场景
-- [[codex-remotion-video-pipeline]] CPS 视频流水线自动化
+- [[codex-remotion-video_pipeline]] CPS 视频流水线自动化
 - [[codex-silver-haired-content-workflow]] 银发内容五角色流程
 - [[ai-long-running-case-file-handoff]] 长周期案件材料分层与对话迁移
 - [[ai-assisted-self-help-legal-claim]] AI 辅助自助维权全链路
-- [[custom-software-fde-delivery]] FDE 交付三角色实战
+- [[custom-software-fde_delivery]] FDE 交付三角色实战
 - [[enterprise-ai-adoption-six-stages]] 企业 AI 落地六阶段
 - [[ai-enterprise-training-business_loop]] AI 企业内训商业闭环
 - [[ai-private-deployment-enterprise-case]] 私有化部署商业化验证
@@ -238,14 +318,14 @@ updated: '2026-11-17'
 
 ---
 
-## 十、结语
+## 十二、结语
 
 **Software 2.0 不是「用 AI 改写旧软件」，而是「用目标驱动、工具增强、记忆持久、可反思迭代的智能体」重写解决问题的方式。**
 
 这一轮机会的核心不在「模型多强」，而在于：
 1. **敢不敢把业务流程交给模型去「现场推理」**，并建好兜底与评测体系；
-2. **能不能把「解决某类问题的完整能力」沉淀为可复用、可定价、可规模化交付的资产**；
-3. **愿不愿意长期主义地做「脏活累活」——清洗数据、标注轨迹、打磨 Skill、陪客户跑通最后一公里**。
+2. **能不能把「解决某类问题的完整能力」沉淀为可复用、可定价、可规模化交付的资产**（如 ChatPAN 的 Router + Assistant Registry）；
+3. **愿不愿意长期主义地做「脏活累活」——清洗数据、标注轨迹、打磨 Skill/Assistant、陪客户跑通最后一公里**。
 
 大门已开，进场者众。赢家将属于那些**把「模型能力」转化为「业务确定性」，把「技术可能性」转化为「商业可复制性」**的团队。
 
@@ -255,4 +335,4 @@ updated: '2026-11-17'
 
 ## 来源
 
-- [20230718_163_derep](../sources/20230718_163_derep.md)
+- [20230718_194_derep](../sources/20230718_194_derep.md)
