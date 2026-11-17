@@ -1342,3 +1342,4 @@
 ## [2026-11-17] ingest | 20230718_248_derep -> batch-mix-200-daily-course-archive.md, short-video-recut-dedup-playbook.md, davinci-jianying-rpa-mixing-pipeline.md
 ## [2026-11-17] ingest | 20230718_249_derep -> xianyu-secondhand-book-refined-operations-playbook.md, xianyu-listing-eight-elements.md, damin-anti-leek-feishu-archive.md
 ## [2026-11-17] ingest | 20230718_250_derep -> xiaohongshu-operation-playbook.md
+## [2026-11-17] ingest | 20230718_251_derep -> queen-number-follower-growth-playbook.md, wechat-emotional-account-cold-start-case.md, douyin-comment-emotional-story-mining.md
