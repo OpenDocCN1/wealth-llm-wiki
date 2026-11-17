@@ -1216,3 +1216,4 @@
 ## [2026-11-17] ingest | 20230718_122_derep -> douyin-unmanned-live-minigame-promotion-feishu-archive.md, douyin-unmanned-live-minigame-promotion-playbook.md
 ## [2026-11-17] ingest | 20230718_123_derep -> douyin-pinduoduo-food-no-inventory-playbook.md, ruonian-pinduoduo-food-no-inventory-feishu-archive.md
 ## [2026-11-17] ingest | 20230718_124_derep -> xiaohongshu-yuque-7-articles-archive.md
+## [2026-11-17] ingest | 20230718_125_derep -> xiaohongshu-dry-goods-ad-monetization-playbook.md, xiaohongshu-wangduowei-dry-goods-feishu-archive.md
