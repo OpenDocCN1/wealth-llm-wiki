@@ -1362,3 +1362,4 @@
 ## [2026-11-18] ingest | 20230808_09_derep -> viral-content-decomposition-method.md, chinese-hero-archetypes-viral-content.md, medium-first-content-distribution.md
 ## [2026-11-18] ingest | 20230808_10_derep -> voyage-practice-gamification-design.md, longge-club-four-module-gamified-system.md, game-thinking-business-decision-making.md
 ## [2026-11-18] ingest | 20230808_11_derep -> money-mindset-6articles-yuque-pending-source-archive.md
+## [2026-11-18] ingest | 20230808_12_derep -> newbie-anti-leek-mindset.md, execution-over-ideas.md, longge-club-community-values-culture.md
