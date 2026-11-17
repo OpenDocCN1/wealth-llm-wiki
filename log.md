@@ -1246,3 +1246,4 @@
 ## [2026-11-17] ingest | 20230718_152_derep -> business-strategy-boundary-and-second-curve.md
 ## [2026-11-17] ingest | 20230718_153_derep -> chen-qizong-sustainable-real-estate-yuque-archive.md
 ## [2026-11-17] ingest | 20230718_154_derep -> highly-sensitive-people-survival-guide.md
+## [2026-11-17] ingest | 20230718_155_derep -> survivorship-bias-mental-model.md
