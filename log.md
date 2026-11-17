@@ -1238,3 +1238,4 @@
 ## [2026-11-17] ingest | 20230718_144_derep -> pinduoduo-short-video-promotion-playbook.md
 ## [2026-11-17] ingest | 20230718_145_derep -> local-tutoring-intermediary-playbook.md, local-home-service-brokerage.md
 ## [2026-11-17] ingest | 20230718_146_derep -> fanqie-novel-minigame-ad-farming-playbook.md
+## [2026-11-17] ingest | 20230718_147_derep -> ershu-industry-overview.md, private-domain-high-ticket-conversion-sop.md, ershu-low-cost-cold-start-playbook.md
