@@ -1234,3 +1234,4 @@
 ## [2026-11-17] ingest | 20230718_140_derep -> other-yuque-fourth-pending-source-archive.md
 ## [2026-11-17] ingest | 20230718_141_derep -> emotional-fans-traffic-lead-generation.md, wanxin-emotional-traffic-feishu-archive.md
 ## [2026-11-17] ingest | 20230718_142_derep -> taobao-driving-test-virtual-project-playbook.md
+## [2026-11-17] ingest | 20230718_143_derep -> 58-recruitment-partner-playbook.md
