@@ -12,7 +12,7 @@ tags:
 - 思维模型
 - for_lazy
 date: 2025-01-15
-updated: '2026-11-15'
+updated: '2026-11-17'
 ---
 
 ## 概览
@@ -24,13 +24,13 @@ updated: '2026-11-15'
 - **合集标题**：《赚钱认知》
 - **篇数**：8 篇
 - **核心主题**：财富思维与赚钱逻辑、认知升级
-- **访问入口**：https://www.yuque.com/for_lazy/thfiu8/bdq8lui0i8xgdymb
+- **访问入口**：https://www.yuque.com/for_lazy/thfiu8/zcupfo5ht8am09mc
 - **状态**：待逐篇补读、拆解入主题页
 
 ## 入口与引用
 
-- **语雀合集直链**：https://www.yuque.com/for_lazy/thfiu8/bdq8lui0i8xgdymb
-- **归档时间**：2025-01-15
+- **语雀合集直链**：https://www.yuque.com/for_lazy/thfiu8/zcupfo5ht8am09mc
+- **归档时间**：2025-01-15（对应源文件 20230627_058_derep.md）
 - **登记用途**：固化聚合入口，防止链接失效；后续补读后将单篇观点拆入 [[money-cognition-distilled-list]]、[[money-mindset-three-hearts]]、[[money-making-five-levels-framework]] 等既有认知框架页面
 
 ## 关联页面
@@ -56,6 +56,15 @@ updated: '2026-11-15'
 
 原分享者自述：「每篇都聚焦于财富思维与赚钱逻辑，适合想系统提升认知的朋友。」归档正文仅含推荐语与入口地址，方法本体待在客户端内补读。按既有纪律先立空壳条目占位，不虚构原文内容。
 
+## 版本对照
+
+| 版本 | 语雀链接标识 | 备注 |
+|------|-------------|------|
+| v1（既有页面） | `bdq8lui0i8xgdymb` | 先前登记的 8 篇合集入口 |
+| v2（本页） | `zcupfo5ht8am09mc` | 2023-06-27 归档源文件对应的最新入口，可能为同一合集的不同版本或更新后的链接 |
+
+> 两版入口并存，后续补读时以可访问链接为准，内容去重合并。
+
 ## 来源
 
-- [20230627_058_derep](../sources/20230627_058_derep.md)
+- [20230718_169_derep](../sources/20230718_169_derep.md)
