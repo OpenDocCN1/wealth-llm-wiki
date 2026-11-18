@@ -1408,3 +1408,4 @@
 ## [2026-11-18] ingest | 20230808_55_derep -> xiaohongshu-no-inventory-full-loop-playbook.md, xiaohongshu-operation-playbook.md, xiaohongshu-single-note-27k-gmv-feishu-archive.md
 ## [2026-11-18] ingest | 20230808_56_derep -> xiaohongshu-adult-products-no-inventory-playbook.md, shu-hao-xiaohongshu-matrix-operation.md
 ## [2026-11-18] ingest | 20230808_57_derep -> overseas-projects-3-articles-yuque-for-lazy-pending-source-archive.md
+## [2026-11-18] ingest | 20230808_58_derep -> niche-overseas-software-6step.md, corporate-to-freelance-transition-playbook.md
