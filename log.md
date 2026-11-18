@@ -1410,3 +1410,4 @@
 ## [2026-11-18] ingest | 20230808_57_derep -> overseas-projects-3-articles-yuque-for-lazy-pending-source-archive.md
 ## [2026-11-18] ingest | 20230808_58_derep -> niche-overseas-software-6step.md, corporate-to-freelance-transition-playbook.md
 ## [2026-11-18] ingest | 20230808_59_derep -> static-water-100k-serial-case-archive.md, wise-referral-mediabuy-arbitrage.md, wealth-vs-elite-education-controllability.md
+## [2026-11-18] ingest | 20230808_60_derep -> longge-youtube-first-million-case.md, youtube-100-monetization-ideas-framework.md, youtube-programmatic-video-generation-playbook.md
