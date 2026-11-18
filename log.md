@@ -1388,3 +1388,4 @@
 ## [2026-11-18] ingest | 20230808_35_derep -> wechat-channels-wenyiwen-traffic-playbook.md, wechat-channels-wenyiwen-case-3day-feishu-archive.md
 ## [2026-11-18] ingest | 20230808_36_derep -> qiao-bangzhu-private-domain-manual-resource-archive.md
 ## [2026-11-18] ingest | 20230808_37_derep -> second-hand-phone-moments-reselling-playbook.md, private-domain-high-ticket-conversion-sop.md
+## [2026-11-18] ingest | 20230808_38_derep -> wechat-channels-wenyiwen-traffic-playbook.md
