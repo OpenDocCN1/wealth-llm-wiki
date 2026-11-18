@@ -1392,3 +1392,4 @@
 ## [2026-11-18] ingest | 20230808_39_derep -> wechat-official-account-wenyiwen-traffic-playbook.md, wechat-channels-wenyiwen-traffic-playbook.md
 ## [2026-11-18] ingest | 20230808_40_derep -> wechat-channels-wenyiwen-traffic-playbook.md, wechat-channels-wenyiwen-case-3day-feishu-archive.md
 ## [2026-11-18] ingest | 20230808_41_derep -> xiaohongshu-32w-knowledge-account-momanshi-feishu-archive.md, knowledge-payment-low-ticket-community-beginner-playbook.md, xiaohongshu-paid-community-launch-case.md
+## [2026-11-18] ingest | 20230808_42_derep -> wechat-official-account-voyage-playbook.md, workplace-personal-ip-monetization-playbook.md, personal-ip-three-content-lines-framework.md
