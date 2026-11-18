@@ -1484,3 +1484,5 @@
 ## [2026-11-19] ingest | 20230815_47_derep -> billiard-hall-business-opportunity-feishu-archive.md
 ## [2026-11-19] ingest | 20230815_48_derep -> second-hand-phone-business-playbook.md
 ## [2026-11-19] ingest | 20230815_49_derep -> xiaoyu-koubo-chuangyehao-qihao-feishu-archive.md, bilibili-chuangye-pen-baoli-yinliu-playbook.md, short-video-cold-start-follower-growth-playbook.md
+## [2026-11-19] ingest | 20230815_50_derep -> qingyimei-institution-private-domain-zero-to-one-playbook.md, medical-aesthetics-channel-agent-playbook.md
+## [2026-11-19] ingest | 20230815_51_derep -> star-collection-yuque-pending-source-archive.md
