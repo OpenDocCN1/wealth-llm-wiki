@@ -1494,3 +1494,4 @@
 ## [2026-11-19] ingest | 20230815_57_derep -> youzhi-you-xing-community-anniversary-case.md, community-operations-long-term-playbook.md
 ## [2026-11-19] ingest | 20230815_58_derep -> execution-over-ideas.md, action-methodology-resonance-framework.md
 ## [2026-11-19] ingest | 20230815_59_derep -> li-xiang-product-three-feelings-framework.md, product-advantage-whole-niche.md
+## [2026-11-19] ingest | 20230815_60_derep -> cn-social-coordinates-life-reevaluation.md
