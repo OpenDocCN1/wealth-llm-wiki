@@ -1368,3 +1368,4 @@
 ## [2026-11-18] ingest | 20230808_15_derep -> li-si-power-trap-case.md
 ## [2026-11-18] ingest | 20230808_16_derep -> corporate-employee-parttime-selfmedia-100k-case.md, self-media-side-hustle-defense.md, earning-capilization-internalization.md
 ## [2026-11-18] ingest | 20230808_17_derep -> graceful-money-collection.md, paid-consulting-monetization-framework.md, private-domain-high-ticket-conversion-sop.md
+## [2026-11-18] ingest | 20230808_18_derep -> money-skills-yuque-pending-source-archive.md
