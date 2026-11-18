@@ -1464,3 +1464,4 @@
 ## [2026-11-19] ingest | 20230815_27_derep -> tongyi-tingwu-audio-video-summarization.md, super-huang-claude2-deep-writing-feishu-archive.md, tts-tool-selection-guide.md
 ## [2026-11-19] ingest | 20230815_28_derep -> ai-terminology-plain-language-guide.md
 ## [2026-11-19] ingest | 20230815_29_derep -> video-account-yuque-4-articles-archive.md
+## [2026-11-19] ingest | 20230815_30_derep -> video-account-russian-food-live-streaming-case.md, douyin-cross-border-food-blue-ocean-playbook.md, video-account-natural-flow-ecommerce-complete-playbook.md
