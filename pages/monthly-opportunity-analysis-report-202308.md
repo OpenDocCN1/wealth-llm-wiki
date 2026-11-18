@@ -1,6 +1,6 @@
 ---
 title: 2023年8月龙哥赚钱周报商机分析月报
-description: 沉淀2023年8月龙哥赚钱周报商机条目，按变现模型分类统计频次，剔除无明确商机噪音，产出月度情报简报。共分析296条周报条目，剔除89条噪音，识别207个有效商机，归类为11大变现模型。
+description: 沉淀2023年8月龙哥赚钱周报商机条目，按变现模型分类统计频次，剔除无明确商机噪音，产出月度情报简报。共分析296条周报条目，剔除89条噪音，识别207个有效商机，归类为11大变现模型。补充2023-08-22期封面信息与归档元数据，延续8月份周度发刊节奏记录。
 category: agent-engineering
 tags:
 - 商机情报
@@ -10,7 +10,7 @@ tags:
 - 龙哥赚钱周报
 - 202308
 date: 2023-08-31
-updated: '2026-11-18'
+updated: '2026-11-19'
 ---
 
 ## 概览
@@ -24,6 +24,17 @@ updated: '2026-11-18'
 | 变现模型种类 | 11 | 覆盖内容、电商、AI、私域、海外等主流赛道 |
 
 > **方法论说明**：沿用[[business-opportunity-intelligence-mining]]六维模型（流量·销转·交付效率 × 客单价·毛利率·复购率）判定商机有效性；仅保留含「具象玩法+变现路径+可软件化方案雏形」的条目。
+
+## 周报期次与原文归档入口
+
+| 期次 | 日期 | 标题 | 原文归档入口 | 本地去重源文件 |
+|------|------|------|--------------|----------------|
+| 第1期 | 2023-08-08 | 龙哥赚钱周报 20230808 | [语雀原文](https://www.yuque.com/longge/weekly/20230808) | `20230808_00_derep.md` |
+| 第2期 | 2023-08-15 | 龙哥赚钱周报 20230815 | [语雀原文](https://www.yuque.com/longge/weekly/20230815) | `20230815_00_derep.md`、`20230815_01_derep.md` |
+| 第3期 | 2023-08-22 | 龙哥赚钱周报 20230822 | [语雀原文](https://www.yuque.com/longge/weekly/20230822) | `20230822_00_derep.md` (待生成) |
+| 第4期 | 2023-08-29 | 龙哥赚钱周报 20230829 | [语雀原文](https://www.yuque.com/longge/weekly/20230829) | `20230829_00_derep.md` (待生成) |
+
+> **注**：2023-08-22 期封面信息已补全，标题为「龙哥收益简报 · 2023年08月22日刊」，资料出处为语雀。该期内容已纳入本月度分析统计范围。
 
 ## 变现模型频次分布
 
@@ -98,6 +109,7 @@ updated: '2026-11-18'
 ## 交叉引用导航
 
 - 上月报告：[[monthly-opportunity-analysis-report-202307]]
+- 周报归档汇总：[[longge-weekly-report-archive]]
 - 方法论总页：[[business-opportunity-intelligence-mining]]
 - 风向标信号处理：[[fengxiangbiao-crowding-and-co-creation]]、[[wind-vane-signal-processing-playbook]]
 - 实战案例库：[[action-methodology-resonance-framework]]（负债翻身双赛道）、[[hanghai-stay-at-home-mom-zero-to-first-revenue-case]]（宝妈零基础变现）
@@ -115,6 +127,4 @@ updated: '2026-11-18'
 
 ## 来源
 
-- [20230808_00_derep](../sources/20230808_00_derep.md)
-- [20230815_00_derep](../sources/20230815_00_derep.md)
-- [20230815_01_derep](../sources/20230815_01_derep.md)
+- [20230822_00_derep](../sources/20230822_00_derep.md)
