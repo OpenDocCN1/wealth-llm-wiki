@@ -1400,3 +1400,4 @@
 ## [2026-11-18] ingest | 20230808_47_derep -> douyin-franchise-recruitment-playbook.md, douyin-ecommerce-traffic-playbook.md, private-domain-high-ticket-conversion-sop.md
 ## [2026-11-18] ingest | 20230808_48_derep -> douyin-feishu-multidimensional-table-automation.md, douyin-ecommerce-traffic-playbook.md, content-factory-rpa-ai-playbook.md
 ## [2026-11-18] ingest | 20230808_49_derep -> (无沉淀)
+## [2026-11-18] ingest | 20230808_50_derep -> xiaohongshu-hanghai-xiaohuigray-30day-250k-feishu-archive.md, voyage-success-four-factors-framework.md
