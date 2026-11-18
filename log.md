@@ -1481,3 +1481,4 @@
 ## [2026-11-19] ingest | 20230815_44_derep -> other-yuque-sixth-pending-source-archive.md
 ## [2026-11-19] ingest | 20230815_45_derep -> private-domain-course-selling-song-teacher-case.md, chatgpt-rapid-course-creation-playbook.md
 ## [2026-11-19] ingest | 20230815_46_derep -> knowledge-product-tiered-pricing-strategy.md, high-ticket-education-conversion-assets.md, search-quotient-framework.md
+## [2026-11-19] ingest | 20230815_47_derep -> billiard-hall-business-opportunity-feishu-archive.md
