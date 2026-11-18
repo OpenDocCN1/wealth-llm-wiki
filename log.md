@@ -1472,3 +1472,4 @@
 ## [2026-11-19] ingest | 20230815_35_derep -> douyin-knowledge-payment-fresh-graduate-case.md, hanghai-stay-at-home-mom-zero-to-first-revenue-case.md
 ## [2026-11-19] ingest | 20230815_36_derep -> private-domain-cps-seven-models-playbook.md, ayang-liuliangka-livestream-feishu-archive.md
 ## [2026-11-19] ingest | 20230815_37_derep -> book-yuque-pending-source-archive.md
+## [2026-11-19] ingest | 20230815_38_derep -> ma-youpu-xiaohongshu-handwritten-wedding-vows-feishu-archive.md, voyage-success-four-factors-framework.md, xiaohongshu-handwritten-wedding-vows-niche-playbook.md
