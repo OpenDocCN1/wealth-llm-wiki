@@ -1510,3 +1510,4 @@
 ## [2026-11-19] ingest | 20230822_06_derep -> money-mindset-membership-reframing.md
 ## [2026-11-19] ingest | 20230822_07_derep -> hunter-liyinshe-eight-year-pit-record.md, douyin-ecommerce-traffic-playbook.md, short-video-ecommerce-beginner-cognitive-pitfalls.md
 ## [2026-11-19] ingest | 20230822_08_derep -> ma-song-psychological-pricing-left-digit-effect.md
+## [2026-11-19] ingest | 20230822_09_derep -> celebrity-endorsement-semiotics-kuleshov-effect.md
