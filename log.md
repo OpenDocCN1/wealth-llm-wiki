@@ -1512,3 +1512,4 @@
 ## [2026-11-19] ingest | 20230822_08_derep -> ma-song-psychological-pricing-left-digit-effect.md
 ## [2026-11-19] ingest | 20230822_09_derep -> celebrity-endorsement-semiotics-kuleshov-effect.md
 ## [2026-11-19] ingest | 20230822_10_derep -> consumer-decision-pom-framework.md
+## [2026-11-19] ingest | 20230822_11_derep -> tanghulu-hairy-crab-feishu-archive.md
