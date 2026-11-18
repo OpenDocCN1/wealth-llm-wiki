@@ -1372,3 +1372,4 @@
 ## [2026-11-18] ingest | 20230808_19_derep -> writing-structure-eight-frameworks.md
 ## [2026-11-18] ingest | 20230808_20_derep -> personal-ip-trust-monetization-principles.md, private-domain-high-ticket-conversion-sop.md, workplace-personal-ip-monetization-playbook.md
 ## [2026-11-18] ingest | 20230808_21_derep -> ai-healing-landscape-video-playbook.md
+## [2026-11-18] ingest | 20230808_22_derep -> ai-9articles-yuque-pending-source-archive.md
