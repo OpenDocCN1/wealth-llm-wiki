@@ -1476,3 +1476,4 @@
 ## [2026-11-19] ingest | 20230815_39_derep -> xiaohongshu-primary-education-virtual-materials-playbook.md, virtual-goods-business-selection.md
 ## [2026-11-19] ingest | 20230815_40_derep -> xiaohongshu-manigai-avatar-feishu-archive.md, ai-avatar-customization-monetization-playbook.md
 ## [2026-11-19] ingest | 20230815_41_derep -> xiaohongshu-no-inventory-full-loop-playbook.md, xiaohongshu-no-inventory-supply-chain-playbook.md, xiaohongshu-capcut-remix-workflow.md
+## [2026-11-19] ingest | 20230815_42_derep -> xiaohongshu-no-inventory-full-loop-playbook.md, xiaohongshu-operation-playbook.md, xiaohongshu-huitun-reverse-selection-playbook.md
