@@ -809,7 +809,7 @@
 - [[video-account-xiaoli-2day-50k-feishu-archive]] `视频号` `短视频带货` `冷启动` `投流放大` `多账号矩阵` `橱窗挂车` `高利润选品` `极速验证` `小李同学` `实战复盘` `情报源登记` `待补读` `飞书外链` — 登记小李同学 2023-05-22 发布的视频号短视频带货实战复盘飞书外链，固化作者背景、三账号数据截图口径、高利润品类与投流放大、简介引导橱窗等核心线索，完整操作细节待补读。
 - [[video-account-yuque-14-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `视频号` `for_lazy` `合集归档` `内容变现` — 登记语雀 for_lazy 空间下《【🛰️】14 篇》视频号专题合集外链情报源，固化聚合入口与待补读状态。
 - [[video-account-yuque-3-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `视频号` `for_lazy` `内容变现` `agent-engineering` — 登记语雀 for_lazy 空间下《🛰️》3 篇合集外链情报源，固化聚合入口与待补读状态
-- [[video-account-yuque-4-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `视频号` `for_lazy` `内容变现` `agent-engineering` — 登记语雀 for_lazy 空间下《🛰️》（视频号）主题 4 篇文章合集的外链入口，固化聚合入口与待补读状态，作为视频号相关情报源的占位页。
+- [[video-account-yuque-4-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `视频号` `for_lazy` `内容变现` `agent-engineering` `社群推荐` `外部信号` — 登记语雀 for_lazy 空间下《🛰️》（视频号）主题 4 篇文章合集的外链入口，固化聚合入口与待补读状态，并记录社群成员主动推荐该合集的外部信号，作为视频号相关情报源的占位页。
 - [[video-account-yuque-6-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `视频号` `for_lazy` `合集归档` `内容变现` — 登记语雀 for_lazy 空间下《【🛰️】6 篇》视频号专题合集外链情报源，固化聚合入口与待补读状态（含多入口记录）
 - [[video-account-yuque-8-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `视频号` `for_lazy` `合集归档` `内容变现` — 登记语雀 for_lazy 空间下《【🛰️】8 篇》视频号专题合集外链情报源，固化聚合入口与待补读状态
 - [[video-account-yuque-disposable-live-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `视频号` `废号打法` `直播变现` `单场直播` `小竹` `内容变现` — 登记语雀 for_lazy 空间下《视频号废号打法单场直播变现》单篇外链情报源，固化原文方法论入口、飞书详细拆解文档入口及待补读状态
