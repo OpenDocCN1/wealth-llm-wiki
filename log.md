@@ -1416,3 +1416,4 @@
 ## [2026-11-18] ingest | 20230808_63_derep -> alipay-life-account-revenue-sharing-playbook.md
 ## [2026-11-18] ingest | 20230808_64_derep -> scientific-meditation-side-hustle-case.md
 ## [2026-11-18] ingest | 20230808_65_derep -> meituan-beauty-instant-retail-feishu-archive.md, meituan-beauty-instant-retail-playbook.md
+## [2026-11-18] ingest | 20230808_66_derep -> belt-road-international-engineering-business-map.md, belt-road-expatriate-service-playbook.md, international-engineering-project-chain-services.md
