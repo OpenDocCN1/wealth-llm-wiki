@@ -1398,3 +1398,5 @@
 ## [2026-11-18] ingest | 20230808_45_derep -> douyin-yuque-3-articles-archive.md
 ## [2026-11-18] ingest | 20230808_46_derep -> douyin-film-commentary-playbook.md, douyin-film-commentary-feishu-archive.md, viral-content-decomposition-method.md
 ## [2026-11-18] ingest | 20230808_47_derep -> douyin-franchise-recruitment-playbook.md, douyin-ecommerce-traffic-playbook.md, private-domain-high-ticket-conversion-sop.md
+## [2026-11-18] ingest | 20230808_48_derep -> douyin-feishu-multidimensional-table-automation.md, douyin-ecommerce-traffic-playbook.md, content-factory-rpa-ai-playbook.md
+## [2026-11-18] ingest | 20230808_49_derep -> (无沉淀)
