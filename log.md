@@ -1448,3 +1448,4 @@
 ## [2026-11-18] ingest | 20230815_11_derep -> new-media-account-failure-case-library.md, content-operator-three-start-lessons-and-account-asset.md, failure-postmortem-stop-doing-list.md
 ## [2026-11-18] ingest | 20230815_12_derep -> xiaohongshu-zero-sales-resilience-playbook.md, xiaohongshu-newbie-pitfalls-analysis.md, xiaohongshu-operation-playbook.md
 ## [2026-11-18] ingest | 20230815_13_derep -> xiaonvwu-xinxin-sales-ip-feishu-archive.md, xiaohongshu-niche-high-ticket-lead-lpang.md, private-domain-high-ticket-conversion-sop.md
+## [2026-11-18] ingest | 20230815_14_derep -> ai-course-business-scaling-case-gpt-reseller-to-offline-masterclass.md, content-course-business-scaling-stages.md, community-operations-long-term-playbook.md
