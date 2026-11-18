@@ -1498,3 +1498,4 @@
 ## [2026-11-19] ingest | 20230815_61_derep -> solopreneur-one-person-company-playbook.md
 ## [2026-11-19] ingest | 20230815_62_derep -> content-creator-crisis-signals.md
 ## [2026-11-19] ingest | 20230815_63_derep -> longge-collection-3year-shortvideo-live-traffic-retrospective.md, douyin-ecommerce-traffic-playbook.md
+## [2026-11-19] ingest | 20230815_64_derep -> medical-cancer-breakthrough-yuque-archive.md
