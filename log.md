@@ -1417,3 +1417,4 @@
 ## [2026-11-18] ingest | 20230808_64_derep -> scientific-meditation-side-hustle-case.md
 ## [2026-11-18] ingest | 20230808_65_derep -> meituan-beauty-instant-retail-feishu-archive.md, meituan-beauty-instant-retail-playbook.md
 ## [2026-11-18] ingest | 20230808_66_derep -> belt-road-international-engineering-business-map.md, belt-road-expatriate-service-playbook.md, international-engineering-project-chain-services.md
+## [2026-11-18] ingest | 20230808_67_derep -> taobao-affiliate-2024-market-analysis-and-pivot.md, jd-taobao-cps-alliance-operation-playbook.md, kuaituantuan-wechat-group-buying-playbook.md
