@@ -1508,3 +1508,4 @@
 ## [2026-11-19] ingest | 20230822_04_derep -> longge-club-community-values-culture.md, information-gap-and-circle-reaction-gap.md, legitimate-information-gap-monetization.md
 ## [2026-11-19] ingest | 20230822_05_derep -> business-dark-side-and-integrity-line.md
 ## [2026-11-19] ingest | 20230822_06_derep -> money-mindset-membership-reframing.md
+## [2026-11-19] ingest | 20230822_07_derep -> hunter-liyinshe-eight-year-pit-record.md, douyin-ecommerce-traffic-playbook.md, short-video-ecommerce-beginner-cognitive-pitfalls.md
