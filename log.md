@@ -1375,3 +1375,4 @@
 ## [2026-11-18] ingest | 20230808_22_derep -> ai-9articles-yuque-pending-source-archive.md
 ## [2026-11-18] ingest | 20230808_23_derep -> chatgpt-book-review-prompt-playbook.md
 ## [2026-11-18] ingest | 20230808_24_derep -> weitoutiao-ai-writing-monetization-playbook.md, weitoutiao-ai-writing-feishu-archive.md
+## [2026-11-18] ingest | 20230808_25_derep -> ai-terminology-plain-language-guide.md
