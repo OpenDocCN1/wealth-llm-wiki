@@ -1,6 +1,6 @@
 ---
 title: 语雀 for_lazy 第六个「其他」主题合集外链情报源登记
-description: 登记语雀 for_lazy 空间下第六个「其他」主题合集外链（6篇），固化聚合入口与待补读状态，归类为难以标准化分类的零散实战洞察库
+description: 登记语雀 for_lazy 空间下第六个「其他」主题合集外链（6篇，zp0yas43ha960ezi），固化聚合入口与待补读状态，归类为难以标准化分类的零散实战洞察库
 category: agent-engineering
 tags:
 - 情报源登记
@@ -11,7 +11,7 @@ tags:
 - 其他合集
 - 零散实战
 date: 2025-01-15
-updated: '2026-11-18'
+updated: '2026-11-19'
 ---
 
 ## 概览
@@ -26,7 +26,7 @@ updated: '2026-11-18'
 | **空间/知识库** | `for_lazy` |
 | **合集标题** | 【其他】6 篇 |
 | **文章数量** | 6 篇 |
-| **外链地址** | [www.yuque.com/for_lazy/thfiu8/ig0bke912hchxfl2](https://www.yuque.com/for_lazy/thfiu8/ig0bke912hchxfl2) |
+| **外链地址** | [www.yuque.com/for_lazy/thfiu8/zp0yas43ha960ezi](https://www.yuque.com/for_lazy/thfiu8/zp0yas43ha960ezi) |
 | **登记状态** | 待补读 |
 | **分类定位** | 零散实战洞察库（难以标准化分类） |
 | **归档序数** | 第六个「其他」主题合集 |
@@ -67,4 +67,4 @@ updated: '2026-11-18'
 
 ## 来源
 
-- [20230808_61_derep](../sources/20230808_61_derep.md)
+- [20230815_44_derep](../sources/20230815_44_derep.md)
