@@ -1444,3 +1444,4 @@
 ## [2026-11-18] ingest | 20230815_07_derep -> restaurant-protein-category-selection-playbook.md
 ## [2026-11-18] ingest | 20230815_08_derep -> ma-song-advertising-thinking-relationships.md
 ## [2026-11-18] ingest | 20230815_09_derep -> money-mindset-three-hearts.md
+## [2026-11-18] ingest | 20230815_10_derep -> wealthy-family-hidden-chaos.md
