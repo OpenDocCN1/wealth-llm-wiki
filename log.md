@@ -1491,3 +1491,4 @@
 ## [2026-11-19] ingest | 20230815_54_derep -> cbt-emotional-journaling-irrational-beliefs.md, li-shanyou-stuck-three-types.md
 ## [2026-11-19] ingest | 20230815_55_derep -> information-power-cognitive-framework.md, growth-anxiety-to-value-creation.md, business-opportunity-intelligence-mining.md
 ## [2026-11-19] ingest | 20230815_56_derep -> level-5-leadership-talent-selection.md
+## [2026-11-19] ingest | 20230815_57_derep -> youzhi-you-xing-community-anniversary-case.md, community-operations-long-term-playbook.md
