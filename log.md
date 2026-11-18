@@ -1365,3 +1365,4 @@
 ## [2026-11-18] ingest | 20230808_12_derep -> newbie-anti-leek-mindset.md, execution-over-ideas.md, longge-club-community-values-culture.md
 ## [2026-11-18] ingest | 20230808_13_derep -> business-strategy-boundary-and-second-curve.md, execution-over-ideas.md, long-term-presistence-credibility.md
 ## [2026-11-18] ingest | 20230808_14_derep -> anonymous-letter-sms-monetization.md, anonymous-letter-shimo-archive.md, cross-medal-anonymous-letter-case.md
+## [2026-11-18] ingest | 20230808_15_derep -> li-si-power-trap-case.md
