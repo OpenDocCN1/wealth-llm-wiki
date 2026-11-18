@@ -1384,3 +1384,4 @@
 ## [2026-11-18] ingest | 20230808_31_derep -> wechat-channels-wenyiwen-traffic-playbook.md, wenyiwen-training-camp-group-sales-sop.md, paid-community-co-learning-playbook.md
 ## [2026-11-18] ingest | 20230808_32_derep -> genyuan-knowledge-payment-feishu-archive.md, private-domain-high-ticket-conversion-sop.md, paid-consulting-monetization-framework.md
 ## [2026-11-18] ingest | 20230808_33_derep -> weread-user-acquisition-playbook.md, weread-user-acquisition-feishu-archive.md
+## [2026-11-18] ingest | 20230808_34_derep -> yi-yi-baijiahao-dynamic-feishu-archive.md, wechat-official-account-traffic-playbook.md
