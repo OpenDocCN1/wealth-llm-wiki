@@ -1504,3 +1504,4 @@
 ## [2026-11-19] ingest | 20230822_00_derep -> monthly-opportunity-analysis-report-202308.md
 ## [2026-11-19] ingest | 20230822_01_derep -> longge-weekly-report-archive.md
 ## [2026-11-19] ingest | 20230822_02_derep -> money-cognition-ten-principles-framework.md
+## [2026-11-19] ingest | 20230822_03_derep -> pension-market-keyword-monetization-playbook.md, silver-hair-paid-content-market.md
