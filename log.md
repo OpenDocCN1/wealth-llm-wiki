@@ -1380,3 +1380,4 @@
 ## [2026-11-18] ingest | 20230808_27_derep -> chatgpt-prompt-calibration-layers.md
 ## [2026-11-18] ingest | 20230808_28_derep -> jixiaoguang-chatgpt-basic-scenario-feishu-archive.md
 ## [2026-11-18] ingest | 20230808_29_derep -> chatgpt-message-editing-batch-workflow.md
+## [2026-11-18] ingest | 20230808_30_derep -> video-account-yuque-14-articles-archive.md
