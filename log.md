@@ -1496,3 +1496,4 @@
 ## [2026-11-19] ingest | 20230815_59_derep -> li-xiang-product-three-feelings-framework.md, product-advantage-whole-niche.md
 ## [2026-11-19] ingest | 20230815_60_derep -> cn-social-coordinates-life-reevaluation.md
 ## [2026-11-19] ingest | 20230815_61_derep -> solopreneur-one-person-company-playbook.md
+## [2026-11-19] ingest | 20230815_62_derep -> content-creator-crisis-signals.md
