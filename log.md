@@ -1427,3 +1427,4 @@
 ## [2026-11-18] ingest | 20230808_74_derep -> value-investing-life-stage-adaptation.md
 ## [2026-11-18] ingest | 20230808_75_derep -> genai-vs-synthai-workflow-framework.md
 ## [2026-11-18] ingest | 20230808_76_derep -> nyt-chip-blockade-economic-war-archive.md
+## [2026-11-18] ingest | 20230808_77_derep -> ai-investment-beta-presence-42-principles.md
