@@ -1381,3 +1381,4 @@
 ## [2026-11-18] ingest | 20230808_28_derep -> jixiaoguang-chatgpt-basic-scenario-feishu-archive.md
 ## [2026-11-18] ingest | 20230808_29_derep -> chatgpt-message-editing-batch-workflow.md
 ## [2026-11-18] ingest | 20230808_30_derep -> video-account-yuque-14-articles-archive.md
+## [2026-11-18] ingest | 20230808_31_derep -> wechat-channels-wenyiwen-traffic-playbook.md, wenyiwen-training-camp-group-sales-sop.md, paid-community-co-learning-playbook.md
