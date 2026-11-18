@@ -665,6 +665,7 @@
 - [[satellite-short-video-7day-46k-case]] `🛰️短视频` `零基础起号` `快速变现` `内容变现` `新手实战` `阿鸡` `agent-engineering` — 复盘阿鸡入圈后零基础起号，2025年5月10日发布首条🛰️短视频作品，5月24日至5月31日7天内净赚4.6万元的启动节奏与复盘框架。作者强调方法可复用，商品品类未公开。
 - [[satellite-yuque-3-articles-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `🛰️卫星合集` `专题合辑` `agent-engineering` — 登记语雀【🛰️】专题合集下 3 篇文章的外链入口，因链接无法访问而固化为待补读状态，作为情报源占位页纳入知识库索引。
 - [[satellite-yuque-pending-source-archive]] `情报源登记` `待补读` `语雀` `外链入口` `归档占位` `🛰️` `专题合辑` `优质内容合辑索引` `agent-engineering` — 补充🛰️专题九篇精选合辑的外链情报源登记，固化合辑入口与待补读状态
+- [[scientific-meditation-side-hustle-case]] `科学冥想` `细分赛道` `知识付费` `私域变现` `高客单价` `低门槛创业` `长期主义` `龙哥盟` `易仁永澄` `内容变现` — 复盘吴大愚依托抖音与小红书，以『科学冥想』细分切入，凭借卖课与一对一私教在一年半内累计变现30万的完整路径。文章还原其『智商不出众、运营无章法』的真实起点，并记录抖音大V挖掘同赛道年变现超2000万的对标信号，沉淀低门槛切入冥想疗愈赛道的选品逻辑、内容生产节奏、私域高客单转化与长期主义执行纪律。
 - [[sd-hidden-light-shadow-tutorial-feishu-archive]] `情报源登记` `待补读` `外链入口` `飞书` `Stable Diffusion` `ControlNet` `隐藏光影图` `零门槛教程` `Colab` `云端部署` `AI绘画` `侠狼` `agent-engineering` — 登记侠狼分享的《隐藏光影图Stable Diffusion零门槛教程》飞书外链情报源，固化无需本地部署、Colab云端跑通、ControlNet亮度模型实操隐藏光影效果的完整入口与待补读状态
 - [[sd-hidden-text-traffic-diversion-playbook]] `Stable Diffusion` `ControlNet` `隐形文字` `藏字图` `小红书引流` `抖音引流` `私域流量` `AI绘画变现` `内容变现` — 系统梳理用 Stable Diffusion + ControlNet 制作「隐形文字/藏字图」在小红书、抖音导流私域的完整实操方法论，覆盖参数配置、生成流程、平台风控边界与变现闭环。
 - [[sd-taobao-model-outfit-change-feishu-archive]] `情报源登记` `待补读` `外链入口` `飞书` `Stable Diffusion` `AI换装` `淘宝模特` `电商模特` `LoRA训练` `服饰还原` — 登记Stable Diffusion实操淘宝模特AI换装工作流的飞书外链情报源，固化电商模特换装完整参数思路与待补读状态
