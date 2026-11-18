@@ -1420,3 +1420,4 @@
 ## [2026-11-18] ingest | 20230808_67_derep -> taobao-affiliate-2024-market-analysis-and-pivot.md, jd-taobao-cps-alliance-operation-playbook.md, kuaituantuan-wechat-group-buying-playbook.md
 ## [2026-11-18] ingest | 20230808_68_derep -> star-collection-yuque-pending-source-archive.md
 ## [2026-11-18] ingest | 20230808_69_derep -> brand-authenticity-philosophy.md
+## [2026-11-18] ingest | 20230808_70_derep -> business-strategy-boundary-and-second-curve.md, product-advantage-whole-niche.md
