@@ -1425,3 +1425,4 @@
 ## [2026-11-18] ingest | 20230808_72_derep -> longge-club-community-values-culture.md
 ## [2026-11-18] ingest | 20230808_73_derep -> community-consensus-flywheel.md
 ## [2026-11-18] ingest | 20230808_74_derep -> value-investing-life-stage-adaptation.md
+## [2026-11-18] ingest | 20230808_75_derep -> genai-vs-synthai-workflow-framework.md
