@@ -1458,3 +1458,4 @@
 ## [2026-11-19] ingest | 20230815_21_derep -> super-huang-claude2-deep-writing-feishu-archive.md
 ## [2026-11-19] ingest | 20230815_22_derep -> ai-instruction-engineering-commercialization.md
 ## [2026-11-19] ingest | 20230815_23_derep -> chatgpt-plus-registration-archive.md
+## [2026-11-19] ingest | 20230815_24_derep -> community-incentive-and-exposure-allocation.md, chatgpt-assisted-crawler-workflow.md
