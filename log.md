@@ -1370,3 +1370,4 @@
 ## [2026-11-18] ingest | 20230808_17_derep -> graceful-money-collection.md, paid-consulting-monetization-framework.md, private-domain-high-ticket-conversion-sop.md
 ## [2026-11-18] ingest | 20230808_18_derep -> money-skills-yuque-pending-source-archive.md
 ## [2026-11-18] ingest | 20230808_19_derep -> writing-structure-eight-frameworks.md
+## [2026-11-18] ingest | 20230808_20_derep -> personal-ip-trust-monetization-principles.md, private-domain-high-ticket-conversion-sop.md, workplace-personal-ip-monetization-playbook.md
