@@ -1376,3 +1376,4 @@
 ## [2026-11-18] ingest | 20230808_23_derep -> chatgpt-book-review-prompt-playbook.md
 ## [2026-11-18] ingest | 20230808_24_derep -> weitoutiao-ai-writing-monetization-playbook.md, weitoutiao-ai-writing-feishu-archive.md
 ## [2026-11-18] ingest | 20230808_25_derep -> ai-terminology-plain-language-guide.md
+## [2026-11-18] ingest | 20230808_26_derep -> ai-enterprise-training-business-loop.md, enterprise-training-trust-credentials.md, sky-chentian-ai-corporate-training-feishu-archive.md
