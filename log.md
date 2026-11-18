@@ -1434,3 +1434,4 @@
 ## [2026-11-18] ingest | 20230808_81_derep -> capability-amplifier-three-gears.md
 ## [2026-11-18] ingest | 20230808_82_derep -> content-community-three-tensions-framework.md
 ## [2026-11-18] ingest | 20230808_83_derep -> product-advantage-whole-niche.md, jobs-surprise-value-product-thinking.md
+## [2026-11-18] ingest | 20230815_00_derep -> longge-weekly-report-archive.md
