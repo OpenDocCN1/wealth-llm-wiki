@@ -1488,3 +1488,4 @@
 ## [2026-11-19] ingest | 20230815_51_derep -> star-collection-yuque-pending-source-archive.md
 ## [2026-11-19] ingest | 20230815_52_derep -> execution-over-ideas.md
 ## [2026-11-19] ingest | 20230815_53_derep -> naval-ravikant-philosophy-playbook.md, action-methodology-resonance-framework.md
+## [2026-11-19] ingest | 20230815_54_derep -> cbt-emotional-journaling-irrational-beliefs.md, li-shanyou-stuck-three-types.md
