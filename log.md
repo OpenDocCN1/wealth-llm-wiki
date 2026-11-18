@@ -1395,3 +1395,4 @@
 ## [2026-11-18] ingest | 20230808_42_derep -> wechat-official-account-voyage-playbook.md, workplace-personal-ip-monetization-playbook.md, personal-ip-three-content-lines-framework.md
 ## [2026-11-18] ingest | 20230808_43_derep -> enterprise-wechat-group-monetization-playbook.md
 ## [2026-11-18] ingest | 20230808_44_derep -> baiyang-seo-wechat-subscription-case.md, zhihu-ai-seo-baidu-traffic-playbook.md
+## [2026-11-18] ingest | 20230808_45_derep -> douyin-yuque-3-articles-archive.md
