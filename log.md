@@ -1502,3 +1502,4 @@
 ## [2026-11-19] ingest | 20230815_65_derep -> lean-side-business-github-archive.md
 ## [2026-11-19] ingest | 20230815_66_derep -> long-term-presistence-credibility.md
 ## [2026-11-19] ingest | 20230822_00_derep -> monthly-opportunity-analysis-report-202308.md
+## [2026-11-19] ingest | 20230822_01_derep -> longge-weekly-report-archive.md
