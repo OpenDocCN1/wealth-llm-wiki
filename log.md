@@ -1456,3 +1456,4 @@
 ## [2026-11-19] ingest | 20230815_19_derep -> stable-diffusion-lora-finetuning-playbook.md, ai-face-swap-integrated-tutorial.md
 ## [2026-11-19] ingest | 20230815_20_derep -> ai-9articles-yuque-pending-source-archive.md
 ## [2026-11-19] ingest | 20230815_21_derep -> super-huang-claude2-deep-writing-feishu-archive.md
+## [2026-11-19] ingest | 20230815_22_derep -> ai-instruction-engineering-commercialization.md
