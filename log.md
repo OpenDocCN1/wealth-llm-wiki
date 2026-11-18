@@ -1466,3 +1466,4 @@
 ## [2026-11-19] ingest | 20230815_29_derep -> video-account-yuque-4-articles-archive.md
 ## [2026-11-19] ingest | 20230815_30_derep -> video-account-russian-food-live-streaming-case.md, douyin-cross-border-food-blue-ocean-playbook.md, video-account-natural-flow-ecommerce-complete-playbook.md
 ## [2026-11-19] ingest | 20230815_31_derep -> video-account-shop-influencer-playbook-feishu-archive.md, video-account-shop-influencer-distribution-playbook.md
+## [2026-11-19] ingest | 20230815_32_derep -> project-witness-group-cold-start.md, knowledge-payment-low-ticket-community-beginner-playbook.md, paid-community-co-learning-playbook.md
