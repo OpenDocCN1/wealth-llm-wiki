@@ -1487,3 +1487,4 @@
 ## [2026-11-19] ingest | 20230815_50_derep -> qingyimei-institution-private-domain-zero-to-one-playbook.md, medical-aesthetics-channel-agent-playbook.md
 ## [2026-11-19] ingest | 20230815_51_derep -> star-collection-yuque-pending-source-archive.md
 ## [2026-11-19] ingest | 20230815_52_derep -> execution-over-ideas.md
+## [2026-11-19] ingest | 20230815_53_derep -> naval-ravikant-philosophy-playbook.md, action-methodology-resonance-framework.md
