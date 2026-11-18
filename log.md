@@ -1422,3 +1422,4 @@
 ## [2026-11-18] ingest | 20230808_69_derep -> brand-authenticity-philosophy.md
 ## [2026-11-18] ingest | 20230808_70_derep -> business-strategy-boundary-and-second-curve.md, product-advantage-whole-niche.md
 ## [2026-11-18] ingest | 20230808_71_derep -> wechat-chat-export-analysis-playbook.md
+## [2026-11-18] ingest | 20230808_72_derep -> longge-club-community-values-culture.md
