@@ -1404,3 +1404,4 @@
 ## [2026-11-18] ingest | 20230808_51_derep -> xiaohongshu-outbound-travel-high-ticket-playbook.md, xiaohongshu-niche-high-ticket-lead-lpang.md, xiaohongshu-acquisition-channel-matrix.md
 ## [2026-11-18] ingest | 20230808_52_derep -> xiaohongshu-operation-playbook.md, xiaohongshu-capcut-remix-workflow.md, xiaohongshu-newbie-pitfalls-analysis.md
 ## [2026-11-18] ingest | 20230808_53_derep -> xiaohongshu-newcomer-manual-2023-feishu-archive.md
+## [2026-11-18] ingest | 20230808_54_derep -> xiaohongshu-no-inventory-full-loop-playbook.md, xiaofei-xiaohongshu-no-inventory-crackdown-feishu-archive.md, xiaohongshu-operation-playbook.md
