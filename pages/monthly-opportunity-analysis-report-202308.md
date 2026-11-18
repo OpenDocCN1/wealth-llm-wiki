@@ -116,3 +116,5 @@ updated: '2026-11-18'
 ## 来源
 
 - [20230808_00_derep](../sources/20230808_00_derep.md)
+- [20230815_00_derep](../sources/20230815_00_derep.md)
+- [20230815_01_derep](../sources/20230815_01_derep.md)
