@@ -1470,3 +1470,4 @@
 ## [2026-11-19] ingest | 20230815_33_derep -> wechat-channels-wenyiwen-xiaomiao-20230807-feishu-archive.md, wechat-channels-wenyiwen-traffic-playbook.md
 ## [2026-11-19] ingest | 20230815_34_derep -> (无沉淀)
 ## [2026-11-19] ingest | 20230815_35_derep -> douyin-knowledge-payment-fresh-graduate-case.md, hanghai-stay-at-home-mom-zero-to-first-revenue-case.md
+## [2026-11-19] ingest | 20230815_36_derep -> private-domain-cps-seven-models-playbook.md, ayang-liuliangka-livestream-feishu-archive.md
