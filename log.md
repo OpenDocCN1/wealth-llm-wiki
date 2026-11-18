@@ -1455,3 +1455,4 @@
 ## [2026-11-19] ingest | 20230815_18_derep -> startup-entity-selection-equity-structure-playbook.md, company-registration-free-diy-guide.md, limited-partnership-tax-distribution-principle.md
 ## [2026-11-19] ingest | 20230815_19_derep -> stable-diffusion-lora-finetuning-playbook.md, ai-face-swap-integrated-tutorial.md
 ## [2026-11-19] ingest | 20230815_20_derep -> ai-9articles-yuque-pending-source-archive.md
+## [2026-11-19] ingest | 20230815_21_derep -> super-huang-claude2-deep-writing-feishu-archive.md
