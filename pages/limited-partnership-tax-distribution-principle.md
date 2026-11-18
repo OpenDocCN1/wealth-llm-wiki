@@ -10,7 +10,7 @@ tags:
 - 财税〔2008〕159号
 - 合伙企业纳税
 date: 2025-01-15
-updated: '2026-11-17'
+updated: '2026-11-19'
 ---
 
 ## 核心结论
@@ -101,8 +101,9 @@ updated: '2026-11-17'
 
 - [[golden-tax-phase4-ecommerce-compliance]] — 金税四期“以数治税”背景下，合伙企业穿透式纳税数据更易被监管端捕捉，合规申报刻不容缓。
 - [[business-transaction-three-layers]] — 合伙架构常用于“服务单人/面对群体”层的利润分配与税务筹划，理解三层模型有助于定位合伙企业在业务闭环中的角色。
-- [[resource-gap-monopoly-monopoly-monetization]] — 资源差型小生意常用有限合伙做载体，税务合规是放大杠杆的前置条件。
+- [[resource-gap-monopoly-monetization]] — 资源差型小生意常用有限合伙做载体，税务合规是放大杠杆的前置条件。
 - [[paid-acquisition-unit-economics]] — 单位经济模型测算中，需将“先分后税”形成的合伙人层面税负计入真实成本，避免高估 ROI。
+- [[startup-entity-selection-equity-structure-playbook]] — 创业初期在有限公司、合伙企业、个体工商户、股份公司间选型，需综合权衡税负、责任、融资、退出四维差异，合伙制的“先分后税”特性是关键决策变量之一。
 
 ## 延伸阅读
 
@@ -115,4 +116,4 @@ updated: '2026-11-17'
 
 ## 来源
 
-- [20230718_177_derep](../sources/20230718_177_derep.md)
+- [20230815_18_derep](../sources/20230815_18_derep.md)
