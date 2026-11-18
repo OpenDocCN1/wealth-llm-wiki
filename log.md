@@ -1461,3 +1461,4 @@
 ## [2026-11-19] ingest | 20230815_24_derep -> community-incentive-and-exposure-allocation.md, chatgpt-assisted-crawler-workflow.md
 ## [2026-11-19] ingest | 20230815_25_derep -> lai-lai-sd-photography-monetization-feishu-archive.md, stable-diffusion-advanced-practical-guide.md
 ## [2026-11-19] ingest | 20230815_26_derep -> chatgpt-plugin-classification-map-cheese.md
+## [2026-11-19] ingest | 20230815_27_derep -> tongyi-tingwu-audio-video-summarization.md, super-huang-claude2-deep-writing-feishu-archive.md, tts-tool-selection-guide.md
