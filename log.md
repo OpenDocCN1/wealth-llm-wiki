@@ -1402,3 +1402,4 @@
 ## [2026-11-18] ingest | 20230808_49_derep -> (无沉淀)
 ## [2026-11-18] ingest | 20230808_50_derep -> xiaohongshu-hanghai-xiaohuigray-30day-250k-feishu-archive.md, voyage-success-four-factors-framework.md
 ## [2026-11-18] ingest | 20230808_51_derep -> xiaohongshu-outbound-travel-high-ticket-playbook.md, xiaohongshu-niche-high-ticket-lead-lpang.md, xiaohongshu-acquisition-channel-matrix.md
+## [2026-11-18] ingest | 20230808_52_derep -> xiaohongshu-operation-playbook.md, xiaohongshu-capcut-remix-workflow.md, xiaohongshu-newbie-pitfalls-analysis.md
