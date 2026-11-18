@@ -1443,3 +1443,4 @@
 ## [2026-11-18] ingest | 20230815_06_derep -> wind-vane-signal-processing-playbook.md, knowledge-payment-case-library-playbook.md, long-term-presistence-credibility.md
 ## [2026-11-18] ingest | 20230815_07_derep -> restaurant-protein-category-selection-playbook.md
 ## [2026-11-18] ingest | 20230815_08_derep -> ma-song-advertising-thinking-relationships.md
+## [2026-11-18] ingest | 20230815_09_derep -> money-mindset-three-hearts.md
