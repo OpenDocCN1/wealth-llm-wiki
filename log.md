@@ -1379,3 +1379,4 @@
 ## [2026-11-18] ingest | 20230808_26_derep -> ai-enterprise-training-business-loop.md, enterprise-training-trust-credentials.md, sky-chentian-ai-corporate-training-feishu-archive.md
 ## [2026-11-18] ingest | 20230808_27_derep -> chatgpt-prompt-calibration-layers.md
 ## [2026-11-18] ingest | 20230808_28_derep -> jixiaoguang-chatgpt-basic-scenario-feishu-archive.md
+## [2026-11-18] ingest | 20230808_29_derep -> chatgpt-message-editing-batch-workflow.md

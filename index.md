@@ -151,6 +151,7 @@
 - [[chatgpt-fengshui-desensitization-feishu-archive]] `情报源登记` `待补读` `外链入口` `飞书` `ChatGPT` `风水玄学` `敏感词脱敏` `内容合规` `防封号` `agent-engineering` — 登记《ChatGPT 分析风生水起、6+2 卦玄学内容如何规避敏感被删封》飞书文档外链，固化 AI 脱敏方法论在玄学垂类的应用入口与待补读状态
 - [[chatgpt-first-7k-monetization-feishu-archive]] `情报源登记` `待补读` `外链入口` `飞书` `ChatGPT` `内容变现` `agent-engineering` `00后` `大学生` `试错` `第一笔变现` — 登记进阶的阿讯 2023-05-08 《从零到7K：一个00后大学生用ChatGPT完成的第一笔变现复盘》飞书外链情报源，固化入圈时间、试错心态与7K结果口径，方法本体待补读。
 - [[chatgpt-live-streaming-script-feishu-archive]] `情报源登记` `待补读` `外链入口` `飞书` `ChatGPT` `直播带货` `话术生成` `敏感词查询` `直播模型` `内容变现` `agent-engineering` — 登记风清媛 2023-06-13《让 ChatGPT 帮你写出会卖货的直播台词》飞书外链情报源，固化直播模型喂养、敏感词查询工具链与保姆级实操教程入口
+- [[chatgpt-message-editing-batch-workflow]] `ChatGPT` `提示词工程` `批量处理` `上下文管理` `工作流沉淀` `人机协作` — 通过修改 ChatGPT 对话历史中的用户消息，实现「指令固定、材料可替换」的批量处理模式，避免重复敲提示词、保持上下文隔离、支持多轮任务可回溯。
 - [[chatgpt-novel-promotion-opening-feishu-archive]] `情报源登记` `待补读` `外链入口` `飞书` `ChatGPT` `小说推文` `提示词工程` `批量改写` `内容变现` — 登记《1 分钟 10 篇！如何用 ChatGPT 改写小说推文开头》飞书文档外链情报源，固化作者实战背景、效率口径与完整教程入口
 - [[chatgpt-novel-promotion-opening-rewrite-playbook]] `ChatGPT` `小说推文` `提示词工程` `批量改写` `内容变现` `AI工作流` `SOP` — 系统梳理用 ChatGPT 批量改写小说推文开头的提示词工程与标准化 SOP，实现 1 分钟产出 10 条开头、效率翻倍的可复用操作手册；关联小说推文变现、AI 内容工厂、提示词工程等既有知识页面。
 - [[chatgpt-panorama-product-business-wechat-archive]] `情报源登记` `待补读` `外链入口` `微信公众号` `ChatGPT` `全景图` `产品商业` `生态地图` `content` — 登记龙哥收藏夹分享的《ChatGPT 全景图 产品+商业篇》微信公众号外链情报源，固化从产品形态到商业模式的全景地图入口与待补读状态
