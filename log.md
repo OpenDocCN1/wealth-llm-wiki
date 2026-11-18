@@ -1389,3 +1389,4 @@
 ## [2026-11-18] ingest | 20230808_36_derep -> qiao-bangzhu-private-domain-manual-resource-archive.md
 ## [2026-11-18] ingest | 20230808_37_derep -> second-hand-phone-moments-reselling-playbook.md, private-domain-high-ticket-conversion-sop.md
 ## [2026-11-18] ingest | 20230808_38_derep -> wechat-channels-wenyiwen-traffic-playbook.md
+## [2026-11-18] ingest | 20230808_39_derep -> wechat-official-account-wenyiwen-traffic-playbook.md, wechat-channels-wenyiwen-traffic-playbook.md
