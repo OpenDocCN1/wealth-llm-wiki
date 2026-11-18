@@ -1453,3 +1453,4 @@
 ## [2026-11-19] ingest | 20230815_16_derep -> wechat-friend-adding-rpa-automation-playbook.md, web-rpa-tool-selection-and-troubleshooting.md
 ## [2026-11-19] ingest | 20230815_17_derep -> writer-sustainable-system-topic-material-formula.md
 ## [2026-11-19] ingest | 20230815_18_derep -> startup-entity-selection-equity-structure-playbook.md, company-registration-free-diy-guide.md, limited-partnership-tax-distribution-principle.md
+## [2026-11-19] ingest | 20230815_19_derep -> stable-diffusion-lora-finetuning-playbook.md, ai-face-swap-integrated-tutorial.md
