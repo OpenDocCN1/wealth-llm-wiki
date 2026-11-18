@@ -1421,3 +1421,4 @@
 ## [2026-11-18] ingest | 20230808_68_derep -> star-collection-yuque-pending-source-archive.md
 ## [2026-11-18] ingest | 20230808_69_derep -> brand-authenticity-philosophy.md
 ## [2026-11-18] ingest | 20230808_70_derep -> business-strategy-boundary-and-second-curve.md, product-advantage-whole-niche.md
+## [2026-11-18] ingest | 20230808_71_derep -> wechat-chat-export-analysis-playbook.md
