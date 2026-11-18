@@ -11,7 +11,7 @@ tags:
 - 其他合集
 - 零散实战
 date: 2025-01-15
-updated: '2026-11-16'
+updated: '2026-11-18'
 ---
 
 ## 概览
@@ -26,7 +26,7 @@ updated: '2026-11-16'
 | **空间/知识库** | `for_lazy` |
 | **合集标题** | 【其他】6 篇 |
 | **文章数量** | 6 篇 |
-| **外链地址** | [www.yuque.com/for_lazy/thfiu8/kzioilfx4zmh22nu](https://www.yuque.com/for_lazy/thfiu8/kzioilfx4zmh22nu) |
+| **外链地址** | [www.yuque.com/for_lazy/thfiu8/ig0bke912hchxfl2](https://www.yuque.com/for_lazy/thfiu8/ig0bke912hchxfl2) |
 | **登记状态** | 待补读 |
 | **分类定位** | 零散实战洞察库（难以标准化分类） |
 | **归档序数** | 第六个「其他」主题合集 |
@@ -67,4 +67,4 @@ updated: '2026-11-16'
 
 ## 来源
 
-- [20230711_124_derep](../sources/20230711_124_derep.md)
+- [20230808_61_derep](../sources/20230808_61_derep.md)
