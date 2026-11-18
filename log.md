@@ -1429,3 +1429,4 @@
 ## [2026-11-18] ingest | 20230808_76_derep -> nyt-chip-blockade-economic-war-archive.md
 ## [2026-11-18] ingest | 20230808_77_derep -> ai-investment-beta-presence-42-principles.md
 ## [2026-11-18] ingest | 20230808_78_derep -> paul-graham-great-work-framework.md
+## [2026-11-18] ingest | 20230808_79_derep -> content-community-three-tensions-framework.md, yuque-longge-content-community-three-tradeoffs-archive.md, community-operations-long-term-playbook.md
