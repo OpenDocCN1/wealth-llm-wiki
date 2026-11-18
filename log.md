@@ -1506,3 +1506,4 @@
 ## [2026-11-19] ingest | 20230822_02_derep -> money-cognition-ten-principles-framework.md
 ## [2026-11-19] ingest | 20230822_03_derep -> pension-market-keyword-monetization-playbook.md, silver-hair-paid-content-market.md
 ## [2026-11-19] ingest | 20230822_04_derep -> longge-club-community-values-culture.md, information-gap-and-circle-reaction-gap.md, legitimate-information-gap-monetization.md
+## [2026-11-19] ingest | 20230822_05_derep -> business-dark-side-and-integrity-line.md
