@@ -1627,3 +1627,4 @@
 ## [2026-11-19] ingest | 20230829_44_derep -> xiaohongshu-operation-playbook.md, private-domain-high-ticket-conversion-sop.md, xiaohongshu-insurance-advisor-playbook.md
 ## [2026-11-19] ingest | 20230829_45_derep -> other-yuque-eighth-pending-source-archive.md
 ## [2026-11-19] ingest | 20230829_46_derep -> overseas-tool-site-building-playbook.md
+## [2026-11-19] ingest | 20230829_47_derep -> tiktok-mid-video-fund-playbook.md
