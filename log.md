@@ -1645,3 +1645,4 @@
 ## [2026-11-20] ingest | 20230829_62_derep -> action-methodology-resonance-framework.md
 ## [2026-11-20] ingest | 20230829_63_derep -> guo-yu-financial-freedom-podcast-yuque-archive.md
 ## [2026-11-20] ingest | 20230829_64_derep -> russell-happiness-freedom-philosophy.md
+## [2026-11-20] ingest | 20230829_65_derep -> yuque-longge-content-community-three-tradeoffs-archive.md, content-community-three-tensions-framework.md
