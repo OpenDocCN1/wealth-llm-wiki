@@ -11,7 +11,7 @@ tags:
 - for_lazy
 - agent-engineering
 date: 2025-08-23
-updated: '2026-11-17'
+updated: '2026-11-19'
 ---
 
 ## 概览
@@ -26,17 +26,11 @@ updated: '2026-11-17'
 
 ## 外链入口
 
-- **语雀原文**：https://www.yuque.com/for_lazy/thfiu8/ywt4m7f09ah3m74t
+- **语雀原文**：https://www.yuque.com/for_lazy/thfiu8/ol4kgwg2oirfmtky
 
 ## 归档摘要
 
-> 你有没有想过，为什么明明很努力，却总感觉钱不好赚？问题可能出在“心”上。
->
-> 最近我刷到一份关于“赚钱心态”的宝藏合集，一共3篇，把赚钱这件事背后的心理底层逻辑聊得特别透。不是那种空洞的鸡汤，而是实打实的心态拆解和思维重塑，越看越清醒。
->
-> 真正能赚到钱的人，往往赢在心态：面对机会够果断，遇到低谷能稳住，对金钱有健康又敏锐的感知力。这些说起来简单，但真正做到的人少之又少。
->
-> 这份合集正好可以帮你补齐这块短板。篇幅有限，我就不在这里一一赘述了，感兴趣的朋友可以直接点开原文链接阅读。强烈建议先收藏，再找个安静的时间慢慢消化，一定会有收获。
+> 素材中仅包含标题【赚钱心态】3 篇以及原文链接，未提供任何正文内容。该合集疑似围绕赚钱底层心理、认知重塑、心态跃迁等主题展开，具体观点待补读后确认。
 
 ## 关联的结构化知识页面
 
@@ -49,6 +43,8 @@ updated: '2026-11-17'
 - [[money-mindset-11articles-yuque-pending-source-archive]] — 同系列 11 篇合集外链登记页
 - [[money-mindset-8articles-yuque-pending-source-archive]] — 同系列 8 篇合集外链登记页
 - [[money-mindset-yuque-pending-source-archive]] — 同系列 5 篇合集外链登记页
+- [[money-mindset-6articles-yuque-pending-source-archive]] — 同系列 6 篇合集外链登记页
+- [[money-mindset-9articles-yuque-pending-source-archive]] — 同系列 9 篇合集外链登记页
 
 ## 后续处理建议
 
@@ -58,4 +54,4 @@ updated: '2026-11-17'
 
 ## 来源
 
-- [20230718_178_derep](../sources/20230718_178_derep.md)
+- [20230829_10_derep](../sources/20230829_10_derep.md)
