@@ -1660,3 +1660,4 @@
 ## [2026-11-20] ingest | 20230905_09_derep -> money-mindset-three-hearts.md
 ## [2026-11-20] ingest | 20230905_10_derep -> ma-song-advertising-thinking-relationships.md, xiaohongshu-operation-playbook.md, virtual-goods-business-selection.md
 ## [2026-11-20] ingest | 20230905_11_derep -> execution-over-ideas.md
+## [2026-11-20] ingest | 20230905_12_derep -> people-pleaser-boundary-building.md, content-sharing-self-doubt-overcoming.md
