@@ -1563,3 +1563,4 @@
 ## [2026-11-19] ingest | 20230822_59_derep -> action-methodology-resonance-framework.md, longge-life-crossroads-action-cognition-wechat-archive.md
 ## [2026-11-19] ingest | 20230822_60_derep -> longge-xiaohongshu-community-growth-7questions-feishu-archive.md, xiaohongshu-operation-playbook.md
 ## [2026-11-19] ingest | 20230822_61_derep -> bad-news-as-intelligence-framework.md
+## [2026-11-19] ingest | 20230822_62_derep -> daily-writing-compounding-system.md, writer-sustainable-system-topic-material-formula.md, content-sharing-self-doubt-overcoming.md
