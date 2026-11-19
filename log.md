@@ -1658,3 +1658,4 @@
 ## [2026-11-20] ingest | 20230905_07_derep -> fengxiangbiao-crowding-and-co-creation.md, business-opportunity-intelligence-mining.md, information-power-cognitive-framework.md
 ## [2026-11-20] ingest | 20230905_08_derep -> historical-narrative-selection-framework.md, zizhi-tongjian-historiography-methodology.md
 ## [2026-11-20] ingest | 20230905_09_derep -> money-mindset-three-hearts.md
+## [2026-11-20] ingest | 20230905_10_derep -> ma-song-advertising-thinking-relationships.md, xiaohongshu-operation-playbook.md, virtual-goods-business-selection.md
