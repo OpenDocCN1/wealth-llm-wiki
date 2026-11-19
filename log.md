@@ -1617,3 +1617,4 @@
 ## [2026-11-19] ingest | 20230829_34_derep -> douyin-yuque-3-articles-archive.md
 ## [2026-11-19] ingest | 20230829_35_derep -> douyin-graphic-secondary-creation-ecommerce-playbook.md, douyin-ecommerce-traffic-playbook.md
 ## [2026-11-19] ingest | 20230829_36_derep -> douyin-franchise-recruitment-playbook.md, catering-franchise-knowledge-payment-playbook.md
+## [2026-11-19] ingest | 20230829_37_derep -> chuchuan-2023-h1-local-life-review-feishu-archive.md, douyin-local-service-storefront-playbook.md
