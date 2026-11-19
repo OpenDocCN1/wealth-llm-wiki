@@ -1545,3 +1545,4 @@
 ## [2026-11-19] ingest | 20230822_41_derep -> xiaohongshu-viral-content-production-system.md, xiaohongshu-operation-playbook.md
 ## [2026-11-19] ingest | 20230822_42_derep -> qianhuan-xiaohongshu-traffic-diversion-feishu-archive.md
 ## [2026-11-19] ingest | 20230822_43_derep -> xiaohongshu-mcn-matrix-ad-monetization-playbook.md
+## [2026-11-19] ingest | 20230822_44_derep -> xiaohongshu-operation-playbook.md, xiaohongshu-monetization-pitfalls.md, xiaohongshu-ai-buddhist-metaphysics-case.md
