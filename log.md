@@ -1631,3 +1631,5 @@
 ## [2026-11-19] ingest | 20230829_48_derep -> personal-strengths-mining-voyage-playbook.md
 ## [2026-11-20] ingest | 20230829_49_derep -> publishing-industry-traffic-shift-observations.md, book-publishing-strategic-asset-playbook.md, book-social-commerce-marketing-playbook.md
 ## [2026-11-20] ingest | 20230829_50_derep -> lawyer-advertising-gu-lang-tencent-doc-archive.md, lawyer-information-flow-advertising-playbook.md
+## [2026-11-20] ingest | 20230829_51_derep -> chuchuan-2023-h1-local-life-review-feishu-archive.md, parent-child-education-brand-local-life-transformation-playbook.md
+## [2026-11-20] ingest | 20230829_52_derep -> (无沉淀)
