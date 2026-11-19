@@ -1535,3 +1535,4 @@
 ## [2026-11-19] ingest | 20230822_31_derep -> chatgpt-wechat-emotional-two-prompt-system.md, chatgpt-wechat-emotional-viral-writing-six-steps.md
 ## [2026-11-19] ingest | 20230822_32_derep -> ai-commercialization-essential-thinking.md
 ## [2026-11-19] ingest | 20230822_33_derep -> video-account-yuque-6-articles-archive.md
+## [2026-11-19] ingest | 20230822_34_derep -> group-sale-launch-playbook.md, corporate-to-freelance-transition-playbook.md, knowledge-payment-zhilan-bottom-logic.md
