@@ -1607,3 +1607,4 @@
 ## [2026-11-19] ingest | 20230829_24_derep -> ct8-crazytalk-quote-video-playbook.md
 ## [2026-11-19] ingest | 20230829_25_derep -> digital-file-classification-system.md
 ## [2026-11-19] ingest | 20230829_26_derep -> time-management-principles-and-practice.md
+## [2026-11-19] ingest | 20230829_27_derep -> writer-sustainable-system-topic-material-formula.md, content-creation-hook-and-holdback.md
