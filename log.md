@@ -1578,3 +1578,4 @@
 ## [2026-11-19] ingest | 20230822_74_derep -> overseas-projects-3-articles-yuque-for-lazy-pending-source-archive.md
 ## [2026-11-19] ingest | 20230822_75_derep -> static-water-100k-serial-case-archive.md, overseas-projects-three-articles-archive.md, wealth-vs-elite-education-controllability.md
 ## [2026-11-19] ingest | 20230822_76_derep -> cross-border-blue-ocean-product-selection.md, cross-border-platform-selection-guide.md, light-asset-entrepreneurship-principles.md
+## [2026-11-19] ingest | 20230822_77_derep -> amazon-refined-placement-small-team-playbook.md, cross-border-blue-ocean-product-selection.md
