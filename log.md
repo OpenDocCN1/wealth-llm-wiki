@@ -1635,3 +1635,4 @@
 ## [2026-11-20] ingest | 20230829_52_derep -> (无沉淀)
 ## [2026-11-20] ingest | 20230829_53_derep -> energy-balance-sheet-tracking.md, energy-based-task-scheduling.md, three-tier-effort-allocation.md
 ## [2026-11-20] ingest | 20230829_54_derep -> longge-bookshelf-gods-philosophy-series.md
+## [2026-11-20] ingest | 20230829_55_derep -> essence-grasping-4step-framework.md
