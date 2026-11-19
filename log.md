@@ -1600,3 +1600,4 @@
 ## [2026-11-19] ingest | 20230829_17_derep -> ai-education-children-classroom-case.md, ai-education-children-lesson-plan-feishu-archive.md
 ## [2026-11-19] ingest | 20230829_18_derep -> canghai-dabiaoge-ai-painting-community-7day-70k-case.md, paid-community-co-learning-playbook.md, canghai-dabiaoge-ai-community-feishu-archive.md
 ## [2026-11-19] ingest | 20230829_19_derep -> ai-instruction-engineering-commercialization.md
+## [2026-11-19] ingest | 20230829_20_derep -> money-skills-yuque-pending-source-archive.md
