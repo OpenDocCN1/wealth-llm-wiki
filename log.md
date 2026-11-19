@@ -1523,3 +1523,4 @@
 ## [2026-11-19] ingest | 20230822_19_derep -> procrastination-diagnosis-five-checkpoints.md, action-methodology-resonance-framework.md, execution-over-ideas.md
 ## [2026-11-19] ingest | 20230822_20_derep -> qiao-bangzhu-entrepreneurship-direction-playbook.md, qiao-bangzhu-dating-app-failure-case.md, qiao-bangzhu-tech-monetization-practice-guide-feishu-archive.md
 ## [2026-11-19] ingest | 20230822_21_derep -> newbie-passion-direction-feishu-archive.md
+## [2026-11-19] ingest | 20230822_22_derep -> growth-anxiety-to-value-creation.md
