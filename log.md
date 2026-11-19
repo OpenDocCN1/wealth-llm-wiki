@@ -1641,3 +1641,4 @@
 ## [2026-11-20] ingest | 20230829_58_derep -> wealth-succession-private-board-playbook.md
 ## [2026-11-20] ingest | 20230829_59_derep -> rmb-depreciation-overseas-asset-hedge.md
 ## [2026-11-20] ingest | 20230829_60_derep -> wang-chuan-investment-philosophy.md
+## [2026-11-20] ingest | 20230829_61_derep -> business-strategy-boundary-and-second-curve.md, long-term-presistence-credibility.md
