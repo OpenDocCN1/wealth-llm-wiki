@@ -1625,3 +1625,4 @@
 ## [2026-11-19] ingest | 20230829_42_derep -> xiaohongshu-primary-education-virtual-materials-playbook.md
 ## [2026-11-19] ingest | 20230829_43_derep -> xiaohongshu-dropshipping-contract-appeal-templates.md, shu-hao-xiaohongshu-matrix-operation.md, xiaohongshu-store-startup-full-process-feishu-archive.md
 ## [2026-11-19] ingest | 20230829_44_derep -> xiaohongshu-operation-playbook.md, private-domain-high-ticket-conversion-sop.md, xiaohongshu-insurance-advisor-playbook.md
+## [2026-11-19] ingest | 20230829_45_derep -> other-yuque-eighth-pending-source-archive.md
