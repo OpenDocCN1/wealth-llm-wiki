@@ -1514,3 +1514,4 @@
 ## [2026-11-19] ingest | 20230822_10_derep -> consumer-decision-pom-framework.md
 ## [2026-11-19] ingest | 20230822_11_derep -> tanghulu-hairy-crab-feishu-archive.md
 ## [2026-11-19] ingest | 20230822_12_derep -> execution-over-ideas.md
+## [2026-11-19] ingest | 20230822_13_derep -> money-mindset-9articles-yuque-pending-source-archive.md

@@ -552,6 +552,7 @@
 - [[money-mindset-3articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `赚钱心态` `for_lazy` `agent-engineering` — 登记语雀 for_lazy 空间下《赚钱心态》3篇合集外链情报源，固化聚合入口与待补读状态，关联已沉淀的赚钱心态结构化知识页面。
 - [[money-mindset-6articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `赚钱心态` `for_lazy` `合集归档` `agent-engineering` — 固化聚合入口与待补读状态，记录六大核心心态结论摘要
 - [[money-mindset-8articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `赚钱心态` `for_lazy` `合集归档` — 归档语雀 for_lazy 空间下《赚钱心态》8 篇合集外链情报源，固化聚合入口与待补读状态，关联同系列 3/5/11/12 篇版本及心态三支柱、四篇精读等结构化知识页面。
+- [[money-mindset-9articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `赚钱心态` `for_lazy` `合集归档` `agent-engineering` — 登记语雀 for_lazy 空间下《赚钱心态》9 篇合集外链情报源，固化聚合入口与待补读状态
 - [[money-mindset-four-part-reflection]] `赚钱心态` `认知重塑` `安稳陷阱` `配得感` `长期主义` `面子与里子` `心态转换` `语雀归档` `精读复盘` — 对语雀《赚钱心态》四篇系列笔记的精读复盘，提炼安稳陷阱、配得感、长期主义、面子与里子四大核心心态转换锚点，梳理心态重塑与财富积累的内在逻辑。
 - [[money-mindset-four-rewrites]] `赚钱心态` `985神话` `年入百万` `概率对比` `可控性分析` `单一评价体系` `多赛道选择` `可迭代人生` `认知维度` `起点平台` `幸存者偏差` `静水流深` `agent-engineering` — 武大计算机系毕业、大四年入百万的亲历者视角，细化985与年入百万/千万的难度对比：年入百万难度远低于985，年入千万难度才与985相当；强调认知与起点平台对长期成功的决定性作用，拆解「单一评价体系」与「多赛道可迭代」的本质差异。
 - [[money-mindset-membership-reframing]] `金钱心态` `心理账户` `匮乏感与富足感` `社群付费` `认知重构` `松弛感` `概率思维` — 探讨社群付费、课程学费等支出背后的隐性心理账户，剖析‘赚回本’话术如何暗植匮乏感，提出将支出重构为‘送给自己的礼物’以拓宽心量、接住更大概率的不确定性回报。
