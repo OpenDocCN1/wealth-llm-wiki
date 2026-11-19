@@ -1571,3 +1571,5 @@
 ## [2026-11-19] ingest | 20230822_67_derep -> ai-book-speed-reading-screening-playbook.md
 ## [2026-11-19] ingest | 20230822_68_derep -> longge-jinma-july-daily-review-wechat-archive.md
 ## [2026-11-19] ingest | 20230822_69_derep -> action-methodology-resonance-framework.md
+## [2026-11-19] ingest | 20230822_70_derep -> longge-heygen-movio-arr-case-archive.md, heygen-movio-7month-1m-arr-playbook.md
+## [2026-11-19] ingest | 20230822_71_derep -> software-extensibility-philosophy.md
