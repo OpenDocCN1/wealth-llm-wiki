@@ -1547,3 +1547,4 @@
 ## [2026-11-19] ingest | 20230822_43_derep -> xiaohongshu-mcn-matrix-ad-monetization-playbook.md
 ## [2026-11-19] ingest | 20230822_44_derep -> xiaohongshu-operation-playbook.md, xiaohongshu-monetization-pitfalls.md, xiaohongshu-ai-buddhist-metaphysics-case.md
 ## [2026-11-19] ingest | 20230822_45_derep -> xiaohongshu-primary-education-virtual-materials-playbook.md
+## [2026-11-19] ingest | 20230822_46_derep -> xiaohongshu-primary-education-virtual-materials-playbook.md, xiaohongshu-zero-inventory-store-startup.md, xiaohongshu-private-message-diversion-playbook.md
