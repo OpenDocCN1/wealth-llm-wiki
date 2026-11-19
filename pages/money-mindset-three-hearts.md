@@ -1,6 +1,6 @@
 ---
 title: 赚钱心态：五条核心原则
-description: 整合赚钱心态五条核心原则：价值先行、结果导向、现金流复利、用户视角、分级试错，构建可复制的思维模型体系。
+description: 整合赚钱心态五条核心原则：价值先行、结果导向、现金流复利、用户视角、分级试错，补入外部四篇合集推荐视角强化「钱是心态产物」的认知锚点，构建可复制的思维模型体系。
 category: agent-engineering
 tags:
 - 赚钱心态
@@ -12,7 +12,7 @@ tags:
 - 思维模型
 - 认知跃迁
 date: 2025-01-01
-updated: '2026-11-18'
+updated: '2026-11-20'
 ---
 
 # 赚钱心态：五条核心原则
@@ -113,6 +113,23 @@ updated: '2026-11-18'
 
 ---
 
+## 外部锚点：四篇合集的互证视角
+
+语雀 `for_lazy` 空间收录的《赚钱心态》四篇合集（`www.yuque.com/for_lazy/thfiu8/dqh5kh4ok9us476d`）从另一侧完成了对本页面核心论点的互证：
+
+> **核心共识**：「钱，其实是心态的产物。把心养好了，路自然就宽了。」
+
+| 合集视角 | 与本页面五原则的映射关系 | 强化作用 |
+|----------|--------------------------|----------|
+| **心态先于技术** | 对应「价值先行」「结果导向」：技术是手段，心态决定能否坚持跑通最小闭环 | 纠偏「先学技术再赚钱」的预期错位 |
+| **拒绝焦虑式行动** | 对应「分级试错」「现金流复利」：焦虑导致重注，心态稳才能分级试错、滚动复利 | 提供情绪层面的止损锚点 |
+| **长期主义即复利** | 对应「现金流复利」「用户视角」：只有站在用户长期价值视角，才能把单次收入变成复利种子 | 将「长期主义」从口号转化为可度量的现金流操作 |
+| **认知跃迁≠行动跃迁** | 对应全五条原则：心法不落地等于没学，五条原则的日/周/月闭环正是「行动跃迁」的最小可行路径 | 关联 [[action-methodology-resonance-framework]] 核心论点，形成理论-实操双锚 |
+
+**引用定位**：该合集作为**外部认知锚点**，确认「钱是心态产物」非单一作者断语，而是跨来源、跨时间窗口的共识。建议在陷入「知行分离」时，回读该合集与本页面「六、最小闭环表」形成双轨校准。
+
+---
+
 ## 六、从五条原则到日常操作的最小闭环
 
 | 原则 | 日度动作 | 周度复盘 | 月度复盘 |
@@ -154,9 +171,8 @@ updated: '2026-11-18'
 - **分级试错源头**：[[intel-signal-to-paid-validation]]、[[light-start-validation-and-upstream-bet-risk]]、[[playbook-filter-by-personal-fit]]、[[paid-acquisition-unit-economics]]
 - **认知支柱延展**：[[yuque-money-mindset-three-pillars]]、[[money-cognition-distilled-list]]、[[money-making-five-levels-framework]]
 - **防御锚点（新增）**：[[paid-acquisition-unit-economics]]、[[three-tier-effort-allocation]]、[[annual-review-gap-diagnosis]]、[[money-cognition-distilled-list]]、[[wealth-accumulation-four-stages]]、[[resource-gap-monopoly-monetization]]
+- **外部互证锚点（新增）**：语雀 `for_lazy` 《赚钱心态》四篇合集 — 强化「钱是心态产物」认知共识
 
 ## 来源
 
-- 归档文章：《【赚钱心态】5 篇》
-- 语雀原文：`www.yuque.com/for_lazy/thfiu8/dqh5kh4ok9us476d`
-- [20230815_09_derep](../sources/20230815_09_derep.md)
+- [20230905_09_derep](../sources/20230905_09_derep.md)

@@ -1657,3 +1657,4 @@
 ## [2026-11-20] ingest | 20230905_06_derep -> growth-stage-discipline-and-traffic-efficiency.md, information-gap-and-circle-reaction-gap.md, newbie-anti-leek-mindset.md
 ## [2026-11-20] ingest | 20230905_07_derep -> fengxiangbiao-crowding-and-co-creation.md, business-opportunity-intelligence-mining.md, information-power-cognitive-framework.md
 ## [2026-11-20] ingest | 20230905_08_derep -> historical-narrative-selection-framework.md, zizhi-tongjian-historiography-methodology.md
+## [2026-11-20] ingest | 20230905_09_derep -> money-mindset-three-hearts.md
