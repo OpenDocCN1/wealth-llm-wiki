@@ -1655,3 +1655,4 @@
 ## [2026-11-20] ingest | 20230905_04_derep -> knowledge-organization-frameworks.md, xiaohongshu-operation-playbook.md, action-methodology-resonance-framework.md
 ## [2026-11-20] ingest | 20230905_05_derep -> indie-tool-mvp-passive-income-loop.md, niche-overseas-software-6step.md, x-content-growth-playbook.md
 ## [2026-11-20] ingest | 20230905_06_derep -> growth-stage-discipline-and-traffic-efficiency.md, information-gap-and-circle-reaction-gap.md, newbie-anti-leek-mindset.md
+## [2026-11-20] ingest | 20230905_07_derep -> fengxiangbiao-crowding-and-co-creation.md, business-opportunity-intelligence-mining.md, information-power-cognitive-framework.md
