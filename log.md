@@ -1610,3 +1610,4 @@
 ## [2026-11-19] ingest | 20230829_27_derep -> writer-sustainable-system-topic-material-formula.md, content-creation-hook-and-holdback.md
 ## [2026-11-19] ingest | 20230829_28_derep -> ai-avatar-customization-monetization-playbook.md, yuntian-scarf-beauty-rapid-start-feishu-archive.md
 ## [2026-11-19] ingest | 20230829_29_derep -> video-account-yuque-4-articles-archive.md
+## [2026-11-19] ingest | 20230829_30_derep -> wechat-content-mini-program-monetization.md, wechat-official-account-traffic-playbook.md, private-domain-high-ticket-conversion-sop.md
