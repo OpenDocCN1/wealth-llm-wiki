@@ -1650,3 +1650,4 @@
 ## [2026-11-20] ingest | 202309 -> monthly-opportunity-analysis-report-202309.md, business-opportunity-intelligence-mining.md, ai-content-factory-rpa-ai-playbook.md
 ## [2026-11-20] ingest | 20230905_00_derep -> longge-weekly-report-archive.md
 ## [2026-11-20] ingest | 20230905_01_derep -> money-cognition-7articles-yuque-pending-source-archive.md
+## [2026-11-20] ingest | 20230905_02_derep -> action-methodology-resonance-framework.md, execution-over-ideas.md
