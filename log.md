@@ -1560,3 +1560,4 @@
 ## [2026-11-19] ingest | 20230822_56_derep -> seo-foundational-mindset-methodology.md
 ## [2026-11-19] ingest | 20230822_57_derep -> simon-hoiberg-5-saas-directions-solo-founder.md
 ## [2026-11-19] ingest | 20230822_58_derep -> star-collection-yuque-pending-source-archive.md
+## [2026-11-19] ingest | 20230822_59_derep -> action-methodology-resonance-framework.md, longge-life-crossroads-action-cognition-wechat-archive.md
