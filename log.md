@@ -1587,3 +1587,4 @@
 ## [2026-11-19] ingest | 20230829_04_derep -> data-coordinate-reframing-methodology.md, indie-tool-mvp-passive-income-loop.md
 ## [2026-11-19] ingest | 20230829_05_derep -> ma-song-advertising-thinking-relationships.md, personal-ip-trust-monetization-principles.md
 ## [2026-11-19] ingest | 20230829_06_derep -> business-strategy-boundary-and-second-curve.md
+## [2026-11-19] ingest | 20230829_07_derep -> paid-observation-group-playbook.md, intel-signal-to-paid-validation.md, light-start-validation-and-upstream-bet-risk.md
