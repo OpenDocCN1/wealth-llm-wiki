@@ -1577,3 +1577,4 @@
 ## [2026-11-19] ingest | 20230822_73_derep -> longge-buffett-1998-habits-speech-yuque-archive.md, action-methodology-resonance-framework.md
 ## [2026-11-19] ingest | 20230822_74_derep -> overseas-projects-3-articles-yuque-for-lazy-pending-source-archive.md
 ## [2026-11-19] ingest | 20230822_75_derep -> static-water-100k-serial-case-archive.md, overseas-projects-three-articles-archive.md, wealth-vs-elite-education-controllability.md
+## [2026-11-19] ingest | 20230822_76_derep -> cross-border-blue-ocean-product-selection.md, cross-border-platform-selection-guide.md, light-asset-entrepreneurship-principles.md
