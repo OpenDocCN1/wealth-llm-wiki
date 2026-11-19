@@ -1647,3 +1647,4 @@
 ## [2026-11-20] ingest | 20230829_64_derep -> russell-happiness-freedom-philosophy.md
 ## [2026-11-20] ingest | 20230829_65_derep -> yuque-longge-content-community-three-tradeoffs-archive.md, content-community-three-tensions-framework.md
 ## [2026-11-20] ingest | 20230829_66_derep -> heminfo-ipo-case-study.md, ai-commercialization-essential-thinking.md
+## [2026-11-20] ingest | 202309 -> monthly-opportunity-analysis-report-202309.md, business-opportunity-intelligence-mining.md, ai-content-factory-rpa-ai-playbook.md
