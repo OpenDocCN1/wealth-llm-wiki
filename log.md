@@ -1569,3 +1569,4 @@
 ## [2026-11-19] ingest | 20230822_65_derep -> carrot-problem-cognitive-filter.md
 ## [2026-11-19] ingest | 20230822_66_derep -> mens-emotional-suppression-and-safe-spaces.md
 ## [2026-11-19] ingest | 20230822_67_derep -> ai-book-speed-reading-screening-playbook.md
+## [2026-11-19] ingest | 20230822_68_derep -> longge-jinma-july-daily-review-wechat-archive.md
