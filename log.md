@@ -1638,3 +1638,4 @@
 ## [2026-11-20] ingest | 20230829_55_derep -> essence-grasping-4step-framework.md
 ## [2026-11-20] ingest | 20230829_56_derep -> competitive-advantage-four-dimensions.md, action-methodology-resonance-framework.md, ai-era-judgment-force-core-competency.md
 ## [2026-11-20] ingest | 20230829_57_derep -> talent-context-fit-framework.md, career-progression-four-layers.md
+## [2026-11-20] ingest | 20230829_58_derep -> wealth-succession-private-board-playbook.md
