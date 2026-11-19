@@ -1521,3 +1521,4 @@
 ## [2026-11-19] ingest | 20230822_17_derep -> business-dark-side-and-integrity-line.md, ruin-risk-management-playbook.md, business-fraud-case-study-lessons.md
 ## [2026-11-19] ingest | 20230822_18_derep -> growth-anxiety-to-value-creation.md, process-as-reward.md, qixiao-relaxed-mindset-retrospective.md
 ## [2026-11-19] ingest | 20230822_19_derep -> procrastination-diagnosis-five-checkpoints.md, action-methodology-resonance-framework.md, execution-over-ideas.md
+## [2026-11-19] ingest | 20230822_20_derep -> qiao-bangzhu-entrepreneurship-direction-playbook.md, qiao-bangzhu-dating-app-failure-case.md, qiao-bangzhu-tech-monetization-practice-guide-feishu-archive.md
