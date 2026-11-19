@@ -1653,3 +1653,4 @@
 ## [2026-11-20] ingest | 20230905_02_derep -> action-methodology-resonance-framework.md, execution-over-ideas.md
 ## [2026-11-20] ingest | 20230905_03_derep -> ai-programming-tutor-prompt-playbook.md, chatgpt-python-crawler-beginner-archive.md
 ## [2026-11-20] ingest | 20230905_04_derep -> knowledge-organization-frameworks.md, xiaohongshu-operation-playbook.md, action-methodology-resonance-framework.md
+## [2026-11-20] ingest | 20230905_05_derep -> indie-tool-mvp-passive-income-loop.md, niche-overseas-software-6step.md, x-content-growth-playbook.md
