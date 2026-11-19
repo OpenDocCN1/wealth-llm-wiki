@@ -1659,3 +1659,4 @@
 ## [2026-11-20] ingest | 20230905_08_derep -> historical-narrative-selection-framework.md, zizhi-tongjian-historiography-methodology.md
 ## [2026-11-20] ingest | 20230905_09_derep -> money-mindset-three-hearts.md
 ## [2026-11-20] ingest | 20230905_10_derep -> ma-song-advertising-thinking-relationships.md, xiaohongshu-operation-playbook.md, virtual-goods-business-selection.md
+## [2026-11-20] ingest | 20230905_11_derep -> execution-over-ideas.md
