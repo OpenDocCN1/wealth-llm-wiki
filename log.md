@@ -1623,3 +1623,4 @@
 ## [2026-11-19] ingest | 20230829_40_derep -> xiaohongshu-funnel-selection-method.md, xiaohongshu-operation-playbook.md
 ## [2026-11-19] ingest | 20230829_41_derep -> xiaohongshu-metaphysics-high-ticket-conversion-playbook.md, hangyi-two-year-online-monetization-retrospective.md, xiaohongshu-private-message-diversion-playbook.md
 ## [2026-11-19] ingest | 20230829_42_derep -> xiaohongshu-primary-education-virtual-materials-playbook.md
+## [2026-11-19] ingest | 20230829_43_derep -> xiaohongshu-dropshipping-contract-appeal-templates.md, shu-hao-xiaohongshu-matrix-operation.md, xiaohongshu-store-startup-full-process-feishu-archive.md
