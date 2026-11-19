@@ -1,6 +1,7 @@
 ---
 title: 赚钱思维与创业思维的本质区别：走验证闭环 vs 面对根本不确定性
-description: 龙哥 2023-08-24 核心论点沉淀：赚钱思维沿用已验证闭环路径，难度低一个量级；创业思维面对根本不确定性，大量资源耗在探路试错。普通人优先级若是先赚到钱，必须主动切换思维模式。
+description: 龙哥 2023-08-24 核心论点沉淀：赚钱思维沿用已验证闭环路径，难度低一个量级；创业思维面对根本不确定性，大量资源耗在探路试错。普通人优先级若是先赚到钱，必须主动切换思维模式。补入
+  00 后大厂产品经理 AI 创业半年失败、转而卖课变现几十万的实证案例，印证思维切换的必要性与可行性。
 category: agent-engineering
 tags:
 - 赚钱思维
@@ -11,6 +12,9 @@ tags:
 - 验证闭环
 - 不确定性
 - 思维模型切换
+- 00后创业
+- 卖课变现
+- AI商业化
 date: 2023-08-24
 updated: '2026-11-19'
 ---
@@ -29,11 +33,24 @@ updated: '2026-11-19'
 | **难度量级** | 基准线 | **至少高一个量级** |
 | **典型案例** | ChatGPT 落地商业化、国内跟进玩家 | ChatGPT 底层模型研发 |
 
+## 实证案例：00 后大厂产品经理的半年复盘
+
+> **背景**：00 后，大厂产品岗，兼职折腾 AI 创业半年。  
+> **过程**：在 AI 赛道扑腾，试图从 0 到 1 搭建产品、跑通商业模式，面对技术落地、客户获取、变现路径等根本性不确定性，耗尽精力未跑通核心闭环。  
+> **转折**：主动切换到「赚钱思维」——放下「造产品」的执念，转而沿用已验证的「卖课/知识付费」闭环，打包前半年踩坑经验、提示词工程、工具落地 SOP 为课程产品。  
+> **结果**：几个月内实现 **卖课变现几十万**，跑通「接单 → 交付 → 收款」最小成交闭环。  
+> **核心感悟**：  
+> - 创业思维下「想做成一个 AI 产品」是题可能无解；赚钱思维下「教别人怎么用 AI 落地」是题有标准答案。  
+> - 评论区有人催「抖音引流卖课实操」、前辈抛橄榄枝邀请合作，**市场为已验证路径付费，从不为未验证的探路买单**。  
+> - **「哪怕没拿到大结果，至少知道哪些路走不通，哪些路值得继续走」** —— 这是赚钱思维的复盘红利：把探路沉没成本转化为可售卖的确定性资产。
+
+> **关联页面**：[[ai-commercialization-essential-thinking]]、[[ai-course-business-scaling-case-gpt-reseller-to-offline-masterclass]]、[[action-methodology-resonance-framework]]
+
 ## 为什么绝大多数人默认是创业思维？
 
-1. **叙事更宏大**：更易传播、更契合社会对价值创造的想象
-2. **符合自我实现期待**：个人对「创造从 0 到 1」的浪漫投射
-3. **长年累月的外部灌输**：把这套思维当成唯一正确的做事方式
+1. **叙事更宏大**：更易传播、更契合社会对「价值创造」的想象  
+2. **符合自我实现期待**：个人对「创造从 0 到 1」的浪漫投射  
+3. **长年累月的外部灌输**：把这套思维当成唯一正确的做事方式  
 
 **后果**：认知看似很在线，账面上却一直很拮据 —— **认知跃迁不等于行动跃迁**，详见 [[action-methodology-resonance-framework]]。
 
@@ -44,30 +61,33 @@ updated: '2026-11-19'
 ### 切换的三个锚点动作
 
 1. **承认「题有标准答案」**：去寻找已验证闭环的案例，而非试图证明新路径可行  
-   - 参考：[[earning-capability-internalization]] 中「动机驱动 → 信息收束 → 快狠执行」三层实证
+   - 参考：[[earning-capability-internalization]] 中「动机驱动 → 信息收束 → 快狠执行」三层实证  
 2. **用「复刻」替代「开路」**：把精力花在拆解 SOP、对标复盘、最小闭环跑通上  
-   - 方法论：[[voyage-success-four-factors-framework]]「动机纯度、目标具体化、行动闭环、心态韧性」
+   - 方法论：[[voyage-success-four-factors-framework]]「动机纯度、目标具体化、行动闭环、心态韧性」  
 3. **建立「赚钱思维」的肌肉记忆**：在可承受范围内反复跑通「接单 → 交付 → 收款」最小闭环  
-   - 实操：[[ai-service-first-deal-loop]]「第一笔订单跑通最小成交闭环」
+   - 实操：[[ai-service-first-deal-loop]]「第一笔订单跑通最小成交闭环」  
+   - 进阶：[[light-start-validation-and-upstream-bet-risk]]「轻启动验证、三格精力盘、最小成交闭环」
 
 ## 评论区高赞共识补强
 
-- **田春先**：「不确定性变为大概率确定性」—— 这就是赚钱思维的本质降维打击
-- **船长**：「赚钱思维才是绝大部分普通人真正需要的」—— 匹配 [[newbie-anti-leek-mindset]]「把预期从翻身降到活下来」
-- **凡不易**：「所以有大航海，让人行动起来」—— 社群机制作为外部加速器，详见 [[longge-club-community-values-culture]]「利他即放大器」
+- **田春先**：「不确定性变为大概率确定性」—— 这就是赚钱思维的本质降维打击  
+- **船长**：「赚钱思维才是绝大部分普通人真正需要的」—— 匹配 [[newbie-anti-leek-mindset]]「把预期从翻身降到活下来」  
+- **凡不易**：「所以有大航海，让人行动起来」—— 社群机制作为外部加速器，详见 [[longge-club-community-values-culture]]「利他即放大器」  
 
 ## 关联知识页面交叉引用
 
-- [[action-methodology-resonance-framework]]：认知跃迁不等于行动跃迁、执行纪律、动作准入过滤器
-- [[earning-capability-internalization]]：赚钱能力内化三层框架、书豪/理白双锚点实证
-- [[money-mindset-three-hearts]]：赚钱心态五条核心原则、价值先行、现金流复利
-- [[money-cognition-distilled-list]]：赚钱五层级模型、概率思维层级、巴菲特毁灭性风险框架
-- [[longge-club-community-values-culture]]：龙哥盟利他文化、利他即放大器、新人成长闭环
-- [[voyage-success-four-factors-framework]]：航海复盘四要素、体制内转型自由职业实证
-- [[newbie-anti-leek-mindset]]：新手防割核心心法、基本盘建设、拒绝假装在航海
-- [[execution-over-ideas]]：行动有术、知行合一、微动作启动正反馈飞轮
-- [[ai-service-first-deal-loop]]：第一笔订单跑通最小成交闭环、00后大学生 7K 实证
-- [[light-start-validation-and-upstream-bet-risk]]：轻启动验证、三格精力盘、最小成交闭环
+- [[action-methodology-resonance-framework]]：认知跃迁不等于行动跃迁、执行纪律、动作准入过滤器  
+- [[earning-capability-internalization]]：赚钱能力内化三层框架、书豪/理白双锚点实证  
+- [[money-mindset-three-hearts]]：赚钱心态五条核心原则、价值先行、现金流复利  
+- [[money-cognition-distilled-list]]：赚钱五层级模型、概率思维层级、巴菲特毁灭性风险框架  
+- [[longge-club-community-values-culture]]：龙哥盟利他文化、利他即放大器、新人成长闭环  
+- [[voyage-success-four-factors-framework]]：航海复盘四要素、体制内转型自由职业实证  
+- [[newbie-anti-leek-mindset]]：新手防割核心心法、基本盘建设、拒绝假装在航海  
+- [[execution-over-ideas]]：行动有术、知行合一、微动作启动正反馈飞轮  
+- [[ai-service-first-deal-loop]]：第一笔订单跑通最小成交闭环、00后大学生 7K 实证  
+- [[light-start-validation-and-upstream-bet-risk]]：轻启动验证、三格精力盘、最小成交闭环  
+- [[ai-commercialization-essential-thinking]]：AI商业化核心在于解决用户问题而非纠结技术边界、00后大厂PM实证案例  
+- [[ai-course-business-scaling-case-gpt-reseller-to-offline-masterclass]]：AI课程业务从低客单起盘到精品课/私人订制的放大路径、00后大厂PM卖课变现实证  
 
 ## 结语
 
@@ -77,4 +97,4 @@ updated: '2026-11-19'
 
 ## 来源
 
-- [20230829_03_derep](../sources/20230829_03_derep.md)
+- [20230829_16_derep](../sources/20230829_16_derep.md)

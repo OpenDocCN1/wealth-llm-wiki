@@ -1596,3 +1596,4 @@
 ## [2026-11-19] ingest | 20230829_13_derep -> longge-club-community-values-culture.md, action-methodology-resonance-framework.md, hanghai-volunteer-entry-playbook.md
 ## [2026-11-19] ingest | 20230829_14_derep -> ai-5articles-yuque-pending-source-archive.md
 ## [2026-11-19] ingest | 20230829_15_derep -> xiaohongshu-ai-viral-prediction-framework.md, hanghai-volunteer-entry-playbook.md, viral-content-decomposition-method.md
+## [2026-11-19] ingest | 20230829_16_derep -> ai-commercialization-essential-thinking.md, ai-course-business-scaling-case-gpt-reseller-to-offline-masterclass.md, making-money-mindset-vs-entrepreneurship-mindset.md
