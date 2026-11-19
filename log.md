@@ -1614,3 +1614,4 @@
 ## [2026-11-19] ingest | 20230829_31_derep -> wechat-channels-video-download-tool-feishu-archive.md
 ## [2026-11-19] ingest | 20230829_32_derep -> genyuan-knowledge-payment-feishu-archive.md, private-domain-price-objection-handling-playbook.md
 ## [2026-11-19] ingest | 20230829_33_derep -> queen-number-geography-traffic-playbook.md, queen-number-traffic-main-aggregation.md
+## [2026-11-19] ingest | 20230829_34_derep -> douyin-yuque-3-articles-archive.md
