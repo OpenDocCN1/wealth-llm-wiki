@@ -12,7 +12,7 @@ tags:
 - 合集归档
 - agent-engineering
 date: 2025-01-15
-updated: '2026-11-18'
+updated: '2026-11-19'
 ---
 
 ## 概览
@@ -69,5 +69,4 @@ updated: '2026-11-18'
 
 ## 来源
 
-- [20230718_136_derep](../sources/20230718_136_derep.md)
-- [20230808_57_derep](../sources/20230808_57_derep.md)
+- [20230822_74_derep](../sources/20230822_74_derep.md)
