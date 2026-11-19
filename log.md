@@ -1530,3 +1530,4 @@
 ## [2026-11-19] ingest | 20230822_26_derep -> hook-method-private-domain-traffic-playbook.md, private-domain-course-selling-song-teacher-case.md
 ## [2026-11-19] ingest | 20230822_27_derep -> personal-knowledge-management-30-tips.md, xiaobaotong-column-launch-playbook.md
 ## [2026-11-19] ingest | 20230822_28_derep -> android-rpa-automation-feishu-archive.md, android-rpa-social-media-automation-playbook.md, web-rpa-tool-selection-and-troubleshooting.md
+## [2026-11-19] ingest | 20230822_29_derep -> web-rpa-tool-selection-and-troubleshooting.md, l2-data-driven-airdrop-farming-playbook.md
