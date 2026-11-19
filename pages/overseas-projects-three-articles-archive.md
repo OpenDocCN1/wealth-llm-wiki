@@ -17,7 +17,7 @@ tags:
 - 赚钱航海
 - agent-engineering
 date: 2025-06-15
-updated: '2026-11-18'
+updated: '2026-11-19'
 ---
 
 ## 页面定位
@@ -62,7 +62,7 @@ updated: '2026-11-18'
 本文作为系列第三篇「英文工具站教练身份、Wise推荐套利实操」的**最新实证佐证**：
 
 1. **教练身份确证**：静水流深亲自下场做站、做成标杆、再回头教学，形成「实战→方法论→教学→学员验证→教练 IP 强化」完整飞轮。
-2. **Wise 推荐套利呼应**：系列前文提及的「Wise 推荐项目每天躺赚一万英镑+」与本案「英文工具站高利润」同构——均为**海外高客单价、高合规门槛、流量变现**模型，可互为注脚。
+2. **Wise 推荐套利呼应**：系列前文提及的「Wise 推荐项目每天躺赚一万英镑+」与本案「英文工具站高利润」同构——均为**海外高客单价、高合规门槛、流量变现**模型，可互为注脚。详见 `[[wise-referral-mediabuy-arbitrage]]`。
 3. **窗口期预判兑现**：此前在星球「丝绸之路」预判同类窗口期，如今亲自跑通超大体量，印证 `[[intel-signal-72h-first-paid-archive]]`、`[[intel-signal-to-paid-validation]]` 强调的「信号捕捉→内部预警→教练亲自做大体量」商业闭环。
 
 ### 四、 评论区情报副产出
@@ -82,6 +82,7 @@ updated: '2026-11-18'
 - `[[indie-tool-mvp-passive-income-loop]]` — 微软 TTS Chrome 插件被动收入教科书案例，**本案为「站点形态」的同构实证**：单人/小团队、依附平台缺口、SEO/Chrome 商店分发、高利润率。
 - `[[browser-extension-zero-to-one-ai-assisted]]` — 浏览器扩展 AI 辅助零基础入门，**教练端可作「非技术背景学员」首期教学项目**。
 - `[[open-source-derivative-tool-site]]` — 开源二创衍生工具站冷启动，**教练端可作「零代码/低代码快速出成果」演示项目**。
+- `[[english-tool-site-mobile-ads-voyage-archive]]` — 既有「英文工具站海外航海实战验证」情报源页，本案为最新强实证补充。
 
 ### 联盟营销/推荐套利变现体系（Wise 套利同构参照）
 
@@ -89,6 +90,7 @@ updated: '2026-11-18'
 - `[[overseas-blog-affiliate-ai-content-production]]` — 海外 Affiliate 独立博客英文评测生产骨架，**本案工具站内容生产/落地页可迁移此 SOP**。
 - `[[ai-site-cluster-cps-partnership]]` — AI 站群 CPS 合作口径（100 站、日 UV 1 万、100 精准粉），**本案单站流量规模可反向校准此指标**。
 - `[[compliant-substitute-and-brand-halo-playbook]]` — 合规平替/空壳品牌/材质套利四层方法论，**本案工具站品牌化/合规包装层可套用**。
+- `[[wise-referral-mediabuy-arbitrage]]` — Wise 推荐套利实操细节，与本案同属系列第三篇核心内容。
 
 ### 跨境电商/选品/店群体系（二十年亲历素材库预映射）
 
@@ -139,3 +141,4 @@ updated: '2026-11-18'
 - 评论区：静水流深确认 toolfy.ai、龙哥回复、学员互动等
 - 系列上下文：《海外项目》连载之一、二、《海外项目》系列主题合集
 - [20230815_04_derep](../sources/20230815_04_derep.md)
+- [20230822_75_derep](../sources/20230822_75_derep.md)
