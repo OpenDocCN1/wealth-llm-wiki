@@ -1583,3 +1583,4 @@
 ## [2026-11-19] ingest | 20230829_00_derep -> longge-weekly-report-archive.md
 ## [2026-11-19] ingest | 20230829_01_derep -> longge-weekly-report-archive.md
 ## [2026-11-19] ingest | 20230829_02_derep -> money-cognition-7articles-yuque-pending-source-archive.md
+## [2026-11-19] ingest | 20230829_03_derep -> making-money-mindset-vs-entrepreneurship-mindset.md, longge-club-community-values-culture.md
