@@ -1518,3 +1518,4 @@
 ## [2026-11-19] ingest | 20230822_14_derep -> video-account-natural-flow-ecommerce-complete-playbook.md, voyage-success-four-factors-framework.md, longge-club-community-values-culture.md
 ## [2026-11-19] ingest | 20230822_15_derep -> corporate-to-freelance-transition-playbook.md, xianyu-secondhand-book-laoqu-zero-to-one-feishu-archive.md, voyage-success-four-factors-framework.md
 ## [2026-11-19] ingest | 20230822_16_derep -> personal-strengths-mining-voyage-playbook.md
+## [2026-11-19] ingest | 20230822_17_derep -> business-dark-side-and-integrity-line.md, ruin-risk-management-playbook.md, business-fraud-case-study-lessons.md
