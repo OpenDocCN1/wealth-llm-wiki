@@ -1629,3 +1629,4 @@
 ## [2026-11-19] ingest | 20230829_46_derep -> overseas-tool-site-building-playbook.md
 ## [2026-11-19] ingest | 20230829_47_derep -> tiktok-mid-video-fund-playbook.md
 ## [2026-11-19] ingest | 20230829_48_derep -> personal-strengths-mining-voyage-playbook.md
+## [2026-11-20] ingest | 20230829_49_derep -> publishing-industry-traffic-shift-observations.md, book-publishing-strategic-asset-playbook.md, book-social-commerce-marketing-playbook.md
