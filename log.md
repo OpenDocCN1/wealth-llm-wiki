@@ -1591,3 +1591,4 @@
 ## [2026-11-19] ingest | 20230829_08_derep -> startup-capital-allocation-discipline.md
 ## [2026-11-19] ingest | 20230829_09_derep -> self-media-monetization-eight-models.md, content-creation-strategic-framework.md, light-asset-entrepreneurship-principles.md
 ## [2026-11-19] ingest | 20230829_10_derep -> money-mindset-3articles-yuque-pending-source-archive.md
+## [2026-11-19] ingest | 20230829_11_derep -> knowledge-organization-frameworks.md, beginner-to-mentor-growth-loop.md
