@@ -1568,3 +1568,4 @@
 ## [2026-11-19] ingest | 20230822_64_derep -> human-skeleton-ai-flesh-coauthoring-methodology.md
 ## [2026-11-19] ingest | 20230822_65_derep -> carrot-problem-cognitive-filter.md
 ## [2026-11-19] ingest | 20230822_66_derep -> mens-emotional-suppression-and-safe-spaces.md
+## [2026-11-19] ingest | 20230822_67_derep -> ai-book-speed-reading-screening-playbook.md
