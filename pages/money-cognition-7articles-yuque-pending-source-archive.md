@@ -13,7 +13,7 @@ tags:
 - for_lazy
 - 合集归档
 date: 2025-08-18
-updated: '2026-11-19'
+updated: '2026-11-20'
 ---
 
 ## 概览
@@ -23,6 +23,7 @@ updated: '2026-11-19'
 - **合集标题**：【赚钱认知】7 篇
 - **所在空间**：语雀 `for_lazy` 收藏夹
 - **聚合入口**：https://www.yuque.com/for_lazy/thfiu8/fqz8lgix5hcfme2r
+- **备用入口**（来自归档文章）：https://www.yuque.com/for_lazy/thfiu8/sfyps3x0ob6zldfv
 - **内容性质**：认知类合集，非实操 SOP，侧重思维模型与底层逻辑
 - **当前状态**：⏳ **待补读** —— 原文 7 篇标题、核心观点、方法论细节均未展开，需在语雀客户端内逐篇阅读后，再拆解入 [[money-cognition-distilled-list]]、[[money-cognition-ten-principles-framework]] 等结构化知识页面。
 
@@ -78,7 +79,9 @@ updated: '2026-11-19'
 - 本页为**情报源占位页**，不虚构原文内容，严格遵守「空壳占位、待补读再拆解」纪律。
 - 若链接失效，请在评论区反馈或通过 `for_lazy` 空间内站搜索「赚钱认知」定位最新入口。
 - 后续若发现该合集与既有 4/8/12 篇版本存在包含关系或重复，请在版本谱系表中备注去重判定结果。
+- **注意**：归档文章中提供了另一入口 `sfyps3x0ob6zldfv`，疑为同一合集的不同版本或历史快照，补读时请以最新可访问版本为准。
 
 ## 来源
 
 - [20230829_02_derep](../sources/20230829_02_derep.md)
+- [20230905_01_derep](../sources/20230905_01_derep.md)
