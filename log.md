@@ -1582,3 +1582,4 @@
 ## [2026-11-19] ingest | 20230822_78_derep -> wechat-channels-commerce-efficiency-playbook.md, video-account-short-video-ad-300k-case.md, video-account-short-video-ad-feishu-archive.md
 ## [2026-11-19] ingest | 20230829_00_derep -> longge-weekly-report-archive.md
 ## [2026-11-19] ingest | 20230829_01_derep -> longge-weekly-report-archive.md
+## [2026-11-19] ingest | 20230829_02_derep -> money-cognition-7articles-yuque-pending-source-archive.md
