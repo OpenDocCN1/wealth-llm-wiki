@@ -1552,3 +1552,4 @@
 ## [2026-11-19] ingest | 20230822_48_derep -> xiaohongshu-operation-playbook.md, ai-commercial-applications-practical-assessment.md, xiaohongshu-ai-drawing-linmumai-80k-feishu-archive.md
 ## [2026-11-19] ingest | 20230822_49_derep -> trading-education-xiaohongshu-high-ticket-case.md
 ## [2026-11-19] ingest | 20230822_50_derep -> other-yuque-seventh-pending-source-archive.md
+## [2026-11-19] ingest | 20230822_51_derep -> qixi-flower-street-vending-playbook.md
