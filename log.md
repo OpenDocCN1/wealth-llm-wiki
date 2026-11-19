@@ -1574,3 +1574,4 @@
 ## [2026-11-19] ingest | 20230822_70_derep -> longge-heygen-movio-arr-case-archive.md, heygen-movio-7month-1m-arr-playbook.md
 ## [2026-11-19] ingest | 20230822_71_derep -> software-extensibility-philosophy.md
 ## [2026-11-19] ingest | 20230822_72_derep -> wechat-official-account-11th-anniversary-public-traffic-open.md
+## [2026-11-19] ingest | 20230822_73_derep -> longge-buffett-1998-habits-speech-yuque-archive.md, action-methodology-resonance-framework.md
