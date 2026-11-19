@@ -1558,3 +1558,4 @@
 ## [2026-11-19] ingest | 20230822_54_derep -> ruanqingfeng-homestay-hotel-5year-case-feishu-archive.md
 ## [2026-11-19] ingest | 20230822_55_derep -> high-net-worth-client-sales-diagnosis.md, hni-three-segment-sales-playbook.md, private-domain-high-ticket-conversion-sop.md
 ## [2026-11-19] ingest | 20230822_56_derep -> seo-foundational-mindset-methodology.md
+## [2026-11-19] ingest | 20230822_57_derep -> simon-hoiberg-5-saas-directions-solo-founder.md
