@@ -1585,3 +1585,4 @@
 ## [2026-11-19] ingest | 20230829_02_derep -> money-cognition-7articles-yuque-pending-source-archive.md
 ## [2026-11-19] ingest | 20230829_03_derep -> making-money-mindset-vs-entrepreneurship-mindset.md, longge-club-community-values-culture.md
 ## [2026-11-19] ingest | 20230829_04_derep -> data-coordinate-reframing-methodology.md, indie-tool-mvp-passive-income-loop.md
+## [2026-11-19] ingest | 20230829_05_derep -> ma-song-advertising-thinking-relationships.md, personal-ip-trust-monetization-principles.md
