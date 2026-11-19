@@ -1542,3 +1542,4 @@
 ## [2026-11-19] ingest | 20230822_38_derep -> book-yuque-pending-source-archive.md
 ## [2026-11-19] ingest | 20230822_39_derep -> xiaohongshu-matrix-amoeba-team-model.md, xiaohongshu-operation-playbook.md, xiaohongshu-high-ticket-designer-clothing-matrix.md
 ## [2026-11-19] ingest | 20230822_40_derep -> xiaohongshu-32w-knowledge-account-momanshi-feishu-archive.md, xiaohongshu-meiqiangcan-personal-branding-playbook.md, xiaohongshu-viral-opinion-content-formula.md
+## [2026-11-19] ingest | 20230822_41_derep -> xiaohongshu-viral-content-production-system.md, xiaohongshu-operation-playbook.md
