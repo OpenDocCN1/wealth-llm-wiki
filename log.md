@@ -1620,3 +1620,4 @@
 ## [2026-11-19] ingest | 20230829_37_derep -> chuchuan-2023-h1-local-life-review-feishu-archive.md, douyin-local-service-storefront-playbook.md
 ## [2026-11-19] ingest | 20230829_38_derep -> xiaohongshu-yuque-6-articles-archive.md
 ## [2026-11-19] ingest | 20230829_39_derep -> xiaohongshu-visualizable-note-material-playbook.md, xiaohongshu-graphic-cover-design-playbook.md, xiaohongshu-reference-material-viral-playbook.md
+## [2026-11-19] ingest | 20230829_40_derep -> xiaohongshu-funnel-selection-method.md, xiaohongshu-operation-playbook.md
