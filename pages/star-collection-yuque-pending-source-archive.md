@@ -18,7 +18,7 @@ updated: '2026-11-19'
 
 本页登记语雀 `for_lazy` 空间下的**「星主的收藏夹」**合集外链，该合集汇总 15 篇精选文章，作为一键收藏的聚合入口。原文未展开单篇标题与方法论细节，属**空壳占位类归档**，需后续进入语雀客户端逐篇补读并拆解入主题页。
 
-最新补入：2023-07-18 归档文章提供的备用入口链接，以及 2023-08-08 归档文章提供的第三版入口链接，与既有入口并列记录，便于去重校验与补读溯源。
+最新补入：2023-07-18 归档文章提供的备用入口链接，2023-08-08 归档文章提供的第三版入口链接，以及 2023-08-15 归档文章提供的第四版入口链接，与既有入口并列记录，便于去重校验与补读溯源。
 
 ## 情报源基本信息
 
@@ -30,6 +30,7 @@ updated: '2026-11-19'
 | **主聚合入口** | https://www.yuque.com/for_lazy/thfiu8/ugkv7k3porhomwl2 |
 | **备用入口（2023-07-18 归档）** | https://www.yuque.com/for_lazy/thfiu8/bqmqkhsedx1gr9h2 |
 | **备用入口（2023-08-08 归档）** | https://www.yuque.com/for_lazy/thfiu8/dh1gwcinsdxqi7iv |
+| **备用入口（2023-08-15 归档）** | https://www.yuque.com/for_lazy/thfiu8/ehx47cybz1n0cvlh |
 | **文章数量** | 15 篇 |
 | **归档状态** | 待补读（单篇标题、正文、方法论均未展开） |
 | **标签** | `情报源登记` `待补读` `外链入口` `语雀` `for_lazy` `合集归档` `星主的收藏夹` |
@@ -41,8 +42,9 @@ updated: '2026-11-19'
 | 主入口（既有） | https://www.yuque.com/for_lazy/thfiu8/ugkv7k3porhomwl2 | 2025-01-15 登记 | 长期固化的聚合入口 |
 | 备用入口（2023-07-18 归档） | https://www.yuque.com/for_lazy/thfiu8/bqmqkhsedx1gr9h2 | 2023-07-18 归档文章 | 来源文件 `20230718_068_derep.md`，标题仅含「【星主的收藏夹】15 篇」与链接，无正文内容 |
 | 备用入口（2023-08-08 归档） | https://www.yuque.com/for_lazy/thfiu8/dh1gwcinsdxqi7iv | 2023-08-08 归档文章 | 来源文件 `20230808_68_derep.md`，正文含推荐语与入口链接 |
+| 备用入口（2023-08-15 归档） | https://www.yuque.com/for_lazy/thfiu8/ehx47cybz1n0cvlh | 2023-08-15 归档文章 | 来源文件 `20230815_51_derep.md`，正文含推荐语「这份清单既有干货框架，也有偏个人的思考记录...」与入口链接 |
 
-> **去重判定**：三入口域名、空间、知识库标识均一致，仅文档 ID 不同（`ugkv7k3porhomwl2` vs `bqmqkhsedx1gr9h2` vs `dh1gwcinsdxqi7iv`），疑为同一合集的不同版本或分享快照。补读时以任一入口进入即可，建议优先尝试主入口。
+> **去重判定**：四入口域名、空间、知识库标识均一致，仅文档 ID 不同（`ugkv7k3porhomwl2` vs `bqmqkhsedx1gr9h2` vs `dh1gwcinsdxqi7iv` vs `ehx47cybz1n0cvlh`），疑为同一合集的不同版本或分享快照。补读时以任一入口进入即可，建议优先尝试主入口。
 
 ## 待补读事项清单
 
@@ -88,3 +90,4 @@ updated: '2026-11-19'
 - [20230808_68_derep](../sources/20230808_68_derep.md)
 - [20230718_068_derep](../sources/20230718_068_derep.md)
 - [20230815_51_derep](../sources/20230815_51_derep.md)
+- [20230822_58_derep](../sources/20230822_58_derep.md)
