@@ -1546,3 +1546,4 @@
 ## [2026-11-19] ingest | 20230822_42_derep -> qianhuan-xiaohongshu-traffic-diversion-feishu-archive.md
 ## [2026-11-19] ingest | 20230822_43_derep -> xiaohongshu-mcn-matrix-ad-monetization-playbook.md
 ## [2026-11-19] ingest | 20230822_44_derep -> xiaohongshu-operation-playbook.md, xiaohongshu-monetization-pitfalls.md, xiaohongshu-ai-buddhist-metaphysics-case.md
+## [2026-11-19] ingest | 20230822_45_derep -> xiaohongshu-primary-education-virtual-materials-playbook.md
