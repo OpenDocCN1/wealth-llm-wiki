@@ -1538,3 +1538,4 @@
 ## [2026-11-19] ingest | 20230822_34_derep -> group-sale-launch-playbook.md, corporate-to-freelance-transition-playbook.md, knowledge-payment-zhilan-bottom-logic.md
 ## [2026-11-19] ingest | 20230822_35_derep -> video-account-jintang-violent-coldstart-feishu-archive.md
 ## [2026-11-19] ingest | 20230822_36_derep -> wechat-paid-article-monetization-playbook.md, wechat-article-title-traffic-and-lead-magnet.md, wechat-official-account-voyage-playbook.md
+## [2026-11-19] ingest | 20230822_37_derep -> corporate-employee-parttime-selfmedia-100k-case.md, friends-circle-auto-conversion-system.md, health-product-private-domain-light-ops-playbook.md
