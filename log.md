@@ -1526,3 +1526,4 @@
 ## [2026-11-19] ingest | 20230822_22_derep -> growth-anxiety-to-value-creation.md
 ## [2026-11-19] ingest | 20230822_23_derep -> money-skills-yuque-pending-source-archive.md
 ## [2026-11-19] ingest | 20230822_24_derep -> serious-illness-medical-seeking-guide.md
+## [2026-11-19] ingest | 20230822_25_derep -> genyuan-knowledge-payment-feishu-archive.md, paid-consulting-monetization-framework.md
