@@ -1603,3 +1603,4 @@
 ## [2026-11-19] ingest | 20230829_20_derep -> money-skills-yuque-pending-source-archive.md
 ## [2026-11-19] ingest | 20230829_21_derep -> personal-knowledge-management-30-tips.md
 ## [2026-11-19] ingest | 20230829_22_derep -> short-video-recut-dedup-playbook.md
+## [2026-11-19] ingest | 20230829_23_derep -> github-copilot-practical-playbook.md, github-copilot-feishu-archive.md
