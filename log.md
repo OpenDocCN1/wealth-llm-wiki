@@ -1605,3 +1605,4 @@
 ## [2026-11-19] ingest | 20230829_22_derep -> short-video-recut-dedup-playbook.md
 ## [2026-11-19] ingest | 20230829_23_derep -> github-copilot-practical-playbook.md, github-copilot-feishu-archive.md
 ## [2026-11-19] ingest | 20230829_24_derep -> ct8-crazytalk-quote-video-playbook.md
+## [2026-11-19] ingest | 20230829_25_derep -> digital-file-classification-system.md
