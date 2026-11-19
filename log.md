@@ -1551,3 +1551,4 @@
 ## [2026-11-19] ingest | 20230822_47_derep -> xiaofei-xiaohongshu-no-inventory-crackdown-pivot-feishu-archive.md, xiaohongshu-ecommerce-strategic-reflections.md, platform-policy-cycle-store-group-risk.md
 ## [2026-11-19] ingest | 20230822_48_derep -> xiaohongshu-operation-playbook.md, ai-commercial-applications-practical-assessment.md, xiaohongshu-ai-drawing-linmumai-80k-feishu-archive.md
 ## [2026-11-19] ingest | 20230822_49_derep -> trading-education-xiaohongshu-high-ticket-case.md
+## [2026-11-19] ingest | 20230822_50_derep -> other-yuque-seventh-pending-source-archive.md
