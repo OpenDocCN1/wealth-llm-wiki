@@ -1566,3 +1566,4 @@
 ## [2026-11-19] ingest | 20230822_62_derep -> daily-writing-compounding-system.md, writer-sustainable-system-topic-material-formula.md, content-sharing-self-doubt-overcoming.md
 ## [2026-11-19] ingest | 20230822_63_derep -> specialist-generalist-career-framework.md, career-progression-four-layers.md, capability-amplifier-three-gears.md
 ## [2026-11-19] ingest | 20230822_64_derep -> human-skeleton-ai-flesh-coauthoring-methodology.md
+## [2026-11-19] ingest | 20230822_65_derep -> carrot-problem-cognitive-filter.md
