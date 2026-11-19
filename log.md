@@ -1553,3 +1553,4 @@
 ## [2026-11-19] ingest | 20230822_49_derep -> trading-education-xiaohongshu-high-ticket-case.md
 ## [2026-11-19] ingest | 20230822_50_derep -> other-yuque-seventh-pending-source-archive.md
 ## [2026-11-19] ingest | 20230822_51_derep -> qixi-flower-street-vending-playbook.md
+## [2026-11-19] ingest | 20230822_52_derep -> douyin-monetization-models-map.md, douyin-live-clip-authorization-ecommerce-playbook.md, douyin-ecommerce-traffic-playbook.md
