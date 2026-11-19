@@ -1593,3 +1593,4 @@
 ## [2026-11-19] ingest | 20230829_10_derep -> money-mindset-3articles-yuque-pending-source-archive.md
 ## [2026-11-19] ingest | 20230829_11_derep -> knowledge-organization-frameworks.md, beginner-to-mentor-growth-loop.md
 ## [2026-11-19] ingest | 20230829_12_derep -> business-dark-side-and-integrity-line.md, business-decision-emotional-discipline.md
+## [2026-11-19] ingest | 20230829_13_derep -> longge-club-community-values-culture.md, action-methodology-resonance-framework.md, hanghai-volunteer-entry-playbook.md
