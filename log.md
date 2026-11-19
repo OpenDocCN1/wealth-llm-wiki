@@ -1608,3 +1608,4 @@
 ## [2026-11-19] ingest | 20230829_25_derep -> digital-file-classification-system.md
 ## [2026-11-19] ingest | 20230829_26_derep -> time-management-principles-and-practice.md
 ## [2026-11-19] ingest | 20230829_27_derep -> writer-sustainable-system-topic-material-formula.md, content-creation-hook-and-holdback.md
+## [2026-11-19] ingest | 20230829_28_derep -> ai-avatar-customization-monetization-playbook.md, yuntian-scarf-beauty-rapid-start-feishu-archive.md
