@@ -103,5 +103,4 @@ updated: '2026-11-19'
 
 ## 来源
 
-- [20230627_099_derep](../sources/20230627_099_derep.md)
-- [20230815_29_derep](../sources/20230815_29_derep.md)
+- [20230829_29_derep](../sources/20230829_29_derep.md)
