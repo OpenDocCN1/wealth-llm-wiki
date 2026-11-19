@@ -1533,3 +1533,4 @@
 ## [2026-11-19] ingest | 20230822_29_derep -> web-rpa-tool-selection-and-troubleshooting.md, l2-data-driven-airdrop-farming-playbook.md
 ## [2026-11-19] ingest | 20230822_30_derep -> (无沉淀)
 ## [2026-11-19] ingest | 20230822_31_derep -> chatgpt-wechat-emotional-two-prompt-system.md, chatgpt-wechat-emotional-viral-writing-six-steps.md
+## [2026-11-19] ingest | 20230822_32_derep -> ai-commercialization-essential-thinking.md
