@@ -1527,3 +1527,4 @@
 ## [2026-11-19] ingest | 20230822_23_derep -> money-skills-yuque-pending-source-archive.md
 ## [2026-11-19] ingest | 20230822_24_derep -> serious-illness-medical-seeking-guide.md
 ## [2026-11-19] ingest | 20230822_25_derep -> genyuan-knowledge-payment-feishu-archive.md, paid-consulting-monetization-framework.md
+## [2026-11-19] ingest | 20230822_26_derep -> hook-method-private-domain-traffic-playbook.md, private-domain-course-selling-song-teacher-case.md
