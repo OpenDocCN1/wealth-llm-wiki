@@ -1544,3 +1544,4 @@
 ## [2026-11-19] ingest | 20230822_40_derep -> xiaohongshu-32w-knowledge-account-momanshi-feishu-archive.md, xiaohongshu-meiqiangcan-personal-branding-playbook.md, xiaohongshu-viral-opinion-content-formula.md
 ## [2026-11-19] ingest | 20230822_41_derep -> xiaohongshu-viral-content-production-system.md, xiaohongshu-operation-playbook.md
 ## [2026-11-19] ingest | 20230822_42_derep -> qianhuan-xiaohongshu-traffic-diversion-feishu-archive.md
+## [2026-11-19] ingest | 20230822_43_derep -> xiaohongshu-mcn-matrix-ad-monetization-playbook.md
