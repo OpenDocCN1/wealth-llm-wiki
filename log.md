@@ -1747,3 +1747,4 @@
 ## [2026-11-21] ingest | 20230912_11_derep -> daily-writing-compounding-system.md
 ## [2026-11-21] ingest | 20230912_12_derep -> money-mindset-four-part-reflection.md
 ## [2026-11-21] ingest | 20230912_13_derep -> queen-number-follower-growth-playbook.md, wechat-official-account-traffic-playbook.md, daily-writing-compounding-system.md
+## [2026-11-21] ingest | 20230912_14_derep -> newbie-anti-leek-mindset.md, longge-club-community-values-culture.md, paid-community-entry-and-circle-strategy.md
