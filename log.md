@@ -1764,3 +1764,4 @@
 ## [2026-11-21] ingest | 20230912_28_derep -> gpt-35-fine-tuning-vertical-playbook.md, wind-vane-signal-processing-playbook.md
 ## [2026-11-21] ingest | 20230912_29_derep -> chatgpt-token-generation-mechanism.md
 ## [2026-11-21] ingest | 20230912_30_derep -> chinese-llm-competitive-landscape.md, ai-commercialization-essential-thinking.md, ai-enterprise-training-business-loop.md
+## [2026-11-21] ingest | 20230912_31_derep -> video-account-yuque-6-articles-archive.md
