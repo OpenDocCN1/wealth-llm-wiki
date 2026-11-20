@@ -1705,3 +1705,4 @@
 ## [2026-11-20] ingest | 20230905_54_derep -> indie-tool-mvp-passive-income-loop.md, intel-signal-to-paid-validation.md, mrr-intelligence-productization-playbook.md
 ## [2026-11-20] ingest | 20230905_55_derep -> amazon-seller-to-offsite-service-pivot.md, amazon-offsite-promotion-playbook.md, amazon-offsite-channel-taxonomy.md
 ## [2026-11-20] ingest | 20230905_56_derep -> cross-border-service-automation-playbook.md, amazon-seller-to-offsite-service-pivot.md, overseas-tool-site-building-playbook.md
+## [2026-11-20] ingest | 20230905_57_derep -> amazon-account-security-fundamentals.md
