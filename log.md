@@ -1692,3 +1692,4 @@
 ## [2026-11-20] ingest | 20230905_41_derep -> (无沉淀)
 ## [2026-11-20] ingest | 20230905_42_derep -> xiaohongshu-xinghai-lidi-advanced-store-group-feishu-archive.md, xiaohongshu-advanced-compliant-store-group-playbook.md, xiaohongshu-operation-playbook.md
 ## [2026-11-20] ingest | 20230905_43_derep -> xiaofei-xiaohongshu-traffic-selftest-feishu-archive.md
+## [2026-11-20] ingest | 20230905_44_derep -> xiaohongshu-operation-playbook.md, xiaohongshu-account-weight-cultivation.md
