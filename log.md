@@ -1691,3 +1691,4 @@
 ## [2026-11-20] ingest | 20230905_40_derep -> earning-capability-internalization.md, private-domain-flash-group-live-conversion-playbook.md, community-operations-long-term-playbook.md
 ## [2026-11-20] ingest | 20230905_41_derep -> (无沉淀)
 ## [2026-11-20] ingest | 20230905_42_derep -> xiaohongshu-xinghai-lidi-advanced-store-group-feishu-archive.md, xiaohongshu-advanced-compliant-store-group-playbook.md, xiaohongshu-operation-playbook.md
+## [2026-11-20] ingest | 20230905_43_derep -> xiaofei-xiaohongshu-traffic-selftest-feishu-archive.md
