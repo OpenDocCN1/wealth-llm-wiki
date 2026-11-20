@@ -1,8 +1,8 @@
 ---
 title: Stable Diffusion 变现导向入门指南：从「六脉神剑」全景认知到 img2img + ControlNet 最小闭环跑通工具服务变现
 description: 面向新手的 Stable Diffusion 极简入门页，先以「六脉神剑」六大核心维度建立全景方位感，再聚焦「工具服务变现」选型心法与「图生图
-  + ControlNet」核心最小闭环，以降低随机出图与账号依赖的认知负担，快速跑通从出图到交付的变现路径。新增隐藏光影图、隐形文字引流图作为 ControlNet
-  亮度模型的两大实战微项目，强化『工具服务变现』选型心法与『图生图+ControlNet』最小闭环的可复用性。
+  + ControlNet」核心最小闭环，以降低随机出图与账号依赖的认知负担，快速跑通从出图到交付的变现路径。新增隐藏光影图、隐形文字引流图、塔罗牌美女抽卡多LoRA融合作为
+  ControlNet 亮度模型的三大实战微项目，强化『工具服务变现』选型心法与『图生图+ControlNet』最小闭环的可复用性与实证权重。
 category: agent-engineering
 tags:
 - Stable Diffusion
@@ -18,23 +18,26 @@ tags:
 - 艺术二维码
 - 隐藏光影图
 - 隐形文字引流图
+- 塔罗牌美女抽卡
+- 多LoRA融合
 - ControlNet亮度模型
 - qrcode_monster
 - brightness
 - 侠狼
+- 林书
 date: 2026-03-05
-updated: '2026-11-17'
+updated: '2026-11-20'
 ---
 
 ## 概述
 
-本页沉淀自 2023-06-28 大刘在龙哥盟航海分享的《SD 工具的实操方法和案例应用分享》、2023 年侠狼分享的《别再被 AI 绘画教程劝退了！低成本快速上手 Stable Diffusion，隐藏光影图轻松做》、2023-07-17 玉米分享的《【技术图文教学】新手零基础用 SD 做📕抖音引流隐文图》，以及 Chris LEN 2023-07-20 整理的《穿透 Stable Diffusion 的六大核心，新手入门捷径》（「六脉神剑」全景认知框架），定位为**新手从零跑通变现路径的极简入口**。
+本页沉淀自 2023-06-28 大刘在龙哥盟航海分享的《SD 工具的实操方法和案例应用分享》、2023 年侠狼分享的《别再被 AI 绘画教程劝退了！低成本快速上手 Stable Diffusion，隐藏光影图轻松做》、2023-07-17 玉米分享的《【技术图文教学】新手零基础用 SD 做📕抖音引流隐文图》、2023-08-31 林书分享的《新手30小时上手Stable Diffusion：从零到塔罗牌美女抽卡的实战复盘》（**30小时实战多LoRA融合塔罗牌美女抽卡完整入门复盘**），以及 Chris LEN 2023-07-20 整理的《穿透 Stable Diffusion 的六大核心，新手入门捷径》（「六脉神剑」全景认知框架），定位为**新手从零跑通变现路径的极简入口**。
 
 不同于面面俱到的百科式教程，本页分两层设计：
 1. **前置导航——「六脉神剑」全景认知框架**：先建立方位感，搞清环境、参数、模组、脚本、插件/扩展、提示词六大核心维度各自负责什么、怎么相互配合，避免陷入细节迷宫。
 2. **核心主线——最小可行闭环**：只保留两条核心主线：
    - **工具服务变现选型心法**：工具无贵贱，能用顺手且服务变现的才是好工具；先想清楚变现路径，技术只是出图手段。
-   - **图生图 + ControlNet 最小闭环**：所有演示案例（帆布袋实物、头像壁纸、四维彩超风格、历史人物还原、**艺术二维码**、**隐藏光影图**、**隐形文字引流图**）本质上都是同一套 `img2img + ControlNet` 参数组合的微调复用。
+   - **图生图 + ControlNet 最小闭环**：所有演示案例（帆布袋实物、头像壁纸、四维彩超风格、历史人物还原、**艺术二维码**、**隐藏光影图**、**隐形文字引流图**、**塔罗牌美女抽卡多LoRA融合**）本质上都是同一套 `img2img + ControlNet` 参数组合的微调复用。
 
 配合既有页面 [[stable-diffusion-architecture-overview]]（架构总览页）、[[stable-diffusion-advanced-practical-guide]]（进阶商业化能力图谱）、[[stable-diffusion-lora-finetuning-playbook]]（LoRA 炼丹与真人模特定制）、[[artistic-qr-code-sd-controlnet-workflow]]（艺术二维码 SOP）、[[stable-diffusion-colab-batch]]（Colab 云端批量部署）形成「全景认知→入门→进阶→定制→场景化→云端批量」完整学习链路。
 
@@ -50,7 +53,7 @@ Stable Diffusion 的整体架构可以拆解成 6 个关键维度，姑且称之
 |------|----------|------------|---------------------|
 | **1️⃣ 环境** | 硬件（显存/内存/硬盘）+ 软件（Python/Git/梯子/整合包） | 本地部署 vs Colab/云端 vs 网吧突击；显存≥4G 还是 0 显存 | 本页「环境就绪」阶段、[[stable-diffusion-colab-batch]]、[[artistic-qr-code-sd-controlnet-workflow#零基础网吧突击实证]] |
 | **2️⃣ 参数** | 采样器、步数、CFG、重绘幅度、分辨率、高清修复等 | 哪些参数必须懂、哪些用默认、如何组合成可复用预设 | 本页「关键参数速查表」、[[stable-diffusion-advanced-practical-guide#参数与采样器]] |
-| **3️⃣ 模组** | Checkpoint、LoRA、Embedding、Hypernetwork、VAE 五大类模型的下载、存放、组合调用 | 大模型决定画风底色、LoRA 做微调、Embedding 修细节；怎么建个人模型库 | 本页「商用模型库与爆款风格参数表」、[[stable-diffusion-lora-finetuning-playbook]] |
+| **3️⃣ 模组** | Checkpoint、LoRA、Embedding、Hypernetwork、VAE 五大类模型的下载、存放、组合调用 | 大模型决定画风底色、LoRA 做微调、Embedding 修细节；怎么建个人模型库 | 本页「商用模型库与爆款风格参数表」、[[stable-diffusion-lora-finetuning-playbook]]、**本页「塔罗牌美女抽卡多LoRA融合实证」** |
 | **4️⃣ 脚本** | 给生成结果「附魔」的按指令办事员：X/Y/Z 图表、连环漫画、Prompt Matrix 等 | 哪些脚本是变现必备、怎么把脚本固化进 SOP | [[stable-diffusion-advanced-practical-guide#脚本与自动化]] |
 | **5️⃣ 插件/扩展** | 给 SD 系统「附魔」：ControlNet、ADetailer、Regional Prompter、Ultimate SD Upscale 等 | **ControlNet 是变现核心插件**，其余按需装；怎么管理版本与冲突 | 本页「ControlNet 预处理器选择速查」、[[stable-diffusion-advanced-practical-guide#ControlNet-15-模型全测评]] |
 | **6️⃣ 提示词** | 正向/反向提示词、权重语法、风格词汇、通配符、提示词模板库 | 怎么写、怎么管、怎么从成品图反推（反查） | [[ai-art-prompt-reverse-engineering]]、[[ai-art-inspiration-tool-directory]] |
@@ -72,7 +75,7 @@ graph TD
 
 > **新手阅读建议**：
 > 1. 先通读本表建立「六脉神剑」心智地图，知晓每个维度在流水线中的位置。
-> 2. 带着地图跳转到下方「最小可行闭环」与三大微项目，**只关注闭环里真正用到的那几个维度**（环境→模组→插件/ControlNet→参数→提示词），其余维度「用到再查」。
+> 2. 带着地图跳转到下方「最小可行闭环」与四大微项目，**只关注闭环里真正用到的那几个维度**（环境→模组→插件/ControlNet→参数→提示词），其余维度「用到再查」。
 > 3. 等跑通第一笔变现后，再按需补齐脚本自动化、模型库管理、提示词反查等进阶技能。
 
 ---
@@ -89,14 +92,14 @@ graph TD
 | **可控性** | 有限（参数少） | 满（ControlNet/LoRA/脚本） | 视封装程度而定 |
 | **账号依赖** | 强（付费/共享号风控） | 无（本地/自有服务器） | 弱（Colab 封号风险） |
 | **批量/自动化** | 弱 | 强（API/脚本/工作流） | 中（Colab 多实例并行） |
-| **适合变现场景** | 快速出概念图、风格探索 | 定制服务、电商主图、批量交付、需精确控制的商单、**艺术二维码**、**隐藏光影图**、**隐形文字引流图** | 零门槛测试、小批量引流素材、无 GPU 设备用户 |
+| **适合变现场景** | 快速出概念图、风格探索 | 定制服务、电商主图、批量交付、需精确控制的商单、**艺术二维码**、**隐藏光影图**、**隐形文字引流图**、**塔罗牌美女抽卡多LoRA融合** | 零门槛测试、小批量引流素材、无 GPU 设备用户 |
 
 ### 新手选型建议
 
-- **有显卡、想做定制服务/电商主图/批量交付/艺术二维码/隐藏光影图/隐形文字引流图** → 直接本地部署 SD WebUI（参考 [[stable-diffusion-advanced-practical-guide#本地部署与整合包]]）
+- **有显卡、想做定制服务/电商主图/批量交付/艺术二维码/隐藏光影图/隐形文字引流图/塔罗牌多LoRA融合** → 直接本地部署 SD WebUI（参考 [[stable-diffusion-advanced-practical-guide#本地部署与整合包]]）
 - **无显卡、想先跑通流程验证需求** → 用 Colab/云端部署（参考 [[stable-diffusion-colab-batch]]），但注意账号隔离风险
 - **只需少量风格探索、不想折腾环境** → 先用 MJ 或网页小工具跑通变现闭环，再决定是否投入 SD
-- **零基础、无显卡、想最快跑通一个可变现项目** → **用 Colab/云端部署，按「隐藏光影图 SOP」或「艺术二维码 SOP」或「隐形文字引流图 SOP」一步步跑通**，这是本页新增的最短验证路径（见下文三大微项目对比）
+- **零基础、无显卡、想最快跑通一个可变现项目** → **用 Colab/云端部署，按「隐藏光影图 SOP」或「艺术二维码 SOP」或「隐形文字引流图 SOP」或「塔罗牌美女抽卡多LoRA融合 SOP」一步步跑通**，这是本页新增的最短验证路径（见下文四大微项目对比）
 
 > ⚠️ **Colab 风控提示**：归档评论区明确指出 Google Colab 对 SD 相关代码管控收紧，继续使用有封号风险。**实操纪律：最好别用主力号，买渠道靠谱的小号，号便宜、关键是买渠道靠谱**。此纪律与 [[wechat-account-farm-isolation]]、[[fingerprint-browser-multi-account-isolation]] 中的账号隔离思想一致。
 
@@ -108,13 +111,13 @@ graph TD
 
 ```mermaid
 graph LR
-    A[参考图/二维码/光影底图/文字模板] --> B[img2img 重绘]
+    A[参考图/二维码/光影底图/文字模板/塔罗牌底图] --> B[img2img 重绘]
     A --> C[ControlNet 预处理器]
-    C --> D[线稿/深度/姿态/分块/亮度/QR码模板]
-    B --> E[大模型 + 提示词]
+    C --> D[线稿/深度/姿态/分块/亮度/QR码模板/多LoRA融合]
+    B --> E[大模型 + 提示词 + 多LoRA]
     D --> E
     E --> F[输出图]
-    F --> G[抠图/后处理/扫码验证/光影验证/文字验证]
+    F --> G[抠图/后处理/扫码验证/光影验证/文字验证/塔罗牌效果验证]
     G --> H[实物/数字交付]
 ```
 
@@ -126,7 +129,7 @@ graph LR
 | **ControlNet 预处理器** | `lineart_coarse`/`lineart_realistic`（线稿）<br>`canny`（边缘）<br>`openpose`（姿态）<br>`depth`（深度）<br>`tile`（高清修复/局部重绘）<br>`brightness`（亮度/二维码/隐藏光影/隐形文字专用） | 决定「保留原图什么结构」；详见 [[stable-diffusion-advanced-practical-guide#ControlNet-15-模型全测评]] |
 | **ControlNet 模型** | 对应预处理器的 `.pth` 模型<br>**二维码/隐藏光影/隐形文字专用：`control_v1p_sd15_brightness`、`qrcode_monster`** | 如 `control_v11p_sd15_canny`、`control_v11p_sd15_lineart` 等 |
 | **大模型** | 见下文「商用模型库」 | 决定整体画风基调 |
-| **LoRA** | 0.6~1.0 权重 | 风格/人物/服饰微调；详见 [[stable-diffusion-lora-finetuning-playbook]] |
+| **LoRA** | 0.6~1.0 权重，支持多LoRA叠加 | 风格/人物/服饰微调；详见 [[stable-diffusion-lora-finetuning-playbook]]、**本页「塔罗牌多LoRA融合参数表」** |
 | **面部修复** | 动漫→真人：开<br>真人→动漫：关 | 避免真人转动漫时脸部崩坏 |
 | **采样器/步数** | DPM++ 2M Karras / 20~35 步 | 兼顾速度质量的通用配置 |
 
@@ -134,24 +137,153 @@ graph LR
 
 ---
 
-## 三大 ControlNet 亮度模型实战微项目对比
+## 四大 ControlNet 实战微项目对比
 
-本页新增三个基于 `brightness` 预处理器的零门槛微项目，均复用同一最小闭环，仅输入图与参数微调不同：
+本页提供四个零门槛微项目，均复用同一最小闭环，仅输入图与参数微调不同：
 
-| 维度 | **隐藏光影图** | **艺术二维码** | **隐形文字引流图** |
-|------|----------------|----------------|-------------------|
-| **核心效果** | 换角度/打光浮现隐藏图案 | 正常观看是艺术图，扫码可用 | 正常观看是普通图，特定角度/亮度显现隐形文字 |
-| **验证标准** | 手电筒照射/换角度能否浮现隐藏内容 | **微信/支付宝能否扫码通过** | **肉眼/手机调亮度能否读出文字** |
-| **输入图准备** | 1张正常图 + 1张黑白图案图 | 高纠错级二维码源图（H级，400px+） | 1张载体图 + 1张白底黑字文字图 |
-| **变现路径** | 定制单/引流钩子/小工具 | 定制单/引流钩子/小工具/企业名片 | **📕/抖音引流私域/接单定制/账号养成** |
-| **平台友好度** | 通用 | 通用 | **📕/抖音目前识别有限、基本不限流（2023-07实测）** |
-| **学习曲线** | 极短（Colab几分钟） | 短（网吧半天） | **极短（零基础照着做，配完整图文步骤）** |
-| **参考教程** | 侠狼飞书文档 | 归档作者网吧突击记录/飞书案例库 | 玉米飞书文档：[https://txtvyc0oe3h.feishu.cn/docx/U1eDdWarPojv4dxyscXcIpZunG4](https://txtvyc0oe3h.feishu.cn/docx/U1eDdWarPojv4dxyscXcIpZunG4) |
+| 维度 | **隐藏光影图** | **艺术二维码** | **隐形文字引流图** | **塔罗牌美女抽卡多LoRA融合** |
+|------|----------------|----------------|-------------------|----------------------------|
+| **核心效果** | 换角度/打光浮现隐藏图案 | 正常观看是艺术图，扫码可用 | 正常观看是普通图，特定角度/亮度显现隐形文字 | 多LoRA融合生成塔罗牌风格美女，支持抽卡玩法 |
+| **验证标准** | 手电筒照射/换角度能否浮现隐藏内容 | **微信/支付宝能否扫码通过** | **肉眼/手机调亮度能否读出文字** | **塔罗牌风格一致性、美女形象稳定性、多LoRA融合无冲突** |
+| **输入图准备** | 1张正常图 + 1张黑白图案图 | 高纠错级二维码源图（H级，400px+） | 1张载体图 + 1张白底黑字文字图 | **塔罗牌底图/构图参考图 + 多个风格/人物LoRA** |
+| **变现路径** | 定制单/引流钩子/小工具 | 定制单/引流钩子/小工具/企业名片 | **📕/抖音引流私域/接单定制/账号养成** | **塔罗牌抽卡小程序/私域变现/收徒教学/数字藏品** |
+| **平台友好度** | 通用 | 通用 | **📕/抖音目前识别有限、基本不限流（2023-07实测）** | **小红书/抖音/视频号塔罗牌赛道高互动、易变现** |
+| **学习曲线** | 极短（Colab几分钟） | 短（网吧半天） | **极短（零基础照着做，配完整图文步骤）** | **中等（需理解LoRA融合权重平衡，30小时可掌握）** |
+| **参考教程** | 侠狼飞书文档 | 归档作者网吧突击记录/飞书案例库 | 玉米飞书文档 | **林书飞书文档：30小时完整复盘** |
+| **实证样本** | 侠狼零基础Colab教程 | 归档作者网吧半天出数百张 | 玉米单图15万+曝光、4000+点赞 | **林书30小时/一周业余时间、从零到塔罗牌抽卡完整作品** |
 
 > **选型建议**：
 > - **想最快验证变现闭环、无显卡、零基础** → 先跑「隐形文字引流图」（📕/抖音双平台引流实测有效、教程最详细）
 > - **想做线下实物/名片/企业服务** → 跑「艺术二维码」（扫码可用性是硬指标、企业付费意愿强）
 > - **想做创意周边/治愈系/隐藏彩蛋** → 跑「隐藏光影图」（反差感强、适合情感类/女性向变现）
+> - **想切入塔罗牌/玄学/抽卡赛道、掌握多LoRA融合核心技能** → 跑「塔罗牌美女抽卡多LoRA融合」（**林书30小时实证：从零基础到完整塔罗牌抽卡作品，掌握多LoRA权重平衡、人物一致性控制、商业化变现路径**）
+
+---
+
+## 塔罗牌美女抽卡多LoRA融合：新手30小时实战复盘实证
+
+> **「从真正开画算起，我也就花了不到30个小时，大概一周的业余时间。能写这篇分享，是因为自己已经画了不少图，有一些实在的体感可以拿出来聊聊，帮后来的人避开一些坑。」** —— 林书（2023-08-31 归档文章）
+
+### 为什么选塔罗牌美女抽卡多LoRA融合做进阶实战微项目
+
+| 维度 | 说明 |
+|------|------|
+| **技术复用度** | 核心仍是 `img2img + ControlNet`，进阶掌握**多LoRA叠加融合**、**人物一致性控制**、**风格统一性管理**，是从「单一任务」到「复杂商业项目」的关键跨越 |
+| **验证标准客观** | **塔罗牌风格一致性、美女形象稳定性、多LoRA融合无冲突、抽卡玩法可落地**是硬指标，主观审美次之 |
+| **变现路径极清晰** | **塔罗牌抽卡小程序/私域变现/收徒教学/数字藏品/账号矩阵**，单价 9.9~299 元/次，或做成「塔罗牌生成工具」批量售卖，或作为引流钩子卖高客单玄学服务 |
+| **赛道红利期** | **2023-08 实测：小红书/抖音/视频号塔罗牌赛道高互动、易变现、付费意愿强**，早期入场享受流量红利 |
+| **学习曲线可控** | **零基础30小时/一周业余时间可掌握**，林书实证：从环境搭建到完整塔罗牌抽卡作品，完整复盘可复制 |
+| **可迁移性极强** | 掌握多LoRA融合后，直接迁移到 **虚拟模特换装、IP角色一致性生成、电商主图批量制作、游戏立绘批量生成** 等所有商业级场景 |
+
+### 实战复盘：林书30小时零基础入门全流程（来源：2023-08-31 归档文章）
+
+- **背景**：AR应用产品经理，零AI绘画基础，利用一周业余时间（约30小时）啃透SD基础模型与多LoRA融合
+- **核心成果**：完成塔罗牌美女抽卡完整作品集，掌握从环境搭建、模型选择、LoRA训练/融合、ControlNet控制到商业化变现的全链路
+- **关键里程碑**：
+  - **前5小时**：环境搭建（本地/Colab）、基础模型下载、WebUI熟悉、txt2img/img2img基础参数
+  - **前10小时**：单LoRA使用、常用LoRA推荐、提示词工程基础、ControlNet单模型控制（openpose/canny/lineart）
+  - **前20小时**：**多LoRA融合核心技巧**——权重平衡、触发词管理、冲突解决、人物一致性ControlNet组合
+  - **前30小时**：塔罗牌完整项目——22张大阿卡纳风格统一、美女形象一致性、抽卡交互逻辑设计、成品图整理交付
+- **核心心得**：**「多LoRA融合的核心是权重平衡与触发词隔离；人物一致性靠ControlNet openpose+IP-Adapter双保险；商业化变现靠标准化SOP与私域承接」**
+
+> 📎 **完整教程与参数模板**：[飞书文档](https://hiuinilx1w.feishu.cn/docx/TcQHdSlv4oacbUxNi9WcBHr5nmb)——含分步演示、参数模板、22张塔罗牌LoRA配置表、多LoRA融合避坑指南、商业化变现路径设计
+
+### 塔罗牌多LoRA融合专用参数速查表（直接复用）
+
+| 参数 | 推荐值 | 说明 |
+|------|--------|------|
+| **大模型** | `ChilloutMix` / `Realistic Vision V5` / `majicMIX realistic` | **真人/半写实风格首选**，塔罗牌美女需真实感与艺术感平衡 |
+| **基础LoRA（人物一致性）** | 自训练/下载的**同一美女面部LoRA**（权重 0.8~1.0） | **核心：全套22张牌共用同一面部LoRA**，保证人物身份一致 |
+| **风格LoRA（塔罗牌风格）** | `Tarot Style` / `Medieval Fantasy` / `Oil Painting`（权重 0.6~0.8） | 统一艺术风格，建议单张牌最多叠加1-2个风格LoRA |
+| **服饰/道具LoRA** | `Renaissance Dress` / `Mystic Accessories` / `Tarot Symbols`（权重 0.5~0.7） | 区分不同牌面的服饰道具差异，权重最低避免干扰面部 |
+| **ControlNet 单元 1** | 预处理器：`openpose` / `openpose_full`<br>模型：`control_v11p_sd15_openpose`<br>权重：1.0<br>引导结束：0.8 | **人物姿态锁定**，全套牌面共用同一组pose序列 |
+| **ControlNet 单元 2（可选）** | 预处理器：`canny`<br>模型：`control_v11p_sd15_canny`<br>权重：0.6<br>引导结束：0.6 | **构图边缘锁定**，保证牌面边框/版式一致 |
+| **ControlNet 单元 3（进阶）** | 预处理器：`ip-adapter`（需额外安装）<br>模型：`ip-adapter_sd15` / `ip-adapter-faceid`<br>权重：0.8<br>引导结束：0.7 | **人脸身份锁定**，配合面部LoRA双保险，极大提升一致性 |
+| **重绘幅度** | 0.55~0.65（img2img模式，以草图/构图图为基础） | 保留构图结构，给LoRA足够发挥空间 |
+| **采样器/步数** | DPM++ 2M Karras / 28~35 步 | 多LoRA融合需更多步数收敛 |
+| **分辨率** | 512×768 / 768×1152（竖版塔罗牌比例） | 后续高清修复至 1024×1536+ |
+| **高清修复** | 开启，Upscaler: `4x-UltraSharp` / `ESRGAN_4x`<br>重绘幅度：0.3~0.4<br>步数：20 | 必开，塔罗牌商业交付需高分辨率细节 |
+| **提示词模板** | 见下方「塔罗牌22张标准提示词结构」 | 统一结构，仅替换核心象征元素 |
+
+### 塔罗牌22张大阿卡纳标准提示词结构（可直接套用）
+
+```markdown
+# 统一前缀（所有牌面共用）
+(masterpiece, best quality, ultra high res:1.2), photorealistic, raw photo,
+1girl, solo, {{FACE_LORA_TRIGGER}}, perfect face, detailed eyes, {{HAIR_DESC}},
+{{OUTFIT_LORA_TRIGGER}}, {{CARD_SPECIFIC_OUTFIT}}, intricate jewelry, tarot card symbols,
+
+# 统一后缀（所有牌面共用）
+tarot card style, medieval fantasy aesthetic, oil painting texture, dramatic lighting,
+volumetric lighting, golden ratio composition, ornate border, gold foil accents,
+mystical atmosphere, {{CARD_SYMBOLS}},
+
+# 负向提示词（统一）
+(worst quality:2), (low quality:2), (normal quality:2), lowres, bad anatomy, bad hands,
+missing fingers, extra digit, fewer digits, cropped, jpeg artifacts, signature, watermark,
+username, blurry, deformed face, ugly face, mutated hands, distorted fingers,
+```
+
+#### 22张牌核心象征元素替换表（仅展示关键差异部分）
+
+| 牌名 | `{{CARD_SPECIFIC_OUTFIT}}` | `{{CARD_SYMBOLS}}` | `{{HAIR_DESC}}` | 姿态关键词 |
+|------|---------------------------|-------------------|----------------|-----------|
+| 0 愚者 | white feathered hat, ragged traveler clothes, bindle | white dog, cliff edge, rose, sun | messy blonde hair, wind blown | walking forward, carefree, looking up |
+| I 魔术师 | red robe, infinity symbol belt, wand pointing up | cup, sword, pentacle, wand on table | blonde hair, confident gaze | standing behind table, one hand up one down |
+| II 女祭司 | blue white robe, crown, scroll, pomegranate veil | twin pillars, moon, water, pomegranates | long dark hair, veil | seated between pillars, serene |
+| III 皇后 | crown, flowing gown, scepter, Venus symbol | wheat, waterfall, forest, shield | long wavy hair, crowned | seated on throne, nurturing pose |
+| IV 皇帝 | armor, red cloak, crown, ram heads, scepter | mountains, ram, ankh | short beard, stern | seated on stone throne, authoritative |
+| V 教皇 | papal vestments, triple crown, crossed keys | two acolytes, pillars, scroll | grey hair, wise | seated, blessing gesture |
+| VI 恋人 | nude figures, angel above, mountain, tree | serpent, apple, flames | flowing hair, romantic | standing, reaching toward each other |
+| VII 战车 | armor, star canopy, sphinxes, wand | city walls, stars, wheels | determined, hair back | standing in chariot, forward motion |
+| VIII 力量 | white robe, infinity hat, lion | flowers, mountain, gentle | long hair, calm | closing lion's mouth, gentle strength |
+| IX 隐士 | grey cloak, lantern, staff | mountain peak, snow, stars | white beard, wise | standing on peak, holding lantern high |
+| X 命运之轮 | wheel, sphinx, anubis, snake | Hebrew letters, clouds, alchemical | - | rotating wheel, cycles |
+| XI 正义 | crown, sword, scales, red robe | pillars, purple cloth | white hair, stern | seated, holding scales and sword |
+| XII 倒吊人 | blue pants, red shirt, halo | tree, inverted, golden light | reddish hair, serene | hanging upside down, peaceful |
+| XIII 死神 | black armor, white horse, flag | rising sun, bishop, king, child | skeleton or pale | riding horse, transformation |
+| XIV 节制 | white robe, triangle square, cups | water flow, path, mountains | blonde, balanced | pouring water between cups |
+| XV 恶魔 | bat wings, goat head, inverted pentagram | chains, naked figures, fire | dark hair, horns | seated on pedestal, dominating |
+| XVI 塔 | lightning struck tower, falling figures | flames, yods, dark sky | disheveled, shocked | tower collapsing, dramatic fall |
+| XVII 星星 | nude, kneeling, water jars | stars, bird, pool, ibis | long hair, peaceful | pouring water, starlight |
+| XVIII 月亮 | crayfish, path, two towers | dog, wolf, moon drops | - | howling at moon, reflection |
+| XIX 太阳 | naked child, white horse, sunflowers | red banner, wall, sun face | blonde, joyful | riding horse, arms outstretched |
+| XX 审判 | angel, trumpet, rising dead | cross flag, mountains, sea | varied, awakening | rising from coffins, arms up |
+| XXI 世界 | nude dancer, wreath, batons | four creatures, corners | flowing hair, integrated | dancing in wreath, completion |
+
+> **使用方法**：将统一前缀 + 对应行的四个变量 + 统一后缀 组合即得完整提示词。`{{FACE_LORA_TRIGGER}}` 替换为你的面部LoRA触发词，`{{OUTFIT_LORA_TRIGGER}}` 替换为基础服饰LoRA触发词。
+
+### 多LoRA融合权重平衡黄金法则（林书实证总结）
+
+| 原则 | 具体操作 | 避坑指南 |
+|------|----------|----------|
+| **面部LoRA权重最高** | 面部LoRA 0.8~1.0，锁死身份 | ❌ 面部LoRA < 0.7 导致人脸漂移 |
+| **风格LoRA次之** | 1-2个风格LoRA 共计 0.6~0.8 | ❌ 超过3个风格LoRA 导致风格混乱 |
+| **服饰/道具LoRA最低** | 单个 0.5~0.7，总和不超过 1.0 | ❌ 服饰LoRA权重过高干扰面部特征 |
+| **触发词严格隔离** | 每个LoRA用独立触发词，提示词中按类别分组 | ❌ 触发词冲突导致LoRA互相打架 |
+| **ControlNet双保险** | openpose锁姿态 + IP-Adapter锁人脸 | ❌ 只靠LoRA不靠CN，一致性不可控 |
+| **分批次生成验证** | 先跑3张验证面部一致性 → 再批量跑22张 | ❌ 一次性全跑，失败成本极高 |
+
+### 从「跑通多LoRA融合」到「塔罗牌抽卡变现」的最短动作清单
+
+| 步骤 | 动作 | 产出 | 耗时 |
+|------|------|------|------|
+| 1 | 搭建环境，下载基础模型 + 面部LoRA + 3-5个风格/服饰LoRA | 可用的SD环境 + 模型库 | 3~5 小时 |
+| 2 | 训练/获取**专属面部LoRA**（20-30张同一人不同角度照片） | 专属面部LoRA（核心资产） | 2~4 小时（含训练等待） |
+| 3 | 配置ControlNet openpose + IP-Adapter，准备22组统一pose序列 | 姿态/人脸双控制管线 | 3~5 小时 |
+| 4 | 按标准提示词结构生成第0张「愚者」验证全流程 | **首张验证通过的塔罗牌** | 1~2 小时 |
+| 5 | 微调LoRA权重/提示词直到面部/风格/构图三一致 | **稳定参数配置卡** | 3~5 小时 |
+| 6 | 批量生成22张大阿卡纳，人工筛选精修 | **完整塔罗牌套装** | 5~8 小时 |
+| 7 | 高清修复 + 抠图 + 套版式（可画/PS/即时设计） | **商业级交付素材包** | 3~5 小时 |
+| 8 | 接入抽卡小程序/私域变现/发小红书引流 | **首笔收入/种子用户** | 1~2 周 |
+
+> **变现切入点参考**（结合林书实测与既有页面）：
+> - 单次抽卡 9.9~29.9 元（微信小程序/网页/H5）
+> - 全套22张高清数字藏品 99~299 元/套
+> - **引流私域卖高客单玄学服务**（塔罗牌解读、运势咨询、情感挽回、定制塔罗牌）——见 [[xiaohongshu-tarot-ai-case-feishu-archive]]、[[xiaohongshu-metaphysics-high-ticket-conversion-playbook]]
+> - 收徒教学 299~999 元/期（含模型包、参数表、小程序源码、变现指导）
+> - 做成「塔罗牌生成工具」SaaS/小程序，收会员费/单次费——见 [[ai-voice-tts-tool-project-playbook#工具化项目变现逻辑]]
+> - **账号矩阵起号**：塔罗牌美女图易爆、涨粉快、女粉精准，适合做小红书/抖音/视频号矩阵养权重、后续切换玄学/情感/美妆变现赛道——见 [[xiaohongshu-account-weight-cultivation]]、[[douyin-silver-haired-booklist-playbook]]
 
 ---
 
@@ -168,7 +300,7 @@ graph LR
 | **变现路径极清晰** | **📕/抖音发图引流 → 私域接单定制 → 单价 9.9~99 元/条**，或做成「隐形文字生成小工具」批量售卖，或作为引流钩子卖高客单服务 |
 | **平台红利期** | **2023-07 实测：📕/抖音对隐形文字识别有限、基本不限流**，早期入场享受流量红利（引用归档文章实测口径） |
 | **学习曲线极短** | **零基础照着图文步骤做**，配完整参数模板，无需本地显卡，Colab/云端几分钟部署，10~30 分钟可跑通第一张可用图 |
-| **可迁移性强** | 掌握 `brightness` 控制逻辑后，直接迁移到 `lineart`/`canny`/`openpose`/`depth`/`tile`/`qrcode_monster` 等所有 ControlNet 场景，包括艺术二维码、隐藏光影图 |
+| **可迁移性强** | 掌握 `brightness` 控制逻辑后，直接迁移到 `lineart`/`canny`/`openpose`/`depth`/`tile`/`qrcode_monster` 等所有 ControlNet 场景，包括艺术二维码、隐藏光影图、**塔罗牌多LoRA融合** |
 
 ### 实战复盘：玉米零基础图文教程（来源：2023-07-17 归档文章）
 
@@ -229,7 +361,7 @@ graph LR
 | **验证标准客观** | **换角度/打光后能否浮现隐藏图案**是唯一硬指标，主观审美次之，新手不易自我欺骗 |
 | **变现路径清晰** | 朋友圈/小红书/抖音发图引流 → 私域接单定制 → 单价 9.9~99 元/条，或做成「隐藏光影生成小工具」批量售卖，或作为引流钩子卖高客单服务 |
 | **学习曲线极短** | **无需本地显卡**，Colab/云端几分钟部署，按教程 10~30 分钟可跑通第一张可用图（实证：侠狼飞书教程「打开就能用，整个过程几分钟就能搞定」） |
-| **可迁移性强** | 掌握 `brightness` 控制逻辑后，直接迁移到 `lineart`/`canny`/`openpose`/`depth`/`tile`/`qrcode_monster` 等所有 ControlNet 场景，包括艺术二维码、隐形文字引流图 |
+| **可迁移性强** | 掌握 `brightness` 控制逻辑后，直接迁移到 `lineart`/`canny`/`openpose`/`depth`/`tile`/`qrcode_monster` 等所有 ControlNet 场景，包括艺术二维码、隐形文字引流图、**塔罗牌多LoRA融合** |
 
 ### 实战复盘：侠狼零基础 Colab 云端教程（来源：归档文章）
 
@@ -289,7 +421,7 @@ graph LR
 | **验证标准客观** | **能不能扫码**是唯一硬指标，主观审美次之，新手不易自我欺骗 |
 | **变现路径清晰** | 朋友圈/小红书发图引流 → 私域接单定制 → 单价 9.9~99 元/条，或做成「二维码生成小工具」批量售卖 |
 | **学习曲线短** | 网吧电脑/入门显卡 2~4 小时可跑通第一张可用图（实证：归档作者本地停电去网吧突击，半天出数百张效果图） |
-| **可迁移性强** | 掌握 `brightness`/`qrcode_monster` 控制逻辑后，直接迁移到 `lineart`/`canny`/`openpose`/`depth`/`tile` 等所有 ControlNet 场景 |
+| **可迁移性强** | 掌握 `brightness`/`qrcode_monster` 控制逻辑后，直接迁移到 `lineart`/`canny`/`openpose`/`depth`/`tile` 等所有 ControlNet 场景、**多LoRA融合** |
 
 ### 实战复盘：零基础网吧突击记录（来源：归档文章）
 
@@ -361,6 +493,13 @@ graph LR
 - **核心逻辑**：**大模型决定整体画风，LoRA 在基础上做精细化训练**。熟练玩家准备一套模型库，按场景切换。
 - **参数复刻见下文「商用模型库与爆款风格参数表」**。
 
+### 塔罗牌美女抽卡多LoRA融合：玄学赛道商业化标杆
+
+- **变现逻辑**：标准化22张大阿卡纳 → 接入抽卡小程序/私域变现 → 高客单玄学服务/收徒/数字藏品。
+- **核心优势**：**人物一致性极强（面部LoRA+IP-Adapter双保险）、风格统一（风格LoRA锁定）、可交互（抽卡玩法）、女粉精准（小红书/抖音/视频号高转化）**。
+- **林书30小时实证**：从零基础到完整商业级塔罗牌套装，掌握多LoRA融合核心技能，可直接迁移到虚拟模特、IP角色、电商主图等商业场景。
+- **工具链**：SD WebUI + 多LoRA + ControlNet(openpose+canny+IP-Adapter) → 高清修复 → 可画/PS套版式 → 小程序/H5/私域交付。
+
 ---
 
 ## 商用模型库与爆款风格参数表（可直接拿去用）
@@ -369,13 +508,13 @@ graph LR
 
 | 类别 | 模型名 | Civitai 链接 | 适用场景 |
 |------|--------|--------------|----------|
-| **3D 写实/真人向** | ChilloutMix | https://civitai.com/models/6424 | 真人头像、模特换装、四维彩超、历史人物还原 |
+| **3D 写实/真人向** | ChilloutMix | https://civitai.com/models/6424 | 真人头像、模特换装、四维彩超、历史人物还原、**塔罗牌美女** |
 | | Realistic Vision V2.0 | https://civitai.com/models/4201 | 高质感真人、商业人像 |
 | | majicMIX realistic | https://civitai.com/models/43331 | 亚裔真人、电商模特 |
 | **2D/插画/动漫** | Anything V5 | https://civitai.com/models/9409 | 通用二次元、角色扮演 |
 | | Counterfeit XL | https://civitai.com/models/4468 | 扁平插画、轻小说封面 |
 | | ReV Animated | https://civitai.com/models/7371 | 治愈系、吉卜力风、半写实插画 |
-| **艺术二维码/隐藏光影/隐形文字友好** | revAnimated_v11 | https://civitai.com/models/7371 | 插画风二维码、治愈风二维码、隐藏光影图、隐形文字引流图 |
+| **艺术二维码/隐藏光影/隐形文字/塔罗牌友好** | revAnimated_v11 | https://civitai.com/models/7371 | 插画风二维码、治愈风二维码、隐藏光影图、隐形文字引流图、**塔罗牌插画风** |
 | | DreamShaper 8 | https://civitai.com/models/4384 | 通用性强、兼容多风格二维码/隐藏光影/隐形文字 |
 
 > **模型切换操作**：左上角下拉选模型 → 点右侧刷新按钮（无需重启）。LoRA 在下方 `LoRA` 标签页勾选，自动填入提示词格式 `<lora:名称:权重>`。
@@ -388,6 +527,7 @@ graph LR
 | 汉服 LoRA | https://civitai.com/models/15365 | 传统服饰细节 | 0.6~0.8 |
 | 吉卜力 Studio Ghibli | https://civitai.com/models/6526 | 治愈系插画、壁纸 | 0.6~0.8 |
 | 盲盒 Blindbox | https://civitai.com/models/25995 | 盲盒手办风、周边设计 | 0.7~1.0 |
+| **塔罗牌专用 LoRA** | 见林书飞书文档 | **Tarot Style / Medieval Fantasy / Renaissance Dress / Mystic Accessories / Tarot Symbols** | **0.5~0.8（按类别分级）** |
 | 更多商用 LoRA | 见 [[stable-diffusion-lora-finetuning-playbook#商用-lora-推荐库]] | 单件服装训练、真人模特定制 | — |
 
 ### 爆款风格参数复刻表（直接复制可用）
@@ -442,13 +582,21 @@ graph LR
 | 二次元/动漫风 | Anything_V5 | brightness + control_v1p_sd15_brightness (0.8) | 0.6 | 线条感强、隐藏轮廓清晰 |
 | 暗黑/赛博朋克 | DreamShaper 8 | brightness + control_v1p_sd15_brightness (0.85) | 0.7 | 高对比度、隐藏效果强 |
 
-#### ⑦ 隐形文字引流图通用模板（新增）
+#### ⑦ 隐形文字引流图通用模板
 | 风格 | 大模型 | ControlNet 单元 | 重绘幅度 | 备注 |
 |------|--------|-----------------|----------|------|
 | 极简插画/留白风 | revAnimated_v11 | brightness + control_v1p_sd15_brightness (0.9) | 0.65 | **载体图留白多、文字最清晰、📕/抖音最易爆** |
 | 风景/摄影风 | ChilloutMix / Realistic Vision | brightness + control_v1p_sd15_brightness (0.85) | 0.7 | 适合风景照片藏文字、真实感强 |
 | 二次元/动漫风 | Anything_V5 | brightness + control_v1p_sd15_brightness (0.8) | 0.6 | 线条感强、隐形文字轮廓清晰 |
 | 暗黑/赛博朋克 | DreamShaper 8 | brightness + control_v1p_sd15_brightness (0.85) | 0.7 | 高对比度、隐形效果强、适合科技/游戏风 |
+
+#### ⑧ 塔罗牌美女抽卡多LoRA融合模板（新增）
+| 风格 | 大模型 | 面部LoRA | 风格LoRA | 服饰LoRA | ControlNet组合 | 重绘幅度 | 备注 |
+|------|--------|----------|----------|----------|----------------|----------|------|
+| **半写实真人风（主推）** | ChilloutMix / Realistic Vision V5 | 专属面部 0.9 | Tarot Style 0.7 | Renaissance Dress 0.6 | openpose(1.0)+IP-Adapter(0.8) | 0.6 | **商业级交付标配、人物一致性最强** |
+| 油画古典风 | DreamShaper 8 | 专属面部 0.85 | Oil Painting 0.75 | Medieval Fantasy 0.65 | openpose(1.0)+canny(0.6) | 0.65 | 适合高客单艺术藏品 |
+| 二次元插画风 | Anything_V5 / Counterfeit | 专属面部 0.8 | Anime Tarot 0.7 | Mystic Accessories 0.6 | openpose(0.9)+IP-Adapter(0.7) | 0.55 | 适合年轻女性向、周边产品 |
+| 赛博神秘风 | revAnimated_v11 | 专属面部 0.85 | Cyber Tarot 0.7 | Tech Wear 0.6 | openpose(1.0)+depth(0.5) | 0.6 | 适合科技/游戏联名、NFT |
 
 ---
 
@@ -461,14 +609,15 @@ graph LR
 | 预处理器 | 对应模型 | 保留结构 | 典型场景 |
 |----------|----------|----------|----------|
 | `lineart_coarse` / `lineart_realistic` | `control_v11p_sd15_lineart` | 粗/细线稿 | 线稿上色、风格迁移、动漫⇄真人 |
-| `canny` | `control_v11p_sd15_canny` | 边缘轮廓 | 构图锁定、建筑/产品结构保持 |
-| `openpose` / `openpose_full` | `control_v11p_sd15_openpose` | 人体姿态/手势/面部 | 动作迁移、姿态固定、换装保持姿势 |
+| `canny` | `control_v11p_sd15_canny` | 边缘轮廓 | 构图锁定、建筑/产品结构保持、**塔罗牌版式锁定** |
+| `openpose` / `openpose_full` | `control_v11p_sd15_openpose` | 人体姿态/手势/面部 | 动作迁移、姿态固定、换装保持姿势、**塔罗牌人物姿态序列** |
 | `depth` / `depth_leres` | `control_v11f1p_sd15_depth` | 空间深度 | 室内设计、建筑透视、复杂场景空间感 |
 | `tile` | `control_v11f1e_sd15_tile` | 高频细节/局部 | 高清修复、局部重绘、纹理增强（见 [[stable-diffusion-advanced-practical-guide#高清修复与局部重绘]]） |
 | `mlsd` | `control_v11p_sd15_mlsd` | 直线/几何结构 | 室内/建筑线框、家具边缘 |
 | `seg` / `seg_ofade20k` | `control_v11p_sd15_seg` | 语义分割区域 | 区域级控制、换天空/换地面/局部替换 |
 | **`brightness`** | **`control_v1p_sd15_brightness`** | **亮度/二维码模块/隐藏图案/隐形文字** | **艺术二维码核心控制、隐藏光影图核心控制、隐形文字引流图核心控制** |
 | **`none` + `qrcode_monster`** | **`qrcode_monster`（外部模型）** | **二维码几何结构** | **艺术二维码增强识别率** |
+| **`ip-adapter` / `ip-adapter_faceid`** | **`ip-adapter_sd15` / `ip-adapter-faceid`** | **人脸身份/图像特征** | **塔罗牌/虚拟模特/IP角色人脸一致性双保险** |
 
 > **中文汉化包**：秋叶包用户可把汉化文件复制到 `extensions\stable-diffusion-webui-localization-zh_CN\localizations` 目录，预处理器列表即显示中文名。
 
@@ -484,11 +633,21 @@ graph LR
 2. **跑基线**：只加载该大模型+对应 LoRA，用通用提示词（如 `masterpiece, best quality, 1girl, solo`）出 10~20 张，观察底色是否对味。
 3. **微调参数**：固定模型，只调 `提示词细节`、`ControlNet 预处理器类型`、`重绘幅度` 三个变量，单变量对比，锁定最稳参数组合。
 
+### 多LoRA融合复刻进阶法（塔罗牌实证新增）
+
+1. **拆解目标风格**：识别「人物身份」「艺术风格」「服饰道具」三层LoRA需求
+2. **配置专属面部LoRA**：训练/获取核心人物LoRA，权重锁定 0.8~1.0
+3. **叠加风格LoRA**：1-2个风格LoRA，总权重 0.6~0.8，触发词隔离
+4. **点缀服饰LoRA**：按差异化需求添加，单个 0.5~0.7，总和≤1.0
+5. **ControlNet三件套**：openpose锁姿态 + canny锁构图 + IP-Adapter锁人脸
+6. **单变量迭代**：每次只调一个LoRA权重或一个CN参数，建立参数-效果对照表
+
 ### 避坑清单
 
 - ❌ 不要在没跑通基线前就叠加多个 LoRA/ControlNet/脚本
 - ❌ 不要用训练步数极少（<500 steps）或未标注触发词的 LoRA
 - ❌ 不要在商单中直接用未验证的「最新版」预处理器/模型，先在测试环境跑通
+- ❌ **多LoRA融合时，面部LoRA权重<0.7、风格LoRA>3个、触发词冲突、缺少ControlNet双保险**
 - ✅ 建立个人「模型-参数-场景」对照表，复用即可（参考 [[stable-diffusion-advanced-practical-guide#工作流沉淀]]）
 
 ---
@@ -501,7 +660,7 @@ graph LR
 |------|------|------|----------|
 | 佐糖 (picwish.cn) | 网页版 | 免费、批量、自动识别主体 | 头像、单品、人像主体分离 |
 | 美图秀秀 | 客户端/网页 | 熟悉度高、有精细抠图笔 | 需手动微调边缘 |
-| 可画 / 即时设计 / MasterGo | 网页设计工具 | 矢量导出、直接套版式 | 海报、包装、名片等排版交付 |
+| 可画 / 即时设计 / MasterGo | 网页设计工具 | 矢量导出、直接套版式 | 海报、包装、名片、塔罗牌版式排版 |
 | Photoshop (Beta) 生成式填充 | 本地 | AI 补全背景、换背景一键搞定 | 复杂背景替换、比例调整（见 [[ps-generative-fill-practical-playbook]]） |
 
 ### 成品图引流纪律
@@ -513,23 +672,24 @@ graph LR
 - 艺术二维码类：**必须录制/截图「真机扫码通过」视频/图** → 发内容引流 → 私域成交（见 [[artistic-qr-code-as-traffic-tool#扫码可用性的工艺底线]]）
 - 隐藏光影图类：**必须录制/截图「手电筒照射/换角度浮现隐藏内容」视频/图** → 发内容引流 → 私域成交（核心卖点即「反差感」）
 - **隐形文字引流图类：必须录制/截图「调屏幕亮度/换角度/手机拍照显现隐形文字」视频/图** → 发📕/抖音/视频号引流 → 私域成交（核心卖点即「反差感+隐私感」，实测单图 15 万+ 曝光）
+- **塔罗牌抽卡类：必须录制/截图「抽卡动画/翻牌效果/完整牌面展示」视频/图** → 发小红书/抖音/视频号引流 → 私域成交（核心卖点即「互动感+神秘感+美女IP」，女粉精准高转化）
 - 合成实物图可用 PS/可画/即时设计套模板，或用 [[ai-ecommerce-mj-model-production]] 中的 `PS 创成式填充` 一键换背景/调比例
 
 ---
 
-## 从入门到接单的最短路径建议（更新版）
+## 从入门到接单的最短路径建议（更新版·含塔罗牌进阶路径）
 
 | 阶段 | 目标 | 关键动作 | 预估耗时 | 对应页面 |
 |------|------|----------|----------|----------|
-| **0. 环境就绪** | 能稳定出图 | **Colab/云端零门槛启动**（推荐新手首选）或本地部署/网吧跑通 WebUI，装好 ControlNet、汉化包、常用大模型 3~5 个、**下载 brightness/qrcode_monster 模型** | 0.5~2 天 | [[stable-diffusion-colab-batch]]、[[stable-diffusion-advanced-practical-guide#本地部署与整合包]] |
-| **1. 闭环跑通** | 完成 3 个亮度模型微项目的「参考图→成品图」 | 按本页「三大微项目」（**隐形文字引流图、隐藏光影图、艺术二维码**）各复刻 1 遍，产出成品图并尝试**文字验证/手电筒验证/扫码验证** | 1~3 天 | 本页三大微项目参数表、侠狼飞书教程、玉米飞书教程、艺术二维码飞书案例库 |
-| **2. 风格定型** | 拿得出手的 1~2 个招牌风格 | 用「三步复刻法」锁定 2 套「模型+LoRA+参数」组合，建立参数卡片（**必须含 1 套亮度模型参数：隐形文字/隐藏光影/艺术二维码任选其一**） | 3~7 天 | [[ai-art-prompt-reverse-engineering]]、本页参数表 |
-| **3. 最小变现** | 收到第一笔钱 | 发成品图/验证视频引流（📕/抖音/朋友圈/闲鱼/视频号），接 1~3 单低价定制（9.9~99 元），跑通「沟通需求→出图→修图→交付→收款」全流程（**推荐先接隐形文字引流图单，验证最快、📕/抖音双平台流量红利期、门槛最低**） | 1~4 周 | [[ai-service-first-deal-loop]]、[[xiaohongshu-avatar-wallpaper-monetization-archive]]、[[artistic-qr-code-as-traffic-tool]]、归档文章实测数据 |
-| **4. 标准化/放大** | 稳定接单/招学徒/做课 | 沉淀 SOP、训练专属 LoRA（真人模特/单品服饰）、上 ControlNet 进阶（姿态/分块/高清修复/亮度/二维码） | 持续 | [[stable-diffusion-lora-finetuning-playbook]]、[[stable-diffusion-advanced-practical-guide]]、[[artistic-qr-code-sd-controlnet-workflow]] |
+| **0. 环境就绪** | 能稳定出图 | **Colab/云端零门槛启动**（推荐新手首选）或本地部署/网吧跑通 WebUI，装好 ControlNet、汉化包、常用大模型 3~5 个、**下载 brightness/qrcode_monster/IP-Adapter 模型** | 0.5~2 天 | [[stable-diffusion-colab-batch]]、[[stable-diffusion-advanced-practical-guide#本地部署与整合包]] |
+| **1. 闭环跑通** | 完成 4 个微项目的「参考图→成品图」 | 按本页「四大微项目」（**隐形文字引流图、隐藏光影图、艺术二维码、塔罗牌多LoRA融合**）各复刻 1 遍，产出成品图并尝试**文字验证/手电筒验证/扫码验证/抽卡演示** | 1~7 天 | 本页四大微项目参数表、侠狼/玉米/林书飞书教程、艺术二维码飞书案例库 |
+| **2. 风格定型** | 拿得出手的 1~2 个招牌风格 | 用「三步复刻法」锁定 2 套「模型+LoRA+参数」组合，建立参数卡片（**必须含 1 套亮度模型参数 + 1 套多LoRA融合参数**） | 3~14 天 | [[ai-art-prompt-reverse-engineering]]、本页参数表 |
+| **3. 最小变现** | 收到第一笔钱 | 发成品图/验证视频引流（📕/抖音/朋友圈/闲鱼/视频号），接 1~3 单低价定制（9.9~99 元），跑通「沟通需求→出图→修图→交付→收款」全流程（**推荐先接隐形文字引流图单，验证最快；次选艺术二维码；进阶挑战塔罗牌多LoRA融合，单价更高、私域转化更强**） | 1~4 周 | [[ai-service-first-deal-loop]]、[[xiaohongshu-avatar-wallpaper-monetization-archive]]、[[artistic-qr-code-as-traffic-tool]]、[[xiaohongshu-tarot-ai-case-feishu-archive]]、归档文章实测数据 |
+| **4. 标准化/放大** | 稳定接单/招学徒/做课 | 沉淀 SOP、训练专属 LoRA（真人模特/单品服饰/塔罗牌面部）、上 ControlNet 进阶（姿态/分块/高清修复/亮度/二维码/IP-Adapter/多LoRA融合） | 持续 | [[stable-diffusion-lora-finetuning-playbook]]、[[stable-diffusion-advanced-practical-guide]]、[[artistic-qr-code-sd-controlnet-workflow]]、**林书飞书文档（塔罗牌完整SOP）** |
 
 ---
 
-## 与既有知识库的交叉引用速查（更新版）
+## 与既有知识库的交叉引用速查（更新版·含塔罗牌赛道）
 
 | 需求 | 目标页面 | 核心价值 |
 |------|----------|----------|
@@ -548,11 +708,13 @@ graph LR
 | 零基础网吧突击实证/硬件受限变通 | [[artistic-qr-code-sd-controlnet-workflow#零基础网吧突击实证]] | 无显卡/低配电脑也能跑通的实操变通 |
 | 隐藏光影图 Colab 零门槛教程 | 侠狼飞书文档 | 无需本地部署、打开即用的最短验证路径 |
 | 隐形文字引流图零基础教程 | 玉米飞书文档 | 零基础照着做、📕/抖音双平台实测有效的最快变现路径 |
+| **塔罗牌美女抽卡多LoRA融合30小时实战复盘** | **林书飞书文档** | **从零基础到商业级塔罗牌套装的完整实证、多LoRA融合核心技能、玄学赛道变现路径** |
 | 📕引流私域变现全链路 | [[xiaohongshu-private-message-diversion-playbook]]、[[xiaohongshu-account-weight-cultivation]] | 合规引流、账号养成、私域转化标准化 SOP |
+| **塔罗牌/玄学赛道高客单变现** | [[xiaohongshu-tarot-ai-case-feishu-archive]]、[[xiaohongshu-metaphysics-high-ticket-conversion-playbook]] | AI批量内容、零门槛交付、群聊引流、高转化单价、矩阵号规模化 |
 
 ---
 
-## 常见卡点 FAQ（源自归档评论区与实战复盘，新增三大亮度模型专项）
+## 常见卡点 FAQ（源自归档评论区与实战复盘，新增四大微项目专项）
 
 | 问题 | 成因 | 解决方案 |
 |------|------|----------|
@@ -569,6 +731,9 @@ graph LR
 | **隐藏光影图正常态图片变形严重/崩坏** | 重绘幅度过高/大模型与 brightness 冲突/提示词过强 | 1) 重绘幅度降到 0.5~0.6 2) 换 revAnimated/DreamShaper 等兼容性好的模型 3) 提示词简化，只保留风格词、质量词 4) brightness 引导结束调到 0.7~0.75，让后段步数回归提示词主导 |
 | **隐形文字引流图隐形文字完全读不出来** | 重绘幅度过高/brightness 权重过低/文字图对比度不够/载体图过于复杂干扰/字数过多 | 1) 重绘幅度降到 0.55~0.65 2) brightness 权重拉到 0.9~1.0 3) 文字图用纯白底黑字、字体加粗、字间距大、2-8字最佳 4) 载体图选极简构图、大面积留白、避免纹理细节过多 5) 手机调屏幕最高亮度/侧对光源/拍照验证 |
 | **隐形文字引流图载体图变形/崩坏** | 重绘幅度过高/大模型与 brightness 冲突/提示词过强 | 1) 重绘幅度降到 0.5~0.6 2) 换 revAnimated/DreamShaper 等兼容性好的模型 3) 提示词简化，只保留风格词、质量词 4) brightness 引导结束调到 0.7~0.75 |
+| **塔罗牌多LoRA融合面部不一致/漂移严重** | 面部LoRA权重过低/无IP-Adapter/触发词冲突/面部LoRA训练素材不足 | 1) 面部LoRA权重拉到0.9+ 2) 必须加IP-Adapter FaceID双保险 3) 触发词严格隔离 4) 面部LoRA训练用20-30张高质量不同角度照片 |
+| **塔罗牌多LoRA融合风格混乱/服饰穿帮** | 风格LoRA过多/权重过高/服饰LoRA干扰面部/无ControlNet锁构图 | 1) 风格LoRA≤2个，总权重≤0.8 2) 服饰LoRA权重≤0.7 3) 必须加canny锁构图 4) 单变量调试建立参数表 |
+| **塔罗牌批量生成22张中部分牌面崩坏** | 统一参数不适用特定牌面/随机种子波动/未分批验证 | 1) 建立22张牌参数微调表（仅替换象征元素） 2) 固定种子批量生成 3) 先跑3张验证再全量 4) 失败单张单独微调 |
 | **Colab 运行报错/显存不足/模型下载失败** | 免费版 Colab 显存限制/网络不通 HuggingFace/运行时断连 | 1) 选 `Runtime → Change runtime type → T4 GPU` 2) 教程内置模型优先，避免自行下载 3) 运行前先跑「检查显存/挂载硬盘」单元格 4) 备用方案：用 AutoDL/阿里云/Featurize 等国内 GPU 平台，单价 0.5~1 元/小时 |
 
 ---
@@ -584,10 +749,13 @@ graph LR
 - **新手最强验证路径 A（零门槛、最快变现）：打开玉米飞书教程，跑通「隐形文字引流图」——调亮度即读出隐形文字，无需本地部署、无需显卡、几分钟上手、📕/抖音双平台实测流量红利期、单图 15 万+ 曝光实证**
 - **新手最强验证路径 B（零门槛、反馈最快）：打开侠狼 Colab 教程，跑通「隐藏光影图」——手电筒一照浮现隐藏内容即通过，无需本地部署、无需显卡、几分钟上手**
 - **新手最强验证路径 C（本地/网吧、变现最直接）：去网吧/借台电脑，跑通「艺术二维码」——扫码能用即通过，不可用即调参，反馈最快、企业付费意愿最强**
-- 先跑通 3 个亮度模型微项目（隐形文字引流图、隐藏光影图、艺术二维码） → 锁定 2 套招牌参数 → 发成品图/验证视频引流 → 接第一单 → 再沉淀 SOP/训练 LoRA/上进阶
+- **新手最强进阶路径 D（掌握核心商业技能、切入高客单赛道）：按林书飞书文档，跑通「塔罗牌美女抽卡多LoRA融合」——30小时/一周业余时间，从零基础掌握多LoRA融合、人物一致性控制、IP-Adapter双保险、抽卡交互设计、玄学赛道商业化全链路，单价9.9-299元、收徒/数字藏品/私域高客单多重变现**
+- 先跑通 4 个微项目（隐形文字引流图、隐藏光影图、艺术二维码、塔罗牌多LoRA融合） → 锁定 2 套招牌参数 → 发成品图/验证视频引流 → 接第一单 → 再沉淀 SOP/训练 LoRA/上进阶
 
 把这页存下来，按「最短路径建议」一步步做，**第一笔钱到手前，别看别的教程**。
 
 ## 来源
 
 - [20230718_110_derep](../sources/20230718_110_derep.md)
+- [20230831_林书_SD塔罗牌](../sources/20230831_林书_SD塔罗牌.md)
+- [20230905_32_derep](../sources/20230905_32_derep.md)
