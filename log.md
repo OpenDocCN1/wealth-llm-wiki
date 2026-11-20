@@ -1684,3 +1684,4 @@
 ## [2026-11-20] ingest | 20230905_33_derep -> rag-corpus-processing-playbook.md, focused-single-point-ai-workbench.md
 ## [2026-11-20] ingest | 20230905_34_derep -> video-account-yuque-6-articles-archive.md
 ## [2026-11-20] ingest | 20230905_35_derep -> wechat-official-account-traffic-playbook.md
+## [2026-11-20] ingest | 20230905_36_derep -> video-account-youxuan-union-store-group-feishu-archive.md, video-account-shop-influencer-distribution-playbook.md
