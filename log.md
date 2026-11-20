@@ -1715,3 +1715,4 @@
 ## [2026-11-20] ingest | 20230905_64_derep -> xiaohongshu-primary-teacher-materials-feishu-archive.md, xiaohongshu-primary-teacher-materials-back-to-school-playbook.md
 ## [2026-11-20] ingest | 20230905_65_derep -> workplace-personal-ip-monetization-playbook.md, private-domain-high-ticket-conversion-sop.md, offline-event-conversion-and-followup.md
 ## [2026-11-20] ingest | 20230905_66_derep -> corporate-to-freelance-transition-playbook.md, voyage-success-four-factors-framework.md, freelance-transition-case-library.md
+## [2026-11-20] ingest | 20230905_67_derep -> douyin-store-experience-score-boost-playbook.md
