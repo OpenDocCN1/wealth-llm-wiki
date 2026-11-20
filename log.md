@@ -1766,3 +1766,4 @@
 ## [2026-11-21] ingest | 20230912_30_derep -> chinese-llm-competitive-landscape.md, ai-commercialization-essential-thinking.md, ai-enterprise-training-business-loop.md
 ## [2026-11-21] ingest | 20230912_31_derep -> video-account-yuque-6-articles-archive.md
 ## [2026-11-21] ingest | 20230912_32_derep -> video-account-green-screen-clearance-semi-unmanned-playbook.md, video-account-general-merchandise-continuous-pitching-playbook.md, video-account-newbie-strategy-feishu-archive.md
+## [2026-11-21] ingest | 20230912_33_derep -> chenfeng-wechat-viral-sop.md, viral-content-decomposition-method.md, wechat-content-compliance-and-niche-selection.md
