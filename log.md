@@ -1671,3 +1671,4 @@
 ## [2026-11-20] ingest | 20230905_20_derep -> wechat-official-account-ai-prompt-title-summary-case.md
 ## [2026-11-20] ingest | 20230905_21_derep -> chatgpt-book-review-prompt-playbook.md, ai-100-work-scenarios-project.md
 ## [2026-11-20] ingest | 20230905_22_derep -> chatgpt-as-commander-not-oracle.md, gpt-reverse-training-playbook.md
+## [2026-11-20] ingest | 20230905_23_derep -> tai-feng-gpt-magic-master-feishu-archive.md, gpt-writing-instruction-method-playbook.md, chatgpt-brtr-prompt-framework.md
