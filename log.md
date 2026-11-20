@@ -1663,3 +1663,4 @@
 ## [2026-11-20] ingest | 20230905_12_derep -> people-pleaser-boundary-building.md, content-sharing-self-doubt-overcoming.md
 ## [2026-11-20] ingest | 20230905_13_derep -> career-transition-gap-limiting-beliefs.md, personal-strengths-mining-voyage-playbook.md, career-progression-four-layers.md
 ## [2026-11-20] ingest | 20230905_14_derep -> money-skills-yuque-pending-source-archive.md
+## [2026-11-20] ingest | 20230905_15_derep -> douyin-film-commentary-playbook.md
