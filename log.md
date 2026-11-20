@@ -1783,3 +1783,4 @@
 ## [2026-11-21] ingest | 20230912_47_derep -> xiaohongshu-operation-playbook.md
 ## [2026-11-21] ingest | 20230912_48_derep -> (无沉淀)
 ## [2026-11-21] ingest | 20230912_49_derep -> ai-education-children-classroom-case.md
+## [2026-11-21] ingest | 20230912_50_derep -> catering-franchise-traffic-operations-playbook.md
