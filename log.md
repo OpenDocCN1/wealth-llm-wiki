@@ -1751,3 +1751,4 @@
 ## [2026-11-21] ingest | 20230912_15_derep -> people-pleaser-boundary-building.md, paid-consulting-monetization-framework.md
 ## [2026-11-21] ingest | 20230912_16_derep -> ma-song-artist-success-money-vs-low-eq.md
 ## [2026-11-21] ingest | 20230912_17_derep -> ai-13articles-yuque-pending-source-archive.md
+## [2026-11-21] ingest | 20230912_18_derep -> tai-feng-qinggan-baowen-prompt-feishu-archive.md, chatgpt-wechat-emotional-viral-writing-six-steps.md, tai-feng-gpt-magic-master-feishu-archive.md
