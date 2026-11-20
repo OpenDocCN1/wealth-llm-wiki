@@ -1676,3 +1676,4 @@
 ## [2026-11-20] ingest | 20230905_25_derep -> claude-parameter-flow-prompting-playbook.md
 ## [2026-11-20] ingest | 20230905_26_derep -> chatgpt-prompt-calibration-layers.md, personal-strengths-mining-voyage-playbook.md, habit-formation-accountability-environment.md
 ## [2026-11-20] ingest | 20230905_27_derep -> openai-chatgpt-prompt-engineering-best-practices-deep-dive.md
+## [2026-11-20] ingest | 20230905_28_derep -> chatgpt-advanced-data-analysis-web-extraction.md
