@@ -1679,3 +1679,4 @@
 ## [2026-11-20] ingest | 20230905_28_derep -> chatgpt-advanced-data-analysis-web-extraction.md
 ## [2026-11-20] ingest | 20230905_29_derep -> gpt-batch-article-extraction-prompt.md, chatgpt-prompt-calibration-layers.md, longge-collection-3year-shortvideo-live-traffic-retrospective.md
 ## [2026-11-20] ingest | 20230905_30_derep -> shijiu-tampermonkey-gpt-batch-question-feishu-archive.md, browser-extension-zero-to-one-ai-assisted.md, chatgpt-browser-extension-ecosystem.md
+## [2026-11-20] ingest | 20230905_31_derep -> chatgpt-rapid-course-creation-playbook.md, aigc-life-ip-operation-course-feishu-archive.md
