@@ -1732,3 +1732,4 @@
 ## [2026-11-20] ingest | 20230905_81_derep -> cn-social-coordinates-life-reevaluation.md
 ## [2026-11-20] ingest | 20230905_82_derep -> longge-collection-yc-2023-summer-ai-trend-signal-archive.md
 ## [2026-11-20] ingest | 20230905_83_derep -> longge-collection-writing-experience-qq-doc-archive.md
+## [2026-11-20] ingest | 20230905_84_derep -> longge-bookshelf-gods-philosophy-series.md, lei-jun-growth-philosophy.md
