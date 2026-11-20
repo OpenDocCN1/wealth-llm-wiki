@@ -1761,3 +1761,4 @@
 ## [2026-11-21] ingest | 20230912_25_derep -> ai-era-job-to-task-shift.md, qiao-bangzhu-partner-recruitment-feishu-archive.md, ai-partner-project-engagement.md
 ## [2026-11-21] ingest | 20230912_26_derep -> chatgpt-code-interpreter-video-effects-playbook.md, browser-extension-zero-to-one-ai-assisted.md
 ## [2026-11-21] ingest | 20230912_27_derep -> llama2-text-generation-webui-deployment.md
+## [2026-11-21] ingest | 20230912_28_derep -> gpt-35-fine-tuning-vertical-playbook.md, wind-vane-signal-processing-playbook.md
