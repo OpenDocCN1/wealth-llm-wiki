@@ -1727,3 +1727,4 @@
 ## [2026-11-20] ingest | 20230905_76_derep -> action-methodology-resonance-framework.md, execution-over-ideas.md
 ## [2026-11-20] ingest | 20230905_77_derep -> energy-based-task-scheduling.md
 ## [2026-11-20] ingest | 20230905_78_derep -> product-feature-stacking-trap.md, product-advantage-whole-niche.md
+## [2026-11-20] ingest | 20230905_79_derep -> entrepreneur-inner-game-and-confidence.md
