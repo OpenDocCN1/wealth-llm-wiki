@@ -1711,3 +1711,4 @@
 ## [2026-11-20] ingest | 20230905_60_derep -> retail-preopening-due-diligence.md, restaurant-franchise-scam-playbook.md, physical-store-delivery-b2b-pivot-playbook.md
 ## [2026-11-20] ingest | 20230905_61_derep -> dianping-gpt-newbie-coaching-case.md
 ## [2026-11-20] ingest | 20230905_62_derep -> paid-consulting-monetization-framework.md
+## [2026-11-20] ingest | 20230905_63_derep -> private-domain-cultivation-operation.md, friends-circle-auto-conversion-system.md, tv-shopping-direct-response-playbook.md
