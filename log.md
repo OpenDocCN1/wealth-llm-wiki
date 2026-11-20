@@ -1687,3 +1687,4 @@
 ## [2026-11-20] ingest | 20230905_36_derep -> video-account-youxuan-union-store-group-feishu-archive.md, video-account-shop-influencer-distribution-playbook.md
 ## [2026-11-20] ingest | 20230905_37_derep -> private-domain-course-selling-song-teacher-case.md, song-teacher-0to1-closed-loop-feishu-archive.md
 ## [2026-11-20] ingest | 20230905_38_derep -> wechat-official-account-wenyiwen-traffic-playbook.md, yunluo-wenyiwen-feishu-archive.md
+## [2026-11-20] ingest | 20230905_39_derep -> wechat-channels-wenyiwen-traffic-playbook.md
