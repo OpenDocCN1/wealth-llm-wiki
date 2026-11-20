@@ -1754,3 +1754,4 @@
 ## [2026-11-21] ingest | 20230912_18_derep -> tai-feng-qinggan-baowen-prompt-feishu-archive.md, chatgpt-wechat-emotional-viral-writing-six-steps.md, tai-feng-gpt-magic-master-feishu-archive.md
 ## [2026-11-21] ingest | 20230912_19_derep -> ai-100-work-scenarios-project.md, xiaohongshu-operation-playbook.md
 ## [2026-11-21] ingest | 20230912_20_derep -> xiaohongshu-viral-analysis-chatgpt-playbook.md
+## [2026-11-21] ingest | 20230912_21_derep -> claude-parameter-flow-prompting-playbook.md
