@@ -1742,3 +1742,4 @@
 ## [2026-11-21] ingest | 20230912_06_derep -> rpa-mobile-redpacket-scraping-case.md
 ## [2026-11-21] ingest | 20230912_07_derep -> tts-tool-selection-guide.md, microsoft-azure-tts-tutorial-feishu-archive.md, ai-voice-tts-tool-project-playbook.md
 ## [2026-11-21] ingest | 20230912_08_derep -> android-rpa-automation-feishu-archive.md
+## [2026-11-21] ingest | 20230912_09_derep -> money-cognition-2articles-yuque-pending-source-archive.md
