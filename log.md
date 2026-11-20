@@ -1688,3 +1688,4 @@
 ## [2026-11-20] ingest | 20230905_37_derep -> private-domain-course-selling-song-teacher-case.md, song-teacher-0to1-closed-loop-feishu-archive.md
 ## [2026-11-20] ingest | 20230905_38_derep -> wechat-official-account-wenyiwen-traffic-playbook.md, yunluo-wenyiwen-feishu-archive.md
 ## [2026-11-20] ingest | 20230905_39_derep -> wechat-channels-wenyiwen-traffic-playbook.md
+## [2026-11-20] ingest | 20230905_40_derep -> earning-capability-internalization.md, private-domain-flash-group-live-conversion-playbook.md, community-operations-long-term-playbook.md
