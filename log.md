@@ -1701,3 +1701,4 @@
 ## [2026-11-20] ingest | 20230905_50_derep -> xianyu-entrepreneur-lead-funnel.md
 ## [2026-11-20] ingest | 20230905_51_derep -> xianyu-secondhand-book-automation-development.md, xianyu-no-inventory-zero-to-one.md, xianyu-xiaohanghai-practical-case.md
 ## [2026-11-20] ingest | 20230905_52_derep -> xianyu-secondhand-book-refined-operations-playbook.md, xianyu-secondhand-book-publication-license.md, xianyu-xiaohanghai-practical-case.md
+## [2026-11-20] ingest | 20230905_53_derep -> overseas-projects-5-articles-yuque-pending-source-archive.md
