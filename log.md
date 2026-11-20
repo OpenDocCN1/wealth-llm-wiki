@@ -1710,3 +1710,4 @@
 ## [2026-11-20] ingest | 20230905_59_derep -> other-yuque-9-articles-pending-source-archive.md
 ## [2026-11-20] ingest | 20230905_60_derep -> retail-preopening-due-diligence.md, restaurant-franchise-scam-playbook.md, physical-store-delivery-b2b-pivot-playbook.md
 ## [2026-11-20] ingest | 20230905_61_derep -> dianping-gpt-newbie-coaching-case.md
+## [2026-11-20] ingest | 20230905_62_derep -> paid-consulting-monetization-framework.md
