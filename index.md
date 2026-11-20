@@ -15,6 +15,7 @@
 - [[agent-peer-bridge-shared-workbench]] `agent-peer-bridge` `本机智能体` `codex` `claude` `团队共用` `记忆不搬运` `会话隔离` `放行尺度` `人审关口` `跨设备协作` `agent-orchestration` `开源` — 把主机上已积累完整项目记忆的 Codex 通过一个登录入口页开放给团队共用，替代「所有事经负责人转述」与「每人各配一套」两条走不通的路；记忆不搬运、会话相互隔离、跨设备接入，核心已开源为 agent-peer-bridge，并与单人 AI 工作台形成从小团队共用能力到个人链路的对照。
 - [[agent-permission-release-tiers]] `放行尺度` `权限分级` `人审关口` `共用工位` `agent-peer-bridge` `不可逆损失` `账号额度` `逐步松开` — 以 agent-peer-bridge 的团队共用实践为例，梳理常规修改、排查、可回退发布由模型自主处理，收费、权益调整、规则重写与不可逆损失必须弹回负责人本人确认的权限分级；并记录规则从过紧到逐步松开的过程与账号额度一并开放的代价。
 - [[ai-100-work-scenarios-project]] `AI工程师` `工作场景融入` `商业拆书稿` `提示词工程` `读书笔记变现` `枫晓陌` `实战计划` `百场景` — 追踪微软认证AI工程师枫晓陌『一年融入百种工作场景』的实战计划，首站落子商业拆书稿，后续覆盖写作、阅读、小红书、健身、朋友圈、简历、热点分析等百个切入点
+- [[ai-13articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `AI相关` `for_lazy` `合集归档` — 登记语雀 for_lazy 空间下《AI 相关》13 篇合集外链情报源，固化聚合入口与待补读状态
 - [[ai-17articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `AI相关` `for_lazy` `合集归档` — 登记语雀 for_lazy 空间下《AI 相关》17 篇合集外链情报源，固化聚合入口与待补读状态
 - [[ai-4articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `AI相关` `for_lazy` `合集归档` — 登记语雀 for_lazy 空间下《AI 相关》4 篇合集外链情报源，固化聚合入口与待补读状态
 - [[ai-5articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `AI相关` `for_lazy` `合集归档` — 登记语雀 for_lazy 空间下《AI 相关》5 篇合集外链情报源，固化聚合入口与待补读状态
