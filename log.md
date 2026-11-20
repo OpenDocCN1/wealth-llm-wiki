@@ -1670,3 +1670,4 @@
 ## [2026-11-20] ingest | 20230905_19_derep -> wechat-viral-article-cot-prompt-workflow.md, chatgpt-prompt-calibration-layers.md
 ## [2026-11-20] ingest | 20230905_20_derep -> wechat-official-account-ai-prompt-title-summary-case.md
 ## [2026-11-20] ingest | 20230905_21_derep -> chatgpt-book-review-prompt-playbook.md, ai-100-work-scenarios-project.md
+## [2026-11-20] ingest | 20230905_22_derep -> chatgpt-as-commander-not-oracle.md, gpt-reverse-training-playbook.md
