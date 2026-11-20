@@ -1730,3 +1730,4 @@
 ## [2026-11-20] ingest | 20230905_79_derep -> entrepreneur-inner-game-and-confidence.md
 ## [2026-11-20] ingest | 20230905_80_derep -> business-strategy-boundary-and-second-curve.md
 ## [2026-11-20] ingest | 20230905_81_derep -> cn-social-coordinates-life-reevaluation.md
+## [2026-11-20] ingest | 20230905_82_derep -> longge-collection-yc-2023-summer-ai-trend-signal-archive.md
