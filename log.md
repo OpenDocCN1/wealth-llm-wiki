@@ -1673,3 +1673,4 @@
 ## [2026-11-20] ingest | 20230905_22_derep -> chatgpt-as-commander-not-oracle.md, gpt-reverse-training-playbook.md
 ## [2026-11-20] ingest | 20230905_23_derep -> tai-feng-gpt-magic-master-feishu-archive.md, gpt-writing-instruction-method-playbook.md, chatgpt-brtr-prompt-framework.md
 ## [2026-11-20] ingest | 20230905_24_derep -> ai-writing-side-hustle-practice-case.md, wps-ai-paper-writing-workflow.md
+## [2026-11-20] ingest | 20230905_25_derep -> claude-parameter-flow-prompting-playbook.md
