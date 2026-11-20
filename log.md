@@ -1695,3 +1695,4 @@
 ## [2026-11-20] ingest | 20230905_44_derep -> xiaohongshu-operation-playbook.md, xiaohongshu-account-weight-cultivation.md
 ## [2026-11-20] ingest | 20230905_45_derep -> xiaohongshu-mcn-matrix-ad-monetization-playbook.md, zhou-xiaodao-xiaohongshu-commercial-order-feishu-archive.md
 ## [2026-11-20] ingest | 20230905_46_derep -> xiaohongshu-operation-playbook.md, xiaohongshu-paid-acquisition-sop.md
+## [2026-11-20] ingest | 20230905_47_derep -> xiaohongshu-buyer-economy-playbook.md, xiaohongshu-operation-playbook.md
