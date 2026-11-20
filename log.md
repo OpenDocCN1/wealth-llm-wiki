@@ -1683,3 +1683,4 @@
 ## [2026-11-20] ingest | 20230905_32_derep -> stable-diffusion-beginner-guide.md, sd-multi-lora-tarot-card-playbook.md, lin-shu-sd-30h-feishu-archive.md
 ## [2026-11-20] ingest | 20230905_33_derep -> rag-corpus-processing-playbook.md, focused-single-point-ai-workbench.md
 ## [2026-11-20] ingest | 20230905_34_derep -> video-account-yuque-6-articles-archive.md
+## [2026-11-20] ingest | 20230905_35_derep -> wechat-official-account-traffic-playbook.md
