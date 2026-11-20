@@ -1728,3 +1728,4 @@
 ## [2026-11-20] ingest | 20230905_77_derep -> energy-based-task-scheduling.md
 ## [2026-11-20] ingest | 20230905_78_derep -> product-feature-stacking-trap.md, product-advantage-whole-niche.md
 ## [2026-11-20] ingest | 20230905_79_derep -> entrepreneur-inner-game-and-confidence.md
+## [2026-11-20] ingest | 20230905_80_derep -> business-strategy-boundary-and-second-curve.md
