@@ -1780,3 +1780,5 @@
 ## [2026-11-21] ingest | 20230912_44_derep -> xiaohongshu-yuque-3-articles-archive.md
 ## [2026-11-21] ingest | 20230912_45_derep -> xiaohongshu-funnel-selection-method.md, xiaohongshu-traffic-diagnosis-playbook.md, xiaohongshu-viral-video-deconstruction-framework.md
 ## [2026-11-21] ingest | 20230912_46_derep -> xiaohongshu-career-ip-jobsearch-playbook.md, xiaohongshu-operation-playbook.md, xiaohongshu-private-message-diversion-playbook.md
+## [2026-11-21] ingest | 20230912_47_derep -> xiaohongshu-operation-playbook.md
+## [2026-11-21] ingest | 20230912_48_derep -> (无沉淀)
