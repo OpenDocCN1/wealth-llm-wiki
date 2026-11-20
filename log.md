@@ -1739,3 +1739,4 @@
 ## [2026-11-21] ingest | 20230912_03_derep -> ai-visual-dislocation-viral-video-playbook.md, shunxi-quanyuzhou-sd-video-feishu-archive.md, stable-diffusion-beginner-guide.md
 ## [2026-11-21] ingest | 20230912_04_derep -> vertical-mindmap-writing-voyage-prep.md, writing-structure-eight-frameworks.md
 ## [2026-11-21] ingest | 20230912_05_derep -> xianyu-xiaoyu-product-selection-tencent-doc-archive.md, xianyu-beginner-product-selection.md
+## [2026-11-21] ingest | 20230912_06_derep -> rpa-mobile-redpacket-scraping-case.md
