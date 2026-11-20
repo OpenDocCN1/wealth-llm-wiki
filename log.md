@@ -1744,3 +1744,4 @@
 ## [2026-11-21] ingest | 20230912_08_derep -> android-rpa-automation-feishu-archive.md
 ## [2026-11-21] ingest | 20230912_09_derep -> money-cognition-2articles-yuque-pending-source-archive.md
 ## [2026-11-21] ingest | 20230912_10_derep -> yeye-community-five-monetization-models.md
+## [2026-11-21] ingest | 20230912_11_derep -> daily-writing-compounding-system.md
