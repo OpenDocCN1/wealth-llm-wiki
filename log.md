@@ -1775,3 +1775,4 @@
 ## [2026-11-21] ingest | 20230912_39_derep -> douyin-zhihao-knowledge-live-streaming-feishu-archive.md
 ## [2026-11-21] ingest | 20230912_40_derep -> douyin-tuan-gou-side-hustle-playbook.md, qingyi-douyin-tuan-gou-feishu-archive.md
 ## [2026-11-21] ingest | 20230912_41_derep -> douyin-ecommerce-traffic-playbook.md, android-rpa-social-media-automation-playbook.md, douyin-graphic-auto-monitor-feishu-archive.md
+## [2026-11-21] ingest | 20230912_42_derep -> xingzhou-douyin-knowledge-ip-feishu-archive.md, xingzhou-douyin-knowledge-ip-zero-to-one-case.md, longge-club-community-values-culture.md
