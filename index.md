@@ -14,6 +14,7 @@
 - [[afeng-trend-signal-archive]] `趋势信号` `风向标` `选题判断` `情报源登记` `外链入口` `待补读` `语雀` `赚钱学社` `航海导师` `阿丰` `内容变现` `agent-engineering` — 登记阿丰 2023-03-28 在赚钱学社发布的《如何寻找风向标》语雀外链，作为长期跟踪市场、判断选题方向的趋势信号情报源；归档正文只有作者自述与入口地址，方法本体待在客户端内补读。
 - [[agent-peer-bridge-shared-workbench]] `agent-peer-bridge` `本机智能体` `codex` `claude` `团队共用` `记忆不搬运` `会话隔离` `放行尺度` `人审关口` `跨设备协作` `agent-orchestration` `开源` — 把主机上已积累完整项目记忆的 Codex 通过一个登录入口页开放给团队共用，替代「所有事经负责人转述」与「每人各配一套」两条走不通的路；记忆不搬运、会话相互隔离、跨设备接入，核心已开源为 agent-peer-bridge，并与单人 AI 工作台形成从小团队共用能力到个人链路的对照。
 - [[agent-permission-release-tiers]] `放行尺度` `权限分级` `人审关口` `共用工位` `agent-peer-bridge` `不可逆损失` `账号额度` `逐步松开` — 以 agent-peer-bridge 的团队共用实践为例，梳理常规修改、排查、可回退发布由模型自主处理，收费、权益调整、规则重写与不可逆损失必须弹回负责人本人确认的权限分级；并记录规则从过紧到逐步松开的过程与账号额度一并开放的代价。
+- [[ai-100-work-scenarios-project]] `AI工程师` `工作场景融入` `商业拆书稿` `提示词工程` `读书笔记变现` `枫晓陌` `实战计划` `百场景` — 追踪微软认证AI工程师枫晓陌『一年融入百种工作场景』的实战计划，首站落子商业拆书稿，后续覆盖写作、阅读、小红书、健身、朋友圈、简历、热点分析等百个切入点
 - [[ai-17articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `AI相关` `for_lazy` `合集归档` — 登记语雀 for_lazy 空间下《AI 相关》17 篇合集外链情报源，固化聚合入口与待补读状态
 - [[ai-4articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `AI相关` `for_lazy` `合集归档` — 登记语雀 for_lazy 空间下《AI 相关》4 篇合集外链情报源，固化聚合入口与待补读状态
 - [[ai-5articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `AI相关` `for_lazy` `合集归档` — 登记语雀 for_lazy 空间下《AI 相关》5 篇合集外链情报源，固化聚合入口与待补读状态
@@ -172,7 +173,7 @@
 - [[chatgpt-assisted-crawler-workflow]] `ChatGPT` `Python爬虫` `Selenium` `搜狗检索` `知乎` `AIGC热文` `异常定位` `增量修复` `非程序员` `agent-engineering` — 从需求澄清、Selenium 脚本生成、异常定位到增量修复的完整实战案例，强化非程序员用 AI 写爬虫的可复用路径
 - [[chatgpt-assisted-ecommerce-automation]] `ChatGPT` `Userscript` `Tampermonkey` `闲鱼` `二手书` `表单自动化` `电商运营` `AI辅助开发` `提示词工程` `人工兜底` — 沉淀用 ChatGPT 快速生成电商运营侧 Userscript/Tampermonkey 自动化脚本的通用打法：需求拆解、提示词引导、分步验证、人工兜底，以闲鱼二手书表单自动化为实证样本
 - [[chatgpt-batch-writing-automation-thresholds]] `ChatGPT` `超级SEO助手` `全自动` `真批量` `CMS自动发布` `收录验证` `公测运营` `冷启动激励` `站群` `内容批量生成` `软件工程实现` `AI工程化` — 并入「超级 SEO 助手」作为另一条「全自动、真批量」实现路径的对照样本：在上下文续写、自动落盘之外，新增 CMS 多平台自动发布环节，验证 GPT 内容在给好标题/关键词前提下的可收录性，公测奖金池与独立部署权益作为冷启动激励设计
-- [[chatgpt-book-review-prompt-playbook]] `ChatGPT` `提示词工程` `读后感生成` `AI写作` `内容生产` `模板迭代` `实战复盘` — 沉淀 ChatGPT 生成高质量读后感的三种实战玩法：熟悉内容两分钟出稿、陌生领域十分钟成稿、万能提示词模板迭代调试全流程。覆盖从模板设计、上下文投喂、角色设定到输出质量把控的完整复盘路径。
+- [[chatgpt-book-review-prompt-playbook]] `ChatGPT` `提示词工程` `读后感生成` `AI写作` `内容生产` `模板迭代` `实战复盘` `拆书稿` `读书笔记` `枫晓陌` — 融入枫晓陌的 7 步拆书稿工作流（书籍入库 → 三法推荐 → 大纲生成 → 分段迭代）与 5W1H、蒙太奇、笛卡尔分析、洋葱阅读四大方法论集成 Prompt，补全从书籍信息入库、三法推荐、大纲生成到分段迭代的完整可复用链路。
 - [[chatgpt-browser-extension-ecosystem]] `ChatGPT` `浏览器扩展` `插件生态` `提示词模板` `语音控制` `知识库同步` `AIPRM` `ShareGPT` `HARPA AI` `出海工具站` `流量变现` `产品变现` `内容生产自动化` `技术老baby` `关键词挖掘` `批量生产` `分发发布` — 梳理 ChatGPT 第三方浏览器扩展生态中两条核心产品方向——完善输入输出（语音控制、知识库同步）与解决“怎么用更好”（提示词模板库），并关联 AIPRM、ShareGPT、HARPA AI 等验证案例；区分浏览器扩展与官方 Plugins 两层生态，补入出海工具站的流量变现与产品变现双模型。新增「内容生产自动化」子类，收录技术老baby扩展作为解决「关键词挖掘→批量生产→分发发布」全链路的实战型工具，对比既有工具定位差异。
 - [[chatgpt-brtr-prompt-framework]] `ChatGPT` `提示词工程` `BRTR框架` `指令模板` `AI辅助工作流` `台风` `龙哥盟` — 系统拆解 BRTR 万能任务指令模板：Background(说背景)+Role(定角色)+Task(派任务)+Requirement(提要求)四步法，含通用模板结构、指令生成器使用指南、新手避坑清单与跨场景复用案例
 - [[chatgpt-cross-border-ecommerce-use-cases]] `ChatGPT` `跨境电商` `选品` `文案` `客服` `投放` `商业化` `小众品类` `智能客服` `自运行` `agent-engineering` — 基于 Joey 的复盘，梳理 ChatGPT 在跨境电商选品、文案、客服、投放等环节的应用场景，以及小众品类与智能客服自运行两个方向的延伸讨论。
