@@ -1720,3 +1720,4 @@
 ## [2026-11-20] ingest | 20230905_69_derep -> star-collection-yuque-pending-source-archive.md
 ## [2026-11-20] ingest | 20230905_70_derep -> solopreneur-one-person-company-playbook.md, dn-yucun-digital-nomad-base.md, light-asset-entrepreneurship-principles.md
 ## [2026-11-20] ingest | 20230905_71_derep -> content-sharing-self-doubt-overcoming.md
+## [2026-11-20] ingest | 20230905_72_derep -> solopreneur-one-person-company-playbook.md, longge-collection-independent-creator-5years-archive.md, light-asset-entrepreneurship-principles.md
