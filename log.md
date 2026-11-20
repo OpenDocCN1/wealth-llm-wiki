@@ -1756,3 +1756,4 @@
 ## [2026-11-21] ingest | 20230912_20_derep -> xiaohongshu-viral-analysis-chatgpt-playbook.md
 ## [2026-11-21] ingest | 20230912_21_derep -> claude-parameter-flow-prompting-playbook.md
 ## [2026-11-21] ingest | 20230912_22_derep -> structured-prompt-engineering-playbook.md
+## [2026-11-21] ingest | 20230912_23_derep -> saas-tool-account-proxy-monetization-playbook.md, google-search-overseas-account-arbitrage-playbook.md
