@@ -1664,3 +1664,5 @@
 ## [2026-11-20] ingest | 20230905_13_derep -> career-transition-gap-limiting-beliefs.md, personal-strengths-mining-voyage-playbook.md, career-progression-four-layers.md
 ## [2026-11-20] ingest | 20230905_14_derep -> money-skills-yuque-pending-source-archive.md
 ## [2026-11-20] ingest | 20230905_15_derep -> douyin-film-commentary-playbook.md
+## [2026-11-20] ingest | 20230905_16_derep -> data-driven-content-topic-selection.md, xiaohongshu-operation-playbook.md
+## [2026-11-20] ingest | 20230905_17_derep -> ai-17articles-yuque-pending-source-archive.md
