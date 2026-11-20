@@ -1706,3 +1706,4 @@
 ## [2026-11-20] ingest | 20230905_55_derep -> amazon-seller-to-offsite-service-pivot.md, amazon-offsite-promotion-playbook.md, amazon-offsite-channel-taxonomy.md
 ## [2026-11-20] ingest | 20230905_56_derep -> cross-border-service-automation-playbook.md, amazon-seller-to-offsite-service-pivot.md, overseas-tool-site-building-playbook.md
 ## [2026-11-20] ingest | 20230905_57_derep -> amazon-account-security-fundamentals.md
+## [2026-11-20] ingest | 20230905_58_derep -> fingerprint-browser-multi-account-isolation.md, web3-airdrop-research-archive.md, l2-data-driven-airdrop-farming-playbook.md
