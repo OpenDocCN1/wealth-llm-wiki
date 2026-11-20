@@ -1773,3 +1773,4 @@
 ## [2026-11-21] ingest | 20230912_37_derep -> video-account-general-merchandise-continuous-pitching-playbook.md
 ## [2026-11-21] ingest | 20230912_38_derep -> douyin-yuque-5-articles-pending-source-archive.md
 ## [2026-11-21] ingest | 20230912_39_derep -> douyin-zhihao-knowledge-live-streaming-feishu-archive.md
+## [2026-11-21] ingest | 20230912_40_derep -> douyin-tuan-gou-side-hustle-playbook.md, qingyi-douyin-tuan-gou-feishu-archive.md
