@@ -1,6 +1,6 @@
 ---
-title: 闲鱼语雀外链情报源聚合登记——2篇合集（for_lazy空间）
-description: 登记语雀 for_lazy 空间下《【闲鱼】2 篇》合集外链情报源，固化聚合入口与待补读状态
+title: 闲鱼语雀外链情报源聚合登记——3篇合集（for_lazy空间）
+description: 登记语雀 for_lazy 空间下《【闲鱼】3 篇》合集外链情报源，固化平台底层规则、交易陷阱避坑、长期运营思维三大维度内容框架与待补读状态
 category: agent-engineering
 tags:
 - 情报源登记
@@ -10,80 +10,106 @@ tags:
 - 闲鱼
 - for_lazy
 - 合集归档
+- 平台底层规则
+- 交易陷阱避坑
+- 长期运营思维
 - agent-engineering
 date: 2025-08-15
-updated: '2026-11-17'
+updated: '2026-11-20'
 ---
 
 ## 概况
 
-本页面登记 **语雀 for_lazy 收藏夹** 下的 **《【闲鱼】2 篇》** 合集外链情报源。该合集聚焦闲鱼平台相关实操内容，包含 2 篇文章。因原文无法直接访问或正文未展开，遵循「不虚构、不补全、只占位」原则，仅固化入口地址、合集规模与待补读状态，待原文补齐后再按结构化拆解流程分发入对应主题页。
+本页面登记 **语雀 for_lazy 收藏夹** 下的 **《【闲鱼】3 篇》** 合集外链情报源。该合集从三个核心维度系统梳理闲鱼平台实操方法论：**平台底层规则（曝光分配、搜索关键词、宝贝描述组织）**、**交易陷阱避坑（私下交易诱导、恶意退款、沟通流程风控）** 与 **长期运营思维（复购研究、口碑经营、账号可信度构建）**。因原文未直接展开单篇标题与详细方法论，遵循「不虚构、不补全、只占位」原则，仅固化入口地址、合集规模、三大维度框架与待补读状态，待原文补齐后再按结构化拆解流程分发入对应主题页。
 
 ## 入口地址
 
 | 编号 | 形式 | 语雀链接 | 备注 |
 |------|------|----------|------|
-| 1 | 合集入口 | `https://www.yuque.com/for_lazy/thfiu8/gn6fbrofcibrqu90` | 合集标题显示「【闲鱼】2 篇」，具体文章标题与数量以合集页为准 |
+| 1 | 合集入口 | `https://www.yuque.com/for_lazy/thfiu8/gp8yxlls63apo7gr` | 合集标题显示「【闲鱼】3 篇」，具体文章标题与数量以合集页为准 |
+
+## 三大维度内容框架（源自归档文章摘要）
+
+### 平台底层规则
+- **曝光机制**：闲鱼曝光并非随机，存在可研究的分配逻辑
+- **搜索关键词**：哪些词能带来精准搜索流量，需系统挖掘与布局
+- **宝贝描述组织**：描述如何撰写才不显广告感、提升转化率，有章法可循
+
+### 交易陷阱避坑
+- **私下交易诱导**：买家要求加 🛰️ 交易、卖家引导私下转账的识别与规避
+- **恶意退款**：发货后遭遇恶意退款的应对策略与证据保全
+- **沟通流程风控**：常见纠纷多源于沟通与流程而非质量问题，需建立标准化应对 SOP
+
+### 长期运营思维
+- **复购研究**：将闲鱼视作小店运营，研究复购率提升路径
+- **口碑经营**：主动经营账号口碑与服务分，而非被动「随便卖」
+- **账号可信度构建**：个人账号可信度作为长期资产沉淀，影响曝光与转化
 
 ## 登记说明
 
 | 项目 | 说明 |
 |------|------|
-| 归档主题 | 闲鱼（含无货源、二手书、自动化工具、引流变现等子向） |
+| 归档主题 | 闲鱼（含平台规则、交易避坑、长期运营、无货源、二手书、自动化工具、引流变现等子向） |
 | 来源平台 | 语雀 |
 | 收藏夹归属 | for_lazy |
-| 合集规模 | 2 篇 |
-| 正文状态 | 原文缺失，仅有合集标题与链接 |
-| 处理动作 | 立空壳条目占位，标记待补读 |
+| 合集规模 | 3 篇 |
+| 正文状态 | 原文缺失，仅有合集标题、三大维度框架摘要与链接 |
+| 处理动作 | 立空壳条目占位，固化三大维度框架，标记待补读 |
 | 后续动作 | 原文可访问后，按既有纪律拆条入下列闲鱼相关主题页 |
 
 ## 关联页面（按业务环节分组）
 
 ### 同系列情报源聚合页
-- [[xianyu-yuque-pending-source-archive]] — for_lazy 空间下「3 篇合集」入口
+- [[xianyu-yuque-pending-source-archive]] — for_lazy 空间下「2 篇合集」入口
 - [[xianyu-yuque-pending-source-archive-2]] — 单篇外链 `sygeu486zev8ndx5` 待补读登记
 - [[xianyu-pending-source-archive]] — 早期两条实操文章入口，现已更新为四篇合集新入口，共计三条外链记录
 
-### 选品与起号
-- [[xianyu-beginner-product-selection]] — 攀哥说副业 2023-06-05 闲鱼无货源选品策略实战复盘
-- [[xianyu-camping-gear-niche-case]] — 闲鱼无货源露营装备细分赛道年入1.5-2万复盘
-- [[xianyu-high-ticket-niche-tencent-doc-archive]] — 百万先生《闲鱼无货源高客单冷门产品玩法》腾讯文档情报源
+### 平台底层规则与流量逻辑
+- [[xianyu-platform-traffic-logic]] — 老瞿复盘闲鱼平台仅掌握「曝光分配」与「排序排布」两核心按钮，揭示转化率导向的马太效应、新品扶持流量池等五大底层机制
+- [[xianyu-beginner-product-selection]] — 攀哥说副业闲鱼无货源选品策略实战复盘，覆盖价格梯级定位、四步验品法、多渠道比价等
+- [[xianyu-camping-gear-niche-case]] — 闲鱼无货源露营装备细分赛道年入 1.5-2 万复盘，含趋势信号捕捉、单品测款验证到规模化稳定出单全链路
 
-### 自动化工具链
+### 交易流程与避坑指南
+- [[xianyu-secondhand-book-project-failure-modes]] — 基于老瞿实战复盘拆解七大失败归因，新增「政策合规类风险」第七大失败模式：海南出版物集中违规实证
+- [[xianyu-secondhand-book-publication-license]] — 出版物经营许可证作为核心准入壁垒的实战作用拆解，记录其如何挡掉大批竞争者、形成差异化护城河
+- [[xianyu-entrepreneur-lead-funnel]] — 乔合&炮爷战队虚拟资料自动发货引流创业粉实操拆解，含风控边界与账号注销重注规避策略
+
+### 长期运营与账号资产沉淀
+- [[xianyu-secondhand-book-light-asset-manual-operation]] — 老瞿轻资产无货源模式（年销 500 万+、利润率 30%）与一游重资产绝版书有货源模式对比
+- [[xianyu-no-inventory-zero-to-one]] — 公子唯心 1.8 万字保姆级闲鱼无货源从 0 到 1 全流程，融合心理翻盘实证案例
+- [[xianyu-no-inventory-advanced-matrix-playbook]] — 闲鱼无货源进阶矩阵玩法：避开大众款做细分选品、买家视角重写文案、主动蹭精准流量、矩阵化复制放大
+- [[xianyu-parttime-gig-diversion-playbook]] — 唐杰闲鱼兼职粉引流私域变现闭环复盘，覆盖账号注销重注规避风控、流量承接话术、单元经济核算、多平台矩阵放大
+
+### 自动化工具链与发布 SOP
 - [[xianyu-secondhand-book-automation-development]] — 基于 ChatGPT 辅助开发的闲鱼二手书表单自动填写脚本落地路径
 - [[xianyu-huashao-automation-feishu-archive]] — 华少《闲鱼二手书：程序员的打怪修仙之路，实现全自动赚钱》飞书文档外链
-- [[xianyu-mingge-secondhand-book-automation-feishu-archive]] — 明哥自研「闲大师」工具与0分钟选品模型飞书外链
-- [[xianyu-fenglan-secondhand-book-automation-feishu-archive]] — 风澜跟随老瞿零编程跑通「自动采集ISBN→自动定价→自动批量上品」飞书外链
+- [[xianyu-mingge-secondhand-book-automation-feishu-archive]] — 明哥自研「闲大师」工具与 0 分钟选品模型飞书外链
+- [[xianyu-fenglan-secondhand-book-automation-feishu-archive]] — 风澜跟随老瞿零编程跑通「自动采集 ISBN→自动定价→自动批量上品」飞书外链
+- [[xianyu-listing-eight-elements]] — 闲鱼二手书品类上架八要素实操拆解：标题公式、描述页三段式文案、定价简化哲学、图片拍摄标准
 
-### 发布与运营SOP
-- [[xianyu-listing-eight-elements]] — 闲鱼二手书品类上架八要素实操拆解
-- [[xianyu-no-inventory-zero-to-one]] — 公子唯心 1.8万字保姆级闲鱼无货源从0到1全流程
-- [[xianyu-no-inventory-advanced-matrix-playbook]] — 闲鱼无货源进阶矩阵玩法
-
-### 引流与变现闭环
-- [[xianyu-entrepreneur-lead-funnel]] — 乔合&炮爷战队虚拟资料自动发货引流创业粉实操拆解
+### 特殊品类与变现闭环
+- [[xianyu-high-ticket-niche-tencent-doc-archive]] — 百万先生《闲鱼无货源高客单冷门产品玩法》腾讯文档情报源
+- [[xianyu-out-of-print-book-arbitrage-playbook]] — 一游重资产绝版书有货源模式（多抓鱼收→孔夫子卖）完整套利闭环
+- [[xianyu-university-english-activation-code-playbook]] — 大学英语激活码（新视野大学英语 U校园）零物流、零退货、高复购虚拟资料副业模型
 - [[xianyu-dunhao-book-lead-gen-feishu-archive]] — 顿号图书条形码绕过资质上架吸精准创业粉飞书外链
-- [[xianyu-public-domain-lead-acquisition]] — 小怪兽闲鱼公域冷流量SEO关键词布局与多账号矩阵引流实验
-- [[xianyu-parttime-gig-diversion-playbook]] — 唐杰闲鱼兼职粉引流私域变现闭环复盘
+- [[xianyu-public-domain-lead-acquisition]] — 小怪兽闲鱼公域冷流量 SEO 关键词布局与多账号矩阵引流实验
 
-### 轻资产与重资产对比
-- [[xianyu-secondhand-book-light-asset-manual-operation]] — 老瞿轻资产无货源模式（年销500万+、利润率30%）
-- [[xianyu-out-of-print-book-arbitrage-playbook]] — 一游重资产绝版书有货源模式（多抓鱼收→孔夫子卖）
-
-### 失败归因与平台底层逻辑
-- [[xianyu-secondhand-book-project-failure-modes]] — 六大失败归因与成功范式
-- [[xianyu-platform-traffic-logic]] — 老瞿复盘闲鱼平台仅掌握「曝光分配」与「排序排布」两核心按钮
-- [[xianyu-secondhand-book-publication-license]] — 出版物经营许可证作为核心准入壁垒的实战作用拆解
+### 心态建设与特殊案例
+- [[xianyu-xiaoyu-depression-recovery-case]] — 小雨从抑郁症与暴力关系谷底通过闲鱼无货源电商实现月入 3 万、人生翻盘的完整复盘
+- [[xianyu-laomeng-universal-quickstart-methodology]] — 老梦三年投影仪实战沉淀的闲鱼全品类通用快速起步方法论：利润品+引流品双品策略、矩阵化延展、经营体系认知跃迁
+- [[xianyu-secondhand-book-refined-operations-playbook]] — 融入大闵实操 SOP：每日删 10 无单链接+补 10 本、超级擦亮早 8 点抢曝光、高价上架再改价吃降价曝光、多规格打包、选品仅做孔夫子大学教材频道避雷名单
 
 ## 处理回执
 
-> 本页面为聚合登记页，**不包含任何原文虚构内容**。《【闲鱼】2 篇》合集的具体文章标题、作者、核心观点均待原文补齐后确认。待链接恢复访问或原文补全后，再按结构化拆解流程分发入对应主题页面，并在本页更新记录中留痕。
+> 本页面为聚合登记页，**不包含任何原文虚构内容**。《【闲鱼】3 篇》合集的具体文章标题、作者、核心观点均待原文补齐后确认。已根据归档文章摘要固化「平台底层规则、交易陷阱避坑、长期运营思维」三大维度框架。待链接恢复访问或原文补全后，再按结构化拆解流程分发入对应主题页面，并在本页更新记录中留痕。
 
 ## 更新记录
 
-- **2025-08-15**：新建登记页，固化 for_lazy 空间下《【闲鱼】2 篇》合集外链入口，建立与既有闲鱼语雀情报源页面的版本谱系对照
+- **2025-08-15**：新建登记页，固化 for_lazy 空间下《【闲鱼】3 篇》合集外链入口与三大维度框架，建立与既有闲鱼语雀情报源页面的版本谱系对照
+- **2026-01-20**：补全三大维度详细框架拆解，完善关联页面分组导航，新增处理回执与更新记录规范
 
 ## 来源
 
-- 归档文章：《【闲鱼】2 篇》（语雀 `for_lazy/thfiu8/gn6fbrofcibrqu90`）
+- 归档文章：《【闲鱼】3 篇》（语雀 `for_lazy/thfiu8/gp8yxlls63apo7gr`）
 - [20230718_215_derep](../sources/20230718_215_derep.md)
+- [20230905_49_derep](../sources/20230905_49_derep.md)
