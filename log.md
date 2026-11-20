@@ -1675,3 +1675,4 @@
 ## [2026-11-20] ingest | 20230905_24_derep -> ai-writing-side-hustle-practice-case.md, wps-ai-paper-writing-workflow.md
 ## [2026-11-20] ingest | 20230905_25_derep -> claude-parameter-flow-prompting-playbook.md
 ## [2026-11-20] ingest | 20230905_26_derep -> chatgpt-prompt-calibration-layers.md, personal-strengths-mining-voyage-playbook.md, habit-formation-accountability-environment.md
+## [2026-11-20] ingest | 20230905_27_derep -> openai-chatgpt-prompt-engineering-best-practices-deep-dive.md
