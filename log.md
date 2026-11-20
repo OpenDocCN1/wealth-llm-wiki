@@ -1699,3 +1699,4 @@
 ## [2026-11-20] ingest | 20230905_48_derep -> xiaohongshu-aku-three-account-case-feishu-archive.md, xiaohongshu-avatar-wallpaper-monetization-archive.md, xiaohongshu-monetization-quadrant-and-cases.md
 ## [2026-11-20] ingest | 20230905_49_derep -> xianyu-yuque-pending-source-archive.md
 ## [2026-11-20] ingest | 20230905_50_derep -> xianyu-entrepreneur-lead-funnel.md
+## [2026-11-20] ingest | 20230905_51_derep -> xianyu-secondhand-book-automation-development.md, xianyu-no-inventory-zero-to-one.md, xianyu-xiaohanghai-practical-case.md
