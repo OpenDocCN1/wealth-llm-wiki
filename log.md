@@ -1725,3 +1725,4 @@
 ## [2026-11-20] ingest | 20230905_74_derep -> money-cognition-ten-principles-framework.md
 ## [2026-11-20] ingest | 20230905_75_derep -> ma-song-marketing-notes-product-highlights.md
 ## [2026-11-20] ingest | 20230905_76_derep -> action-methodology-resonance-framework.md, execution-over-ideas.md
+## [2026-11-20] ingest | 20230905_77_derep -> energy-based-task-scheduling.md
