@@ -1717,3 +1717,4 @@
 ## [2026-11-20] ingest | 20230905_66_derep -> corporate-to-freelance-transition-playbook.md, voyage-success-four-factors-framework.md, freelance-transition-case-library.md
 ## [2026-11-20] ingest | 20230905_67_derep -> douyin-store-experience-score-boost-playbook.md
 ## [2026-11-20] ingest | 20230905_68_derep -> finance-ip-longform-content-trust-playbook.md
+## [2026-11-20] ingest | 20230905_69_derep -> star-collection-yuque-pending-source-archive.md
