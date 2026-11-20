@@ -1735,3 +1735,4 @@
 ## [2026-11-20] ingest | 20230905_84_derep -> longge-bookshelf-gods-philosophy-series.md, lei-jun-growth-philosophy.md
 ## [2026-11-20] ingest | 20230912_00_derep -> monthly-opportunity-analysis-report-202309.md, longge-weekly-report-archive.md
 ## [2026-11-20] ingest | 20230912_01_derep -> longge-weekly-report-archive.md
+## [2026-11-20] ingest | 20230912_02_derep -> money-skills-yuque-pending-source-archive.md

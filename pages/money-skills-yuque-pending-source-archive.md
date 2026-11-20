@@ -47,7 +47,7 @@ updated: '2026-11-20'
 | **历史版（3 篇）** | `www.yuque.com/for_lazy/thfiu8/cn7nw2oytpge7a9v` | 3 | 早期版本，3 篇合集，最新归档文章引用 |
 | 历史版（6 篇·旧） | `www.yuque.com/for_lazy/thfiu8/xdghqoq8hodrxrgh` | 6 | 早期版本，首个 6 篇合集 |
 | **历史版（6 篇·新）** | `www.yuque.com/for_lazy/thfiu8/owg7f0mqdxhoegyf` | 6 | 2023-06-13 归档文章引用的第 2 个 6 篇版本，标题为「财富进阶技能」 |
-| **新增版（6 篇·第3个）** | `www.yuque.com/for_lazy/thfiu8/azd6az2n8ien3uom` | 6 | 最新归档文章引用的第 3 个 6 篇版本，标题为「【赚钱技能】6 篇」 |
+| **新增版（6 篇·第3个）** | `www.yuque.com/for_lazy/thfiu8/azd6az2n8ien3uom` | 6 | 最新归档文章引用的第 3 个 6 篇版本，标题为「【赚钱技能】6 篇」，内容聚焦「普通人怎么给自己增加收入来源」，从不同角度切入可操作的小技能，不需深厚行业积累，强调掌握方法、选对方向后愿意动手去试，偏向拿来就能用的执行思路 |
 | **精华版（5 篇）** | `www.yuque.com/for_lazy/thfiu8/fb3ig0t5d59mxgfe` | 5 | 2023-06-13 归档文章引用的精华合集，聚焦变现方法论拆解 |
 | **新增版本（5 篇·2023-06-13 推荐）** | `www.yuque.com/for_lazy/thfiu8/prug5i8wf4pam4n2` | 5 | 2023-06-13 社群分享推荐的 5 篇版本，侧重实操层面经验拆解 |
 | **新增精华版（8 篇）** | `待补全` | 8 | 归档文章《赚钱技能 · 八篇精华合集》引用的 8 篇精华版本，主题聚焦可快速落地的赚钱路径 |
@@ -173,3 +173,4 @@ updated: '2026-11-20'
 - [20230822_23_derep](../sources/20230822_23_derep.md)
 - [20230829_20_derep](../sources/20230829_20_derep.md)
 - [20230905_14_derep](../sources/20230905_14_derep.md)
+- [20230912_02_derep](../sources/20230912_02_derep.md)
