@@ -1718,3 +1718,4 @@
 ## [2026-11-20] ingest | 20230905_67_derep -> douyin-store-experience-score-boost-playbook.md
 ## [2026-11-20] ingest | 20230905_68_derep -> finance-ip-longform-content-trust-playbook.md
 ## [2026-11-20] ingest | 20230905_69_derep -> star-collection-yuque-pending-source-archive.md
+## [2026-11-20] ingest | 20230905_70_derep -> solopreneur-one-person-company-playbook.md, dn-yucun-digital-nomad-base.md, light-asset-entrepreneurship-principles.md
