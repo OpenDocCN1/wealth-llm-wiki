@@ -1769,3 +1769,4 @@
 ## [2026-11-21] ingest | 20230912_33_derep -> chenfeng-wechat-viral-sop.md, viral-content-decomposition-method.md, wechat-content-compliance-and-niche-selection.md
 ## [2026-11-21] ingest | 20230912_34_derep -> li-baiwan-video-account-120k-feishu-archive.md
 ## [2026-11-21] ingest | 20230912_35_derep -> genyuan-knowledge-payment-feishu-archive.md
+## [2026-11-21] ingest | 20230912_36_derep -> queen-number-seo-copy-paste-playbook.md, viral-content-decomposition-method.md, wechat-official-account-traffic-playbook.md
