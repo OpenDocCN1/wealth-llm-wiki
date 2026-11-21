@@ -1842,3 +1842,4 @@
 ## [2026-11-21] ingest | 20230920_18_derep -> xiebuyuan-xiaohongshu-matrix-case.md
 ## [2026-11-21] ingest | 20230920_19_derep -> ai-14articles-yuque-pending-source-archive.md
 ## [2026-11-21] ingest | 20230920_20_derep -> wechat-legal-case-writing-playbook.md, wechat-official-account-traffic-playbook.md, viral-content-decomposition-method.md
+## [2026-11-21] ingest | 20230920_21_derep -> ai-instruction-engineering-commercialization.md, prompt-engineering-market-analysis.md, structured-prompt-engineering-playbook.md
