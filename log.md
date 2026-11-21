@@ -1836,3 +1836,4 @@
 ## [2026-11-21] ingest | 20230920_12_derep -> longge-club-community-values-culture.md, community-operations-long-term-playbook.md, brand-authenticity-philosophy.md
 ## [2026-11-21] ingest | 20230920_13_derep -> ma-song-client-cooperation-quality-matrix.md, paid-consulting-monetization-framework.md
 ## [2026-11-21] ingest | 20230920_14_derep -> career-progression-four-layers.md, organization-standardization-and-talent-discipline.md, complaint-driven-demand-discovery.md
+## [2026-11-21] ingest | 20230920_15_derep -> zhou-xiaodao-xiaohongshu-commercial-order-feishu-archive.md
