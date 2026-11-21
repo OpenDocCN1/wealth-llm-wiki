@@ -24,7 +24,7 @@ tags:
 - Firstbase
 - 收款基建
 date: 2026-10-03
-updated: '2026-11-21'
+updated: '2026-11-22'
 ---
 
 ## 一句话结论
@@ -42,6 +42,48 @@ updated: '2026-11-21'
 | **收款基建** | 2–4 周可跑通 | **成交前置条件**，不通则单卡在「付费意愿→到账」环节 | 先把主体、银行、Stripe、回流跑通，再推流量 |
 
 > **冷启动期的情绪管理靠「快反馈」撑着**：先用外链制造可见的进展，同步把收款基建跑通，再用 SEO 与 GEO 积累长期资产。别在零单期就花钱投流——免费动作没做完、收款没跑通之前，付费推广只会放大焦虑。
+
+---
+
+## 基础六步法：从零起步的谷歌 SEO 打法框架
+
+在深入进阶实操前，先建立一套可落地的基础六步流程，作为冷启动期的标准作业程序。这与 [[indie-site-traffic-channel-decomposition]] 里的冷启动标准化六步打法互为表里。
+
+### 步骤一：定目标，找关键词
+
+先想清楚网站到底要达成什么：是冲销量、打品牌，还是别的目的？目标明确了，再做关键词调研，用 Google Keyword Planner、SEMrush、Ahrefs 这类工具，把和你业务相关的词挖出来。顺手也看看竞品在打哪些词，从他们的成功里找突破口。
+
+> **工具链互补**：Google Keyword Planner 看搜索量基线，SEMrush/Ahrefs 看竞品词与难度，配合 [[search-quotient-framework]] 里的「搜商」方法论做长尾问答挖掘与多平台素材采集。
+
+### 步骤二：搭结构，做内容
+
+网站结构要清楚，层级分明，用户浏览起来不费劲，URL 也尽量简洁友好。内容上，给用户提供真正有价值的东西，把关键词自然放进去，千万别硬塞堆砌。图片和视频这些多媒体也要优化一下，既提升加载速度，也能帮搜索引擎更好地读懂页面。
+
+> **内容生产节奏**：参考 [[ai-content-factory-rpa-ai-playbook]] 的矩阵化运营与降本增效 SOP，用 RPA+AI 实现多平台协作与量化指标体系。
+
+### 步骤三：搞技术，打基础
+
+页面加载速度必须快，压缩图片、减少多余请求都能提速。移动端的体验也不能忽视，响应式设计是标配。安全方面，HTTPS 得配上，补丁及时更新，别给攻击留机会。每个页面的标题、描述、头部标签这些技术元素，也要一一完善，不能马虎。
+
+> **技术 SEO 清单**：可对照 [[seo-foundational-mindset-methodology]] 的六大核心模块（目标设定与关键词挖掘、网站结构与内容生产、技术基础优化、链接建设体系、社媒分发运营、数据复盘迭代）做逐项自检。
+
+### 步骤四：做链接，提权重
+
+内部链接要理顺，让用户顺着链接就能找到更多相关页面。外部链接同样重要，多找高质量的合作机会，和相关的网站建立关系，网站权威性就慢慢上来了。
+
+> **内外链策略**：内链参考 [[content-workbench-pipeline]] 的素材沉淀与分发逻辑；外链执行细节见下文「反向链接：持续注水，断供就停流」。
+
+### 步骤五：用社媒，发内容
+
+社交媒体别只发广告，多参与互动，把好内容分享出去，和潜在客户聊起来。内容营销也要持续做，博客、视频、白皮书，只要是用户觉得有用的，都可以定期产出，新鲜感和吸引力就能一直保持住。
+
+> **多平台分发**：参考 [[x-content-growth-playbook]] 的 Twitter 冷启动双轨内容产出，以及 [[chrome-extension-multi-platform-keyword-content-automation]] 的多平台联想词采集与自动化发布闭环。
+
+### 步骤六：看数据，调策略
+
+用 Google Analytics、Google Search Console 这类工具盯着流量、关键词排名、转化率这些核心指标。数据出来以后，对照着优化动作：哪些打法有效就继续加码，哪些不行就及时调整。最好定期输出一份 SEO 报告，随时把握进度，做必要的修正。
+
+> **数据复盘机制**：对接 [[measurement-prerequisite-growth]] 的度量体系与优化闭环，按五程阶段切换关注指标（见下文）。
 
 ---
 
@@ -332,6 +374,10 @@ GEO 即 Generative Engine Optimization，面向生成式 AI 的优化。目标�
 | 信号筛选实操 | [[virtual-goods-signal-screening]] | 意向信号与累计成交区分的可执行判据 |
 | 移动端性能基线 | [[china-facing-site-mobile-perf-and-homescreen]] | 首屏 6s→2.5s 根因排查与优化清单 |
 | 内容分发冷启动 | [[x-content-growth-playbook]] | Twitter @创始人 + MRR 数据背书的双轨内容产出 |
+| 搜商框架 | [[search-quotient-framework]] | 以搜索词为统一抓手的跨平台 SEO 策略 |
+| AI 内容工厂 | [[ai-content-factory-rpa-ai-playbook]] | RPA+AI 矩阵化降本增效的完整方法论 |
+| 技术 SEO 基础 | [[seo-foundational-mindset-methodology]] | 谷歌 SEO 独立站 0-1 完整落地框架 |
+| 衡量前置条件 | [[measurement-prerequisite-growth]] | 无度量不增长的底层逻辑与优化闭环 |
 
 ---
 
@@ -340,3 +386,4 @@ GEO 即 Generative Engine Optimization，面向生成式 AI 的优化。目标�
 - [20230516_100_derep](../sources/20230516_100_derep.md)
 - 归档文章：出海收款全流程拆解：海外主体、Stripe 与回国到账实操
 - [20230912_55_derep](../sources/20230912_55_derep.md)
+- [20230920_59_derep](../sources/20230920_59_derep.md)
