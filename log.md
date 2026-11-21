@@ -1857,3 +1857,4 @@
 ## [2026-11-21] ingest | 20230920_33_derep -> deep-synthesis-algorithm-filing-guide.md
 ## [2026-11-21] ingest | 20230920_34_derep -> video-account-yuque-7-articles-archive.md
 ## [2026-11-21] ingest | 20230920_35_derep -> huamao-queen-number-80k-monthly-feishu-archive.md, wechat-official-account-traffic-playbook.md
+## [2026-11-21] ingest | 20230920_36_derep -> video-account-chenquye-viral-growth-case.md, video-account-chenquye-viral-growth-feishu-archive.md
