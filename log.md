@@ -1869,3 +1869,4 @@
 ## [2026-11-22] ingest | 20230920_45_derep -> xiaohongshu-photo-edit-homestay-lead-playbook.md
 ## [2026-11-22] ingest | 20230920_46_derep -> xiaofei-xiaohongshu-new-account-6h-first-deal-feishu-archive.md
 ## [2026-11-22] ingest | 20230920_47_derep -> xiaohongshu-zero-inventory-store-startup.md, xiaohongshu-newbie-pitfalls-analysis.md, xiaohongshu-viral-video-deconstruction-framework.md
+## [2026-11-22] ingest | 20230920_48_derep -> ad-placement-pitfalls-practical-guide.md
