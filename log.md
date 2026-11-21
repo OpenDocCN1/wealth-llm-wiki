@@ -1811,3 +1811,4 @@
 ## [2026-11-21] ingest | 20230912_75_derep -> systematic-cognitive-enhancement-frameworks.md, communication-misunderstanding-acceptance.md
 ## [2026-11-21] ingest | 20230912_76_derep -> paul-graham-great-work-framework.md
 ## [2026-11-21] ingest | 20230912_77_derep -> zhong-shanshan-business-philosophy-playbook.md, brand-authenticity-philosophy.md
+## [2026-11-21] ingest | 20230912_78_derep -> personal-strategy-four-ring-framework.md
