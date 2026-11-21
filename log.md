@@ -1834,3 +1834,4 @@
 ## [2026-11-21] ingest | 20230920_10_derep -> action-methodology-resonance-framework.md, voyage-success-four-factors-framework.md
 ## [2026-11-21] ingest | 20230920_11_derep -> making-money-mindset-vs-entrepreneurship-mindset.md, ma-song-startup-lesson-26-valuation-illusion.md
 ## [2026-11-21] ingest | 20230920_12_derep -> longge-club-community-values-culture.md, community-operations-long-term-playbook.md, brand-authenticity-philosophy.md
+## [2026-11-21] ingest | 20230920_13_derep -> ma-song-client-cooperation-quality-matrix.md, paid-consulting-monetization-framework.md
