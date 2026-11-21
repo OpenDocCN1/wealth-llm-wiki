@@ -1837,3 +1837,4 @@
 ## [2026-11-21] ingest | 20230920_13_derep -> ma-song-client-cooperation-quality-matrix.md, paid-consulting-monetization-framework.md
 ## [2026-11-21] ingest | 20230920_14_derep -> career-progression-four-layers.md, organization-standardization-and-talent-discipline.md, complaint-driven-demand-discovery.md
 ## [2026-11-21] ingest | 20230920_15_derep -> zhou-xiaodao-xiaohongshu-commercial-order-feishu-archive.md
+## [2026-11-21] ingest | 20230920_16_derep -> caicai-chatgpt-midcareer-pivot-feishu-archive.md, ai-era-job-to-task-shift.md, chatgpt-rapid-course-creation-playbook.md
