@@ -1873,3 +1873,4 @@
 ## [2026-11-22] ingest | 20230920_49_derep -> xiaohongshu-ecommerce-strategic-reflections.md, xiaohongshu-store-startup-full-process-feishu-archive.md, mn-xiaohongshu-layoff-comeback-feishu-archive.md
 ## [2026-11-22] ingest | 20230920_50_derep -> private-domain-course-selling-song-teacher-case.md, song-teacher-xiaohongshu-monthly-150k-feishu-archive.md
 ## [2026-11-22] ingest | 20230920_51_derep -> xiaohongshu-ju-guang-health-ads-five-stage-playbook.md
+## [2026-11-22] ingest | 20230920_52_derep -> offline-physical-pending-source-archive.md
