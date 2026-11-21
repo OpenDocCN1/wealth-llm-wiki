@@ -1908,3 +1908,4 @@
 ## [2026-11-22] ingest | 20230920_84_derep -> podcast-marketing-brand-playbook.md
 ## [2026-11-22] ingest | 20230926_00_derep -> longge-weekly-report-archive.md
 ## [2026-11-22] ingest | 20230926_01_derep -> longge-weekly-report-archive.md
+## [2026-11-22] ingest | 20230926_02_derep -> money-skills-yuque-pending-source-archive.md
