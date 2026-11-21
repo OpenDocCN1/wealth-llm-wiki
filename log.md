@@ -1807,3 +1807,4 @@
 ## [2026-11-21] ingest | 20230912_71_derep -> star-collection-yuque-pending-source-archive.md
 ## [2026-11-21] ingest | 20230912_72_derep -> action-methodology-resonance-framework.md, execution-over-ideas.md
 ## [2026-11-21] ingest | 20230912_73_derep -> light-asset-entrepreneurship-principles.md
+## [2026-11-21] ingest | 20230912_74_derep -> longge-collection-10year-asset-allocation-manual.md
