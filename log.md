@@ -1848,3 +1848,4 @@
 ## [2026-11-21] ingest | 20230920_24_derep -> ai-writing-side-hustle-practice-case.md, chatgpt-prompt-calibration-layers.md, prompt-engineering-learning-path-playbook.md
 ## [2026-11-21] ingest | 20230920_25_derep -> chatgpt-webpilot-plugin-playbook.md, chatgpt-webpilot-feishu-archive.md, chatgpt-plugins-launch-internet-access-archive.md
 ## [2026-11-21] ingest | 20230920_26_derep -> chatgpt-plus-usdt-virtual-card-subscription.md
+## [2026-11-21] ingest | 20230920_27_derep -> chatgpt-role-instruction-framework.md, prompt-engineering-learning-path-playbook.md
