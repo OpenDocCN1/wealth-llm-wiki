@@ -1846,3 +1846,4 @@
 ## [2026-11-21] ingest | 20230920_22_derep -> chatgpt-peoples-daily-style-rewriter-prompt.md, xiaohongshu-chatgpt-prompt-template-playbook.md
 ## [2026-11-21] ingest | 20230920_23_derep -> prompt-engineering-learning-path-playbook.md, ai-instruction-engineering-commercialization.md, solopreneur-one-person-company-playbook.md
 ## [2026-11-21] ingest | 20230920_24_derep -> ai-writing-side-hustle-practice-case.md, chatgpt-prompt-calibration-layers.md, prompt-engineering-learning-path-playbook.md
+## [2026-11-21] ingest | 20230920_25_derep -> chatgpt-webpilot-plugin-playbook.md, chatgpt-webpilot-feishu-archive.md, chatgpt-plugins-launch-internet-access-archive.md
