@@ -1794,3 +1794,4 @@
 ## [2026-11-21] ingest | 20230912_58_derep -> seo-foundational-mindset-methodology.md, indie-site-traffic-channel-decomposition.md, website-deployment-launch-playbook.md
 ## [2026-11-21] ingest | 20230912_59_derep -> amazon-ad-report-ai-analysis-feishu-archive.md, cross-border-ecommerce-chatgpt-prompt-playbook.md
 ## [2026-11-21] ingest | 20230912_60_derep -> other-yuque-10-articles-pending-source-archive.md
+## [2026-11-21] ingest | 20230912_61_derep -> ershu-industry-overview.md, ershu-sourcing-risk-control.md, ershu-fanxiang-hangzhou-live-case.md
