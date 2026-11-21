@@ -1900,3 +1900,4 @@
 ## [2026-11-22] ingest | 20230920_76_derep -> industry-functional-equivalence-framework.md, business-strategy-boundary-and-second-curve.md, playbook-filter-by-personal-fit.md
 ## [2026-11-22] ingest | 20230920_77_derep -> mochary-method-curriculum-playbook.md
 ## [2026-11-22] ingest | 20230920_78_derep -> slowmist-blockchain-dark-forest-handbook-github-archive.md
+## [2026-11-22] ingest | 20230920_79_derep -> growth-anxiety-to-value-creation.md
