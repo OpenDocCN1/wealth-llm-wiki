@@ -1828,3 +1828,4 @@
 ## [2026-11-21] ingest | 20230920_04_derep -> stable-diffusion-beginner-guide.md
 ## [2026-11-21] ingest | 20230920_05_derep -> red-ocean-market-orchard-playbook.md, campus-private-domain-channel-hierarchy.md, private-domain-high-ticket-conversion-sop.md
 ## [2026-11-21] ingest | 20230920_06_derep -> weiwei-daily-writing-ip-feishu-archive.md, daily-writing-compounding-system.md
+## [2026-11-21] ingest | 20230920_07_derep -> (无沉淀)
