@@ -1874,3 +1874,4 @@
 ## [2026-11-22] ingest | 20230920_50_derep -> private-domain-course-selling-song-teacher-case.md, song-teacher-xiaohongshu-monthly-150k-feishu-archive.md
 ## [2026-11-22] ingest | 20230920_51_derep -> xiaohongshu-ju-guang-health-ads-five-stage-playbook.md
 ## [2026-11-22] ingest | 20230920_52_derep -> offline-physical-pending-source-archive.md
+## [2026-11-22] ingest | 20230920_53_derep -> postpartum-rehab-hospital-partnership-playbook.md, light-asset-entrepreneurship-principles.md, resource-inventory-project-selection.md
