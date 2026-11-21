@@ -1876,3 +1876,4 @@
 ## [2026-11-22] ingest | 20230920_52_derep -> offline-physical-pending-source-archive.md
 ## [2026-11-22] ingest | 20230920_53_derep -> postpartum-rehab-hospital-partnership-playbook.md, light-asset-entrepreneurship-principles.md, resource-inventory-project-selection.md
 ## [2026-11-22] ingest | 20230920_54_derep -> milk-tea-street-vending-expansion-playbook.md
+## [2026-11-22] ingest | 20230920_55_derep -> offline-low-price-traffic-product-playbook.md, plain-store-manual-series.md
