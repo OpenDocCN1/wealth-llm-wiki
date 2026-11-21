@@ -13,7 +13,7 @@ tags:
 - 内容变现
 - agent-engineering
 date: 2025-01-15
-updated: '2026-11-17'
+updated: '2026-11-21'
 ---
 
 ## 概览
@@ -58,3 +58,4 @@ updated: '2026-11-17'
 ## 来源
 
 - [20230718_124_derep](../sources/20230718_124_derep.md)
+- [20230920_44_derep](../sources/20230920_44_derep.md)

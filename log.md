@@ -1865,3 +1865,4 @@
 ## [2026-11-21] ingest | 20230920_41_derep -> douyin-yuque-2-articles-archive.md
 ## [2026-11-21] ingest | 20230920_42_derep -> college-student-gaokao-physics-douyin-knowledge-monetization-case.md
 ## [2026-11-21] ingest | 20230920_43_derep -> business-model-canvas-project-breakdown.md, catering-franchise-traffic-operations-playbook.md, skills-training-live-streaming-standardized-playbook.md
+## [2026-11-21] ingest | 20230920_44_derep -> xiaohongshu-yuque-7-articles-archive.md
