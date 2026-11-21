@@ -1901,3 +1901,4 @@
 ## [2026-11-22] ingest | 20230920_77_derep -> mochary-method-curriculum-playbook.md
 ## [2026-11-22] ingest | 20230920_78_derep -> slowmist-blockchain-dark-forest-handbook-github-archive.md
 ## [2026-11-22] ingest | 20230920_79_derep -> growth-anxiety-to-value-creation.md
+## [2026-11-22] ingest | 20230920_80_derep -> heygen-movio-7month-1m-arr-playbook.md, longge-heygen-movio-arr-case-archive.md
