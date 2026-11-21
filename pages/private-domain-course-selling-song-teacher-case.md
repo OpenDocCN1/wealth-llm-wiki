@@ -16,7 +16,7 @@ tags:
 - AI辅助出课
 - 内容生产
 date: 2024-01-15
-updated: '2026-11-20'
+updated: '2026-11-22'
 ---
 
 ## 案例概况
@@ -27,12 +27,18 @@ updated: '2026-11-20'
   - **内容生产层**：用 ChatGPT 7 天打磨一门课，首月卖出 1,300 单，变现 52 万+
   - **私域转化层**：过去一年收入逼近七位数（年入近 100 万+），带教 6,000+ 知识博主做课卖课
   - **私域资产**：沉淀近 3 万精准知识博主粉丝
-  - **最新实战数据（2023 年复盘）**：年化变现近 800 万、累计学员 6000+、私域沉淀 3 万同行，聚焦 0-1 启动全链路闭环
+  - **最新实战数据（2023 年复盘）**：**12 个月累计学员 6000+、私域沉淀 3 万同行、年化变现近 800 万**，聚焦 0-1 启动全链路闭环
+- **三大核心支柱**：
+  1. **账号快速冷启动** — 从 0 到 1 打造高权重账号，精准承接公域流量
+  2. **矩阵布局放大流量** — 多号多平台多形态分发，单条钩子吃三遍流量
+  3. **私域高效引流成交闭环** — 钩子筛选→分层标签→朋友圈/群/1v1 种草→快闪群/7天社群发售→长周期成交→复购裂变
 - **核心打法全链路**：钩子引流（公域获客）+ 私域承接转化（信任/成交）+ AI 辅助内容生产（课程/物料/文案）三位一体
 - **完整方法论载体**：
   - 私域运营体系：[飞书文档](https://b16xnqwk20.feishu.cn/docx/XXOodPIP3o2KROxOCtEcKPH9nL2?from=from_copylink)
   - 钩子引流实操：[飞书文档](https://b16xnqwk20.feishu.cn/docx/UqEwdWkaKo1Y8cxsU4NcLbrsnre?from=from_copylink)
-  - AI 7天出课实战：[飞书文档](https://b16xnqwk20.feishu.cn/docx/BqBudZKt2o2JIJx1s6YcBOhknge) / [知识星球原文](https://t.zsxq.com/11HYYM9DS)
+  - AI 7天出课实战：[飞书文档](https://b16xnqwk20.feishu.cn/docx/BqBudZKt2o2JIJx1s6YcBOhknge) / [知识星球原文](https://t.zsxq.com/11JMPCkoq)
+  - 30天私域卖课60w复盘：[知识星球原文](https://t.zsxq.com/11HYYM9DS)
+  - **单月📕卖课15万方法论（2023-09-11 最新分享）**：[飞书文档](https://b16xnqwk20.feishu.cn/docx/PBuidkuXpoXNGuxHsY1caWJsnWd?from=from_copylink)
   - 2023 年最新复盘：[飞书文档](https://b16xnqwk20.feishu.cn/docx/Hge9dTZsTour1Txz7eJcy749nsg?from=from_copylink)
 
 ---
@@ -378,6 +384,7 @@ E --> F[复购/裂变/做代理: 学员→助教→代理→合伙人分级]
 > **AI 7天出课实战文档**：https://b16xnqwk20.feishu.cn/docx/BqBudZKt2o2JIJx1s6YcBOhknge  
 > **知识星球原文**：https://t.zsxq.com/11HYYM9DS  
 > **2023 年最新复盘（年化 800 万、学员 6000+、私域 3 万）**：https://b16xnqwk20.feishu.cn/docx/Hge9dTZsTour1Txz7eJcy749nsg?from=from_copylink  
+> **单月📕卖课15万方法论（2023-09-11 最新分享）**：https://b16xnqwk20.feishu.cn/docx/PBuidkuXpoXNGuxHsY1caWJsnWd?from=from_copylink  
 
 文档包含五大完整模块：
 1. **钩子引流法**：从 0 到 1 设计黄金钩子、批量生产、矩阵分发、数据迭代全流程
@@ -405,4 +412,4 @@ E --> F[复购/裂变/做代理: 学员→助教→代理→合伙人分级]
 
 ## 来源
 
-- [20230905_37_derep](../sources/20230905_37_derep.md)
+- [20230920_50_derep](../sources/20230920_50_derep.md)
