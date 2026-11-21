@@ -1804,3 +1804,4 @@
 ## [2026-11-21] ingest | 20230912_68_derep -> zhihu-zhiplus-advertising-operations-playbook.md, ad-placement-pitfalls-practical-guide.md
 ## [2026-11-21] ingest | 20230912_69_derep -> douyin-pinduoduo-food-no-inventory-playbook.md, ruonian-pinduoduo-food-no-inventory-feishu-archive.md
 ## [2026-11-21] ingest | 20230912_70_derep -> kuaishou-magnetic-ad-live-replication-playbook.md
+## [2026-11-21] ingest | 20230912_71_derep -> star-collection-yuque-pending-source-archive.md
