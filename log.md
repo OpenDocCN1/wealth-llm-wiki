@@ -1790,3 +1790,4 @@
 ## [2026-11-21] ingest | 20230912_54_derep -> static-water-100k-serial-case-archive.md, english-tool-site-mobile-ads-voyage-archive.md
 ## [2026-11-21] ingest | 20230912_55_derep -> outbound-payment-infrastructure-playbook.md, virtual-card-payment-cost-comparison.md, seo-geo-first-paid-customers-playbook.md
 ## [2026-11-21] ingest | 20230912_56_derep -> semrush-keyword-research-traps.md, overseas-tool-site-building-playbook.md
+## [2026-11-21] ingest | 20230912_57_derep -> zalo-ecosystem-vietnam-playbook.md, vietnam-market-entry-nine-gates.md, wechat-ecosystem-replication-playbook.md
