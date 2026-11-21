@@ -1890,3 +1890,4 @@
 ## [2026-11-22] ingest | 20230920_66_derep -> xianyu-xiaoyu-feishu-archive.md
 ## [2026-11-22] ingest | 20230920_67_derep -> private-domain-sales-doubling-feishu-archive.md
 ## [2026-11-22] ingest | 20230920_68_derep -> douyin-ipm-comment-engagement-playbook.md
+## [2026-11-22] ingest | 20230920_69_derep -> community-rapid-launch-12hour-playbook.md, community-operations-long-term-playbook.md
