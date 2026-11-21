@@ -1816,3 +1816,4 @@
 ## [2026-11-21] ingest | 20230912_80_derep -> carrot-problem-cognitive-filter.md, execution-over-ideas.md
 ## [2026-11-21] ingest | 20230912_81_derep -> aigc-13-non-consensus-commercialization-insights.md
 ## [2026-11-21] ingest | 20230912_82_derep -> longge-ai-product-landscape-4259-ranking.md
+## [2026-11-21] ingest | 20230912_83_derep -> chatgpt-academic-paper-reading-playbook.md
