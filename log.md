@@ -1914,3 +1914,4 @@
 ## [2026-11-22] ingest | 20230926_05_derep -> money-cognition-4articles-yuque-pending-source-archive.md
 ## [2026-11-22] ingest | 20230926_06_derep -> growth-anxiety-to-value-creation.md, strategy-and-loss-prevention-playbook.md, business-strategy-boundary-and-second-curve.md
 ## [2026-11-22] ingest | 20230926_07_derep -> marketing-skill-decomposition-playbook.md, beginner-to-mentor-growth-loop.md
+## [2026-11-22] ingest | 20230926_08_derep -> strategic-resource-moat-framework.md
