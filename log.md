@@ -1785,3 +1785,4 @@
 ## [2026-11-21] ingest | 20230912_49_derep -> ai-education-children-classroom-case.md
 ## [2026-11-21] ingest | 20230912_50_derep -> catering-franchise-traffic-operations-playbook.md
 ## [2026-11-21] ingest | 20230912_51_derep -> overseas-projects-8-articles-yuque-pending-source-archive.md
+## [2026-11-21] ingest | 20230912_52_derep -> overseas-tool-site-building-playbook.md
