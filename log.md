@@ -1904,3 +1904,4 @@
 ## [2026-11-22] ingest | 20230920_80_derep -> heygen-movio-7month-1m-arr-playbook.md, longge-heygen-movio-arr-case-archive.md
 ## [2026-11-22] ingest | 20230920_81_derep -> investment-missed-opportunity-mihoyo-case.md, mihoyo-product-first-philosophy.md
 ## [2026-11-22] ingest | 20230920_82_derep -> mindfulness-positive-psychology-awareness-learning.md
+## [2026-11-22] ingest | 20230920_83_derep -> longge-collection-immersive-translate-sites-archive.md
