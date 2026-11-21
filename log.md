@@ -1819,3 +1819,4 @@
 ## [2026-11-21] ingest | 20230912_83_derep -> chatgpt-academic-paper-reading-playbook.md
 ## [2026-11-21] ingest | 20230912_84_derep -> execution-over-ideas.md
 ## [2026-11-21] ingest | 20230912_85_derep -> urban-renewal-community-rebuild-case.md, urban-renewal-second-half-framework.md
+## [2026-11-21] ingest | 20230912_86_derep -> ai-agents-paradigm-shift-software-2.md, jensen-huang-software-3-vision.md
