@@ -1897,3 +1897,4 @@
 ## [2026-11-22] ingest | 20230920_73_derep -> facechain-miaoya-camera-aigc-portrait-deepdive.md
 ## [2026-11-22] ingest | 20230920_74_derep -> wolfram-dual-mission-worldview.md
 ## [2026-11-22] ingest | 20230920_75_derep -> us-short-term-treasury-recession-playbook.md
+## [2026-11-22] ingest | 20230920_76_derep -> industry-functional-equivalence-framework.md, business-strategy-boundary-and-second-curve.md, playbook-filter-by-personal-fit.md
