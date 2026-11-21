@@ -12,15 +12,14 @@ tags:
 - 合集归档
 - agent-engineering
 date: 2025-01-15
-updated: '2026-11-19'
+updated: '2026-11-22'
 ---
 
 ## 概览
 
 本页登记语雀 `for_lazy` 空间收录的 **《海外项目》3 篇合集** 外链情报源。该合集聚焦海外市场的实操思路与案例拆解，属于典型的「一键收藏入口、未展开单篇标题与方法论」的空壳占位类归档。
 
-- **聚合入口**：https://www.yuque.com/for_lazy/thfiu8/lf4gnq5r654q54f4
-- **备用入口**（归档文章引用）：https://www.yuque.com/for_lazy/thfiu8/pgpxpaib99g2qsxp
+- **聚合入口**：https://www.yuque.com/for_lazy/thfiu8/vt1khz0ft7ts0fyb
 - **空间归属**：语雀 `for_lazy` 收藏夹
 - **收录篇数**：3 篇
 - **内容性质**：海外项目实操思路与案例拆解
@@ -33,8 +32,7 @@ updated: '2026-11-19'
 | **来源平台** | 语雀 |
 | **空间/收藏夹** | for_lazy |
 | **合集标题** | 【海外项目】共收录 3 篇 |
-| **外链地址** | https://www.yuque.com/for_lazy/thfiu8/lf4gnq5r654q54f4 |
-| **备用外链** | https://www.yuque.com/for_lazy/thfiu8/pgpxpaib99g2qsxp |
+| **外链地址** | https://www.yuque.com/for_lazy/thfiu8/vt1khz0ft7ts0fyb |
 | **登记日期** | 2025-01-15 |
 | **登记类型** | 情报源登记 / 待补读 / 外链入口 |
 | **内容状态** | 空壳占位 —— 合集入口可达，单篇标题、大纲、方法论均未在归档正文展开，需进入语雀客户端逐篇补读后再拆解入主题页 |
@@ -45,6 +43,7 @@ updated: '2026-11-19'
 - [[overseas-projects-3-articles-source-archive]] — 静水流深《海外项目》系列第三篇合集外链（飞书/语雀双入口），已展开核心情报点（英文工具站、Wise套利、联盟营销等）
 - [[overseas-projects-5-articles-yuque-pending-source-archive]] — 语雀 for_lazy 空间下《海外项目》5 篇合集外链，同属空壳占位类归档
 - [[overseas-projects-2-articles-yuque-pending-source-archive]] — 语雀公开文档中关于出海项目的2篇合集外链情报源
+- [[overseas-projects-8-articles-yuque-pending-source-archive]] — 语雀 for_lazy 空间下《海外项目》8 篇合集外链情报源
 
 ### 潜在关联的结构化知识页面（补读后可拆解入内）
 - [[overseas-blog-affiliate-ai-content-production]] — 海外 Affiliate 独立博客、英文产品评测、ChatGPT 生产流水线
@@ -65,8 +64,7 @@ updated: '2026-11-19'
 ## 版本记录
 
 - 2025-01-15：创建登记页，固化聚合入口与待补读状态，建立交叉引用索引
-- 2026-11-17：补入归档文章引用的备用外链入口，完善同主题情报源交叉引用
 
 ## 来源
 
-- [20230822_74_derep](../sources/20230822_74_derep.md)
+- [20230920_56_derep](../sources/20230920_56_derep.md)
