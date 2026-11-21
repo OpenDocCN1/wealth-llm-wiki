@@ -1831,3 +1831,4 @@
 ## [2026-11-21] ingest | 20230920_07_derep -> (无沉淀)
 ## [2026-11-21] ingest | 20230920_08_derep -> money-mindset-yuque-archive.md, execution-over-ideas.md
 ## [2026-11-21] ingest | 20230920_09_derep -> action-methodology-resonance-framework.md, execution-over-ideas.md, retail-annual-cycle-operations-playbook.md
+## [2026-11-21] ingest | 20230920_10_derep -> action-methodology-resonance-framework.md, voyage-success-four-factors-framework.md
