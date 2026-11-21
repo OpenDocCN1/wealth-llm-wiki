@@ -1007,6 +1007,7 @@
 - [[video-account-yuque-3-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `视频号` `for_lazy` `内容变现` `agent-engineering` — 登记语雀 for_lazy 空间下《🛰️》3 篇合集外链情报源，固化聚合入口与待补读状态
 - [[video-account-yuque-4-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `视频号` `for_lazy` `内容变现` `agent-engineering` `社群推荐` `外部信号` — 登记语雀 for_lazy 空间下《🛰️》（视频号）主题 4 篇文章合集的外链入口，固化聚合入口与待补读状态，并记录社群成员主动推荐该合集的外部信号，作为视频号相关情报源的占位页。
 - [[video-account-yuque-6-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `视频号` `for_lazy` `合集归档` `内容变现` — 登记语雀 for_lazy 空间下《【🛰️】6 篇》视频号专题合集外链情报源，固化聚合入口与待补读状态（含多入口记录）
+- [[video-account-yuque-7-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `视频号` `for_lazy` `合集归档` `内容变现` `agent-engineering` — 登记语雀 for_lazy 空间下『【🛰️】7 篇』视频号专题合集外链情报源，固化聚合入口与待补读状态，关联视频号冷启动、自然流带货、直播变现、矩阵化运营等结构化知识页面。
 - [[video-account-yuque-8-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `视频号` `for_lazy` `合集归档` `内容变现` — 登记语雀 for_lazy 空间下《【🛰️】8 篇》视频号专题合集外链情报源，固化聚合入口与待补读状态
 - [[video-account-yuque-disposable-live-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `视频号` `废号打法` `直播变现` `单场直播` `小竹` `内容变现` — 登记语雀 for_lazy 空间下《视频号废号打法单场直播变现》单篇外链情报源，固化原文方法论入口、飞书详细拆解文档入口及待补读状态
 - [[video-customization-reverse-engineering-case]] `视频定制` `商业逆向工程` `低成本验证` `冷门项目` `曹超峰` `月入2W+` `8元启动` — 曹超峰以8元启动成本跑通视频定制冷门小项目、月入2W+的商业逆向工程与低成本验证案例，提炼“找到目标、拆开研究、低成本验证、快速跑通”的尝试方法。
