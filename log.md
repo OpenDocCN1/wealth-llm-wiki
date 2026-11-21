@@ -1906,3 +1906,4 @@
 ## [2026-11-22] ingest | 20230920_82_derep -> mindfulness-positive-psychology-awareness-learning.md
 ## [2026-11-22] ingest | 20230920_83_derep -> longge-collection-immersive-translate-sites-archive.md
 ## [2026-11-22] ingest | 20230920_84_derep -> podcast-marketing-brand-playbook.md
+## [2026-11-22] ingest | 20230926_00_derep -> longge-weekly-report-archive.md
