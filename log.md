@@ -1825,3 +1825,4 @@
 ## [2026-11-21] ingest | 20230920_01_derep -> longge-weekly-report-archive.md
 ## [2026-11-21] ingest | 20230920_02_derep -> money-skills-yuque-pending-source-archive.md
 ## [2026-11-21] ingest | 20230920_03_derep -> xiaohongshu-knowledge-oral-cold-start-formula.md, xiaohongshu-career-ip-jobsearch-playbook.md, qingyi-xiaohongshu-oral-broadcast-case-feishu-archive.md
+## [2026-11-21] ingest | 20230920_04_derep -> stable-diffusion-beginner-guide.md
