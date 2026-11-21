@@ -1885,3 +1885,4 @@
 ## [2026-11-22] ingest | 20230920_61_derep -> crab-broken-leg-private-domain-case.md, friends-circle-auto-conversion-system.md, xiaohongshu-private-message-diversion-playbook.md
 ## [2026-11-22] ingest | 20230920_62_derep -> ct8-crazytalk-quote-video-playbook.md, jingyu-ken-ai-little-monk-feishu-archive.md
 ## [2026-11-22] ingest | 20230920_63_derep -> xiaobaotong-column-launch-playbook.md, paid-community-co-learning-playbook.md, longge-club-community-values-culture.md
+## [2026-11-22] ingest | 20230920_64_derep -> paid-community-co-learning-playbook.md, knowledge-payment-partnership-commission-guide.md, partner-model-high-ticket-knowledge-playbook.md
