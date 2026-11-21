@@ -1813,3 +1813,4 @@
 ## [2026-11-21] ingest | 20230912_77_derep -> zhong-shanshan-business-philosophy-playbook.md, brand-authenticity-philosophy.md
 ## [2026-11-21] ingest | 20230912_78_derep -> personal-strategy-four-ring-framework.md
 ## [2026-11-21] ingest | 20230912_79_derep -> action-methodology-resonance-framework.md, execution-over-ideas.md
+## [2026-11-21] ingest | 20230912_80_derep -> carrot-problem-cognitive-filter.md, execution-over-ideas.md
