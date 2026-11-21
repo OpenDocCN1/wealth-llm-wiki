@@ -1863,3 +1863,4 @@
 ## [2026-11-21] ingest | 20230920_39_derep -> writing-original-vs-rewrite-philosophy.md, content-creation-strategic-framework.md, daily-writing-compounding-system.md
 ## [2026-11-21] ingest | 20230920_40_derep -> video-account-natural-flow-ecommerce-complete-playbook.md, video-account-mixing-editing-launch-guide.md
 ## [2026-11-21] ingest | 20230920_41_derep -> douyin-yuque-2-articles-archive.md
+## [2026-11-21] ingest | 20230920_42_derep -> college-student-gaokao-physics-douyin-knowledge-monetization-case.md
