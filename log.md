@@ -1852,3 +1852,4 @@
 ## [2026-11-21] ingest | 20230920_28_derep -> facechain-miaoya-camera-aigc-portrait-deepdive.md, ai-avatar-customization-monetization-playbook.md
 ## [2026-11-21] ingest | 20230920_29_derep -> chatgpt-business-logic-integration-framework.md
 ## [2026-11-21] ingest | 20230920_30_derep -> action-methodology-resonance-framework.md
+## [2026-11-21] ingest | 20230920_31_derep -> cmol-prompt-framework-playbook.md, chatgpt-prompt-calibration-layers.md
