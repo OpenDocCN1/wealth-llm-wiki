@@ -1888,3 +1888,4 @@
 ## [2026-11-22] ingest | 20230920_64_derep -> paid-community-co-learning-playbook.md, knowledge-payment-partnership-commission-guide.md, partner-model-high-ticket-knowledge-playbook.md
 ## [2026-11-22] ingest | 20230920_65_derep -> wechat-official-account-voyage-playbook.md, paid-community-co-learning-playbook.md
 ## [2026-11-22] ingest | 20230920_66_derep -> xianyu-xiaoyu-feishu-archive.md
+## [2026-11-22] ingest | 20230920_67_derep -> private-domain-sales-doubling-feishu-archive.md
