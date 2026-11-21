@@ -1801,3 +1801,4 @@
 ## [2026-11-21] ingest | 20230912_65_derep -> franchise-private-domain-rapid-onboarding-feishu-archive.md
 ## [2026-11-21] ingest | 20230912_66_derep -> company-registration-free-diy-guide.md, golden-tax-phase4-ecommerce-compliance.md
 ## [2026-11-21] ingest | 20230912_67_derep -> competitor-deconstruction-project-discovery.md
+## [2026-11-21] ingest | 20230912_68_derep -> zhihu-zhiplus-advertising-operations-playbook.md, ad-placement-pitfalls-practical-guide.md
