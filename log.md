@@ -1787,3 +1787,4 @@
 ## [2026-11-21] ingest | 20230912_51_derep -> overseas-projects-8-articles-yuque-pending-source-archive.md
 ## [2026-11-21] ingest | 20230912_52_derep -> overseas-tool-site-building-playbook.md
 ## [2026-11-21] ingest | 20230912_53_derep -> overseas-tool-site-building-playbook.md
+## [2026-11-21] ingest | 20230912_54_derep -> static-water-100k-serial-case-archive.md, english-tool-site-mobile-ads-voyage-archive.md
