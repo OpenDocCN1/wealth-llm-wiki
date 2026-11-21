@@ -1840,3 +1840,4 @@
 ## [2026-11-21] ingest | 20230920_16_derep -> caicai-chatgpt-midcareer-pivot-feishu-archive.md, ai-era-job-to-task-shift.md, chatgpt-rapid-course-creation-playbook.md
 ## [2026-11-21] ingest | 20230920_17_derep -> yida-midjourney-video-monetization-feishu-archive.md
 ## [2026-11-21] ingest | 20230920_18_derep -> xiebuyuan-xiaohongshu-matrix-case.md
+## [2026-11-21] ingest | 20230920_19_derep -> ai-14articles-yuque-pending-source-archive.md
