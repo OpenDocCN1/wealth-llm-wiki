@@ -1860,3 +1860,4 @@
 ## [2026-11-21] ingest | 20230920_36_derep -> video-account-chenquye-viral-growth-case.md, video-account-chenquye-viral-growth-feishu-archive.md
 ## [2026-11-21] ingest | 20230920_37_derep -> wechat-official-account-traffic-playbook.md, wechat-content-compliance-and-niche-selection.md
 ## [2026-11-21] ingest | 20230920_38_derep -> wechat-official-account-traffic-playbook.md
+## [2026-11-21] ingest | 20230920_39_derep -> writing-original-vs-rewrite-philosophy.md, content-creation-strategic-framework.md, daily-writing-compounding-system.md
