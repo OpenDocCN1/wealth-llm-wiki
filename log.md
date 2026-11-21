@@ -1809,3 +1809,4 @@
 ## [2026-11-21] ingest | 20230912_73_derep -> light-asset-entrepreneurship-principles.md
 ## [2026-11-21] ingest | 20230912_74_derep -> longge-collection-10year-asset-allocation-manual.md
 ## [2026-11-21] ingest | 20230912_75_derep -> systematic-cognitive-enhancement-frameworks.md, communication-misunderstanding-acceptance.md
+## [2026-11-21] ingest | 20230912_76_derep -> paul-graham-great-work-framework.md
