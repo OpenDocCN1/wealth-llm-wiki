@@ -1909,3 +1909,4 @@
 ## [2026-11-22] ingest | 20230926_00_derep -> longge-weekly-report-archive.md
 ## [2026-11-22] ingest | 20230926_01_derep -> longge-weekly-report-archive.md
 ## [2026-11-22] ingest | 20230926_02_derep -> money-skills-yuque-pending-source-archive.md
+## [2026-11-22] ingest | 20230926_03_derep -> borrowing-money-interest-rate-traps-guide.md
