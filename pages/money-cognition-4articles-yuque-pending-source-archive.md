@@ -12,7 +12,7 @@ tags:
 - 思维模型
 - for_lazy
 date: 2025-06-15
-updated: '2026-11-17'
+updated: '2026-11-22'
 ---
 
 ## 概述
@@ -33,7 +33,7 @@ updated: '2026-11-17'
 | **来源平台** | 语雀 |
 | **空间/知识库** | `for_lazy` |
 | **合集标题** | 【赚钱认知】4 篇 |
-| **外链地址（主入口）** | <https://www.yuque.com/for_lazy/thfiu8/bfilh41svnhgye2m> |
+| **外链地址（主入口）** | <https://www.yuque.com/for_lazy/thfiu8/dbqmim5mgxcpye7v> |
 | **外链地址（推荐文引用）** | <https://www.yuque.com/for_lazy/thfiu8/kftegpafgx9k80ft> |
 | **文章数量** | 4 篇（具体标题待补读确认） |
 | **收录时间** | 2023 年上下文推测（原文未显示发布日期） |
@@ -89,4 +89,4 @@ updated: '2026-11-17'
 
 ## 来源
 
-- [20230718_085_derep](../sources/20230718_085_derep.md)
+- [20230926_05_derep](../sources/20230926_05_derep.md)
