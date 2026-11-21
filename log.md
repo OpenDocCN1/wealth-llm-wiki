@@ -1893,3 +1893,4 @@
 ## [2026-11-22] ingest | 20230920_69_derep -> community-rapid-launch-12hour-playbook.md, community-operations-long-term-playbook.md
 ## [2026-11-22] ingest | 20230920_70_derep -> star-collection-yuque-pending-source-archive.md
 ## [2026-11-22] ingest | 20230920_71_derep -> deep-work-principle.md
+## [2026-11-22] ingest | 20230920_72_derep -> annual-review-gap-diagnosis.md
