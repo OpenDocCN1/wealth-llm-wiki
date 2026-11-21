@@ -1882,3 +1882,4 @@
 ## [2026-11-22] ingest | 20230920_58_derep -> youtube-copyright-precheck-capcat-playbook.md
 ## [2026-11-22] ingest | 20230920_59_derep -> seo-foundational-mindset-methodology.md, indie-site-traffic-channel-decomposition.md, seo-geo-first-paid-customers-playbook.md
 ## [2026-11-22] ingest | 20230920_60_derep -> other-yuque-9-articles-pending-source-archive.md
+## [2026-11-22] ingest | 20230920_61_derep -> crab-broken-leg-private-domain-case.md, friends-circle-auto-conversion-system.md, xiaohongshu-private-message-diversion-playbook.md
