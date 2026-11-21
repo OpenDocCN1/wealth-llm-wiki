@@ -1861,3 +1861,4 @@
 ## [2026-11-21] ingest | 20230920_37_derep -> wechat-official-account-traffic-playbook.md, wechat-content-compliance-and-niche-selection.md
 ## [2026-11-21] ingest | 20230920_38_derep -> wechat-official-account-traffic-playbook.md
 ## [2026-11-21] ingest | 20230920_39_derep -> writing-original-vs-rewrite-philosophy.md, content-creation-strategic-framework.md, daily-writing-compounding-system.md
+## [2026-11-21] ingest | 20230920_40_derep -> video-account-natural-flow-ecommerce-complete-playbook.md, video-account-mixing-editing-launch-guide.md
