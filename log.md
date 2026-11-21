@@ -1867,3 +1867,4 @@
 ## [2026-11-21] ingest | 20230920_43_derep -> business-model-canvas-project-breakdown.md, catering-franchise-traffic-operations-playbook.md, skills-training-live-streaming-standardized-playbook.md
 ## [2026-11-21] ingest | 20230920_44_derep -> xiaohongshu-yuque-7-articles-archive.md
 ## [2026-11-22] ingest | 20230920_45_derep -> xiaohongshu-photo-edit-homestay-lead-playbook.md
+## [2026-11-22] ingest | 20230920_46_derep -> xiaofei-xiaohongshu-new-account-6h-first-deal-feishu-archive.md
