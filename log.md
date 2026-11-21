@@ -1806,3 +1806,4 @@
 ## [2026-11-21] ingest | 20230912_70_derep -> kuaishou-magnetic-ad-live-replication-playbook.md
 ## [2026-11-21] ingest | 20230912_71_derep -> star-collection-yuque-pending-source-archive.md
 ## [2026-11-21] ingest | 20230912_72_derep -> action-methodology-resonance-framework.md, execution-over-ideas.md
+## [2026-11-21] ingest | 20230912_73_derep -> light-asset-entrepreneurship-principles.md
