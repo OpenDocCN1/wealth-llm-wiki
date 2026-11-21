@@ -1800,3 +1800,4 @@
 ## [2026-11-21] ingest | 20230912_64_derep -> free-book-giveaway-mom-traffic-monetization-playbook.md, light-asset-entrepreneurship-principles.md
 ## [2026-11-21] ingest | 20230912_65_derep -> franchise-private-domain-rapid-onboarding-feishu-archive.md
 ## [2026-11-21] ingest | 20230912_66_derep -> company-registration-free-diy-guide.md, golden-tax-phase4-ecommerce-compliance.md
+## [2026-11-21] ingest | 20230912_67_derep -> competitor-deconstruction-project-discovery.md
