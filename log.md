@@ -1798,3 +1798,4 @@
 ## [2026-11-21] ingest | 20230912_62_derep -> taobao-refined-operations-paid-traffic-era-playbook.md
 ## [2026-11-21] ingest | 20230912_63_derep -> corporate-to-freelance-transition-playbook.md, paid-community-entry-and-circle-strategy.md, shanliangmao-triple-growth-case.md
 ## [2026-11-21] ingest | 20230912_64_derep -> free-book-giveaway-mom-traffic-monetization-playbook.md, light-asset-entrepreneurship-principles.md
+## [2026-11-21] ingest | 20230912_65_derep -> franchise-private-domain-rapid-onboarding-feishu-archive.md
