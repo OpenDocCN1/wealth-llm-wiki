@@ -2016,3 +2016,4 @@
 ## [2026-11-22] ingest | 20231017_014_derep -> business-strategy-boundary-and-second-curve.md, huanglou-flower-industrial-cluster-moat-case.md, strategic-resource-moat-framework.md
 ## [2026-11-22] ingest | 20231017_015_derep -> paid-consulting-monetization-framework.md, personal-ip-trust-monetization-principles.md, zhilan-community-business-value-playbook.md
 ## [2026-11-22] ingest | 20231017_016_derep -> outcome-bias-decision-quality.md
+## [2026-11-23] ingest | 20231017_017_derep -> advertising-creative-masters-lineage.md, ma-song-marketing-notes-product-highlights.md
