@@ -1987,3 +1987,4 @@
 ## [2026-11-22] ingest | 20230926_78_derep -> zen-investment-thinking-framework.md, longge-bookshelf-gods-philosophy-series.md
 ## [2026-11-22] ingest | 20230926_79_derep -> resource-curse-startup-organizational-atrophy.md
 ## [2026-11-22] ingest | 20230926_80_derep -> strategic-resource-moat-framework.md
+## [2026-11-22] ingest | 20230926_81_derep -> outbound-payment-infrastructure-playbook.md
