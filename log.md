@@ -2049,3 +2049,4 @@
 ## [2026-11-23] ingest | 20231017_047_derep -> video-account-filial-blessing-traffic-playbook.md, video-account-creator-revenue-sharing-playbook.md, video-number-emotional-cold-start-7day-case.md
 ## [2026-11-23] ingest | 20231017_048_derep -> anqi-queen-number-viral-writing-coaching-feishu-archive.md
 ## [2026-11-23] ingest | 20231017_049_derep -> video-account-niche-category-deep-dive-playbook.md, newbie-focus-exchange-methodology.md, video-account-barber-to-million-gmv-case.md
+## [2026-11-23] ingest | 20231017_050_derep -> ai-queen-number-viral-prompt-playbook.md, ka-xiansheng-ai-queen-number-viral-feishu-archive.md, chatgpt-wechat-emotional-viral-writing-six-steps.md
