@@ -1998,3 +1998,4 @@
 ## [2026-11-22] ingest | 20230926_89_derep -> llm-production-infrastructure-gap.md
 ## [2026-11-22] ingest | 20230926_90_derep -> huang-zheng-benfen-systems-thinking.md
 ## [2026-11-22] ingest | 20230926_91_derep -> li-xiaolai-example-driven-writing.md
+## [2026-11-22] ingest | 202310 -> monthly-opportunity-analysis-report-202310.md
