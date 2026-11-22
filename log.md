@@ -2039,3 +2039,4 @@
 ## [2026-11-23] ingest | 20231017_037_derep -> chatgpt-kaimuleiji-viral-title-feishu-archive.md, chatgpt-title-prompt-training-archive.md
 ## [2026-11-23] ingest | 20231017_038_derep -> marketing-persuasion-identity-binding.md, chatgpt-prompt-calibration-layers.md, identity-binding-prompt-feishu-archive.md
 ## [2026-11-23] ingest | 20231017_039_derep -> rpa-web-scraping-zero-code-feishu-archive.md, web-rpa-tool-selection-and-troubleshooting.md
+## [2026-11-23] ingest | 20231017_040_derep -> chatgpt-prompt-calibration-layers.md
