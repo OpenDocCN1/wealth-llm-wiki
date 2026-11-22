@@ -1990,3 +1990,4 @@
 ## [2026-11-22] ingest | 20230926_81_derep -> outbound-payment-infrastructure-playbook.md
 ## [2026-11-22] ingest | 20230926_82_derep -> meme-as-power-attention-economy.md
 ## [2026-11-22] ingest | 20230926_83_derep -> longge-collection-bankless-crypto-final-cycle-archive.md
+## [2026-11-22] ingest | 20230926_84_derep -> business-strategy-boundary-and-second-curve.md
