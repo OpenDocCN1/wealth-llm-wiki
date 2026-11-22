@@ -2018,3 +2018,4 @@
 ## [2026-11-22] ingest | 20231017_016_derep -> outcome-bias-decision-quality.md
 ## [2026-11-23] ingest | 20231017_017_derep -> advertising-creative-masters-lineage.md, ma-song-marketing-notes-product-highlights.md
 ## [2026-11-23] ingest | 20231017_018_derep -> money-mindset-three-hearts.md
+## [2026-11-23] ingest | 20231017_019_derep -> longge-club-community-values-culture.md, hanghai-volunteer-entry-playbook.md, community-offline-meetup-system.md
