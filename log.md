@@ -2041,3 +2041,4 @@
 ## [2026-11-23] ingest | 20231017_039_derep -> rpa-web-scraping-zero-code-feishu-archive.md, web-rpa-tool-selection-and-troubleshooting.md
 ## [2026-11-23] ingest | 20231017_040_derep -> chatgpt-prompt-calibration-layers.md
 ## [2026-11-23] ingest | 20231017_041_derep -> llm-finetuning-vs-embedding-decision-guide.md, gpt-35-fine-tuning-vertical-playbook.md, rag-corpus-processing-playbook.md
+## [2026-11-23] ingest | 20231017_042_derep -> video-account-yuque-19-articles-archive.md
