@@ -1967,3 +1967,4 @@
 ## [2026-11-22] ingest | 20230926_58_derep -> discord-overseas-private-domain-feishu-archive.md
 ## [2026-11-22] ingest | 20230926_59_derep -> tiktok-series-course-monetization-feishu-archive.md
 ## [2026-11-22] ingest | 20230926_60_derep -> other-yuque-15-articles-pending-source-archive.md
+## [2026-11-22] ingest | 20230926_61_derep -> community-operations-long-term-playbook.md, business-model-paid-traffic-amplifier.md, knowledge-planet-cps-scale-case.md
