@@ -1945,3 +1945,4 @@
 ## [2026-11-22] ingest | 20230926_36_derep -> xiaohongshu-funnel-selection-method.md
 ## [2026-11-22] ingest | 20230926_37_derep -> xiaohongshu-male-perspective-emotional-playbook.md, xiaohongshu-monetization-quadrant-and-cases.md
 ## [2026-11-22] ingest | 20230926_38_derep -> xiaohongshu-xiaofei-note-promotion-feishu-archive.md
+## [2026-11-22] ingest | 20230926_39_derep -> xiebuyuan-xiaohongshu-matrix-case.md, xiebuyuan-xiaohongshu-7day-matrix-feishu-archive.md
