@@ -1975,3 +1975,4 @@
 ## [2026-11-22] ingest | 20230926_66_derep -> kuaishou-blue-ocean-2month-200k-gmv-case.md, kuaishou-blue-ocean-feishu-archive.md, kuaishou-commercial-order-video-live-playbook.md
 ## [2026-11-22] ingest | 20230926_67_derep -> lin-haiyan-photographer-private-domain-shimo-archive.md, nurse-to-photographer-private-domain-case.md, freelance-transition-case-library.md
 ## [2026-11-22] ingest | 20230926_68_derep -> laowu-investment-portfolio-case.md
+## [2026-11-22] ingest | 20230926_69_derep -> douyin-b2b-lead-generation-playbook.md, local-fruit-group-buying-playbook.md, light-asset-entrepreneurship-principles.md
