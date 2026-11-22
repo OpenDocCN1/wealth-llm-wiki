@@ -1997,3 +1997,4 @@
 ## [2026-11-22] ingest | 20230926_88_derep -> money-cognition-distilled-list.md, wealth-accumulation-four-stages.md
 ## [2026-11-22] ingest | 20230926_89_derep -> llm-production-infrastructure-gap.md
 ## [2026-11-22] ingest | 20230926_90_derep -> huang-zheng-benfen-systems-thinking.md
+## [2026-11-22] ingest | 20230926_91_derep -> li-xiaolai-example-driven-writing.md
