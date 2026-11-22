@@ -2022,3 +2022,4 @@
 ## [2026-11-23] ingest | 20231017_020_derep -> yiyi-in-system-mom-side-hustle-feishu-archive.md, in-system-side-business-boundary-playbook.md
 ## [2026-11-23] ingest | 20231017_021_derep -> business-dark-side-and-integrity-line.md, cross-medal-anonymous-letter-case.md
 ## [2026-11-23] ingest | 20231017_022_derep -> space-resource-commercialization.md, space-manufacturing-in-orbit.md, mars-colonization-economics.md
+## [2026-11-23] ingest | 20231017_023_derep -> writing-five-core-basic-skills.md
