@@ -2024,3 +2024,4 @@
 ## [2026-11-23] ingest | 20231017_022_derep -> space-resource-commercialization.md, space-manufacturing-in-orbit.md, mars-colonization-economics.md
 ## [2026-11-23] ingest | 20231017_023_derep -> writing-five-core-basic-skills.md
 ## [2026-11-23] ingest | 20231017_024_derep -> ai-18articles-yuque-pending-source-archive.md
+## [2026-11-23] ingest | 20231017_025_derep -> stable-diffusion-beginner-guide.md, wu-dongzi-sd-comprehensive-tutorial-feishu-archive.md
