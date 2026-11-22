@@ -1918,3 +1918,4 @@
 ## [2026-11-22] ingest | 20230926_09_derep -> weiwei-daily-writing-ip-feishu-archive.md, writing-five-core-basic-skills.md, writer-sustainable-system-topic-material-formula.md
 ## [2026-11-22] ingest | 20230926_10_derep -> money-mindset-4articles-yuque-pending-source-archive.md
 ## [2026-11-22] ingest | 20230926_11_derep -> private-domain-cps-seven-models-playbook.md
+## [2026-11-22] ingest | 20230926_12_derep -> money-as-helping-others-value-exchange.md
