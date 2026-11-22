@@ -1947,3 +1947,4 @@
 ## [2026-11-22] ingest | 20230926_38_derep -> xiaohongshu-xiaofei-note-promotion-feishu-archive.md
 ## [2026-11-22] ingest | 20230926_39_derep -> xiebuyuan-xiaohongshu-matrix-case.md, xiebuyuan-xiaohongshu-7day-matrix-feishu-archive.md
 ## [2026-11-22] ingest | 20230926_40_derep -> xiaohongshu-wallpaper-illustration-playbook.md, xiaohongshu-wallpaper-account-feishu-archive.md
+## [2026-11-22] ingest | 20230926_41_derep -> xiaohongshu-store-rpa-automation-playbook.md
