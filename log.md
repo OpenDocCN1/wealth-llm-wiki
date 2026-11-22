@@ -2032,3 +2032,4 @@
 ## [2026-11-23] ingest | 20231017_030_derep -> ai-face-swap-integrated-tutorial.md, stable-diffusion-lora-finetuning-playbook.md, stable-diffusion-advanced-practical-guide.md
 ## [2026-11-23] ingest | 20231017_031_derep -> chatgpt-doggerel-wechat-viral-playbook.md, chatgpt-wechat-emotional-viral-writing-six-steps.md, structured-prompt-engineering-playbook.md
 ## [2026-11-23] ingest | 20231017_032_derep -> xiaohongshu-chatgpt-account-positioning.md, chatgpt-assisted-xiaohongshu-account-positioning.md
+## [2026-11-23] ingest | 20231017_033_derep -> ai-face-swap-integrated-tutorial.md

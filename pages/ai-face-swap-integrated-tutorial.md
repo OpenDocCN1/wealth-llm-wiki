@@ -1,8 +1,10 @@
 ---
 title: AI人脸替换三路线对比实测与云端部署指南：MJ、SD Roop、LoRA 完整 SOP + HeyGen数字人换脸混剪批量化实战与平台风控复盘 + 星九三个月人像高保真还原实战方法论
+  + Ebsynth/Temporal-kit数字人视频生成避坑实录
 description: 整合 Midjourney、Stable Diffusion Roop 插件、LoRA 训练三条人脸替换技术路线的对比实测与云端部署全流程，新增
   HeyGen 数字人生成→换脸→混剪去重的完整批量化链路、素材网站 3 秒片段混剪实操、三平台同步分发触发搬运判定的风控边界复盘；深度融合星九三个月人像赛道实战总结：人脸高保真还原底层逻辑、真人转漫画高相似度路径、模板照片换脸操作细节、个人
-  LoRA 极速训练与 SDXL 创意写真生产，强化 Stable Diffusion 在人像赛道的可控性方法论。
+  LoRA 极速训练与 SDXL 创意写真生产，强化 Stable Diffusion 在人像赛道的可控性方法论。本次更新补入 Ebsynth 与 Temporal-kit
+  配合 Stable Diffusion 生成数字人视频的实操避坑指南、青椒云服务器部署经验与离线处理方案。
 category: agent-engineering
 tags:
 - AI换脸
@@ -27,26 +29,30 @@ tags:
 - SDXL创意写真
 - 星九实战
 - 人像可控生成
+- Ebsynth
+- Temporal-kit
+- 数字人视频
+- 离线处理
+- 避坑指南
 date: 2024-12-19
 updated: '2026-11-23'
 ---
 
 ## 概览
 
-本页面沉淀一套 **「素材统一标准 → 三路线并行实测 → 云端零配置部署 → LoRA 炼丹定制 → HeyGen 数字人批量生成→换脸→混剪去重 → 多平台分发风控边界 → 星九人像高保真还原方法论 → 真人转漫画高相似度路径 → 模板照片换脸 SOP → SDXL 创意写真生产」** 的完整人脸替换与人像可控生成操作手册。
+本页面沉淀一套 **「素材统一标准 → 三路线并行实测 → 云端零配置部署 → LoRA 炼丹定制 → HeyGen 数字人批量生成→换脸→混剪去重 → 多平台分发风控边界 → 星九人像高保真还原方法论 → 真人转漫画高相似度路径 → 模板照片换脸 SOP → SDXL 创意写真生产 → Ebsynth/Temporal-kit 数字人视频生成避坑实录」** 的完整人脸替换与人像可控生成操作手册。
 
 针对 **无本地 GPU 的 Mac 用户**，通过 AutoDL 与青椒云两大云端平台，实现 Midjourney（MJ）、Stable Diffusion + Roop 插件、LoRA 微调三条技术路线的**全链路云端跑通**；并补入 **HeyGen 生成数字人视频 → 换脸处理 → 素材网站下载 3 秒片段混剪去重 → 三平台同步分发** 的完整批量化实战链路，复盘「三平台同步分发被判搬运」的风控案例，给出差异化素材混剪破局的实战判断。
 
-**核心新增**：融合 AI 图像工程师 **星九** 近三个月人像赛道实战总结，系统梳理：
-1. **人脸高保真还原底层逻辑**——从「人脸关键点对齐」到「纹理细节解耦」的分层还原路径
-2. **真人转漫画高相似度路径**——IP-Adapter + ControlNet + LoRA 三模块协同的风格迁移保身份方案
-3. **个人 LoRA 极速训练与模板换脸 SOP**——20 张图 / 30 分钟训练 / 即插即用的标准化流程
-4. **SDXL 创意写真生产线**——从概念设计到成片交付的商业级可控生成范式
+**核心新增**：
+1. **融合 AI 图像工程师星九近三个月人像赛道实战总结**，系统梳理人脸高保真还原底层逻辑、真人转漫画高相似度路径、个人 LoRA 极速训练与模板换脸 SOP、SDXL 创意写真生产线。
+2. **补入 Ebsynth 与 Temporal-kit 配合 Stable Diffusion 生成数字人视频的实操避坑指南**，含青椒云 Windows 服务器部署经验、Ebsynth 离线处理方案、Temporal-kit 流程踩坑复盘。
 
 > **核心结论**：
 > 1. **技术路线层面**：SD Roop 局部重绘在相似度上最强但缺乏「证件照级」成片感；LoRA 炼丹经精心打标与去瑕疵后，可产出媲美专业修图的稳定换脸效果，是通往「写真自由」的关键一步；**星九方法论证明：IP-Adapter FaceID + ControlNet OpenPose/Depth + 专用 LoRA 三位一体，可将人脸还原相似度推至 95%+，且保留微表情与肤质纹理**。
 > 2. **批量化落地层面**：**皮囊拉满也造不出好内容，差异化素材混剪是破局关键**。HeyGen 数字人批量生成 + 换脸去重 + 素材网站 3 秒片段混剪，若无「钩子画面+十倍底料」的分层混剪结构与双阶段去重清单，极易触发三大平台同步搬运判定；单靠换脸与常规去重（抽帧、滤镜、调速）无法穿透平台视频指纹与语义级去重模型。
 > 3. **人像赛道可控性层面**：**「先对齐骨架，再贴皮肤，最后加细节」**的三阶段生成范式（ControlNet 骨架 → IP-Adapter 身份 → LoRA/Detailer 细节）是 Stable Diffusion 在人像赛道实现「可控、稳定、商业化」的核心方法论。
+> 4. **数字人视频生成层面**：Ebsynth 依赖 Windows 环境且易卡顿，**离线处理**是破解云端部署难题的关键路径；Temporal-kit 流程虽理论完整但工程化落地坑深，需评估 ROI 后再决定是否投入。
 
 ## 交叉引用导航
 
@@ -56,6 +62,7 @@ updated: '2026-11-23'
 - 平台风控与合规：[[douyin-graphic-secondary-creation-ecommerce-playbook]]、[[xiaohongshu-traffic-diagnosis-playbook]]、[[video-account-natural-flow-ecommerce-complete-playbook]]
 - 云端部署工具链：[[ai-no-code-mini-app-productization]]（Codex/云端协作范式）、[[chrome-extension-multi-platform-keyword-content-automation]]（浏览器插件分发视角）
 - 星九飞书原文：[让人脸无限贴近真人的AI调教指南](https://mas0abfc08d.feishu.cn/docx/Dnred0RIBoBOYdx6NviciauynHh)
+- Ebsynth/Temporal-kit 实操资料：[飞书文档](https://j0oqwdylc47.feishu.cn/docx/Eg06dn8aSo97DaxJ2KkcuOlLnkg)
 
 ---
 
@@ -587,10 +594,113 @@ for template in template_library:
 
 ---
 
-## 十二、常见坑点与避坑指南（星九版增强）
+## 十二、Ebsynth 与 Temporal-kit 配合 Stable Diffusion 生成数字人视频：实操避坑指南
 
-| 症状 | 可能原因 | 定位步骤 | 星九修正动作 |
-|------|----------|----------|--------------|
+> **来源**：小辉 AI 教练实战复盘（飞书文档：`j0oqwdylc47.feishu.cn/docx/Eg06dn8aSo97DaxJ2KkcuOlLnkg`）
+> 
+> **核心背景**：尝试用 Stable Diffusion 生成关键帧，再用 Ebsynth 进行视频风格迁移/逐帧渲染，生成数字人视频；后尝试 Temporal-kit 流程，均遭遇工程化落地难题。
+
+### Ebsynth 路线：Windows 依赖与离线处理破局
+
+#### 痛点复盘
+| 尝试方案 | 结果 | 核心问题 |
+|----------|------|----------|
+| **本地 Mac 运行** | ❌ 无法运行 | Ebsynth 官方仅提供 Windows 版本，无 Mac/Linux 原生支持 |
+| **青椒云租 Windows 服务器** | ❌ 依然无法生成 | 云端 Windows 实例显存不足/驱动兼容性差/Ebsynth 易卡顿崩溃，小几十块算力费打水漂 |
+| **AutoDL Linux 实例 + Wine** | 未尝试 | Wine 兼容性不可控，不推荐生产环境 |
+
+#### 破局关键：**Ebsynth 任务完全可以离线处理**
+> **核心洞察**：Ebsynth 的计算逻辑是「关键帧风格 → 逐帧传播」，**不需要实时交互，不需要 GPU 加速**（官方文档明确：CPU 跑即可，只是慢）。因此：
+> 1. **本地跑 SD 生成关键帧**（或云端出图后下载）
+> 2. **本地 Windows 机器（甚至旧笔记本）离线跑 Ebsynth** 逐帧渲染
+> 3. **无需租云端 Windows 服务器**，省钱、稳定、可控
+
+#### 离线处理 SOP
+1. **关键帧准备**：用 SD (txt2img/img2img/ControlNet) 批量生成风格统一的关键帧序列，命名 `keyframe_001.png` 格式
+2. **视频分帧**：用 FFmpeg 将源视频抽帧为 `frame_0001.png` 序列
+3. **Ebsynth 离线跑批**：
+   ```bash
+   # Windows CMD/PowerShell
+   ebsynth.exe -keyframes keyframe_*.png -frames frame_*.png -output output_*.png
+   ```
+   - 参数调优：`-patch_size 16` `-vote_threshold 0.8` `-search_radius 24`
+   - 预计速度：CPU 单核约 0.5-2 秒/帧（视分辨率），10 秒视频约 10-30 分钟
+4. **合成视频**：FFmpeg 合成输出帧序列为 MP4，配回原音频
+5. **后处理**：必要时用 Topaz Video AI / DaVinci Resolve 做超分、防抖、色彩统一
+
+#### 避坑要点
+| 坑点 | 症状 | 解决方案 |
+|------|------|----------|
+| **关键帧风格不一致** | 视频闪烁、风格突变 | SD 生成关键帧时**固定 Seed + 固定 Prompt + ControlNet 锁构图**，批量出图后人工筛选风格一致性 |
+| **关键帧数量不足** | 大动作段落渲染崩坏 | **每 5-8 帧至少 1 个关键帧**，大动作/转场处加密至每 2-3 帧 1 个 |
+| **Ebsynth 内存溢出** | 长视频/高分辨率跑到一半崩溃 | **分段处理**：每 300-500 帧一段，分段跑完再拼接；或降低分辨率跑完再超分 |
+| **边缘伪影/撕裂** | 人脸边缘、衣领处有伪影 | 关键帧蒙版精细化（PS 手动抠图/用 SAM 自动分割）、Ebsynth 参数 `-edge_weight` 调大 |
+| **色彩漂移** | 渲染后视频整体偏色 | 关键帧统一色彩校准（同一 LUT/ColorChecker），Ebsynth 后跑色彩匹配脚本 |
+
+#### 成本对比
+| 方案 | 算力成本 | 时间成本 | 成功率 | 推荐度 |
+|------|----------|----------|--------|--------|
+| 青椒云 Windows 服务器 | ¥50-100/次 | 高（配置环境、排查崩溃） | 低（<30%） | ❌ 不推荐 |
+| **本地旧电脑离线跑** | **¥0**（利用闲置设备） | 中（纯跑批时间） | **高（>90%）** | ✅ **首选** |
+| 专用渲染农场 | ¥200-500/次 | 低（并行加速） | 高 | 仅批量商单考虑 |
+
+---
+
+### Temporal-kit 路线：理论完整但工程化坑深
+
+#### 流程架构
+```
+源视频 → 第一帧重绘 → Temporal-kit 传播 → 逐帧 ControlNet 修正 → 合成输出
+    │           │              │                  │              │
+  FFmpeg分帧  SD img2img   光流/特征对齐      Depth/OpenPose    FFmpeg合成
+```
+
+#### 实测踩坑记录（小辉复盘）
+| 阶段 | 预期 | 实际 | 坑点分析 |
+|------|------|------|----------|
+| **环境搭建** | 一键运行 | 依赖地狱 | 需特定 PyTorch/CUDA/ONNX Runtime 版本组合，`requirements.txt` 版本锁定不全 |
+| **第一帧重绘** | 正常 | 正常 | SD img2img + ControlNet 可控 |
+| **Temporal 传播** | 平滑过渡 | **中间帧崩坏/闪烁严重** | 光流估计在大动作/遮挡处失效，特征匹配阈值难调，无通用最优参数 |
+| **逐帧修正** | 兜底修复 | **显存爆炸/极慢** | 逐帧跑 ControlNet + img2img，单帧 10-30s，300 帧视频需 1-2 小时，易 OOM |
+| **收尾合成** | 成片 | **直接报错退出** | 输出帧命名/格式不匹配、音频轨道丢失、FFmpeg 参数冲突 |
+
+#### 根因复盘
+1. **Temporal-kit 设计定位是「研究原型」，非「生产工具」**：代码缺乏异常处理、进度条、断点续跑、参数自适应
+2. **光流/特征匹配在「人脸/人像」场景鲁棒性不足**：面部微表情变化快、遮挡多（手势/发丝），通用光流模型无法精准跟踪
+3. **显存管理无优化**：逐帧推理不释放缓存，长视频必 OOM
+4. **工程化补全成本极高**：需重写 Pipeline、加缓存管理、做参数自适应、补前后端 UI，预估 2-3 人周
+
+#### ROI 判断建议
+| 场景 | 是否推荐 Temporal-kit | 替代方案 |
+|------|------------------------|----------|
+| **个人/小团队探索** | ❌ 不推荐 | Ebsynth 离线 + 关键帧加密 |
+| **商业项目交付** | ❌ 不推荐 | **SadTalker / GeneFace++ / LivePortrait** 等端到端驱动模型 |
+| **研发/论文复现** | ✅ 可投入 | 分配专人做工程化封装 |
+
+> **星九补充**：目前数字人视频生产，**端到端驱动模型（音频/文本→视频）已显著优于「关键帧+传播」两阶段范式**。推荐关注 [[ai-digital-human-cost-collapse-and-content-ceiling]] 中整理的 HeyGen、D-ID、SadTalker、LivePortrait 等成熟方案。
+
+---
+
+### 青椒云服务器部署经验总结（补充视角）
+
+> **背景**：除 LoRA 训练外，尝试在青椒云部署 Windows 实例跑 Ebsynth，记录通用避坑指南。
+
+| 维度 | 经验教训 | 最佳实践 |
+|------|----------|----------|
+| **镜像选择** | 官方 Windows 镜像无 GPU 驱动/预装软件 | **自建镜像**：基于官方镜像安装驱动、Python、FFmpeg、Ebsynth、SD WebUI 再打包保存 |
+| **实例规格** | 4 核 16G + T4 跑 Ebsynth 直接卡死 | **最低 8 核 32G + RTX 3060 12G**；Ebsynth 吃 CPU 单核性能，**选高主频 CPU**（如 Intel 12/13 代） |
+| **存储** | 系统盘 50G 装完环境剩 5G | **数据盘单独挂载 200G+**，软链接映射工作目录 |
+| **网络** | 无公网 IP，下载模型/上传素材极慢 | **开启「公网访问」或用内网穿透（frp/ZeroTier）**，配合 aria2 多线程下载 |
+| **计费** | 按小时计费，忘记关机一晚 ¥200+ | **必须勾选「自动停止」**，设置空闲 15 分钟自动关机 |
+| **远程桌面** | 官方 Web RDP 延迟高、易断 | **用 Microsoft Remote Desktop / Sunlogin / ToDesk**，开启硬件加速 |
+| **权限** | 默认非管理员，装驱动/改注册表受限 | **首次登录即开启 Administrator 账户**，全程用管理员跑 |
+
+---
+
+## 十三、常见坑点与避坑指南（星九版增强 + Ebsynth/Temporal-kit 补充）
+
+| 症状 | 可能原因 | 定位步骤 | 修正动作 |
+|------|----------|----------|----------|
 | **Roop/ReActor 报 `CUDA OOM`** | 显存不足/分辨率过高 | `nvidia-smi` 看显存占用 | 换 A40 48GB / 降低目标图分辨率 / 开启 `--lowvram` / 用 InstantID(显存友好) |
 | **LoRA 训练 Loss 不降/震荡** | LR 过大 / 数据噪声大 / Rank 过高 / 无正则图 | TensorBoard 看曲线 / 抽查训练集 | LR 减半 / 清洗数据 / Rank 降至 16/32 / **必须加 50 张正则图** |
 | **推理脸崩/多眼/鬼畜** | 训练集含模糊/遮挡/极端表情 / 过拟合 / ControlNet 权重过高 | 对比训练集与推理条件差异 | 剔除问题图 / 降低 Steps / 加正则图 / **ControlNet End 设 0.6-0.8** |
@@ -602,29 +712,36 @@ for template in template_library:
 | **模板换脸边缘穿模/色差** | 蒙版扩展不够 / 羽化过小 / 肤色未匹配 / 光影未对齐 | 放大 200% 检边缘 / 量肤色 ΔE | **蒙版扩展 1.3x + 羽化 15px + PS 匹配颜色 + 光影重绘** |
 | **青椒云实例频繁断连/卡死** | 网络抖动 / 镜像兼容性 / 显存泄漏 | 换区域/换镜像/重启实例 | 选华东/华南区 / 换高星镜像 / 定期重启 / **训练前先跑测试步** |
 | **HeyGen 换脸后仍被判搬运** | 未换骨架/背景/动作 / 同步分发 / 常规去重无效 | 检查视频指纹/语义特征 | **五级差异化：LoRA身份+自定义形象+原创钩子+乱序底料+音频/字幕/画中画特征重构 + 错峰分发** |
+| **Ebsynth 渲染闪烁/崩坏** | 关键帧风格不一/数量不足/大动作缺关键帧 | 逐帧检查输出序列 | **固定 Seed 批量出关键帧 + 每 5-8 帧 1 关键帧 + 大动作加密** |
+| **Ebsynth 内存溢出/崩溃** | 长视频/高分辨率单次跑批 | 监控内存占用曲线 | **分段处理（300-500帧/段）+ 降分辨率跑完再超分** |
+| **Temporal-kit 中间帧崩坏** | 光流估计失效/特征匹配阈值不当 | 可视化光流场/匹配点 | **放弃通用光流，改用 ControlNet (OpenPose/Depth) 逐帧强制对齐** |
+| **Temporal-kit 显存爆炸** | 逐帧推理不释放缓存 | `nvidia-smi` 看显存单调上升 | **手动加 `torch.cuda.empty_cache()` / 改批量推理 / 换端到端驱动模型** |
+| **Temporal-kit 收尾报错** | 输出命名/格式/音频轨道问题 | 检查输出目录结构 | **手动写 FFmpeg 合成脚本，不依赖自带合成模块** |
 
 ---
 
-## 十三、进阶扩展：从「换脸」到「可控生成」的最小闭环（星九技术路线图）
+## 十四、进阶扩展：从「换脸」到「可控生成」的最小闭环（星九技术路线图）
 
 1. **当前成熟线**：**个人 LoRA + IP-Adapter FaceID PlusV2 + ControlNet (OpenPose/Depth/Canny) + SDXL 基模型 + PS 后处理** → 图片级商业交付闭环
 2. **视频化延展**：**AnimateDiff / SVD / MotionCtrl + 个人 LoRA + ControlNet 视频骨架** → 可控视频生成（眨眼、转头、微表情、说话）
 3. **实时交互线**：**InstantID / PhotoMaker / StreamDiffusion + 个人 LoRA 权重蒸馏** → 直播/视频通话/虚拟试穿实时换脸
 4. **3D/多视角线**：**Gaussian Splatting / NeRF + 个人 LoRA 多视角一致性训练** → 3D 数字人/全息投影/元宇宙接入
-5. **训练集版本管理**：用 Git LFS / DVC 版本控制 `dataset/` 与 `.safetensors`，建立「素材版本 → 超参 → 权重 → 效果评测」可追溯链路
-6. **自动化批量推理**：Python + `gradio_client` / `autodl-sdk` / ComfyUI API 实现「上传素材 → 自动训练 → 自动推理 → 打包交付」全流水线
+5. **端到端数字人驱动**：**SadTalker / GeneFace++ / LivePortrait / Hallo** → 音频/文本直接驱动视频，**替代 Ebsynth/Temporal-kit 两阶段范式**
+6. **训练集版本管理**：用 Git LFS / DVC 版本控制 `dataset/` 与 `.safetensors`，建立「素材版本 → 超参 → 权重 → 效果评测」可追溯链路
+7. **自动化批量推理**：Python + `gradio_client` / `autodl-sdk` / ComfyUI API 实现「上传素材 → 自动训练 → 自动推理 → 打包交付」全流水线
 
 > 相关工程化实践可参考：[[ai-no-code-mini-app-productization]]（Codex 云端协作范式）、[[chrome-extension-multi-platform-keyword-content-automation]]（浏览器插件分发与自动化）
 
 ---
 
-## 十四、资源汇总（持续更新）
+## 十五、资源汇总（持续更新）
 
 | 资源类型 | 名称 | 链接 | 备注 |
 |----------|------|------|------|
 | **星九飞书原文** | 让人脸无限贴近真人的AI调教指南 | [mas0abfc08d.feishu.cn/docx/Dnred0RIBoBOYdx6NviciauynHh](https://mas0abfc08d.feishu.cn/docx/Dnred0RIBoBOYdx6NviciauynHh) | 含完整图文、参数表、避坑案例、PS动作包下载 |
 | **完整图文教程** | 飞书文档（MJ/SD/LoRA 全步骤截图、参数表、避坑案例） | [njmseq3llu.feishu.cn/wiki/KxYyw0xQaiBtZKkQDNtcFDvKnQf](https://njmseq3llu.feishu.cn/wiki/KxYyw0xQaiBtZKkQDNtcFDvKnQf) | 本页面核心配套文档 |
 | **HeyGen 实战教程** | 云天飞书文档（数字人生成、换脸、混剪、运营、变现全流程） | [ixy2s5ruvqf.feishu.cn/docx/TeB9dC4QGo5CLrxf8LscqdBPnZf](https://ixy2s5ruvqf.feishu.cn/docx/TeB9dC4QGo5CLrxf8LscqdBPnZf) | 含 39 万粉大号、30 万粉小号实证数据 |
+| **Ebsynth/Temporal-kit 实操** | 小辉 AI 教练飞书文档（视频演示、配套资料、避坑记录） | [j0oqwdylc47.feishu.cn/docx/Eg06dn8aSo97DaxJ2KkcuOlLnkg](https://j0oqwdylc47.feishu.cn/docx/Eg06dn8aSo97DaxJ2KkcuOlLnkg) | 含离线处理方案、青椒云部署记录 |
 | **云端算力平台** | AutoDL（SD Roop/ReActor/InstantID 推荐） | [autodl.com/console/instance/list](https://www.autodl.com/console/instance/list) | 新用户有算力券，内蒙A区A40/A100库存足 |
 | **云端算力平台** | 青椒云（LoRA 训练推荐） | [qingjiaocloud.com](https://www.qingjiaocloud.com/) | 可视化 Kohya 镜像，分钟级计费 |
 | **Roop/ReActor 镜像** | `autodl/sd-webui-roop:latest` / `autodl/sd-webui-reactor:latest` | AutoDL 镜像中心搜 `roop` `reactor` | 含 CodeFormer/GFPGAN/InsightFace |
@@ -638,10 +755,11 @@ for template in template_library:
 | **PS 动作包** | 星九「高通保纹理+低通融肤色+色彩匹配」商业修图动作 | 星九飞书文档附件下载 | 一键跑完商业级后处理 |
 | **素材网站** | Pexels / Pixabay / Videvo / Mixkit / Coverr / Artgrid(付费) / Storyblocks(付费) | 对应官网 | 付费站为主、免费站为辅，建立私有素材池 |
 | **模板素材站** | Envato Elements / Creative Market / Adobe Stock / 站酷海洛 / 千图网 | 对应官网 | 购买版权模板规避法律风险 |
+| **端到端数字人模型** | SadTalker / GeneFace++ / LivePortrait / Hallo | GitHub / HuggingFace | 替代 Ebsynth/Temporal-kit，生产级可用 |
 
 ---
 
-## 十五、变现与商业化延伸线索（星九实战验证）
+## 十六、变现与商业化延伸线索（星九实战验证 + 数字人视频补充）
 
 | 方向 | 切入点 | 星九实测数据 | 关联页面 |
 |------|--------|--------------|----------|
@@ -653,6 +771,7 @@ for template in template_library:
 | **混剪去重工具/课程售卖** | 双阶段去重清单、钩子画面库、十倍底料素材包标准化交付 | 课程 ¥999/期，学员 200+，工具订阅 ¥99/月 | [[cps-video-production-rules]]、[[davinci-jianying-rpa-mixing-pipeline]] |
 | **教学陪跑/咨询** | 「从 0 到商业交付」全链路陪跑 / 企业 AI 图像落地咨询 | 陪跑 ¥2999/人/期，咨询 ¥5000/天 | [[ai-enterprise-training-business-loop]] |
 | **SDXL 创意写真商单** | 品牌方/艺人/机构定制创意视觉 | 单单 ¥3000–50000，毛利 80%+ | [[midjourney-commercial-product-prompting]] |
+| **Ebsynth 离线渲染服务** | 利用闲置 Windows 设备提供「关键帧→成片」渲染代跑 | 单条 30 秒视频 ¥50-100，纯技术劳动可外包 | 本页面新增线索 |
 
 ---
 
@@ -663,10 +782,11 @@ for template in template_library:
 | 2024-12-19 | v1.0 | 首版发布：整合 MJ/SD Roop/LoRA 三路线对比、云端部署 SOP、素材标准、Tag 模板、超参表、避坑指南、变现线索 |
 | 2026-11-19 | v2.0 | **重大更新**：补入 HeyGen 数字人批量生成→换脸→混剪去重完整链路、素材网站 3 秒片段混剪实操细节、三平台同步分发触发搬运判定的案例复盘与风控边界分析、双轨混剪结构与双阶段去重清单、破局实战判断 |
 | 2026-11-22 | v3.0 | **核心更新**：深度融合 **星九三个月人像赛道实战总结**——人脸高保真还原三阶段范式（ControlNet骨架+IP-Adapter贴皮+LoRA加细节）、真人转漫画高相似度双轨方案（身份LoRA+风格LoRA+IP-Adapter）、个人LoRA极速训练法（20张/30分钟）、模板照片换脸标准化SOP（模板库+预处理自动化+三模式推理）、SDXL创意写真商业生产线（概念→结构→直出→精修→交付），强化 Stable Diffusion 在人像赛道的可控性方法论体系 |
+| 2026-11-23 | v4.0 | **本次更新**：补入 **Ebsynth 与 Temporal-kit 配合 Stable Diffusion 生成数字人视频的实操避坑指南**——Ebsynth Windows 依赖痛点与离线处理破局方案、Temporal-kit 工程化落地坑点复盘与 ROI 判断建议、青椒云 Windows 服务器部署通用避坑经验，形成「图片级换脸→视频级驱动」双轨完整知识体系 |
 
 ---
 
-> **一句话摘要**：**素材标准统一(星九高保真版) → MJ 快速验证风格 → InstantID 极速验证身份 → 青椒云炼 LoRA 拿核心资产 → 三模块联动(LoRA身份+IP-Adapter表情+ControlNet骨架)批量出图 → PS后处理成商业级成片 → 动漫风格加风格LoRA双轨并行 → 模板库标准化+自动化预处理+三模式推理接单 → SDXL创意写真全流程商业化交付 → HeyGen数字人批量生成→LoRA换脸固定身份→十倍底料+钩子画面双轨混剪→双阶段去重(素材层+成片层)→五级差异化防御→小号测款错峰分发→大号精投**，全程 Mac 免本地环境，**「三阶段范式(骨架→皮肤→细节)是人像可控生成的底层逻辑，皮囊拉满也造不出好内容，差异化素材混剪是视频批量化破局关键」**。
+> **一句话摘要**：**素材标准统一(星九高保真版) → MJ 快速验证风格 → InstantID 极速验证身份 → 青椒云炼 LoRA 拿核心资产 → 三模块联动(LoRA身份+IP-Adapter表情+ControlNet骨架)批量出图 → PS后处理成商业级成片 → 动漫风格加风格LoRA双轨并行 → 模板库标准化+自动化预处理+三模式推理接单 → SDXL创意写真全流程商业化交付 → HeyGen数字人批量生成→LoRA换脸固定身份→十倍底料+钩子画面双轨混剪→双阶段去重(素材层+成片层)→五级差异化防御→小号测款错峰分发→大号精投 → Ebsynth关键帧离线渲染替代云端Windows部署 → 放弃Temporal-kit两阶段范式改用端到端驱动模型**，全程 Mac 免本地环境，**「三阶段范式(骨架→皮肤→细节)是人像可控生成的底层逻辑，皮囊拉满也造不出好内容，差异化素材混剪是视频批量化破局关键，离线处理是破解重依赖工具云端部署难题的通用钥匙」**。
 
 ## 来源
 
@@ -675,3 +795,5 @@ for template in template_library:
 - [20230926_04_derep](../sources/20230926_04_derep.md)
 - 星九 2024 飞书文档《让人脸无限贴近真人的AI调教指南，玩转人像变现》[mas0abfc08d.feishu.cn/docx/Dnred0RIBoBOYdx6NviciauynHh](https://mas0abfc08d.feishu.cn/docx/Dnred0RIBoBOYdx6NviciauynHh)
 - [20231017_030_derep](../sources/20231017_030_derep.md)
+- 小辉 AI 教练 2023 飞书文档《Stable Diffusion 生成数字人视频实操教程》[j0oqwdylc47.feishu.cn/docx/Eg06dn8aSo97DaxJ2KkcuOlLnkg](https://j0oqwdylc47.feishu.cn/docx/Eg06dn8aSo97DaxJ2KkcuOlLnkg)
+- [20231017_033_derep](../sources/20231017_033_derep.md)
