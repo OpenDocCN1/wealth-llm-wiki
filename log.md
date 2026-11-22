@@ -1965,3 +1965,4 @@
 ## [2026-11-22] ingest | 20230926_56_derep -> tiktok-ads-product-selection-methodology.md
 ## [2026-11-22] ingest | 20230926_57_derep -> tiktok-us-local-store-agency-playbook.md, community-offline-meetup-system.md, tiktok-shop-local-vs-crossborder-strategy.md
 ## [2026-11-22] ingest | 20230926_58_derep -> discord-overseas-private-domain-feishu-archive.md
+## [2026-11-22] ingest | 20230926_59_derep -> tiktok-series-course-monetization-feishu-archive.md
