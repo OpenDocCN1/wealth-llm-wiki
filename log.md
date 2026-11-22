@@ -1924,3 +1924,4 @@
 ## [2026-11-22] ingest | 20230926_15_derep -> ai-7articles-yuque-pending-source-archive.md
 ## [2026-11-22] ingest | 20230926_16_derep -> chatgpt-zhouzuoluo-7step-writing-sop.md, chatgpt-six-step-writing-workflow.md
 ## [2026-11-22] ingest | 20230926_17_derep -> chatgpt-assisted-crawler-workflow.md, chatgpt-python-crawler-beginner-archive.md
+## [2026-11-22] ingest | 20230926_18_derep -> ai-ppt-tools-practical-guide.md
