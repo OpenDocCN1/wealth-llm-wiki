@@ -1940,3 +1940,4 @@
 ## [2026-11-22] ingest | 20230926_31_derep -> douyin-home-service-industry-playbook.md, local-life-matrix-account-operation.md, douyin-ecommerce-traffic-playbook.md
 ## [2026-11-22] ingest | 20230926_32_derep -> douyin-search-seo-playbook.md, douyin-commercial-content-positioning-playbook.md, douyin-b2b-lead-generation-playbook.md
 ## [2026-11-22] ingest | 20230926_33_derep -> xiaohongshu-yuque-14-articles-archive.md
+## [2026-11-22] ingest | 20230926_34_derep -> xiaohongshu-ju-guang-placement-feishu-archive.md, xiaohongshu-paid-acquisition-sop.md
