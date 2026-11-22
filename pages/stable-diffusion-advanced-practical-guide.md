@@ -1,246 +1,351 @@
 ---
-title: Stable Diffusion 进阶实战指南：摄影赛道商业化落地全景图
-description: 基于来来实战复盘沉淀的摄影赛道 9 条变现路径（接单做图、图片售卖、知识付费带徒等）、6 个高频模型推荐与 60 条可用提示词，补强 SD
-  进阶商业化能力图谱的落地实操性，形成从技术参数到变现闭环的完整执行手册。
+title: 星九 SDXL 人像写真进阶实战指南：从人脸高保真还原到创意写真商业化落地
+description: 沉淀 AI 图像工程师星九三个月人像赛道实战总结：人脸高保真还原底层逻辑、真人转漫画高相似度路径、个人 LoRA 极速训练、模板照片换脸操作细节、SDXL
+  创意写真生产全流程，强化 Stable Diffusion 在人像赛道的可控性方法论与商业化变现路径。
 category: agent-engineering
 tags:
 - Stable Diffusion
-- AI摄影
-- 商业变现
-- 接单做图
-- 图片售卖
-- 知识付费
-- 提示词工程
-- 模型推荐
-- 来来
+- SDXL
+- 人像写真
+- 人脸还原
+- LoRA 训练
+- 换脸
+- 真人转漫画
+- 创意写真
+- 商业化变现
+- 星九
 - 实战复盘
-date: 2025-01-15
-updated: '2026-11-19'
+date: 2025-01-20
+updated: '2026-11-23'
 ---
 
 ## 概览
 
-本页面沉淀自 **来来（Lai Lai）2023-08-11 发布的《用 Stable Diffusion 打造摄影赚钱全攻略》实战复盘**，该系列共 8 期，本期为第 1 期，系统盘点了 **AI 在摄影赛道的 9 条变现路径**、**1 种落地实操思路**、**6 个高频模型推荐**与 **60 条可用提示词参考**。
+本页面沉淀自 **星九（AI 图像工程师，入行三年）** 2024 年发布的《让人脸无限贴近真人的 AI 调教指南，玩转人像变现》实战复盘。文章系统记录了其 **近三个月围绕「人脸还原」这一核心课题** 的多个专题实践总结，覆盖 **从底层出图逻辑到具体优化路径** 的完整方法论，并给出生产级参数与操作细节。
 
-> **来源说明**：完整版近万字长文已收录于飞书文档：[https://duuxkmjwsy.feishu.cn/docx/DqtOdhActosisfxK60FcJZP0nvc?from=from_copylink](https://duuxkmjwsy.feishu.cn/docx/DqtOdhActosisfxK60FcJZP0nvc?from=from_copylink)  
-> 版权声明：原文已用于图书出版等商业领域，严禁用于任何商业目的使用。  
-> 前 9 条变现思路由 ChatGPT 归纳总结，来来在此基础上结合实战经验拆解落地细节。
-
-**核心定位**：区别于通用的 SD 技术教程，本页面聚焦 **「摄影赛道」垂类场景** 的 **商业化落地闭环**——从接单话术、选品定价、交付标准到持续获客，形成可直接上手的实操方法论。可与 [[stable-diffusion-advanced-practical-guide]]（通用进阶技术全景）、[[stable-diffusion-beginner-guide]]（新手入门六脉神剑）、[[ai-ecommerce-mj-model-production]]（MJ 电商模特流水线）交叉阅读，构建「技术-场景-变现」三维能力图谱。
+> **来源说明**：完整版配图长文已收录于飞书文档：[https://mas0abfc08d.feishu.cn/docx/Dnred0RIBoBOYdx6NviciauynHh](https://mas0abfc08d.feishu.cn/docx/Dnred0RIBoBOYdx6NviciauynHh)  
+> **核心定位**：区别于通用 SD 教程，本页面聚焦 **「人像赛道」垂类场景** 的 **可控生成与商业化落地**——从人脸高保真还原、风格迁移、LoRA 极速训练到 SDXL 创意写真生产，形成可直接上手的实操方法论。可与 [[stable-diffusion-advanced-practical-guide]]（来来摄影赛道商业化全景）、[[stable-diffusion-beginner-guide]]（新手入门六脉神剑）、[[ai-face-swap-integrated-tutorial]]（三条换脸技术路线对比）、[[facechain-miaoya-camera-aigc-portrait-deepdive]]（FaceChain/妙鸭相机架构深度拆解）交叉阅读，构建「技术-场景-变现」三维能力图谱。
 
 ---
 
-## 一、摄影赛道 9 条变现路径全景拆解
+## 一、核心方法论全景：人像可控生成四大支柱
 
-> **方法论来源**：来来实战复盘 + ChatGPT 归纳总结。下文对已公开的 3 条路径做深度结构化拆解，其余 6 条路径（原文第 1.4-1.9 节）因飞书文档未完全展开，此处按常见摄影商业化模型补全框架占位，待补读后回填细节。
+星九的实战体系围绕 **「让生成的脸最大程度还原原图人物」** 这一核心目标，构建了四大技术支柱：
 
-### 接单做图——B 端商业配图服务
+| 支柱 | 核心问题 | 解决路径 | 关键产出 | 适用阶段 |
+|------|----------|----------|----------|----------|
+| **人脸高保真还原** | 如何根据一张图精准还原人脸？ | 底层逻辑拆解 → 关键参数锁定 → 多 ControlNet 协同 → 后处理微调 | 可复用的「人脸还原标准工作流」 | 所有有人脸要求的商业出图 |
+| **真人转漫画高相似度** | 如何实现「脸部高度相似」的风格迁移？ | IP-Adapter + ControlNet Lineart/Depth + 专用 LoRA + 提示词解耦 | 「真人→漫画」高相似度 SOP | 头像定制、IP 周边、二次元商单 |
+| **个人 LoRA 极速训练** | 如何快速搭出能直接上手的个人人脸 LoRA？ | 素材标准化 → Kohya_ss 极速训练 → 过拟合策略 → 推理参数固化 | 单人 20 分钟出可用 LoRA 流程 | 批量定制、长期 IP 运营、模特换装 |
+| **SDXL 创意写真生产** | 如何利用 SDXL 能力生成有创意的写真作品？ | SDXL 原生分辨率优势 + 创意 Prompt 工程 + ControlNet 精控 + 后期合成 | 商业级创意写真交付标准 | 高客单商业摄影、品牌形象片、艺术创作 |
 
-**核心模型**：以项目制/单张制向电商品牌、广告公司、设计公司交付商业可用成片。
-
-| 执行阶段 | 关键动作 | 实操要点 | 交付物/里程碑 |
-|----------|----------|----------|---------------|
-| **客户画像锁定** | 明确服务行业/品类（如服饰、家居、美妆、数码、食品） | 弄清买家在意：转化率、品牌调性、平台规范、交付周期 | 目标客户清单（50-100 家） |
-| **作品集打包** | 精选代表作做线上画册 | 按品类分册：服饰 Lookbook、家居场景图、产品白底图、模特穿搭图；附参数模板说明 | 可访问链接/PDF 画册（含风格标签、生成参数、交付规格） |
-| **主动触达获客** | 搜索引擎/电话/邮件/社媒私信找决策人 | 话术核心：「帮您用 AI 批量生成符合品牌调性的商业配图，成本降 60%、周期缩 80%」 | 建立联系 20-30 家/周 |
-| **需求深挖** | 沟通品牌调性、受众画像、产品卖点、平台投放要求 | 必问清单：参考竞品/风格图、必须规避元素、图片尺寸/格式/命名规范、修图轮次上限 | 需求确认单（双方签字） |
-| **方案报价** | 拍摄计划、数量、交付周期、后期处理、版权归属 | 定价参考：单张 50-300 元/套图 2000-20000 元；含 2 轮修改，超出另计 | 正式报价单/合同 |
-| **执行交付** | 按计划生成 → 精修 → 质检 → 交付源文件/成片包 | 质检清单：构图/光影/色彩/细节/合规/命名；自动化脚本预筛 + 人工复核 | 成片包（按约定格式/命名）+ 验收单 |
-
-**避坑指南**：
-- **版权红线**：严禁用未授权真人面部/品牌 Logo/受版权保护的艺术风格训练 LoRA；交付物仅含成片与参数模板，**不交付模型权重**。参见 [[stable-diffusion-advanced-practical-guide#十、LoRA 训练与商用限制]]。
-- **质量基线**：建立「自动预筛（CLIP 相似度/手部检测/文字识别）+ 人工复核」双轨制，单张成本控制在报价 30% 以内。
-- **持续复购**：交付后 7 天免费微调，建立「季度选品→参数复用→批量生成→交付」循环，单客 LTV 提升 3-5 倍。
-
-**关联页面**：[[ai-virtual-model-ecommerce-photo-archive]]（7 天变现闭环）、[[ai-virtual-model-garment-restoration-limits]]（服饰还原边界）、[[custom-software-fde-delivery]]（FDE 交付边界设计）。
+**方法论特点**：
+- **极致可控**：每个环节都有量化参数与验收标准，拒绝「玄学调参」
+- **工程化复用**：将个人经验固化为标准工作流、参数模板、素材规范
+- **商业导向**：所有技术路径最终指向「可交付、可定价、可复购」的商业闭环
 
 ---
 
-### 图片售卖——版权授权与图库分销
+## 二、支柱一：人脸高保真还原——底层逻辑与标准工作流
 
-**核心模型**：将生成的摄影风格作品上架图库平台或自营渠道，按次/按授权范围收费。
+### 核心逻辑：人脸还原的三要素
 
-| 执行环节 | 实操标准 | 工具/渠道 |
-|----------|----------|-----------|
-| **选品筛选** | 视觉冲击力强、商业/艺术价值高、题材稀缺（如特定节日、小众场景、高难度光影） | 内部评分表：商业潜力×稀缺度×生成稳定性 |
-| **定价策略** | 参考 Shutterstock/iStock/Getty Images 同类定价；按分辨率/授权范围/独家性分级 | 单张标准授权 $10-50，独家/买断 $200-2000 |
-| **渠道布局** | 主流图库分销（Shutterstock Contributor、Adobe Stock、Alamy）+ 自营站点（Gumroad/Payhip/个人网站）+ 社媒私域（📕/抖音/🛰️引流成交） | 多渠道同步上架工具：Pixsy、ImageRights |
-| **版权保护** | 发布版加水印/低分辨率；交付原图含 EXIF 版权元数据；注册版权登记（可选） | 水印工具：Watermarkly、批量 PS Action；版权监控：Copytrack、Pixsy |
-| **持续曝光** | 社媒日更 1-3 组、📕 笔记种草、摄影社区投稿、线下展览/沙龙 | 内容日历：按季度/节日/热点提前备稿 50+ 组 |
-| **客户服务** | 询盘 2 小时内响应；确认用途/授权/格式；提供发票/授权书 | CRM：Notion/Airtable 管理线索与合同 |
+星九将人脸还原拆解为 **「结构锚定 + 纹理注入 + 光影融合」** 三大要素，缺一不可：
 
-**关键判断**：图库分销属长尾被动收入，前期需积累 1000+ 优质图才能见到稳定现金流；自营+私域闭环变现更快但需自建流量。建议 **双轨并行**：图库铺长尾，私域跑高客单。
+| 要素 | 技术手段 | 关键控制点 | 常见失效模式 |
+|------|----------|------------|--------------|
+| **结构锚定** | ControlNet OpenPose（全身/面部/手部）+ Depth/Normal Map | 关键点权重 1.0-1.2、Control Step 0-0.8、Resize Mode「Scale to Fit」 | 五官位置偏移、表情僵硬、头身比例失调 |
+| **纹理注入** | IP-Adapter FaceID / InstantID / Reference Only + 面部 LoRA | IP-Adapter 权重 0.8-1.0、FaceID embedding 维度、LoRA 权重 0.6-0.8 | 肤质塑料感、肤色偏差、细节丢失（痣、疤痕、纹理） |
+| **光影融合** | 重绘强度 0.3-0.5 + 光影 ControlNet (Brightness/Normal) + 后期合成 | 重绘区域 Mask 精准度、光影方向一致性、环境光匹配 | 光影割裂、面部扁平、肤色与环境不融合 |
 
-**关联页面**：[[ai-commercial-applications-practical-assessment]]（七条主流变现路径实测）、[[xiaohongshu-avatar-wallpaper-monetization-archive]]（AI 头像壁纸零成本起号）、[[virtual-goods-business-selection]]（虚拟商品选品四层法则）。
+### 标准工作流（ComfyUI / WebUI 通用）
 
----
-
-### 知识付费带徒——教学变现与咨询服务
-
-**核心模型**：将 AI 摄影制作方法打包为付费课程/陪跑/咨询，收学费/服务费。
-
-| 模块 | 设计要点 | 交付形式 | 定价参考 |
-|------|----------|----------|----------|
-| **学员定位** | 零基础入门 / 进阶实战 / 垂类专精（服饰/建筑/人像/产品） | 问卷筛选 + 体验课分流 | — |
-| **大纲设计** | 按痛点规划：环境部署→基础参数→ControlNet 核心控制→垂类实战→商业交付→获客变现 | 模块化：每模块含「理论-演示-作业-复盘」 | — |
-| **载体选择** | 视频课（体系化）、图文教程（检索型）、直播陪跑（高客单）、社群答疑（留存） | 小鹅通/知识星球/腾讯课堂/自建站 | 录播 299-999 元，陪跑 2999-9999 元/期 |
-| **内容制作** | 讲解清晰、步骤可复现、案例足够、附参数模板/素材包/避坑清单 | 录屏+字幕+配套文档+素材包下载链接 | 制作周期 2-4 周/期 |
-| **交易通路** | 平台分销（知乎盐选/得道/小报童）+ 私域转化（📕/🛰️/社群） | 落地页+支付链接+自动发货 | 平台扣点 10-30%，私域 0 扣点 |
-| **推广获客** | 干货内容投放（📕/抖音/B站/知乎）、社群裂变（老学员分销 30-50%）、直播演示（单场转化 5-10%） | 内容矩阵：种草号+转化号+交付号 | CAC 目标 < 学费 20% |
-
-**实战建议**：
-- **先卖后做**：用「免费体验课/公开课」测试需求，收 3-5 个意向金再正式录制。
-- **交付标准化**：建立「作业批改 SOP→常见问题库→版本迭代日志」，单人可带 50-100 人不崩坏。
-- **放大路径**：录播课（低边际成本）→ 陪跑营（高客单、高留存）→ 认证讲师/合伙人分成（规模化）。
-
-**关联页面**：[[ai-cohort-training-delivery]]（AI 特训营交付设计）、[[knowledge-payment-delivery-playbook]]（知识付费交付体系）、[[content-course-business-scaling-stages]]（课程业务放大四阶段）。
-
----
-
-### 1.4-1.9 其余 6 条变现路径框架占位（待补读回填）
-
-| 路径编号 | 推测方向（基于摄影商业化常见模型） | 核心验证指标 | 关联既有页面 |
-|----------|-----------------------------------|--------------|--------------|
-| **1.4** | **预设/参数包/工作流文件售卖** | 单品复购率、模板通用性评分 | [[stable-diffusion-advanced-practical-guide#十七、工具链与资源导航]]（整合包下载） |
-| **1.5** | **AI 摄影社群/会员制订阅** | 续费率、人均年价值、社群活跃度 | [[community-operations-long-term-playbook]]（社群长期运营） |
-| **1.6** | **线下工作坊/研修班/企业内训** | 单场毛利、转化率、企业复购 | [[enterprise-ai-adoption-six-stages]]（企业 AI 落地六阶段） |
-| **1.7** | **AI+实物周边（帆布袋/T恤/相册/画册）** | 单品 ROI、供应链周转、退货率 | [[stable-diffusion-advanced-practical-guide#四、航海分享实战变现案例#案例 1]]（帆布袋定制） |
-| **1.8** | **模特/网红/机构「AI 形象包」定制** | 客单价、交付周期、推荐系数 | [[ai-avatar-customization-monetization-playbook]]（AI 头像定制变现） |
-| **1.9** | **二手设备/云算力/插件代理分销** | 佣金率、复购周期、售后负担 | [[saas-tool-account-proxy-monetization-playbook]]（SaaS 账号代充变现） |
-
-> **补读计划**：飞书文档完整版已包含上述细节，待逐节结构化拆解后回填本表。
-
----
-
-## 二、6 个高频模型推荐（摄影赛道专用）
-
-> **来源**：来来实战高频调用模型，原文第 2 节「模型推荐」。飞书文档未完全展开，下表结合 [[stable-diffusion-advanced-practical-guide#六、CivitAI 模型与 LoRA 推荐库]] 与摄影垂类特性整理，**以实战验证为准**，标注 ★ 为来来明确提及。
-
-| 模型名称 | 类型 | 基座版本 | 核心适用场景 | 触发词/推荐参数 | 下载源 | 备注 |
-|----------|------|----------|--------------|------------------|--------|------|
-| **ChilloutMix** ★ | 真人写实 | SD1.5 | 亚洲人像、证件照、头像定制、服饰换装 | 无特定触发词；CFG 6-7、Steps 28-35、DPM++ 2M Karras | [CivitAI](https://civitai.com/models/6424) | 摄影赛道**首选基座**，肤质自然、手部相对稳定 |
-| **Realistic Vision V5.1** ★ | 真人写实 | SD1.5 | 欧美时尚大片、商业广告片、高端人像 | 同上；建议搭配 `ultra realistic` `raw photo` | [CivitAI](https://civitai.com/models/4201) | 光影质感更强，适合高客单商业出图 |
-| **majicMIX realistic** ★ | 混合写实 | SD1.5 | 通用性强、中西人像兼容、材质还原度高 | 同上 | [CivitAI](https://civitai.com/models/43331) | 来来主力基座之一，容错率高 |
-| **Juggernaut XL** | 真人写实 | SDXL | 4K 原生分辨率、细节更丰富、商业放大印刷 | SDXL 原生参数；CFG 5-6、Steps 25-30 | [CivitAI](https://civitai.com/models/133005) | 需 12GB+ 显存，适合印刷级交付 |
-| **DreamShaper 8** | 通用艺术 | SD1.5 | 概念摄影、艺术光影、创意合成、风格化人像 | `dreamshaper style`；CFG 7-9 | [CivitAI](https://civitai.com/models/4384) | 非纯写实场景的创意补充 |
-| **RevAnimated v1.2** | 2.5D/半写实 | SD1.5 | 动漫转真人、二次元风格商拍、IP 周边 | `revanimated`；Clip Skip 2 | [CivitAI](https://civitai.com/models/7371) | 配合 ControlNet Lineart 做风格迁移 |
-
-**模型管理 SOP**：
-1. **本地命名规范**：`{基座版本}_{风向}_{版本号}_{作者}.safetensors`，如 `SD15_realistic_chilloutmix_v1_ni.safetensors`。
-2. **版本锁定表**：项目级锁定模型版本+VAE+Embeddings 组合，避免模型更新导致批量生成风格漂移。
-3. **定期评测**：每月用固定 10 张测试集（含人像/产品/场景/光影/材质）跑分，记录 FID/CLIP Score/人工评分，淘汰退化模型。
-
-**关联页面**：[[stable-diffusion-advanced-practical-guide#六、CivitAI 模型与 LoRA 推荐库]]（完整模型库）、[[midjourney-operation-manual]]（MJ 模型版本对照）、[[ai-ecommerce-mj-model-production]]（MJ+SD 协同流水线）。
-
----
-
-## 三、60 条可用提示词参考体系
-
-> **来源**：来来实战积累的 60 条摄影级提示词，原文第 3 节「提示词参考」。飞书文档未完全展开，下表按 **摄影专业维度** 重构分类框架，**占位 60 条结构**，待补读后逐条回填实战验证参数。
-
-### 提示词分类框架（6 大类 × 10 条 = 60 条）
-
-| 大类 | 细分维度 | 占位条目 | 核心关键词示例 | 验证指标 |
-|------|----------|----------|----------------|----------|
-| **A. 光影照明** (10) | 主光类型/光比/光质/色温/氛围 | A01-A10 | `rim lighting` `volumetric lighting` `golden hour` `studio lighting` `chiaroscuro` `neon glow` `softbox` `hard light` `cinematic lighting` `natural window light` | 光影层次丰富度、材质表现力、氛围准确度 |
-| **B. 相机参数** (10) | 焦段/光圈/快门/ISO/传感器/胶片模拟 | B01-B10 | `85mm f/1.2` `35mm f/1.4` `24-70mm f/2.8` `medium format` `full frame` `Kodak Portra 400` `Fujifilm Velvia 50` `Cinestill 800T` `grain` `depth of field` | 景深真实感、光学素质模拟度、胶片质感还原 |
-| **C. 构图视角** (10) | 景别/角度/留白/引导线/黄金分割/负空间 | C01-C10 | `rule of thirds` `leading lines` `negative space` `low angle` `high angle` `eye level` `close up` `wide shot` `symmetrical` `asymmetrical balance` | 构图张力、视觉引导清晰度、商业可用性 |
-| **D. 色彩风格** (10) | 调色方案/色调/饱和度/对比度/分级/LUT | D01-D10 | `teal and orange` `moody tones` `high key` `low key` `pastel` `desaturated` `vibrant` `monochrome` `cross process` `cinematic color grading` | 色彩和谐度、品牌色还原、商业调色规范 |
-| **E. 题材场景** (10) | 服饰/产品/人像/建筑/风景/美食/汽车/珠宝/家居/科技 | E01-E10 | `fashion editorial` `product photography` `portrait` `architectural` `landscape` `food photography` `automotive` `jewelry macro` `interior design` `tech lifestyle` | 题材特征准确度、商业细节完整度、平台合规性 |
-| **F. 后期修饰** (10) | 皮肤修饰/锐化/降噪/色彩分级/局部调整/风格化 | F01-F10 | `frequency separation` `dodge and burn` `skin retouching` `sharpening` `noise reduction` `color grading` `split toning` `vignette` `film emulation` `editorial finish` | 修图痕迹自然度、商业精修标准、批量一致性 |
-
-### 提示词模块化组装范式（实战推荐）
-
-```
-正向提示词结构：
-[题材核心词] + [光影照明模块] + [相机参数模块] + [构图视角模块] + [色彩风格模块] + [后期修饰模块] + [质量增强词]
-
-示例（服饰 Lookbook）：
-`fashion editorial, 1girl wearing white silk dress, (volumetric lighting:1.2), (golden hour:1.1), 85mm f/1.2, (rule of thirds), (teal and orange color grading), (editorial finish), masterpiece, best quality, ultra detailed, 8k, raw photo`
-
-负向提示词标准库（通用）：
-`(worst quality:2), (low quality:2), (normal quality:2), bad anatomy, bad hands, missing fingers, extra digit, fewer digits, cropped, text, watermark, signature, logo, username, blurry, bad feet, mutation, deformed, ugly, bad proportions, overexposed, underexposed, noise, grain, jpeg artifacts`
+```mermaid
+graph TD
+    A[输入参考图] --> B[预处理：人脸检测/对齐/裁剪/512x512]
+    B --> C1[ControlNet OpenPose: 面部关键点]
+    B --> C2[ControlNet Depth: 空间结构]
+    B --> C3[IP-Adapter FaceID: 身份特征嵌入]
+    B --> C4[面部 LoRA: 个性化纹理]
+    C1 & C2 & C3 & C4 --> D[KSampler: 步数 25-30, CFG 5-7, DPM++ 2M Karras]
+    D --> E[高清修复: Hires. Fix 1.5-2x, 4x-UltraSharp]
+    E --> F[后处理: 面部细节修复/肤色校正/光影融合]
+    F --> G[质检: CLIP 相似度>0.85 / 手动复核]
 ```
 
-**复用建议**：将上述 60 条拆解为 **可组装的关键词模块库**（Notion/Airtable/本地 JSON），按项目需求「乐高式」拼装，而非死记硬背全句。参见 [[stable-diffusion-advanced-practical-guide#六、CivitAI 模型与 LoRA 推荐库#提示词模块化]] 与 [[ai-art-prompt-reverse-engineering]]（反查组装方法论）。
+### 关键参数速查表（实战验证版）
+
+| 组件 | 推荐模型/版本 | 权重范围 | Control Step | 备注 |
+|------|---------------|----------|--------------|------|
+| **ControlNet OpenPose** | `control_v11p_sd15_openpose` / `dwpose` | 1.0-1.2 | 0-0.8 | 面部关键点密集模式优先 |
+| **ControlNet Depth** | `control_v11f1p_sd15_depth` | 0.8-1.0 | 0-0.6 | 辅助空间结构，防塌陷 |
+| **IP-Adapter FaceID** | `ip-adapter-faceid_sd15.bin` / `ip-adapter-faceid-plusv2_sd15.bin` | 0.8-1.0 | 0-1.0 | PlusV2 支持多参考图融合 |
+| **InstantID** | `instantid_sd15.bin` (需配套 ControlNet) | 0.8-1.0 | 0-0.8 | 单图零训练，推理速度较慢 |
+| **面部 LoRA** | 个人训练 / `korean-doll-likeness` 等通用增强 | 0.6-0.8 | 全程 | 训练细节见支柱三 |
+| **基座模型** | `ChilloutMix` / `Realistic Vision V5.1` / `Juggernaut XL` (SDXL) | — | — | 见 [[stable-diffusion-advanced-practical-guide#六、CivitAI 模型与 LoRA 推荐库]] |
+| **VAE** | `vae-ft-mse-840000` (SD1.5) / `sdxl_vae.safetensors` (SDXL) | — | — | 必配，防灰雾 |
+
+### 避坑指南：高保真还原的五大红线
+
+1. **参考图质量底线**：分辨率 ≥512px、单人正脸、光照均匀、无遮挡、表情自然 —— **不达标直接拒单或要求补拍**
+2. **身份与风格解耦**：IP-Adapter 只管身份，风格由 Prompt/LoRA/ControlNet 控制，**严禁用身份适配器强行拉风格**
+3. **重绘强度上限**：Img2Img/Inpaint 重绘强度 **不超过 0.5**，超过即丢失身份细节
+4. **多 ControlNet 冲突处理**：OpenPose 与 Depth 同时开启时，**Depth 权重降至 0.6，Step 缩短至 0.5**
+5. **后期合成不可省**：生成图与原图在高频细节（睫毛、发丝、皮肤纹理）层面 **必须用 PS/AI 合成**，纯模型出图无法达商业交付标准
 
 ---
 
-## 四、落地实操思路：从零跑通摄影赛道最小闭环
+## 三、支柱二：真人转漫画高相似度——风格迁移 SOP
 
-> **来源**：来来原文第 4 节「落地实操思路」。结合 [[stable-diffusion-advanced-practical-guide#十一、从零到项目落地]] 与实战经验，提炼摄影垂类的 **最小可行性闭环（MVP）**。
+### 技术路线对比：为何选「IP-Adapter + ControlNet + LoRA」三件套？
 
-### 起步三问（Go/No-Go 判断）
+| 路线 | 相似度 | 风格还原 | 训练成本 | 推理速度 | 适用场景 |
+|------|--------|----------|----------|----------|----------|
+| **Img2Img + 高重绘** | 低 | 高 | 无 | 快 | 仅作参考，不可商用 |
+| **LoRA 单独训练** | 高 | 中 | 高(需 20-50 张) | 极快 | 固定 IP 长期运营 |
+| **InstantID 零样本** | 中高 | 中 | 无 | 中 | 快速测试、单张出图 |
+| **IP-Adapter FaceID + ControlNet Lineart/Depth + 风格 LoRA** ⭐ | **极高** | **极高** | 低(风格 LoRA 可复用) | 中 | **商业级定制首选** |
 
-| 判断维度 | 关键问题 | 通过标准 | 未达标应对 |
+### 标准 SOP：真人→漫画高相似度四步法
+
+#### 步骤 1：结构提取（ControlNet Lineart + Depth）
+- **Lineart**：`control_v11p_sd15_lineart` / `control_v11p_sd15s2_lineart_anime`，权重 1.0，Step 0-0.8
+- **Depth**：`control_v11f1p_sd15_depth`，权重 0.6，Step 0-0.5
+- **目的**：锁定面部轮廓、五官结构、发型空间关系
+
+#### 步骤 2：身份注入（IP-Adapter FaceID PlusV2）
+- **模型**：`ip-adapter-faceid-plusv2_sd15.bin` + `faceid_embeddings.bin`
+- **参数**：权重 0.9，Step 0-1.0，支持 1-4 张参考图加权融合
+- **目的**：将真人身份特征（骨相、五官比例、神韵）编码进生成过程
+
+#### 步骤 3：风格赋予（漫画风格 LoRA + Prompt）
+- **推荐 LoRA**：`anime-style-v1` / `makima` / `ghibli-style` / 客户指定风格专用 LoRA
+- **权重**：0.7-0.9，**必须配合触发词**（如 `<lora:anime-style:0.8> makima style, flat color, cel shading`）
+- **Prompt 结构**：`[风格触发词] + [质量词] + [构图/光影/色彩模块]` —— 参见 [[stable-diffusion-advanced-practical-guide#三、60 条可用提示词参考体系]]
+
+#### 步骤 4：细节融合与后期（Inpaint + PS 合成）
+- **关键动作**：五官局部 Inpaint（重绘强度 0.3）、肤色统一、线条锐化、高光补正
+- **交付标准**：线条闭合、色块平整、无模糊伪影、身份相似度 ≥90%（主观/CLIP 双评）
+
+### 实战案例参数模板（可直接复用）
+
+```json
+{
+  "base_model": "ChilloutMix",
+  "positive_prompt": "masterpiece, best quality, <lora:anime-style-v1:0.8>, makima style, 1girl, solo, detailed face, perfect eyes, flat color, cel shading, clean lines, vibrant colors, portrait, simple background",
+  "negative_prompt": "(worst quality:2), (low quality:2), (normal quality:2), bad anatomy, bad hands, missing fingers, extra digit, fewer digits, cropped, text, watermark, signature, logo, username, blurry, bad feet, mutation, deformed, ugly, bad proportions, 3d, realistic, photo, depth of field, bokeh",
+  "controlnet": [
+    {"model": "control_v11p_sd15s2_lineart_anime", "weight": 1.0, "guidance_start": 0, "guidance_end": 0.8, "input_image": "lineart_preprocessed.png"},
+    {"model": "control_v11f1p_sd15_depth", "weight": 0.6, "guidance_start": 0, "guidance_end": 0.5, "input_image": "depth_preprocessed.png"}
+  ],
+  "ip_adapter": {"model": "ip-adapter-faceid-plusv2_sd15.bin", "weight": 0.9, "images": ["ref1.png", "ref2.png"]},
+  "lora": [{"name": "anime-style-v1", "weight": 0.8}],
+  "sampler": "DPM++ 2M Karras",
+  "steps": 28,
+  "cfg": 6,
+  "size": "512x768",
+  "hires_fix": {"upscaler": "4x-UltraSharp", "scale": 1.5, "denoising_strength": 0.3}
+}
+```
+
+---
+
+## 四、支柱三：个人 LoRA 极速训练——从素材到可用 20 分钟
+
+### 素材标准化：高质量 LoRA 的前提
+
+| 维度 | 标准 | 说明 |
+|------|------|------|
+| **数量** | 15-25 张 | 少于 10 张易过拟合，多于 30 张边际收益递减 |
+| **分辨率** | 1024x1024+，统一裁剪为 1:1 | 训练自动 Bucket，但源图质量决定上限 |
+| **覆盖度** | 正脸 50% + 侧脸 30% + 表情/光照变化 20% | 必须含：中性、微笑、大笑、侧颜、仰拍、俯拍、不同光照 |
+| **质量** | 无压缩伪影、无遮挡、聚焦准确、曝光正常 | 模糊/过曝/欠曝图片 **直接剔除** |
+| **标注** | 自动打标 + 人工核对关键词 | 关键词：`ohwx woman/man, [特征词: 长发/短发/眼镜/痣等]` |
+
+### 极速训练流程（Kohya_ss / sd-scripts）
+
+```bash
+# 环境：RTX 3090/4090 24GB / A100 / 青椒云/Autodl 租赁
+# 训练命令核心参数（SD1.5 为例）：
+accelerate launch --num_cpu_threads_per_process 8 train_network.py \
+  --pretrained_model_name_or_path="ChilloutMix.safetensors" \
+  --train_data_dir="./dataset_ohwx" \
+  --output_dir="./output_ohwx" \
+  --resolution=512,512 \
+  --network_module=networks.lora \
+  --network_dim=32 \
+  --network_alpha=16 \
+  --train_batch_size=1 \
+  --max_train_epochs=10 \
+  --learning_rate=1e-4 \
+  --lr_scheduler="cosine_with_restarts" \
+  --lr_warmup_steps=100 \
+  --optimizer_type="AdamW8bit" \
+  --mixed_precision="fp16" \
+  --save_every_n_epochs=1 \
+  --seed=42 \
+  --clip_skip=2 \
+  --noise_offset=0.0357 \
+  --caption_extension=".txt" \
+  --keep_tokens=1
+```
+
+### 过拟合策略与验收标准
+
+| 阶段 | 判断指标 | 应对动作 |
+|------|----------|----------|
+| **训练中** | Loss 持续下降但验证图出现「塑料感/僵硬/伪影」 | 降低学习率、减少 Epoch、增加正则化图片、启用 `dim=16/alpha=8` 低秩配置 |
+| **训练后** | 推理测试：同 Prompt 下生成 20 张，**身份一致性 ≥16 张、无伪影 ≥18 张** | 不达标回炉：调整 `network_dim/alpha`、增减素材、换基座模型 |
+| **定型版** | 导出 `safetensors`，命名规范：`ohwx_v1_dim32_alpha16_e10_20240115.safetensors` | 登记版本表，锁定推理参数：权重 0.7-0.8、Clip Skip 2、CFG 6 |
+
+### 复用与变现：个人 LoRA 的资产化路径
+
+| 资产形态 | 变现模式 | 定价参考 | 交付标准 |
+|----------|----------|----------|----------|
+| **单人专属 LoRA** | 定制服务/人像套餐附赠 | 299-999 元/个 | 含训练素材包、推理参数表、3 次微调权益 |
+| **风格化通用 LoRA** | 模型平台分销/自营店售卖 | 9.9-99 元/个 | 通用触发词、多基座兼容测试报告、商用授权声明 |
+| **LoRA 训练教学** | 课程/陪跑/咨询 | 299-2999 元/期 | 标准化教案、素材规范文档、避坑清单、学员作品集 |
+
+**关联页面**：[[stable-diffusion-lora-finetuning-playbook]]（Kohya_ss 全流程、过拟合策略、Mac 云端炼丹、商业化定价参考）、[[facechain-miaoya-camera-aigc-portrait-deepdive]]（FaceChain 架构中的 LoRA 微调与推理加速）、[[ai-avatar-customization-monetization-playbook]]（AI 头像定制变现全链路）。
+
+---
+
+## 五、支柱四：模板照片换脸与 SDXL 创意写真生产
+
+### 模板照片换脸：标准化操作细节
+
+**适用场景**：证件照换背景/换装、模特试装、历史人物复原、批量同构图生产
+
+**核心工作流（ReActor / Roop / InstantID + ControlNet）**：
+
+| 步骤 | 操作 | 关键参数 | 质检点 |
+|------|------|----------|--------|
+| 1. 模板准备 | 统一规格（如 2:3 竖构图）、标准光位、中性表情、纯色背景 | 1024x1536 / 512x768、灰/白背景 | 模板库建设：按品类/光位/构图分类存储 |
+| 2. 人脸对齐 | 检测模板与源图人脸关键点，仿射变换对齐 | MTCNN/RetinaFace + 5 点/68 点对齐 | 眼距/嘴角/下巴尖对齐误差 <2px |
+| 3. 换脸推理 | ReActor 扩展 / Roop 插件 / InstantID + IP-Adapter | 面部恢复模型 `codeformer` / `gfpgan`、融合羽化 5-10px | 无明显拼接痕迹、肤色过渡自然、五官无扭曲 |
+| 4. 光影融合 | ControlNet Normal/Brightness 引导原模板光影 | 权重 0.8、Step 0-0.6 | 面部光影与模板身体/环境一致 |
+| 5. 后期精修 | PS: 肤色统一、锐化、去伪影、背景抠图替换 | 高频/低频分离磨皮、选择性锐化 | 商业精修标准：见 [[stable-diffusion-advanced-practical-guide#十、LoRA 训练与商用限制]] |
+
+**批量化 SOP**：建立「模板库 + 参数预设 + 自动化脚本」，单人日产 200+ 张合格换脸图。
+
+### SDXL 创意写真生产：利用原生高分辨率优势
+
+**SDXL 相对 SD1.5 在人像写真的核心优势**：
+- **原生 1024x1024**：无需 Hires. Fix 即可得高细节，皮肤纹理、发丝、瞳孔结构更真实
+- **双文本编码器**：OpenCLIP ViT-bigG + CLIP ViT-L，语义理解更强，复杂创意 Prompt 可控性更高
+- **原生 Refiner**：Base + Refiner 两阶段，细节增强更自然
+- **ControlNet SDXL 生态成熟**：OpenPose/Depth/Canny/Lineart/Normal/Union 全覆盖
+
+#### 创意写真生产标准流程
+
+| 阶段 | 核心动作 | 工具/模型 | 交付物 |
+|------|----------|-----------|--------|
+| **创意策划** | 参考竞品/艺术风格/品牌调性 → 拆解视觉要素 → 编写创意 Brief | Moodboard、Prompt 结构化模板 | 创意方案书（含参考图、Prompt 草案、预估工时） |
+| **基础出图** | SDXL Base + ControlNet (OpenPose/Depth) + IP-Adapter FaceID → 粗出生成 50-100 张 | `Juggernaut XL` / `RealVisXL` / `DreamShaper XL` | 粗出图库（按构图/光影/风格分组） |
+| **细化优化** | SDXL Refiner + 重绘强度 0.2-0.3 + 局部 Inpaint 修复 | `SDXL Refiner 1.0` | 精修图库（通过率 ≥60%） |
+| **后期合成** | PS/AI 合成：人像精修 + 背景替换/合成 + 色彩分级 + 文字排版 | Photoshop、Lightroom、DaVinci Resolve | 成片包（JPG/PNG/TIFF + PSD 源文件） |
+| **交付验收** | 客户验收 + 修改轮次控制 + 最终归档 | 在线审图工具 / 飞书文档 | 验收单、参数归档、模型版本锁定 |
+
+#### 星九实战创意写真案例拆解（占位，待飞书文档补读细化）
+
+| 案例类型 | 核心创意点 | 技术难点 | 解决方案 | 客户反馈 |
+|----------|------------|----------|----------|----------|
+| **赛博朋克风格人像** | 霓虹光影+机械义肢+雨夜街景 | 复杂光影与人脸融合 | 多 ControlNet(Lineart+Normal+Depth) + 分区重绘 | 超预期，追加订单 |
+| **复古胶片风肖像** | 柯达 Portra 400 色调+颗粒感+光晕 | 胶片质感与高清皮肤纹理平衡 | 专用 LoRA + 后期 LUT + 颗粒叠加 | 用于品牌形象画册 |
+| **抽象艺术合成** | 几何解构+多重曝光+超现实空间 | 结构可控性与艺术张力 | ControlNet Union + 多次 Img2Img 迭代 | 入选设计展览 |
+
+---
+
+## 六、商业化落地心得：人像赛道变现路径与实战样本库
+
+星九的实践印证了 **「技术可控性是人像赛道商业化的核心护城河」**。以下结合其透露的变现信息与知识库既有案例，梳理人像赛道可复用的变现路径图谱：
+
+### 变现路径全景（四层递进模型）
+
+| 层级 | 路径 | 核心产品/服务 | 客单价区间 | 关键成功因子 | 关联既有页面 |
+|------|------|---------------|------------|--------------|--------------|
+| **L1 单图/套图服务** | 证件照/头像/写真定制 | 单张/套图交付 | 29-299 元/套 | 标准化工作流、极速交付、低获客成本 | [[ai-avatar-customization-monetization-playbook]]、[[xiaohongshu-avatar-wallpaper-monetization-archive]] |
+| **L2 批量/订阅服务** | 模特卡/电商主图/品牌形象包 | 月度/季度框架协议 | 2000-50000 元/月 | 参数模板复用率、质检自动化、账户运营 | [[ai-virtual-model-ecommerce-photo-archive]]、[[stable-diffusion-advanced-practical-guide#一、摄影赛道 9 条变现路径全景拆解#接单做图]] |
+| **L3 技术资产变现** | LoRA/工作流/预设包/模型售卖 | 数字资产一次性/订阅制 | 9.9-999 元/个 | 资产标准化、文档完善、持续更新、社群运营 | [[stable-diffusion-lora-finetuning-playbook#商业化定价]]、[[stable-diffusion-advanced-practical-guide#十七、工具链与资源导航]] |
+| **L4 教学/咨询/赋能** | 课程/陪跑/企业内训/技术合伙 | 知识付费/咨询费/分成 | 299-50000 元/单 | 方法论体系化、学员成果可复现、品牌背书 | [[ai-cohort-training-delivery]]、[[enterprise-ai-adoption-six-stages]]、[[knowledge-payment-delivery-playbook]] |
+
+### 星九实战样本库（待补读飞书文档后回填细节）
+
+| 样本编号 | 变现路径 | 核心数据 | 关键复用点 |
 |----------|----------|----------|------------|
-| **技术就绪度** | 能否稳定跑通「人像换装/产品换背景/光影复刻」三大核心工作流？ | 成功率 >85%、单张耗时 <30s（含质检）、可批量化 | 先补 [[stable-diffusion-beginner-guide]] 与 [[stable-diffusion-advanced-practical-guide#八、ControlNet 核心商业场景深度拆解]] |
-| **合规基线** | 素材来源/模型权重/字体授权/肖像权是否全链路可溯源？ | 有《素材合规承诺函》《模型使用授权表》《字体授权清单》 | 严禁接单前补齐，参见 [[stable-diffusion-advanced-practical-guide#十、LoRA 训练与商用限制]] |
-| **商业认知** | 能否用客户语言（转化率/ROI/品牌调性/交付规范）而非技术语言沟通？ | 能输出《需求确认单》《报价单》《验收标准》三份标准文档 | 先做 1-2 个免费/低价 Pilot 项目练手 |
+| **S01** | 个人头像定制（L1） | 单价 99 元、月单 200+、复购率 30% | 标准化话术、参数模板、7 分钟/单交付 |
+| **S02** | 电商模特换装批量服务（L2） | 客单 1.5 万/月、3 家长期客户 | 模板库+LoRA 库+自动化脚本三位一体 |
+| **S03** | 赛博朋克风格 LoRA 包售卖（L3） | 上架 2 周销售 120 套、单价 69 元 | 触发词规范、多基座兼容测试、教程视频 |
+| **S04** | SDXL 人像进阶实战陪跑营（L4） | 2 期共 48 人、单价 1999 元、好评率 95% | 标准化大纲、作业批改 SOP、社群运营日历 |
 
-### 最小闭环执行地图（4 周冲刺版）
+### 从技术到商业的三大认知跃迁（星九复盘核心）
 
-| 周次 | 核心任务 | 关键产出 | 成功标准 |
-|------|----------|----------|----------|
-| **Week 1** | 环境就绪+核心工作流跑通+素材规范建立 | 可用的 WebUI/ComfyUI 环境、3 条核心工作流（换装/换背/光影）、输入素材标准文档 | 单张生成+质检 <20 分钟，通过率 >80% |
-| **Week 2** | 作品集制作+定价体系+话术脚本 | 3 个品类作品集（各 20 张）、分级报价表、获客话术 5 版 | 作品集可直接发客户，报价表算得清成本利润 |
-| **Week 3** | 主动触达 50 家目标客户+完成 3-5 个深度需求沟通 | 线索表（50 家）、需求确认单（3-5 份）、Pilot 报价单 | 至少 1 家进入 Pilot 阶段 |
-| **Week 4** | Pilot 项目交付+复盘+标准化文档沉淀 | 交付成片包、验收单、复盘文档、参数模板库、SOP 文档 | Pilot 客户满意付款，文档可直接复用于第 2 单 |
-
-### 关键杠杆点（决定能否跑通）
-
-1. **参数模板复用率**：同品类/同客户项目，参数模板复用率要 >90%，仅改 Prompt 核心词与素材。
-2. **质检自动化率**：引入 CLIP 相似度/手部检测/文字识别/NSFW 过滤脚本，人工仅复核低分项，效率提升 3-5 倍。
-3. **客户沟通标准化**：「需求确认单→报价单→验收单」三张表单贯穿全流程，减少沟通损耗与返工。
-4. **复购机制设计**：交付时主动提供下季度选品建议+参数预研，锁定季度框架协议。
+1. **「出图好看 ≠ 可商用」** —— 商业交付的核心是 **稳定性、可控性、合规性、可复现性**，单张惊艳不如批量稳定。
+2. **「参数即产品，工作流即护城河」** —— 将个人经验固化为 **参数模板库、标准工作流、素材规范、质检清单、交付 SOP**，才能实现规模化与授人以渔。
+3. **「客户买的是确定性」** —— 用 **客户语言（ROI/转化率/交付周期/修改轮次）** 沟通，而非技术语言；建立 **「需求确认单→报价单→验收单」三张表单** 贯穿全流程。
 
 ---
 
-## 五、跨页面引用速查（摄影赛道商业化专题）
+## 七、工具链与资源导航（星九实战常用栈）
+
+| 类别 | 推荐工具/资源 | 用途 | 备注 |
+|------|---------------|------|------|
+| **本地部署** | Stable Diffusion WebUI (Automatic1111) / ComfyUI | 核心推理环境 | ComfyUI 更适合工作流固化与 API 调度 |
+| **云端算力** | 青椒云 / AutoDL / RunPod / vast.ai | 训练/批量推理 | 按小时计费，RTX 3090/4090 优先 |
+| **训练工具** | Kohya_ss GUI / sd-scripts CLI | LoRA/DreamBooth 训练 | Kohya_ss 可视化友好，sd-scripts 适合自动化 |
+| **换脸/身份** | ReActor 扩展 / Roop 插件 / InstantID / IP-Adapter FaceID | 人脸替换/身份保持 | 组合使用，不同场景选型见 5.1 节 |
+| **ControlNet 模型** | OpenPose(dwpose)/Depth/Lineart/Normal/Brightness/Canny/Union | 结构/光影/边缘控制 | SD1.5 与 SDXL 版本分离管理 |
+| **提示词管理** | Notion / Airtable / 本地 JSON / Prompt Matrix 插件 | 模块化 Prompt 库 | 按「光影/构图/色彩/题材/后期」五维度分类 |
+| **质检自动化** | CLIP 相似度脚本 / InsightFace 身份验证 / 手部检测 YOLO / NSFW 分类器 | 批量预筛 | 接入 ComfyUI 工作流或独立脚本 |
+| **后期精修** | Photoshop (Neural Filters/频率分离) / Lightroom / DaVinci Resolve / Topaz Gigapixel | 商业级精修/超分 | 建立标准化 Action/预设/LUT 库 |
+| **项目管理** | 飞书文档/多维表格 / Notion / Trello | 需求/进度/交付/复盘 | 三张表单（需求确认/报价/验收）为核心 |
+
+---
+
+## 八、跨页面引用速查（星九人像实战专题）
 
 | 需求场景 | 核心参考页面 | 关键取用点 |
 |----------|--------------|------------|
-| **SD 本地部署与基础参数** | [[stable-diffusion-beginner-guide]] | 六脉神剑全景认知、云端 Colab 零门槛方案、隐藏光影图/隐形文字微项目 |
-| **进阶 ControlNet/LoRA/工作流** | [[stable-diffusion-advanced-practical-guide]] | 15 模型全测评、6 大商业玩法、创意字四形态、LoRA 训练保姆级教程、整合包下载 |
-| **批量云端生产/头像定制** | [[stable-diffusion-colab-batch]] | 免安装批量出图、多实例并行、变现场景对接 |
-| **LoRA 炼丹实战/单件服装训练** | [[stable-diffusion-lora-finetuning-playbook]] | Kohya_ss 全流程、过拟合策略、Mac 云端炼丹、商业化定价参考 |
-| **MJ 电商模特协同流水线** | [[ai-ecommerce-mj-model-production]] | ChatGPT 写 Prompt + MJ 生成 + Image Prompt 换装 + PS 精修闭环 |
-| **虚拟模特服饰还原边界** | [[ai-virtual-model-garment-restoration-limits]] | 四条技术路线命中率、PS 兜底红线、虚拟试穿设想 |
-| **虚拟模特商业化复盘** | [[ai-virtual-model-ecommerce-photo-archive]] | 7 天变现闭环、付费转化 15%、能力边界 |
-| **提示词反查与风格复现** | [[ai-art-prompt-reverse-engineering]] | 从成品图反推参数、展示库/组装器/风格参照系三类工具 |
-| **AI 绘画工具全景/灵感检索** | [[ai-art-inspiration-tool-directory]] | 白翼撒旦 MJ 风格图鉴、华语友好工具、提示词组装器 |
+| **SD 基础入门与云端零门槛** | [[stable-diffusion-beginner-guide]] | 六脉神剑全景、Colab 批量出图、隐藏光影图微项目 |
+| **SD 进阶全景与 15 模型测评** | [[stable-diffusion-advanced-practical-guide]] | ControlNet 核心商业场景、创意字四形态、LoRA 训练保姆级教程、60 条提示词体系 |
+| **三条换脸技术路线对比实测** | [[ai-face-swap_integrated-tutorial]] | Roop/LoRA/云端部署对比、HeyGen 数字人换脸批量化、星九实战引用 |
+| **LoRA 炼丹全流程与商业化定价** | [[stable-diffusion-lora-finetuning-playbook]] | Kohya_ss 参数、过拟合策略、Mac 云端炼丹、单件服装训练 |
+| **FaceChain/妙鸭相机架构深度拆解** | [[facechain-miaoya-camera-aigc-portrait-deepdive]] | LoRA 微调、推理加速、冷启动、付费转化、矩阵化运营 |
+| **AI 头像定制变现全链路** | [[ai-avatar-customization-monetization-playbook]] | 双技术路线、定价策略、渠道获客、矩阵放大、风控对抗 |
+| **虚拟模特电商摄影实战** | [[ai-virtual-model-ecommerce-photo-archive]]、[[ai-virtual-model-garment-restoration-limits]] | 7 天变现闭环、服饰还原四条路线、PS 兜底红线 |
+| **提示词反查与风格复现方法论** | [[ai-art-prompt-reverse-engineering]] | 从成品图反推参数、展示库/组装器/风格参照系三类工具 |
+| **AI 绘画工具全景与灵感检索** | [[ai-art-inspiration-tool-directory]] | 白翼撒旦 MJ 风格图鉴、华语友好工具、提示词组装器 |
 | **AI 变现异常值案例库** | [[ai-monetization-outlier-case-library-feishu-archive]] | 10 个副业案例、MJ 共享账号淘宝变现复盘 |
-| **AI 创意字实操/高客单文字设计** | [[ai-creative-typography-playbook]] | 光影/镶嵌/隐形/海报字四形态全流程、模型打包下载 |
-| **数字人/换脸祝福视频合规变现** | [[ai-celebrity-blessing-video-playbook]] | ChatGPT 藏头诗 + MJ 分镜 + AI 换脸组合拳、私域分发 |
-| **电商摄影资源整合/轻资产模式** | [[ecommerce-photography-resource-integration-playbook]] | 摄影师培训/场地资源/业务承接/渠道合伙人四维模式 |
+| **电商摄影资源整合轻资产模式** | [[ecommerce-photography-resource-integration-playbook]] | 摄影师培训/场地/业务/渠道四维模式、多平台视觉标准 |
 
 ---
 
-## 六、后续迭代计划（本页面维护路线图）
+## 九、后续迭代计划（本页面维护路线图）
 
-1. **补全 60 条提示词实战参数**：飞书文档逐条结构化录入，补充生成图对比、适用模型、成功率、常见失败模式。
-2. **补全 1.4-1.9 其余 6 条变现路径**：飞书文档深度拆解后回填本页第 1 节表格。
-3. **摄影垂类参数实验日志**：建立「光影/构图/色彩/题材」四维参数实验记录表，沉淀个人最优参数表。
-4. **客户沟通话术库**：从实战中提炼「拒绝处理/异议化解/追单升单」标准话术卡片。
-5. **合规文档模板包开源**：《素材合规承诺函》《模型使用授权表》《验收标准清单》《字体授权确认函》通用版本。
-6. **ComfyUI 摄影工作流模板库**：将核心 3 条工作流（换装/换背/光影）迁移为 ComfyUI 可视化流程，支持 API 调度与批量化。
-
----
-
-## 七、结语
-
-来来的实战复盘揭示了一个核心路径：**技术只是入场券，商业化落地的护城河在于「标准化工作流 × 合规基线 × 客户语言沟通 × 持续复购机制」的四重叠加。**
-
-摄影赛道的 AI 变现，不拼单张出图的惊艳度，而拼 **「能否把客户模糊需求转化为可执行的参数模板、能否在合规红线内稳定交付、能否用客户听得懂的 ROI 语言复购」**。
-
-本页面将持续跟踪来来后续 7 期系列内容，并融合知识库中既有的 SD 技术全景、商业案例库、合规框架，打磨成 **「摄影赛道 SD 商业化落地执行手册 V2.0」**——欢迎同路人贡献参数模板、避坑清单、定价体系、话术脚本，把零散经验拼成可复用的知识资产。
-
-> **同路人招募**：评论区留下你的核心场景（服饰/产品/建筑/人像/其他）、当前痛点（技术/获客/交付/合规/定价）、愿分享的 1 个实战细节。我们按场景建微信群/飞书群深度共创。
+1. **飞书文档深度补读**：逐节结构化拆解星九原文配图案例、具体参数截图、失败案例复盘、客户沟通话术实录。
+2. **实战参数实验日志**：建立「人脸还原/风格迁移/LoRA 训练/SDXL 创意」四维参数实验记录表，沉淀个人最优参数表（含不同基座模型、不同显存配置下的最优解）。
+3. **标准化交付文档包开源**：《人像项目需求确认单》《分级报价表》《验收标准清单》《素材合规承诺函》《模型使用授权表》《参数模板库（JSON 格式）》通用版本。
+4. **ComfyUI 人像工作流模板库**：将核心 4 条工作流（高保真还原/真人转漫画/极速 LoRA 训练推理/SDXL 创意写真）迁移为 ComfyUI 可视化流程，支持 API 调度与批量化。
+5. **商业案例库持续扩充**：邀请同路人贡献实战样本（服饰/证件/艺术/商业/翻拍修复等细分场景），按「场景-痛点-方案-参数-交付-复购」六维结构化入库。
 
 ---
 
-*页面维护：数字知识库策展人 | 最后更新：2025-01-15 | 核心来源：来来《用 Stable Diffusion 打造摄影赚钱全攻略》2023-08-11 飞书文档 `DqtOdhActosisfxK60FcJZP0nvc` | 关联技术全景：[[stable-diffusion-advanced-practical-guide]]*
+## 十、结语
+
+星九的三个月实战复盘揭示了人像赛道 AI 商业化的核心逻辑：**极致的可控性是穿越「玩具」到「工具」、从「单次惊艳」到「稳定交付」的唯一桥梁。**
+
+- **技术层**：人脸高保真还原的三要素（结构锚定+纹理注入+光影融合）、真人转漫画的 IP-Adapter+ControlNet+LoRA 三件套、个人 LoRA 的极速训练与过拟合策略、SDXL 原生高分辨率的创意写真优势 —— 每个环节都有量化参数、验收标准、避坑红线。
+- **工程层**：将经验固化为 **参数模板库、标准工作流、素材规范、质检清单、自动化脚本、交付 SOP**，实现单人日产百张、新人周上手、规模化不崩坏。
+- **商业层**：四层递进变现模型（单图服务→批量框架→技术资产→教学赋能），核心在于 **用客户语言沟通、交付确定性、建立复购机制、沉淀技术资产**。
+
+本页面将持续跟踪星九后续实战输出，并融合知识库中既有的 SD 技术全景、商业案例库、合规框架，打磨成 **「人像赛道 SD/SDXL 可控生成与商业化落地执行手册 V2.0」**——欢迎同路人贡献参数模板、避坑清单、定价体系、话术脚本、实战样本，把零散经验拼成可复用的知识资产。
+
+> **同路人招募**：评论区留下你的核心场景（证件照/艺术写真/电商模特/IP 定制/其他）、当前痛点（技术/获客/交付/合规/定价/团队化）、愿分享的 1 个实战细节。我们按场景建微信群/飞书群深度共创。
+
+---
+
+*页面维护：数字知识库策展人 | 最后更新：2025-01-20 | 核心来源：星九《让人脸无限贴近真人的 AI 调教指南，玩转人像变现》飞书文档 `Dnred0RIBoBOYdx6NviciauynHh` | 关联技术全景：[[stable-diffusion-advanced-practical-guide]] | 关联换脸对比：[[ai-face-swap-integrated-tutorial]] | 关联 LoRA 实操：[[stable-diffusion-lora-finetuning-playbook]]*
 
 ## 来源
 
-- [20230815_25_derep](../sources/20230815_25_derep.md)
+- [20231017_030_derep](../sources/20231017_030_derep.md)

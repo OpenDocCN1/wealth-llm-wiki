@@ -2029,3 +2029,4 @@
 ## [2026-11-23] ingest | 20231017_027_derep -> structured-prompt-engineering-playbook.md, ai-100-work-scenarios-project.md
 ## [2026-11-23] ingest | 20231017_028_derep -> chatgpt-wechat-emotional-viral-writing-six-steps.md, wechat-official-account-voyage-playbook.md
 ## [2026-11-23] ingest | 20231017_029_derep -> chatgpt-feeding-guide-multimodal-input.md, gpt4v-image-recognition-test-feishu-archive.md
+## [2026-11-23] ingest | 20231017_030_derep -> ai-face-swap-integrated-tutorial.md, stable-diffusion-lora-finetuning-playbook.md, stable-diffusion-advanced-practical-guide.md
