@@ -1969,3 +1969,4 @@
 ## [2026-11-22] ingest | 20230926_60_derep -> other-yuque-15-articles-pending-source-archive.md
 ## [2026-11-22] ingest | 20230926_61_derep -> community-operations-long-term-playbook.md, business-model-paid-traffic-amplifier.md, knowledge-planet-cps-scale-case.md
 ## [2026-11-22] ingest | 20230926_62_derep -> used-clothing-recycling-business-playbook.md
+## [2026-11-22] ingest | 20230926_63_derep -> podcast-creator-playbook.md, chenxue-making-money-girls-case.md, podcast-chenxue-feishu-source-archive.md
