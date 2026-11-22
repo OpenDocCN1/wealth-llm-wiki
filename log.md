@@ -1944,3 +1944,4 @@
 ## [2026-11-22] ingest | 20230926_35_derep -> xiaohongshu-no-inventory-supply-chain-playbook.md, xiaohongshu-viral-video-deconstruction-framework.md, xiaohongshu-matrix-amoeba-team-model.md
 ## [2026-11-22] ingest | 20230926_36_derep -> xiaohongshu-funnel-selection-method.md
 ## [2026-11-22] ingest | 20230926_37_derep -> xiaohongshu-male-perspective-emotional-playbook.md, xiaohongshu-monetization-quadrant-and-cases.md
+## [2026-11-22] ingest | 20230926_38_derep -> xiaohongshu-xiaofei-note-promotion-feishu-archive.md
