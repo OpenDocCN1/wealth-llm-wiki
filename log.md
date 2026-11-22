@@ -1931,3 +1931,4 @@
 ## [2026-11-22] ingest | 20230926_22_derep -> chatgpt-festival-marketing-custom-agent.md
 ## [2026-11-22] ingest | 20230926_23_derep -> video-account-yuque-2-articles-archive.md
 ## [2026-11-22] ingest | 20230926_24_derep -> wechat-official-account-cold-start-diversion-playbook.md
+## [2026-11-22] ingest | 20230926_25_derep -> kuaituantuan-supplier-vetting-and-trust-retention.md, kuaituantuan-newbie-dropout-steps.md, kuaituantuan-working-mom-150w-gmv-case.md
