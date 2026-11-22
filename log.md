@@ -1963,3 +1963,4 @@
 ## [2026-11-22] ingest | 20230926_54_derep -> xianyu-secondhand-book-light-asset-manual-operation.md, xianyu-secondhand-book-publication-license.md
 ## [2026-11-22] ingest | 20230926_55_derep -> overseas-projects-4-articles-yuque-for-lazy-pending-source-archive.md
 ## [2026-11-22] ingest | 20230926_56_derep -> tiktok-ads-product-selection-methodology.md
+## [2026-11-22] ingest | 20230926_57_derep -> tiktok-us-local-store-agency-playbook.md, community-offline-meetup-system.md, tiktok-shop-local-vs-crossborder-strategy.md
