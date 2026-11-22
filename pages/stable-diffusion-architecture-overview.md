@@ -1,6 +1,7 @@
 ---
 title: Stable Diffusion 架构全景：六大核心维度拆解与新手入门地图
-description: 系统拆解 Stable Diffusion 的环境、参数、模组、脚本、插件/扩展、提示词六大核心维度，为新手建立全景认知地图，降低入门认知负荷，并交叉引用现有实战页面形成可落地的知识网络。
+description: 系统拆解 Stable Diffusion 的环境、参数、模组、脚本、插件/扩展、提示词六大核心维度，为新手建立全景认知地图，降低入门认知负荷，并交叉引用现有实战页面形成可落地的知识网络。新增模型管理实操技巧：中文文件夹分类、同名预览图缩略图、LoRA
+  路径统一复用、ControlNet 模型简化放置路径与 SDXL 模型下载指引。
 category: agent-engineering
 tags:
 - Stable Diffusion
@@ -11,15 +12,16 @@ tags:
 - LoRA
 - 提示词工程
 - 变现路径
+- 模型管理
 date: 2023-07-20
-updated: '2026-11-17'
+updated: '2026-11-22'
 ---
 
 ## 概览
 
-Stable Diffusion 是一个基于文本提示词、结合模型权重与配套资源生成图像的生成式 AI 系统。其功能面极广、选项极多，初学者极易陷入「参数海」与「插件林」的认知过载。本页将系统架构抽象为 **六大核心维度**（环境、参数、模组、脚本、插件/扩展、提示词），形成一张可导航、可落地的认知地图，并将每个维度与知识库中已有的实战页面建立交叉引用，帮助新手快速定位薄弱环节、按需深入。
+Stable Diffusion 是一个基于文本提示词、结合模型权重与配套资源生成图像的生成式 AI 系统。其功能面极广、选项极多，初学者极易陷入「参数海」与「插件林」的认知过载。本页将系统架构抽象为 **六大核心维度**（环境、参数、模组、脚本、插件/扩展、提示词），形成一张可导航、可落地的认知地图，并将每个维度与知识库中已有的实战页面建立交叉引用，帮助新手快速定位薄弱环节、按需深入。本次更新补充 **模型管理实操技巧**，覆盖中文文件夹分类、同名预览图缩略图、LoRA 路径统一复用、ControlNet 模型简化放置路径与 SDXL 模型下载指引，解决模型越攒越乱、磁盘占用冗余、路径深层难寻的痛点。
 
-> 来源文章：Chris LEN《穿透 Stable Diffusion 的六大核心，新手入门捷径》（2023-07-20），基于秋叶整合包实操沉淀，原文约 3 万字学习笔记精简而成。
+> 来源文章：Chris LEN《穿透 Stable Diffusion 的六大核心，新手入门捷径》（2023-07-20），基于秋叶整合包实操沉淀，原文约 3 万字学习笔记精简而成；模型管理技巧来源于实操归档文章《Stable Diffusion 模型整理与 ControlNet 模型下载指南》。
 
 ---
 
@@ -148,32 +150,95 @@ Stable Diffusion 是一个基于文本提示词、结合模型权重与配套资
 
 ---
 
-## 七、六维交叉引用速查表（新手导航用）
+## 七、模型管理实操技巧（新增）
+
+> 解决模型越攒越乱、磁盘占用冗余、路径深层难寻的三大痛点，落地即见效。
+
+### 中文文件夹分类：让模型目录「会说话」
+
+在 `models/Stable-diffusion`、`models/Lora` 等模型根目录下直接建立中文子文件夹（如 `动漫风格`、`真实摄影`、`建筑渲染`、`二次元角色`），WebUI 界面勾选 **「显示文件夹」** 后即可按分类浏览；切换大模型/LoRA 下拉菜单亦会保留文件夹层级，按中文名快速锁定目标。
+
+> 💡 命名建议：采用 `大类_细分` 两级制，例如 `动漫_日系赛璐璐`、`真实_人像摄影`、`建筑_室内设计`，兼顾检索与显示宽度。
+
+### 同名预览图缩略图：视觉化定位模型
+
+为每个模型文件（`.safetensors` / `.ckpt`）准备一张**同文件名**的图片（`.png` / `.jpg` / `.webp`），放在同一目录下。WebUI 会自动读取并作为缩略图显示在模型选择器、Civitai Helper 等界面中，无需打开预览页即可辨识风格。
+
+> 💡 批量生成缩略图技巧：用脚本遍历模型目录，调用模型出一张固定 Seed 的标准测试图（如 `1girl, solo, simple background`），重命名为模型同名后移入目录，一次性完成百余模型视觉化。
+
+### LoRA 路径统一复用：一份模型，双端共享
+
+**痛点**：原生 LoRA 放在 `models/Lora`，Additional Networks 插件默认读取 `extensions/sd-webui-additional-networks/models/lora`，同一模型常需复制两份，磁盘占用翻倍。
+
+**解法**：进入 **Settings → Additional Networks → Extra networks folder**，将路径改为原生 LoRA 目录（如 `D:\stable-diffusion-webui\models\Lora`），点击 Apply 并重启 UI。即可实现：
+
+- 原生 LoRA 页签与 Additional Networks 页签读取同一份文件
+- 新增/删除/更新 LoRA 仅需操作一处
+- 磁盘空间释放 30%~50%（视 LoRA 总量而定）
+
+> ⚠️ 修改前请备份原插件目录下的模型，确认无误后再删除冗余副本。
+
+### ControlNet 模型简化放置路径：拒绝深层目录
+
+**原教程常见路径**：`extensions/sd-webui-controlnet/models`（层级深、易输错、迁移麻烦）  
+**推荐路径**：`models/ControlNet`（与大模型、LoRA 同级，统一管理）
+
+ControlNet 插件启动时会自动扫描 `models/ControlNet` 目录，**无需额外配置**即可识别其中的 `.pth` / `.safetensors` 模型文件。迁移、备份、跨机器同步均只需拷贝 `models` 根目录。
+
+> 💡 若已下载到旧路径，直接整理移动到 `models/ControlNet` 并重启 UI 即可生效。
+
+### ControlNet SDXL 模型下载与版本要求
+
+ControlNet 对 SDXL 支持已成熟，需满足版本前置条件：
+
+| 组件 | 最低版本 | 说明 |
+|------|----------|------|
+| Stable Diffusion WebUI | 1.6+ | 支持 SDXL 原生分辨率 1024×1024 |
+| ControlNet 扩展 | 1.1.410+ | 包含 SDXL 专用预处理器与模型加载逻辑 |
+
+**下载地址（官方维护）**：
+- **lllyasviel sd_control_collection**：https://huggingface.co/lllyasviel/sd_control_collection/tree/main  
+  - 3 个 SD 1.5 专用（含 IP-Adapter、Recolor）  
+  - **41 个 SDXL 专用模型**（Canny、Depth、OpenPose、Lineart、Tile、QR Code、Reference 等全覆盖）
+- **TencentARC T2I-Adapter**：https://huggingface.co/TencentARC/T2I-Adapter/tree/main/  
+  - 18 个 SD 1.5 专用  
+  - **3 个 SDXL 专用**
+
+下载后统一放入 `models/ControlNet`，重启 UI 即在 ControlNet 面板的 Model 下拉框看到对应条目（SDXL 模型名称通常带 `xl` 或 `sdxl` 后缀）。
+
+> 💡 结合 [[stable-diffusion-beginner-guide]]「三步闭环（安装模型、SD 基础设置、ControlNet 设置）」可零门槛跑通 SDXL + ControlNet 商单流程。
+
+---
+
+## 八、六维交叉引用速查表（新手导航用）
 
 | 你的当前困惑 | 优先补强维度 | 推荐实战页面 | 关键动作 |
 |--------------|--------------|--------------|----------|
 | 电脑跑不动/报错 | 环境 | [[stable-diffusion-colab-batch]]、[[stable-diffusion-beginner-guide]] | 上云/换 SSD/装 Python 3.10+Git+🪜 |
 | 出图丑/不听话 | 参数 + 提示词 | [[stable-diffusion-advanced-practical-guide]]、[[ai-art-prompt-reverse-engineering]] | 固定 Seed 调 Steps/CFG、抄作业式拆解优秀 Prompt |
 | 想要特定风格/角色 | 模组 | [[stable-diffusion-lora-finetuning-playbook]]、[[sd-taobao-model-outfit-change-feishu-archive]] | 下载 Checkpoint+LoRA+VAE 三件套，学会加权叠加 |
+| 模型太多找不到/磁盘爆红 | **模型管理** | **本页 7.1~7.3** | 建中文文件夹、配同名缩略图、统一 LoRA 路径 |
 | 需要批量/自动化 | 脚本 | [[sd-voyage-monetization-case-studies]]、[[stable-diffusion-colab-batch]] | 用 X/Y/Z Plot 调参、用 Wildcards 量产 |
 | 需要可控构图/动作/二维码 | 插件 | [[ai-creative-typography-playbook]]、[[artistic-qr-code-sd-controlnet-workflow]]、[[shunxi-quanyuzhou-ai-video-playbook]] | 装 ControlNet，练 Canny/Depth/OpenPose/QR Code 预处理器 |
+| ControlNet 模型路径深/找不到 SDXL 模型 | **模型管理** | **本页 7.4~7.5** | 改用 `models/ControlNet`、下载官方 SDXL 模型集 |
 | 想变现/接单 | 全维贯通 | [[stable-diffusion-advanced-practical-guide]]、[[sd-voyage-monetization-case-studies]]、[[ai-creative-typography-playbook]] | 从「工具服务变现」最小闭环切入，再拓展实物/课程/模型分发 |
 
 ---
 
-## 八、最小可行入门路径（3 天落地）
+## 九、最小可行入门路径（3 天落地）
 
 | 天数 | 目标 | 关键动作 | 产出物 |
 |------|------|----------|--------|
 | Day 1 | 环境就绪 + 首张图 | 装 Python+Git+🪜 → 解压秋叶包 → 启动 → 下载 1 个 Checkpoint + VAE → txt2img 跑通 | 512×512 首张可用图 |
 | Day 2 | 掌握 img2img + ControlNet Canny | 找一张线稿/照片 → img2img 重绘 → 开启 ControlNet Canny 预处理器 → 对比强弱 | 可控线稿上色/真人转动漫 3 张成品 |
 | Day 3 | 完成首单「工具服务变现」 | 选定微项目（隐形文字二维码/光影字/头像定制/宠物绘制） → 用 [[stable-diffusion-beginner-guide]] 最小闭环 SOP 跑通交付 → 发朋友圈/小红书/闲鱼测单 | 首笔收入（哪怕 9.9 元）+ 完整交付记录 |
+| **Day 3+** | **模型库治理** | **按 7.1 建中文文件夹 → 按 7.2 批量补缩略图 → 按 7.3 统一 LoRA 路径 → 按 7.4 迁移 ControlNet 模型 → 按 7.5 补齐 SDXL 模型** | **可视化、去重、可迁移的标准化模型库** |
 
 > 之后按「单变量调整 → 复盘沉淀 → 封装 Skill → 扩品类」螺旋上升，参考 [[tietu-startup-path-and-skill-accumulation]]「先单号再矩阵、发满 30 条再判断」纪律。
 
 ---
 
-## 九、常见认知陷阱与避坑指南
+## 十、常见认知陷阱与避坑指南
 
 | 陷阱 | 真相 | 应对 |
 |------|------|------|
@@ -182,10 +247,11 @@ Stable Diffusion 是一个基于文本提示词、结合模型权重与配套资
 | 「下载几百个模型才安心」 | 1 个通用底模 + 3~5 个高频 LoRA + 1 个 VAE 覆盖 90% 需求 | 建立「最小模型库」，用完再补，避免囤模型成瘾 |
 | 「ControlNet 太难先不学」 | ControlNet 是可控生成的分水岭，不学等于只能盲盒 | Day 2 必练 Canny/Depth，随后按需补 OpenPose/QR Code |
 | 「提示词要背诵/抄袭」 | 提示词是结构化语言，懂语法+会反查+有词库即可 | 建立个人 Prompt 卡片库，配合 [[ai-art-prompt-reverse-engineering]] 反查复用 |
+| 「模型管理以后再整」 | 越拖模型越乱、迁移成本指数级上升 | **Day 3+ 即刻落地本页 7.1~7.5，一次治理长期受益** |
 
 ---
 
-## 十、延伸阅读与资源索引
+## 十一、延伸阅读与资源索引
 
 ### 核心实战手册
 - [[stable-diffusion-advanced-practical-guide]] —— ControlNet 15 模型全测评、6 大商业落地玩法、整合包下载
@@ -211,10 +277,10 @@ Stable Diffusion 是一个基于文本提示词、结合模型权重与配套资
 
 ## 结语
 
-Stable Diffusion 的学习曲线陡峭，但其 **模块化、可组合、可控** 的架构决定了：只要把六大维度「环境、参数、模组、脚本、插件、提示词」的**最小可用集**跑通，再按业务场景**单变量叠加**，即可将认知负荷控制在可承受区间。本页即为这张「最小可用集地图」——拿着它，按图索骥，逐个击破，即可从「一头雾水」走到「手中有剑，心中有谱」。
+Stable Diffusion 的学习曲线陡峭，但其 **模块化、可组合、可控** 的架构决定了：只要把六大维度「环境、参数、模组、脚本、插件、提示词」的**最小可用集**跑通，再按业务场景**单变量叠加**，即可将认知负荷控制在可承受区间。本次更新补齐的 **模型管理实操技巧**（中文文件夹、同名缩略图、LoRA 路径统一、ControlNet 路径简化、SDXL 模型补全）解决了「模型越用越乱、磁盘越用越红、迁移越来越痛」的工程化痛点，让模型库真正成为可复用的**生产资产**而非**数字垃圾场**。本页即为这张「最小可用集地图」——拿着它，按图索骥，逐个击破，即可从「一头雾水」走到「手中有剑，心中有谱」。
 
-> **下一步行动建议**：照着「八、最小可行入门路径」三天动作清单做一遍，把第一笔钱赚到手，再回来按「七、交叉引用速查表」补齐短板。
+> **下一步行动建议**：照着「九、最小可行入门路径」三天动作清单做一遍，把第一笔钱赚到手，再回来按「八、交叉引用速查表」补齐短板，**务必在 Day 3+ 完成模型库治理 7.1~7.5 五步动作**，建立标准化、可视化、去重、可迁移的模型资产库。
 
 ## 来源
 
-- [20230718_110_derep](../sources/20230718_110_derep.md)
+- [20230926_21_derep](../sources/20230926_21_derep.md)
