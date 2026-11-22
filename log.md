@@ -1919,3 +1919,4 @@
 ## [2026-11-22] ingest | 20230926_10_derep -> money-mindset-4articles-yuque-pending-source-archive.md
 ## [2026-11-22] ingest | 20230926_11_derep -> private-domain-cps-seven-models-playbook.md
 ## [2026-11-22] ingest | 20230926_12_derep -> money-as-helping-others-value-exchange.md
+## [2026-11-22] ingest | 20230926_13_derep -> paid-learning-tier-judgment.md
