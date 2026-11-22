@@ -2033,3 +2033,4 @@
 ## [2026-11-23] ingest | 20231017_031_derep -> chatgpt-doggerel-wechat-viral-playbook.md, chatgpt-wechat-emotional-viral-writing-six-steps.md, structured-prompt-engineering-playbook.md
 ## [2026-11-23] ingest | 20231017_032_derep -> xiaohongshu-chatgpt-account-positioning.md, chatgpt-assisted-xiaohongshu-account-positioning.md
 ## [2026-11-23] ingest | 20231017_033_derep -> ai-face-swap-integrated-tutorial.md
+## [2026-11-23] ingest | 20231017_034_derep -> chatgpt-prompt-calibration-layers.md, xiaohongshu-chatgpt-prompt-template-playbook.md, structured-prompt-engineering-playbook.md
