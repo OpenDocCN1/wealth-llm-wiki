@@ -2036,3 +2036,4 @@
 ## [2026-11-23] ingest | 20231017_034_derep -> chatgpt-prompt-calibration-layers.md, xiaohongshu-chatgpt-prompt-template-playbook.md, structured-prompt-engineering-playbook.md
 ## [2026-11-23] ingest | 20231017_035_derep -> caicai-chatgpt-novel-writing-training-feishu-archive.md
 ## [2026-11-23] ingest | 20231017_036_derep -> ai-writing-side-hustle-practice-case.md, chatgpt-batch-writing-automation-thresholds.md, ai-programmatic-writing-pipeline.md
+## [2026-11-23] ingest | 20231017_037_derep -> chatgpt-kaimuleiji-viral-title-feishu-archive.md, chatgpt-title-prompt-training-archive.md
