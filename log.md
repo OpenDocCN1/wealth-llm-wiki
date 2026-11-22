@@ -1978,3 +1978,4 @@
 ## [2026-11-22] ingest | 20230926_69_derep -> douyin-b2b-lead-generation-playbook.md, local-fruit-group-buying-playbook.md, light-asset-entrepreneurship-principles.md
 ## [2026-11-22] ingest | 20230926_70_derep -> local-matchmaking-meng-teacher-case-study.md, local-matchmaking-operational-playbook.md, local-matchmaking-product-lines-and-team-slimming.md
 ## [2026-11-22] ingest | 20230926_71_derep -> huolala-yunmanman-freight-arbitrage-playbook.md, light-asset-entrepreneurship-principles.md
+## [2026-11-22] ingest | 20230926_72_derep -> novel-promotion-fundamentals-playbook.md, novel-promotion-feishu-comprehensive-archive.md
