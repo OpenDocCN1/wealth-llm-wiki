@@ -2020,3 +2020,4 @@
 ## [2026-11-23] ingest | 20231017_018_derep -> money-mindset-three-hearts.md
 ## [2026-11-23] ingest | 20231017_019_derep -> longge-club-community-values-culture.md, hanghai-volunteer-entry-playbook.md, community-offline-meetup-system.md
 ## [2026-11-23] ingest | 20231017_020_derep -> yiyi-in-system-mom-side-hustle-feishu-archive.md, in-system-side-business-boundary-playbook.md
+## [2026-11-23] ingest | 20231017_021_derep -> business-dark-side-and-integrity-line.md, cross-medal-anonymous-letter-case.md
