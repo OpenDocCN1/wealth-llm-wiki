@@ -1936,3 +1936,4 @@
 ## [2026-11-22] ingest | 20230926_27_derep -> douyin-live-clip-authorization-ecommerce-playbook.md
 ## [2026-11-22] ingest | 20230926_28_derep -> offline-store-online-refined-operations-playbook.md
 ## [2026-11-22] ingest | 20230926_29_derep -> douyin-live-clip-authorization-ecommerce-playbook.md
+## [2026-11-22] ingest | 20230926_30_derep -> local-tutoring-intermediary-playbook.md, tian-dao-local-tutoring-feishu-archive.md
