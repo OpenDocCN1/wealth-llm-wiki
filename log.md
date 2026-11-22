@@ -1994,3 +1994,4 @@
 ## [2026-11-22] ingest | 20230926_85_derep -> talent-context-fit-framework.md
 ## [2026-11-22] ingest | 20230926_86_derep -> cross-border-blue-ocean-product-selection.md
 ## [2026-11-22] ingest | 20230926_87_derep -> thucydides-trap-critique.md, historical-narrative-selection-framework.md
+## [2026-11-22] ingest | 20230926_88_derep -> money-cognition-distilled-list.md, wealth-accumulation-four-stages.md
