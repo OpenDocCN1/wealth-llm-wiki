@@ -1942,3 +1942,4 @@
 ## [2026-11-22] ingest | 20230926_33_derep -> xiaohongshu-yuque-14-articles-archive.md
 ## [2026-11-22] ingest | 20230926_34_derep -> xiaohongshu-ju-guang-placement-feishu-archive.md, xiaohongshu-paid-acquisition-sop.md
 ## [2026-11-22] ingest | 20230926_35_derep -> xiaohongshu-no-inventory-supply-chain-playbook.md, xiaohongshu-viral-video-deconstruction-framework.md, xiaohongshu-matrix-amoeba-team-model.md
+## [2026-11-22] ingest | 20230926_36_derep -> xiaohongshu-funnel-selection-method.md
