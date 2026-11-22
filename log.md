@@ -1957,3 +1957,4 @@
 ## [2026-11-22] ingest | 20230926_48_derep -> offline-physical-pending-source-archive.md
 ## [2026-11-22] ingest | 20230926_49_derep -> homestay-subletting-mom-entrepreneurship-playbook.md
 ## [2026-11-22] ingest | 20230926_50_derep -> university-street-vending-hair-accessories-playbook.md, university-street-vending-hair-accessories-feishu-archive.md
+## [2026-11-22] ingest | 20230926_51_derep -> flea-market-zero-inventory-stall-playbook.md
