@@ -1934,3 +1934,4 @@
 ## [2026-11-22] ingest | 20230926_25_derep -> kuaituantuan-supplier-vetting-and-trust-retention.md, kuaituantuan-newbie-dropout-steps.md, kuaituantuan-working-mom-150w-gmv-case.md
 ## [2026-11-22] ingest | 20230926_26_derep -> (无沉淀)
 ## [2026-11-22] ingest | 20230926_27_derep -> douyin-live-clip-authorization-ecommerce-playbook.md
+## [2026-11-22] ingest | 20230926_28_derep -> offline-store-online-refined-operations-playbook.md
