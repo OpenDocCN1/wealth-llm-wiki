@@ -1955,3 +1955,4 @@
 ## [2026-11-22] ingest | 20230926_46_derep -> xiaohongshu-ad-placement-creative-stability-guide.md, xiaohongshu-paid-acquisition-sop.md
 ## [2026-11-22] ingest | 20230926_47_derep -> xiaohongshu-acquisition-channel-matrix.md, xiaohongshu-blogger-selection-playbook.md
 ## [2026-11-22] ingest | 20230926_48_derep -> offline-physical-pending-source-archive.md
+## [2026-11-22] ingest | 20230926_49_derep -> homestay-subletting-mom-entrepreneurship-playbook.md
