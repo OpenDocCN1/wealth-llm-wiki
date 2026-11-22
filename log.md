@@ -1991,3 +1991,4 @@
 ## [2026-11-22] ingest | 20230926_82_derep -> meme-as-power-attention-economy.md
 ## [2026-11-22] ingest | 20230926_83_derep -> longge-collection-bankless-crypto-final-cycle-archive.md
 ## [2026-11-22] ingest | 20230926_84_derep -> business-strategy-boundary-and-second-curve.md
+## [2026-11-22] ingest | 20230926_85_derep -> talent-context-fit-framework.md
