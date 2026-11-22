@@ -181,3 +181,4 @@ updated: '2026-11-22'
 - [20230912_02_derep](../sources/20230912_02_derep.md)
 - [20230920_02_derep](../sources/20230920_02_derep.md)
 - [20230926_02_derep](../sources/20230926_02_derep.md)
+- [20231017_001_derep](../sources/20231017_001_derep.md)

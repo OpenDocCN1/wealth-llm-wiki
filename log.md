@@ -2000,3 +2000,4 @@
 ## [2026-11-22] ingest | 20230926_91_derep -> li-xiaolai-example-driven-writing.md
 ## [2026-11-22] ingest | 202310 -> monthly-opportunity-analysis-report-202310.md
 ## [2026-11-22] ingest | 20231017_000_derep -> longge-weekly-report-archive.md
+## [2026-11-22] ingest | 20231017_001_derep -> money-skills-yuque-pending-source-archive.md
