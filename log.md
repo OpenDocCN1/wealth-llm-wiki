@@ -1970,3 +1970,4 @@
 ## [2026-11-22] ingest | 20230926_61_derep -> community-operations-long-term-playbook.md, business-model-paid-traffic-amplifier.md, knowledge-planet-cps-scale-case.md
 ## [2026-11-22] ingest | 20230926_62_derep -> used-clothing-recycling-business-playbook.md
 ## [2026-11-22] ingest | 20230926_63_derep -> podcast-creator-playbook.md, chenxue-making-money-girls-case.md, podcast-chenxue-feishu-source-archive.md
+## [2026-11-22] ingest | 20230926_64_derep -> cold-niche-traffic-system-case-study.md, kuaishou-magnetic-ad-live-replication-playbook.md, partner-model-high-ticket-knowledge-playbook.md
