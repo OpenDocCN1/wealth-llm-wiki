@@ -1960,3 +1960,5 @@
 ## [2026-11-22] ingest | 20230926_51_derep -> flea-market-zero-inventory-stall-playbook.md
 ## [2026-11-22] ingest | 20230926_52_derep -> xianyu-pending-source-archive.md
 ## [2026-11-22] ingest | 20230926_53_derep -> publication-business-license-self-application-guide.md
+## [2026-11-22] ingest | 20230926_54_derep -> xianyu-secondhand-book-light-asset-manual-operation.md, xianyu-secondhand-book-publication-license.md
+## [2026-11-22] ingest | 20230926_55_derep -> overseas-projects-4-articles-yuque-for-lazy-pending-source-archive.md
