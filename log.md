@@ -2015,3 +2015,4 @@
 ## [2026-11-22] ingest | 20231017_013_derep -> brand-authenticity-philosophy.md, long-term-presistence-credibility.md, community-contribution-to-trust-and-income.md
 ## [2026-11-22] ingest | 20231017_014_derep -> business-strategy-boundary-and-second-curve.md, huanglou-flower-industrial-cluster-moat-case.md, strategic-resource-moat-framework.md
 ## [2026-11-22] ingest | 20231017_015_derep -> paid-consulting-monetization-framework.md, personal-ip-trust-monetization-principles.md, zhilan-community-business-value-playbook.md
+## [2026-11-22] ingest | 20231017_016_derep -> outcome-bias-decision-quality.md
