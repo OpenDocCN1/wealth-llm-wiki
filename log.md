@@ -2051,3 +2051,4 @@
 ## [2026-11-23] ingest | 20231017_049_derep -> video-account-niche-category-deep-dive-playbook.md, newbie-focus-exchange-methodology.md, video-account-barber-to-million-gmv-case.md
 ## [2026-11-23] ingest | 20231017_050_derep -> ai-queen-number-viral-prompt-playbook.md, ka-xiansheng-ai-queen-number-viral-feishu-archive.md, chatgpt-wechat-emotional-viral-writing-six-steps.md
 ## [2026-11-23] ingest | 20231017_051_derep -> community-operations-long-term-playbook.md, private-domain-team-scaling-playbook.md
+## [2026-11-23] ingest | 20231017_052_derep -> video-account-newbie-zero-to-first-sale-case.md
