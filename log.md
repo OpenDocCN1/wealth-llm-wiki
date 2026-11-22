@@ -2012,3 +2012,4 @@
 ## [2026-11-22] ingest | 20231017_010_derep -> daily-writing-compounding-system.md, writing-original-vs-rewrite-philosophy.md, content-sharing-self-doubt-overcoming.md
 ## [2026-11-22] ingest | 20231017_011_derep -> daily-writing-compounding-system.md
 ## [2026-11-22] ingest | 20231017_012_derep -> beginner-to-mentor-growth-loop.md, tarde-imitation-laws-combinatorial-innovation.md
+## [2026-11-22] ingest | 20231017_013_derep -> brand-authenticity-philosophy.md, long-term-presistence-credibility.md, community-contribution-to-trust-and-income.md
