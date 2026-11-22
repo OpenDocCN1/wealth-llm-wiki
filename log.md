@@ -2027,3 +2027,4 @@
 ## [2026-11-23] ingest | 20231017_025_derep -> stable-diffusion-beginner-guide.md, wu-dongzi-sd-comprehensive-tutorial-feishu-archive.md
 ## [2026-11-23] ingest | 20231017_026_derep -> chatgpt-shuangwen-novel-writing-playbook.md
 ## [2026-11-23] ingest | 20231017_027_derep -> structured-prompt-engineering-playbook.md, ai-100-work-scenarios-project.md
+## [2026-11-23] ingest | 20231017_028_derep -> chatgpt-wechat-emotional-viral-writing-six-steps.md, wechat-official-account-voyage-playbook.md
