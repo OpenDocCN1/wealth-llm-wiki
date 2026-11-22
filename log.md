@@ -1985,3 +1985,4 @@
 ## [2026-11-22] ingest | 20230926_76_derep -> star-collection-yuque-pending-source-archive.md
 ## [2026-11-22] ingest | 20230926_77_derep -> duan-yongping-capital-independent-investment-principle.md
 ## [2026-11-22] ingest | 20230926_78_derep -> zen-investment-thinking-framework.md, longge-bookshelf-gods-philosophy-series.md
+## [2026-11-22] ingest | 20230926_79_derep -> resource-curse-startup-organizational-atrophy.md
