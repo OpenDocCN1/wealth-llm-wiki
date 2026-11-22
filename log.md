@@ -2043,3 +2043,4 @@
 ## [2026-11-23] ingest | 20231017_041_derep -> llm-finetuning-vs-embedding-decision-guide.md, gpt-35-fine-tuning-vertical-playbook.md, rag-corpus-processing-playbook.md
 ## [2026-11-23] ingest | 20231017_042_derep -> video-account-yuque-19-articles-archive.md
 ## [2026-11-23] ingest | 20231017_043_derep -> chenfeng-wechat-viral-sop.md, wechat-content-compliance-and-niche-selection.md, chatgpt-wechat-emotional-viral-writing-six-steps.md
+## [2026-11-23] ingest | 20231017_044_derep -> wechat-private-account-safe-operation-playbook.md
