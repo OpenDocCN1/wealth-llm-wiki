@@ -2001,3 +2001,4 @@
 ## [2026-11-22] ingest | 202310 -> monthly-opportunity-analysis-report-202310.md
 ## [2026-11-22] ingest | 20231017_000_derep -> longge-weekly-report-archive.md
 ## [2026-11-22] ingest | 20231017_001_derep -> money-skills-yuque-pending-source-archive.md
+## [2026-11-22] ingest | 20231017_002_derep -> douyin-graphic-auto-monitor-feishu-archive.md, web-rpa-tool-selection-and-troubleshooting.md
