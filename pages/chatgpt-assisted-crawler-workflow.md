@@ -1,31 +1,32 @@
 ---
-title: ChatGPT 辅助编写 Sogou 检索 + 知乎 AIGC 热文爬虫全流程复盘
-description: 从需求澄清、Selenium 脚本生成、异常定位到增量修复的完整实战案例，强化非程序员用 AI 写爬虫的可复用路径
+title: ChatGPT 辅助零基础爬虫实战工作流
+description: 亮仔分享 ChatGPT 辅助非程序员编写爬虫的完整实战案例，从需求澄清、Selenium 脚本生成、异常定位到增量修复，附飞书教程链接与
+  RPA 替代方案，补强非程序员用 AI 写爬虫的可复用路径
 category: agent-engineering
 tags:
 - ChatGPT
 - Python爬虫
 - Selenium
-- 搜狗检索
-- 知乎
-- AIGC热文
-- 异常定位
-- 增量修复
 - 非程序员
+- 零基础入门
+- 影刀RPA
+- 增量修复
+- 飞书教程
 - agent-engineering
-date: 2023-03-15
-updated: '2026-11-20'
+date: 2023-09-21
+updated: '2026-11-22'
 ---
 
 ## 核心观察：非程序员用 AI 把「跨平台热文聚合」变成可跑通的脚本
 
-作者（社群成员）面临痛点：AIGC 话题爆发期，需在 🛰️（微信公众号/视频号生态）与知乎两大平台高频切换抓取热文，耗时费力。搜狗搜索恰好能同时覆盖两平台内容，遂决定**让 ChatGPT 生成一套 Python + Selenium 自动化采集脚本**，实现「一日一抓、自动入表」。
+作者 **亮仔**（社群成员）面临痛点：AIGC 话题爆发期，需在 🛰️（微信公众号/视频号生态）与知乎两大平台高频切换抓取热文，耗时费力。搜狗搜索恰好能同时覆盖两平台内容，遂决定**让 ChatGPT 生成一套 Python + Selenium 自动化采集脚本**，实现「一日一抓、自动入表」。
 
 - **输入**：检索词「AIGC」、目标站点搜狗微信/知乎搜索、翻页深度 10 页
 - **过程**：需求结构化 → ChatGPT 生成初版脚本 → 实测报错 → 异常信息回喂 → 增量修复 → 全量跑通
 - **产出**：
   - 可复用的 `sogou_zhihu_aigc_crawler.py`（含翻页、字段提取、Excel 写入）
-  - 复盘文档（本页核心素材来源）
+  - 飞书完整教程文档：[`bc8fd5oefm.feishu.cn/docx/F8VxdpYUxovdgkxVeTpcPZLXn4P`](https://bc8fd5oefm.feishu.cn/docx/F8VxdpYUxovdgkxVeTpcPZLXn4P)
+  - 后续补充：**完全不依赖 Python 环境的影刀 RPA 爬虫方案**（见作者主页第二弹）
 
 > 该案例不直接产生收入，但完成后获得实打实的正反馈：**「把一件烦人的手工活交给脚本，自己腾出时间做决策」**。这与 [[action-methodology-resonance-framework]] 中「微动作启动正反馈飞轮」的心法一致。
 
@@ -92,6 +93,17 @@ flowchart TD
     G --> H[换关键词/站点 → 只改选择器与字段映射]
 ```
 
+## 进阶替代方案：影刀 RPA 完全不依赖 Python 环境
+
+针对评论区 **越越** 提出的「完全不懂代码的人连 Python 环境都装不上」痛点，作者后续输出了 **影刀 RPA 爬虫方案**（第二弹）：
+
+- **零代码可视化拖拽**：用影刀录制浏览器操作（打开搜狗 → 输入关键词 → 翻页 → 提取字段），生成流程图
+- **ChatGPT 仅作「选择器修复助手」**：把报错的 XPath 贴给 GPT，让它给出更稳健的定位写法，再回填影刀节点
+- **优势**：无需装 Python、chromedriver、虚拟环境；原生支持定时触发、多账号隔离、异常重试
+- **适用人群**：完全不懂代码、只想「录制一次、定时跑」的运营/产品/运营助理
+
+> 这条路径与 [[android-rpa-social-media-automation-playbook]]、[[web-rpa-tool-selection-and-troubleshooting]] 中的「移动端/Web 端 RPA 替代代码脚本」思路一致，**工具链下沉、认知门槛再降一级**。
+
 ## 社群验证与边界
 
 | 验证维度 | 结果 | 说明 |
@@ -100,15 +112,16 @@ flowchart TD
 | 安全性 | ✅ 单日 100 条、连续 7 天零封号 | 依赖 Chrome Profile 复用 + 随机等待 + 人工兜底 |
 | 门槛 | ⚠️ 需会「装 Python、开虚拟环境、跑脚本、看报错行号」 | 纯零基础仍需 1-2 小时补齐环境基础，参考 [[chatgpt-python-crawler-beginner-archive]] 入门路径 |
 | 扩展性 | 🔄 翻页逻辑耦合搜狗 DOM，换站点需重写选择器 | 后续可抽象出 `PagePaginator` 基类，降低迁移成本 |
+| RPA 替代 | ✅ 影刀方案实测可跑通同款需求 | 适合彻底不碰代码的团队成员 |
 
 ## 与既有实战页面的交叉引用
 
 - **同类「AI 写爬虫」小白工作流**：[[chatgpt-python-crawler-beginner-archive]]——龙哥、青澈君双样本互证的「从装 Python 到 Excel 导出」完整闭环
 - **抖音 AI 博主微信号批量采集**：[[douyin-ai-blogger-wechat-scraping-feishu-archive]]——同样用「模拟真人 + AI 生成代码」规避风控
 - **小红书反爬环境下油猴脚本『凌云采集器』**：[[xiaohongshu-keyword-tool-viral-topic-selection]]——梨云用 ChatGPT 手搓采集器，解决列表滚动去重、详情素材按标题命名、多渠道一键切换
-- **龙珠榜高频词提炼实战**：[[chatgpt-assisted-crawler-workflow]]——社群成员用 AI 脚本模拟真人浏览抓取龙珠榜文章并提炼高频词汇，展示内容分析场景落地变体
 - **AI 结对编程执行纪律**：[[ai-coding-session-discipline]]——报错一次交齐证据、两试换面、留存档点，保障脚本从「跑通」到「稳跑」
 - **命令式使用 ChatGPT**：[[chatgpt-as-commander-not-oracle]]——人定规则（选择器/停用词/标签体系），模型填代码，人抽检验收
+- **RPA 替代代码脚本**：[[android-rpa-social-media-automation-playbook]]、[[web-rpa-tool-selection-and-troubleshooting]]——影刀/Automa 等可视化工具进一步降低门槛
 - **风向标信号处理**：[[fengxiangbiao-crowding-and-co-creation]]——本脚本可作为「日级热文聚合」的轻量化风向标数据源，验证「信号捕捉→快速验证→落袋」闭环
 
 ## 可复用检查清单（迁移到新目标站点/关键词时）
@@ -119,9 +132,18 @@ flowchart TD
 - [ ] 安全策略（随机等待/Profile 复用/人工兜底）是否封装成独立函数 `safe_get()`？
 - [ ] 异常处理是否覆盖 `StaleElementReference`、`TimeoutException`、`NoSuchElementException` 三大高频坑？
 - [ ] 产出物是否包含「脚本+运行日志+异常复盘记录」三件套，便于二次传播与归档？
+- [ ] **若团队有完全不懂代码成员**，是否准备了影刀 RPA 版本作为兜底方案？
+
+## 飞书教程入口
+
+- **Python + Selenium 完整版**：[`bc8fd5oefm.feishu.cn/docx/F8VxdpYUxovdgkxVeTpcPZLXn4P`](https://bc8fd5oefm.feishu.cn/docx/F8VxdpYUxovdgkxVeTpcPZLXn4P)
+- **影刀 RPA 零代码版**：见作者主页第二弹（评论区已标注）
+
+## 作者联系方式
+
+- 🛰️：`ylw282426`（亮仔）
+- 如有具体数据抓取需求，欢迎评论区留言，作者考虑后续做成专题
 
 ## 来源
 
-- 社群成员实战复盘：《对话式 AI 帮我自动采集🛰️热文的一次实践》（含全程截图、脚本迭代对比、心得总结）
-- 评论区讨论记录（圈友追问源码、交流采集思路、验证复用性）
-- [20230905_18_derep](../sources/20230905_18_derep.md)
+- [20230926_17_derep](../sources/20230926_17_derep.md)
