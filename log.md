@@ -2045,3 +2045,4 @@
 ## [2026-11-23] ingest | 20231017_043_derep -> chenfeng-wechat-viral-sop.md, wechat-content-compliance-and-niche-selection.md, chatgpt-wechat-emotional-viral-writing-six-steps.md
 ## [2026-11-23] ingest | 20231017_044_derep -> wechat-private-account-safe-operation-playbook.md
 ## [2026-11-23] ingest | 20231017_045_derep -> video-account-creator-revenue-sharing-playbook.md
+## [2026-11-23] ingest | 20231017_046_derep -> hugh-video-account-niche-half-year-feishu-archive.md, video-account-niche-category-deep-dive-playbook.md
