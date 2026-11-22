@@ -2008,3 +2008,4 @@
 ## [2026-11-22] ingest | 20231017_006_derep -> business-plan-fundraising-pitch-playbook.md
 ## [2026-11-22] ingest | 20231017_007_derep -> xiaohongshu-store-rpa-automation-playbook.md
 ## [2026-11-22] ingest | 20231017_008_derep -> money-mindset-9articles-yuque-pending-source-archive.md
+## [2026-11-22] ingest | 20231017_009_derep -> content-course-business-scaling-stages.md, knowledge-payment-membership-objection-handling-playbook.md
