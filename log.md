@@ -1982,3 +1982,4 @@
 ## [2026-11-22] ingest | 20230926_73_derep -> standard-vs-nonstandard-product-operations-framework.md, niche-selection-traffic-customer-value-filter.md, product-advantage-whole-niche.md
 ## [2026-11-22] ingest | 20230926_74_derep -> pinduoduo-store-setup-feishu-archive.md, pinduoduo-store-foundation-playbook.md
 ## [2026-11-22] ingest | 20230926_75_derep -> zhihu-zhiplus-advertising-operations-playbook.md
+## [2026-11-22] ingest | 20230926_76_derep -> star-collection-yuque-pending-source-archive.md
