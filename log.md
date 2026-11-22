@@ -1926,3 +1926,4 @@
 ## [2026-11-22] ingest | 20230926_17_derep -> chatgpt-assisted-crawler-workflow.md, chatgpt-python-crawler-beginner-archive.md
 ## [2026-11-22] ingest | 20230926_18_derep -> ai-ppt-tools-practical-guide.md
 ## [2026-11-22] ingest | 20230926_19_derep -> tai-feng-gpt-magic-master-feishu-archive.md, chatgpt-brtr-prompt-framework.md, chatgpt-writing-instruction-method-playbook.md
+## [2026-11-22] ingest | 20230926_20_derep -> caicai-chatgpt-11-logics-feishu-archive.md
