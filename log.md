@@ -2005,3 +2005,4 @@
 ## [2026-11-22] ingest | 20231017_003_derep -> yingdao-rpa-wechat-viral-matrix-feishu-archive.md
 ## [2026-11-22] ingest | 20231017_004_derep -> viral-content-analysis-template-feishu.md, content-factory-rpa-ai-playbook.md
 ## [2026-11-22] ingest | 20231017_005_derep -> getting-close-to-results-producers-sailing-methodology.md, voyage-success-four-factors-framework.md, hanghai-volunteer-entry-playbook.md
+## [2026-11-22] ingest | 20231017_006_derep -> business-plan-fundraising-pitch-playbook.md
