@@ -1950,3 +1950,4 @@
 ## [2026-11-22] ingest | 20230926_41_derep -> xiaohongshu-store-rpa-automation-playbook.md
 ## [2026-11-22] ingest | 20230926_42_derep -> xiaohongshu-funnel-selection-method.md, xiaohongshu-graphic-cover-design-playbook.md, xiaohongshu-tag-indexing-and-search-traffic.md
 ## [2026-11-22] ingest | 20230926_43_derep -> xiaohongshu-matrix-proxy-management-playbook.md, xiaohongshu-acquisition-channel-matrix.md
+## [2026-11-22] ingest | 20230926_44_derep -> sky-chentian-ai-pet-xiaohongshu-case.md, xiaohongshu-avatar-wallpaper-monetization-archive.md, ai-commercial-applications-practical-assessment.md
