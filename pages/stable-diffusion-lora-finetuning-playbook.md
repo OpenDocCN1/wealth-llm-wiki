@@ -3,7 +3,8 @@ title: Stable Diffusion LoRA 定向训练实操手册：单件服装高还原换
 description: 沉淀针对单件指定服装的 LoRA 定向训练实证：通过拉满过拟合程度实现特定服装高还原度换装，关联电商虚拟试穿场景的落地边界与参数化复现路径。补入吴东子保姆级
   LoRA 炼丹教程、Segment Anything 插件辅助蒙版生成、lora-scripts 训练全流程（数据预处理、BooruDatasetTagManager
   标签清洗、训练参数配置）、ControlNet depth 控制姿态的实战细节，并记录单组图 99-199 元、日入 3-6 千的商业化定价参考。新增 Mac
-  免本地环境云端炼丹全链路（AutoDL/青椒云现成镜像部署）、素材准备标准（20-30 张多角度照片）、Tag 打标模板与「核心特征不标注」原则、人脸换装实战细节。
+  免本地环境云端炼丹全链路（AutoDL/青椒云现成镜像部署）、素材准备标准（20-30 张多角度照片）、Tag 打标模板与「核心特征不标注」原则、人脸换装实战细节。新增模型管理技巧：中文文件夹分类、同名预览图缩略图、LoRA
+  模型双路径统一复用（Additional Networks 指向原生 Lora 目录）、ControlNet 模型简化放置路径与 SDXL 模型下载指引。
 category: agent-engineering
 tags:
 - Stable Diffusion
@@ -25,9 +26,11 @@ tags:
 - 青椒云
 - AutoDL
 - 人脸换装
+- 模型管理
+- 双路径复用
 - agent-engineering
 date: 2026-07-05
-updated: '2026-11-19'
+updated: '2026-11-22'
 ---
 
 ## 概述
@@ -39,11 +42,61 @@ updated: '2026-11-19'
 
 在此基础上，整合吴东子保姆级 LoRA 炼丹教程、Segment Anything 插件辅助蒙版生成、lora-scripts 训练全流程、ControlNet 协作管线、《瞬息全宇宙》病毒视频风格复刻案例，以及 **Mac 免本地环境云端炼丹全链路（AutoDL/青椒云现成镜像部署）**、**素材准备标准（20-30 张多角度照片）**、**Tag 打标模板与「核心特征不标注」原则**，形成从「单件服装/人脸建模 → 参数化复现 → 电商主图批量产出」的结构化知识页。
 
+**本次更新新增**：模型管理实操技巧——中文文件夹分类、同名预览图缩略图、**LoRA 模型双路径统一复用技巧（通过 Additional Networks 设置指向原生 Lora 目录，避免重复占用磁盘空间）**、ControlNet 模型简化放置路径与 SDXL 模型下载指引。
+
 与既有入门路径可对照 [[stable-diffusion-beginner-guide]]，云端批量出图实践可参考 [[stable-diffusion-colab-batch]]，AI 模特生产线思路见 [[ai-ecommerce-mj-model-production]]，虚拟模特变现闭环与能力边界见 [[ai-virtual-model-ecommerce-photo-archive]] 与 [[ai-virtual-model-garment-restoration-limits]]。
 
 ---
 
-## 核心工作流零：Mac 免本地环境云端炼丹全链路（新增）
+## 核心工作流零：模型管理实操技巧（新增）
+
+### 一、模型目录中文分类与可视化管理
+
+**1. 文件夹用中文命名**  
+在 `models` 模型文件夹里，可按习惯建中文子文件夹（如「真人大模型」「动漫大模型」「LoRA-服装」「LoRA-人脸」）。查看和调用都会方便很多：
+- 想看分类模型时，只需在界面里勾选「显示文件夹」，所有归类一目了然
+- 切换大模型时，也可以凭这些中文文件夹的名字快速锁定目标
+
+**2. 给模型配同名的预览图**  
+如果准备一张与模型文件同名的图片（如 `chilloutmix.safetensors` 对应 `chilloutmix.png`），放进对应目录，界面中就会自动调用这张图作为缩略图。视觉化管理模型，找起来更直观。
+
+### 二、LoRA 模型：双路径统一复用，避免重复占用磁盘空间
+
+**问题背景**  
+LoRA 模型通常有两个存放位置：
+- 原生 LoRA 放在：`安装目录\models\Lora`
+- 插件 LoRA（Additional Networks）放在：`安装目录\extensions\sd-webui-additional-networks\models\lora`
+
+同一个模型往往要复制两份，硬盘空间被白白占用。
+
+**解决方案**  
+进入「设置」里的 **Additional Networks**，把路径改成原生 LoRA 路径（`安装目录\models\Lora`）。这样插件和原生就共用同一个模型库，磁盘空间立刻省下一大块。
+
+> **操作路径**：Settings → Additional Networks → "Extra networks directory" 填入原生 LoRA 目录绝对路径 → Apply settings → Reload UI
+
+### 三、ControlNet 模型：简化放置路径与 SDXL 模型下载指引
+
+**技巧 1：不用放在深层目录**  
+很多教程让用户把 ControlNet 模型放到 `安装目录\extensions\sd-webui-controlnet\models`，路径很长。其实只要放到 `安装目录\models\ControlNet` 目录中，ControlNet 就能自动识别。
+
+**技巧 2：SDXL 模型用起来**  
+现在 ControlNet 对 SDXL 支持已相当成熟。需将 Stable Diffusion WebUI 升级到 1.6，ControlNet 升级到 1.1.410，然后下载专为 SDXL 设计的 ControlNet 模型，放入上述目录即可。
+
+**官方 ControlNet 模型下载地址**：  
+https://huggingface.co/lllyasviel/sd_control_collection/tree/main  
+- 含 3 个 SD1.5 专用模型（含 IP-Adapter、Recolor）
+- **41 个支持 SDXL 的模型**（截图未全部展示）
+
+**腾讯 T2I-Adapter 模型下载地址**：  
+https://huggingface.co/TencentARC/T2I-Adapter/tree/main/  
+- 支持 SD1.5：18 个
+- 支持 SDXL：3 个
+
+**小结**：除 ControlNet 原有 14 个基础模型外，新增 44 个支持 SDXL、21 个支持 SD1.5 的模型可选。新模型已大量到位，建议下载体验。
+
+---
+
+## 核心工作流一：Mac 免本地环境云端炼丹全链路
 
 ### 痛点背景
 Mac 用户（尤其是 M 系列芯片）本地跑 SD 训练显存不足、环境配置极其折腾。实测最省心路径：**全程云端，用现成镜像，几分钟开工**。
@@ -87,7 +140,7 @@ Mac 用户（尤其是 M 系列芯片）本地跑 SD 训练显存不足、环境
 
 ---
 
-## 核心工作流一：素材准备标准（20-30 张多角度照片）
+## 核心工作流二：素材准备标准（20-30 张多角度照片）
 
 ### 人脸换装/换脸素材规范（来自实战归档文章）
 
@@ -116,7 +169,7 @@ Mac 用户（尤其是 M 系列芯片）本地跑 SD 训练显存不足、环境
 
 ---
 
-## 核心工作流二：Tag 打标模板与「核心特征不标注」原则
+## 核心工作流三：Tag 打标模板与「核心特征不标注」原则
 
 ### 打标核心逻辑
 把人物/服装特征转成文字 → 变成数据给模型学习。**打标质量直接决定 LoRA 学到什么、泛化能力强不强。**
@@ -159,7 +212,7 @@ soft lighting, natural light, indoor, simple background, highres, masterpiece, b
 3. **肉眼对比**：五官/服装结构/纹理是否高度还原原图
 4. 不达标 → 回头查：核心特征误标注？噪声标签过多？触发词位置不对？
 
-### BooruDatasetTagManager 批量清洗实操（复用既有流程）
+### BooruDatasetTagManager 批量清洗实操
 1. **工具下载**：百度网盘 `https://pan.baidu.com/s/1LAmiYYjj8JXALvu6s5VFgg?pwd=tcvw` (提取码 tcvw)
 2. **目录结构**：
    ```
@@ -179,7 +232,7 @@ soft lighting, natural light, indoor, simple background, highres, masterpiece, b
 
 ---
 
-## 核心工作流三：Segment Anything 插件辅助蒙版生成（图生图换人换景/换装）
+## 核心工作流四：Segment Anything 插件辅助蒙版生成（图生图换人换景/换装）
 
 ### 适用场景
 给假人模特、帽子、鞋、首饰、床柜等固定物品换场景/换人种，**保留物品本身不变**；也可用于人脸区域精准蒙版换脸。
@@ -230,7 +283,7 @@ bw, worst quality, low quality, (deformed, distorted, disfigured:1.3), poorly dr
 
 ---
 
-## 核心工作流四：lora-scripts 单件服装/人脸 LoRA 训练全流程
+## 核心工作流五：lora-scripts 单件服装/人脸 LoRA 训练全流程
 
 ### 环境准备（本地/云端通用，云端推荐用现成镜像省此步）
 1. **下载 lora-scripts**：百度网盘 `https://pan.baidu.com/s/1-UYJkiYtAyVZRNfnLzxWq?pwd=zksy` (提取码 zksy)
@@ -251,7 +304,7 @@ bw, worst quality, low quality, (deformed, distorted, disfigured:1.3), poorly dr
    - 勾选：创建镜像、自动裁剪、生成 tags 说明文件
 3. 运行完成后，`out` 目录得到处理后图片 + 对应 `.txt` 标签文件
 
-### 标签清洗（见「核心工作流二」BooruDatasetTagManager 操作）
+### 标签清洗（见「核心工作流三」BooruDatasetTagManager 操作）
 
 ### 训练参数配置（编辑 `train.ps1` 或镜像对应配置文件）
 ```powershell
@@ -278,7 +331,7 @@ learning_rate = 1e-4        # **单件/单人可推 3-5e-4 拉满过拟合**，�
 
 ---
 
-## 核心工作流五：ControlNet Depth/OpenPose 控制姿态的推理实战
+## 核心工作流六：ControlNet Depth/OpenPose 控制姿态的推理实战
 
 ### LoRA 加载配置
 - 启用 LoRA，选择训练好的模型（如 `lihua_face`、`heiseneiyi`）
@@ -315,7 +368,7 @@ easynegative, cross-eyed, ng_deepnegative_v1_75t, badhandv4, By bad artist -neg,
 ```
 
 ### 质量补救：二次图生图修脸/修手/修服装边缘
-若 LoRA 训练数据不足导致脸/手/服装边缘崩坏，按「工作流三」图生图局部重绘流程二次修复：
+若 LoRA 训练数据不足导致脸/手/服装边缘崩坏，按「工作流四」图生图局部重绘流程二次修复：
 - 蒙版模式：`重绘蒙版内容`（只改坏的区域）
 - 重绘幅度：0.4-0.6
 - 提示词：只保留局部相关描述（如 `perfect eyes, detailed pupils` / `clean garment edge, fabric texture`）
@@ -562,6 +615,7 @@ flowchart TD
 | v1.0 | 2026-07-05 | 初版：沉淀单件服装 LoRA 过拟合训练参数、推理管线、落地边界决策树、资产沉淀分级 | 策展人 |
 | v1.1 | 2026-11-13 | 合并归档文章实证：Segment Anything 蒙版流程、lora-scripts 训练全流程、BooruDatasetTagManager 标签清洗、ControlNet depth 实战细节、商业化定价参考 | 策展人 |
 | v1.2 | 2026-11-16 | **重大更新**：融入归档文章《MJ、SD 以及 lora 的换脸教程整合版》核心实证——Mac 免本地环境云端炼丹全链路（AutoDL/青椒云现成镜像部署）、素材准备标准（20-30 张多角度照片）、Tag 打标模板与「核心特征不标注」原则、人脸换装实战细节、Roop 插件云端部署、商业化定价 99-199 元/组；补全云端避坑清单、双平台对比、训练/推理参数表 | 策展人 |
+| v1.3 | 2026-11-19 | **本次更新**：新增模型管理实操技巧——中文文件夹分类、同名预览图缩略图、**LoRA 模型双路径统一复用技巧（Additional Networks 指向原生 Lora 目录）**、ControlNet 模型简化放置路径与 SDXL 模型下载指引 | 策展人 |
 | **待办** | - | 1. 实测不同面料（针织/牛仔/真丝/功能性面料）与不同肤质/五官类型过拟合参数微调表<br>2. 采集 50 组标准电商姿势/证件照姿势骨骼库开源<br>3. 对接 [[codex-remotion-video-pipeline]] 落地单件服装/人脸视频批量化渲染 Demo<br>4. 补全合规元数据嵌入标准（C2PA/水印/区块链存证）<br>5. 实测 SDXL 底模下单件 LoRA 训练/推理参数迁移表 | - |
 
 ---
@@ -569,6 +623,7 @@ flowchart TD
 ## 来源锚点
 
 - 归档文章：`MJ、SD 以及 lora 的换脸教程整合版`（飞书文档，作者瑾糖/前大厂产品经理，含 Mac 云端炼丹全链路、AutoDL/青椒云部署、素材标准 20-30 张、Tag 打标核心特征不标注原则、Roop 换脸、LoRA 训练实测、商业化定价 99-199 元/组）
+- 归档文章：`Stable Diffusion 模型整理与 ControlNet 模型下载指南`（含模型管理技巧、LoRA 双路径复用、ControlNet 简化路径与 SDXL 模型下载）
 - 吴东子《保姆级 LoRA 炼丹教程与一站式整合包》（2023-06-13）
 - 吴东子《瞬息全宇宙终极教程，手把手教你做出百万点赞视频》（2023-05-29）
 - 社群实战讨论记录：彦灵关于「单件服装/人脸单独炼 LoRA + 拉满过拟合」的核心方法论
@@ -576,3 +631,4 @@ flowchart TD
 - [20230627_093_derep](../sources/20230627_093_derep.md)
 - [20230711_079_derep](../sources/20230711_079_derep.md)
 - [20230815_19_derep](../sources/20230815_19_derep.md)
+- [20230926_21_derep](../sources/20230926_21_derep.md)
