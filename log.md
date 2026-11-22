@@ -1953,3 +1953,4 @@
 ## [2026-11-22] ingest | 20230926_44_derep -> sky-chentian-ai-pet-xiaohongshu-case.md, xiaohongshu-avatar-wallpaper-monetization-archive.md, ai-commercial-applications-practical-assessment.md
 ## [2026-11-22] ingest | 20230926_45_derep -> xiaohongshu-multi-account-incubation-case.md, xiaohongshu-operation-playbook.md, sky-chentian-ai-corporate-training-feishu-archive.md
 ## [2026-11-22] ingest | 20230926_46_derep -> xiaohongshu-ad-placement-creative-stability-guide.md, xiaohongshu-paid-acquisition-sop.md
+## [2026-11-22] ingest | 20230926_47_derep -> xiaohongshu-acquisition-channel-matrix.md, xiaohongshu-blogger-selection-playbook.md
