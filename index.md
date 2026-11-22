@@ -201,6 +201,7 @@
 - [[chatgpt-ecosystem-role-monetization-framework]] `ChatGPT` `生态定位` `变现路径` `甲方乙方第三方` `生态位理论` `AIGC变现` `角色自查` `商业嗅觉` `HEXIN` `龙哥盟` — 基于HEXIN在龙哥盟的实战复盘，系统拆解ChatGPT生态中甲方(平台/大模型方)、乙方生产者/使用者、第三方服务商三大生态位的定位逻辑与变现路径差异，提供普通人入场时的角色自查与路径选择决策框架。
 - [[chatgpt-feeding-guide-multimodal-input]] `ChatGPT` `多模态输入` `提示词工程` `信息处理` `上下文管理` `AI辅助工作流` `实操教程` `飞书文档` — 覆盖 PDF、网页、数据表、长文本、书籍、聊天记录等多种输入方式的 ChatGPT 实操入门教程，旨在将 ChatGPT 从聊天机器人升级为信息处理小助手。包含投喂技巧、上下文管理、多模态协作流程，关联提示词工程、工作台封装、自动化流水线等进阶主题。
 - [[chatgpt-fengshui-desensitization-feishu-archive]] `情报源登记` `待补读` `外链入口` `飞书` `ChatGPT` `风水玄学` `敏感词脱敏` `内容合规` `防封号` `agent-engineering` — 登记《ChatGPT 分析风生水起、6+2 卦玄学内容如何规避敏感被删封》飞书文档外链，固化 AI 脱敏方法论在玄学垂类的应用入口与待补读状态
+- [[chatgpt-festival-marketing-custom-agent]] `ChatGPT` `Agent Engineering` `提示词工程` `节日营销` `海报文案` `视觉方向` `品牌调性` `设计师协作` `结构化指令` `内容自动化` — 复盘用 ChatGPT 训练专属「节日借势海报助手」的全过程：把品牌调性、节日氛围、设计师沟通需求封装为结构化指令，实现文案+视觉方向一体化输出，单下午覆盖全年节点、质量达 80% 可用的实战范式。
 - [[chatgpt-first-7k-monetization-feishu-archive]] `情报源登记` `待补读` `外链入口` `飞书` `ChatGPT` `内容变现` `agent-engineering` `00后` `大学生` `试错` `第一笔变现` — 登记进阶的阿讯 2023-05-08 《从零到7K：一个00后大学生用ChatGPT完成的第一笔变现复盘》飞书外链情报源，固化入圈时间、试错心态与7K结果口径，方法本体待补读。
 - [[chatgpt-live-streaming-script-feishu-archive]] `情报源登记` `待补读` `外链入口` `飞书` `ChatGPT` `直播带货` `话术生成` `敏感词查询` `直播模型` `内容变现` `agent-engineering` — 登记风清媛 2023-06-13《让 ChatGPT 帮你写出会卖货的直播台词》飞书外链情报源，固化直播模型喂养、敏感词查询工具链与保姆级实操教程入口
 - [[chatgpt-message-editing-batch-workflow]] `ChatGPT` `提示词工程` `批量处理` `上下文管理` `工作流沉淀` `人机协作` — 通过修改 ChatGPT 对话历史中的用户消息，实现「指令固定、材料可替换」的批量处理模式，避免重复敲提示词、保持上下文隔离、支持多轮任务可回溯。
