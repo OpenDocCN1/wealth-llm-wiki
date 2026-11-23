@@ -2121,3 +2121,4 @@
 ## [2026-11-23] ingest | 20231017_119_derep -> brc20-inscription-practical-playbook.md
 ## [2026-11-23] ingest | 20231017_120_derep -> star-collection-yuque-pending-source-archive.md
 ## [2026-11-23] ingest | 20231017_121_derep -> jobs-1985-playboy-interview-archive.md, jobs-surprise-value-product-thinking.md
+## [2026-11-23] ingest | 20231017_122_derep -> longge-communication-principles.md
