@@ -2168,3 +2168,4 @@
 ## [2026-11-24] ingest | 20231031_025_derep -> xingyi-xiaohongshu-first-million-case.md
 ## [2026-11-24] ingest | 20231031_026_derep -> process-as-reward.md
 ## [2026-11-24] ingest | 20231031_027_derep -> paid-community-entry-and-circle-strategy.md, longge-club-community-values-culture.md, student-private-domain-paid-community-case-wange.md
+## [2026-11-24] ingest | 20231031_028_derep -> ai-12articles-yuque-pending-source-archive.md
