@@ -2166,3 +2166,4 @@
 ## [2026-11-24] ingest | 20231031_023_derep -> money-mindset-4articles-yuque-pending-source-archive.md
 ## [2026-11-24] ingest | 20231031_024_derep -> longge-club-community-values-culture.md, voyage-success-four-factors-framework.md, daily-writing-compounding-system.md
 ## [2026-11-24] ingest | 20231031_025_derep -> xingyi-xiaohongshu-first-million-case.md
+## [2026-11-24] ingest | 20231031_026_derep -> process-as-reward.md
