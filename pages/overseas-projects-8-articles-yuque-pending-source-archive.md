@@ -13,12 +13,14 @@ tags:
 - for_lazy
 - agent-engineering
 date: 2025-09-15
-updated: '2026-11-21'
+updated: '2026-11-23'
 ---
 
 ## 概况
 
-本页为**情报源占位页**，用于固化语雀 `for_lazy` 空间收录的《海外项目》专题合集（共 8 篇）的聚合入口。原文为一键收藏入口，未展开单篇标题与方法论细节，属**空壳占位类归档**。后续补读原文后，将拆解入 [[overseas-tool-site-building-playbook]]、[[overseas-labor-dispatch-japan-three-waves]]、[[overseas-live-social-app-monetization-infrastructure]]、[[overseas-blog-affiliate-ai-content-production]]、[[wise-referral-mediabuy-arbitrage]]、[[static-water-100k-serial-case-archive]]、[[english-tool-site-mobile-ads-voyage-archive]] 等结构化实操页面。
+本页为**情报源占位页**，用于固化语雀 `for_lazy` 空间收录的《海外项目》专题合集（共 8 篇）的聚合入口。原文为一键收藏入口，未展开单篇标题与方法论细节，属**空壳占位类归档**。后续补读原文后，将拆解入相关结构化实操页面。
+
+**原文链接**：[www.yuque.com/for_lazy/thfiu8/dst5pp46gg6sw3g4](https://www.yuque.com/for_lazy/thfiu8/dst5pp46gg6sw3g4)
 
 ## 来源定位
 
@@ -27,7 +29,7 @@ updated: '2026-11-21'
 - **专题**：海外项目
 - **规模**：8 篇文章合集
 - **状态**：待补读、外链入口、空壳占位
-- [20230912_51_derep](../sources/20230912_51_derep.md)
+- [20231017_085_derep](../sources/20231017_085_derep.md)
 ## 关联情报源谱系
 
 语雀 `for_lazy` 空间下已登记的「海外项目」系列合集版本：
