@@ -2138,3 +2138,4 @@
 ## [2026-11-23] ingest | 20231017_136_derep -> (无沉淀)
 ## [2026-11-23] ingest | 20231017_137_derep -> friend-tech-bonding-curve-tokenomics.md, web3-monetization-practitioner-framework.md
 ## [2026-11-23] ingest | 20231017_138_derep -> video-account-violent-launch-team-playbook.md, video-account-jintang-violent-coldstart-feishu-archive.md
+## [2026-11-23] ingest | 20231017_139_derep -> solver-vs-definer-mindset.md, ai-questioning-six-level-framework.md
