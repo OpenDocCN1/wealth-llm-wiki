@@ -2169,3 +2169,4 @@
 ## [2026-11-24] ingest | 20231031_026_derep -> process-as-reward.md
 ## [2026-11-24] ingest | 20231031_027_derep -> paid-community-entry-and-circle-strategy.md, longge-club-community-values-culture.md, student-private-domain-paid-community-case-wange.md
 ## [2026-11-24] ingest | 20231031_028_derep -> ai-12articles-yuque-pending-source-archive.md
+## [2026-11-24] ingest | 20231031_029_derep -> rpa-heygen-batch-digital-human-playbook.md, heygen-movio-7month-1m-arr-playbook.md, ai-digital-human-cost-collapse-and-content-ceiling.md
