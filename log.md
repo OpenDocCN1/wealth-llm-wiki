@@ -2057,3 +2057,4 @@
 ## [2026-11-23] ingest | 20231017_055_derep -> project-witness-group-cold-start.md
 ## [2026-11-23] ingest | 20231017_056_derep -> li-sinian-moments-warm-ip-feishu-archive.md, xin-jin-copywriting-moments-ip-playbook.md, logical-thread-moments-posting.md
 ## [2026-11-23] ingest | 20231017_057_derep -> jixiaoguang-queen-number-history-title-extraction-feishu-archive.md
+## [2026-11-23] ingest | 20231017_058_derep -> knowledge-payment-partnership-commission-guide.md, private-domain-high-ticket-conversion-sop.md, wechat-official-account-voyage-playbook.md
