@@ -2123,3 +2123,4 @@
 ## [2026-11-23] ingest | 20231017_121_derep -> jobs-1985-playboy-interview-archive.md, jobs-surprise-value-product-thinking.md
 ## [2026-11-23] ingest | 20231017_122_derep -> longge-communication-principles.md
 ## [2026-11-23] ingest | 20231017_123_derep -> xiaohongshu-content-positioning-north-star-strategy.md
+## [2026-11-23] ingest | 20231017_124_derep -> human-advantage-beyond-iq-ai-era.md, ai-era-judgment-force-core-competency.md
