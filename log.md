@@ -2103,3 +2103,4 @@
 ## [2026-11-23] ingest | 20231017_101_derep -> snatch-deal-business-playbook.md, luhuo-arbitrage-case-feishu-archive.md
 ## [2026-11-23] ingest | 20231017_102_derep -> private-domain-cultivation-operation.md, alipay-bounty-campaign-private-domain-playbook.md, enterprise-wechat-group-monetization-playbook.md
 ## [2026-11-23] ingest | 20231017_103_derep -> personal-knowledge-management-30-tips.md
+## [2026-11-23] ingest | 20231017_104_derep -> dewu-single-account-monetization-feishu-archive.md, dewu-xiaohongshu-sync-monetization-playbook.md
