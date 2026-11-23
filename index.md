@@ -1170,6 +1170,7 @@
 - [[video-account-yuque-14-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `视频号` `for_lazy` `合集归档` `内容变现` — 登记语雀 for_lazy 空间下《【🛰️】14 篇》视频号专题合集外链情报源，固化聚合入口与待补读状态。
 - [[video-account-yuque-19-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `视频号` `合集归档` `for_lazy` `内容变现` — 登记语雀 for_lazy 空间下《【🛰️】19 篇》视频号专题合集外链情报源，固化聚合入口与待补读状态，归类于 agent-engineering 体系
 - [[video-account-yuque-2-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `视频号` `for_lazy` `合集归档` `内容变现` — 登记语雀 for_lazy 空间下《🛰️》2 篇视频号专题合集外链情报源，固化聚合入口与待补读状态，归类于 agent-engineering 体系。
+- [[video-account-yuque-20-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `视频号` `for_lazy` `合集归档` `内容变现` — 登记语雀 for_lazy 空间下《【🛰️】20 篇》视频号专题合集外链情报源，固化聚合入口与待补读状态，归属 agent-engineering 知识体系
 - [[video-account-yuque-3-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `视频号` `for_lazy` `内容变现` `agent-engineering` — 登记语雀 for_lazy 空间下《🛰️》3 篇合集外链情报源，固化聚合入口与待补读状态
 - [[video-account-yuque-4-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `视频号` `for_lazy` `内容变现` `agent-engineering` `社群推荐` `外部信号` — 登记语雀 for_lazy 空间下《🛰️》（视频号）主题 4 篇文章合集的外链入口，固化聚合入口与待补读状态，并记录社群成员主动推荐该合集的外部信号，作为视频号相关情报源的占位页。
 - [[video-account-yuque-6-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `视频号` `for_lazy` `合集归档` `内容变现` — 登记语雀 for_lazy 空间下《【🛰️】6 篇》视频号专题合集外链情报源，固化聚合入口与待补读状态（含多入口记录）
