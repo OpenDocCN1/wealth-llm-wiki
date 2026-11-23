@@ -2093,3 +2093,4 @@
 ## [2026-11-23] ingest | 20231017_091_derep -> b2b-foreign-trade-beginner-entry-playbook.md
 ## [2026-11-23] ingest | 20231017_092_derep -> amazon-seasonal-emerging-markets-playbook.md
 ## [2026-11-23] ingest | 20231017_093_derep -> qq-yuque-2-articles-archive.md
+## [2026-11-23] ingest | 20231017_094_derep -> qq-channel-seo-private-domain-playbook.md
