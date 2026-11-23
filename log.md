@@ -2085,3 +2085,4 @@
 ## [2026-11-23] ingest | 20231017_083_derep -> xiaohongshu-account-throttling-detection.md, xiaofei-xiaohongshu-throttling-rules-feishu-archive.md
 ## [2026-11-23] ingest | 20231017_084_derep -> xiaohongshu-hebei-ecommerce-cluster-case.md, xiaohongshu-hebei-ecommerce-feishu-archive.md, xiaohongshu-36-store-matrix-operation-playbook.md
 ## [2026-11-23] ingest | 20231017_085_derep -> overseas-projects-8-articles-yuque-pending-source-archive.md
+## [2026-11-23] ingest | 20231017_086_derep -> b2b-foreign-trade-lead-gen-playbook.md
