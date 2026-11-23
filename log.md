@@ -2161,3 +2161,4 @@
 ## [2026-11-24] ingest | 20231031_018_derep -> professional-service-firm-evolution-framework.md
 ## [2026-11-24] ingest | 20231031_019_derep -> word-of-mouth-generation-formula.md
 ## [2026-11-24] ingest | 20231031_020_derep -> money-as-helping-others-value-exchange.md
+## [2026-11-24] ingest | 20231031_021_derep -> advertising-three-layer-expectation-framework.md
