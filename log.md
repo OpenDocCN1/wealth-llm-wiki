@@ -2076,3 +2076,4 @@
 ## [2026-11-23] ingest | 20231017_074_derep -> xianyu-yuda-factory-direct-case.md, xianyu-yuda-factory-direct-feishu-archive.md
 ## [2026-11-23] ingest | 20231017_075_derep -> xianyu-fruit-category-playbook.md, xianyu-beginner-product-selection.md, xianyu-listing-eight-elements.md
 ## [2026-11-23] ingest | 20231017_076_derep -> (无沉淀)
+## [2026-11-23] ingest | 20231017_077_derep -> xiaohongshu-muge-6month-700k-feishu-archive.md
