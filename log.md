@@ -2088,3 +2088,4 @@
 ## [2026-11-23] ingest | 20231017_086_derep -> b2b-foreign-trade-lead-gen-playbook.md
 ## [2026-11-23] ingest | 20231017_087_derep -> amazon-diy-pod-customization-playbook.md
 ## [2026-11-23] ingest | 20231017_088_derep -> web3-monetization-practitioner-framework.md, web3-newbie-disk-sense-methodology.md, web3-20-monetization-methods-archive.md
+## [2026-11-23] ingest | 20231017_089_derep -> seo-foundational-mindset-methodology.md, competitor-based-seo-cold-start-playbook.md
