@@ -2097,3 +2097,4 @@
 ## [2026-11-23] ingest | 20231017_095_derep -> qq-ad-revenue-sharing-playbook.md, fengxiangbiao-crowding-and-co-creation.md, batch-mix-200-daily-course-archive.md
 ## [2026-11-23] ingest | 20231017_096_derep -> (无沉淀)
 ## [2026-11-23] ingest | 20231017_097_derep -> guo-yaotian-civil-servant-virtual-resource-playbook.md, guo-yaotian-civil-servant-feishu-archive.md
+## [2026-11-23] ingest | 20231017_098_derep -> high-ticket-education-conversion-assets.md, freelance-transition-case-library.md
