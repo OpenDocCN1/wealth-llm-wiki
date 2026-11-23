@@ -2180,3 +2180,4 @@
 ## [2026-11-24] ingest | 20231031_037_derep -> personal-knowledge-management-30-tips.md, knowledge-organization-frameworks.md
 ## [2026-11-24] ingest | 20231031_038_derep -> ai-avatar-customization-monetization-playbook.md, stable-diffusion-lora-finetuning-playbook.md, ai-children-portrait-customization-feishu-archive.md
 ## [2026-11-24] ingest | 20231031_039_derep -> video-account-yuque-20-articles-archive.md
+## [2026-11-24] ingest | 20231031_040_derep -> wechat-content-compliance-and-niche-selection.md
