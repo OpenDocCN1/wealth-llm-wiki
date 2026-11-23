@@ -2151,3 +2151,4 @@
 ## [2026-11-24] ingest | 20231031_008_derep -> community-emoji-pack-creation-playbook.md
 ## [2026-11-24] ingest | 20231031_009_derep -> readflow-ai-progressive-reading-tool.md, chatgpt-prompt-calibration-layers.md
 ## [2026-11-24] ingest | 20231031_010_derep -> ai-viral-writing-prompt-workflow-playbook.md
+## [2026-11-24] ingest | 20231031_011_derep -> money-cognition-yuque-pending-source-archive.md
