@@ -2069,3 +2069,4 @@
 ## [2026-11-23] ingest | 20231017_067_derep -> douyin-local-real-estate-brokerage-case.md
 ## [2026-11-23] ingest | 20231017_068_derep -> douyin-live-clip-authorization-ecommerce-playbook.md, douyin-celebrity-clip-solo-playbook-feishu-archive.md
 ## [2026-11-23] ingest | 20231017_069_derep -> douyin-ecommerce-traffic-playbook.md, douyin-shop-no-inventory-feishu-archive.md
+## [2026-11-23] ingest | 20231017_070_derep -> xianyu-yuque-pending-source-archive.md
