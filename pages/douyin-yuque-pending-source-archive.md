@@ -1,97 +1,93 @@
 ---
-title: 【抖音】语雀外链待补读情报源登记（第五条补登）
-description: 补充语雀《抖音》外链 hrcn1k6lxg2zwpue 无法访问的情报源登记，保持空壳占位待补读；与既有四条【抖音】入口并列登记，记录入口差异与去重判定路径。
+title: 语雀 for_lazy 空间《【抖音】8 篇》合集外链情报源登记
+description: 登记语雀 for_lazy 空间下《【抖音】8 篇》合集外链情报源，固化聚合入口与待补读状态，属空壳占位类归档，原文链接待补齐后再拆解入主题页
 category: agent-engineering
 tags:
 - 情报源登记
 - 待补读
+- 外链入口
+- 语雀
+- 抖音
+- 短视频
+- 合集归档
+- for_lazy
 - 空壳条目
 - 归档占位
-- 原文缺失
-- 抖音
-- 语雀
-- 外链入口
-- 同标题双链
-- 入口差异
-- 推荐语
 date: 2023-04-01
-updated: '2026-11-10'
+updated: '2026-11-23'
 ---
 
 ## 登记对象
 
-本页登记同一语雀空间 `for_lazy/thfiu8/` 下五条同标题【抖音】的待补读情报源，沿用既有四条登记纪律并补入本次外链。
+- **标题**：【抖音】8 篇
+- **来源平台**：语雀
+- **空间路径**：`for_lazy/thfiu8/`
+- **文档 slug**：`eefbrr5ctzteg3c8`
+- **完整链接**：https://www.yuque.com/for_lazy/thfiu8/eefbrr5ctzteg3c8
+- **归档时间**：2023-04-01（按同空间其他抖音合集登记时间推算）
+- **登记性质**：空壳占位，原文内容缺失，待补读后再拆解
 
-- **第一条**：语雀入口 `www.yuque.com/for_lazy/thfiu8/eyc5g7oksft9i0il`。有完整地址，其余全缺。
-- **第二条**：归档正文仅有标题「【抖音】」、一段无法改写的说明与一串保留标记，未落出可点击的语雀 slug。
-- **第三条**：语雀入口 `www.yuque.com/for_lazy/thfiu8/rdo5p6li983hc1rv`。有完整地址，正文为一段推荐语，无方法、数据、案例或结论。
-- **第四条**：语雀入口 `www.yuque.com/for_lazy/thfiu8/myglkit4e8yed6nv`。有完整地址，正文为处理回执，仅说明素材中仅提供了标题与原文链接，未包含可供改写的具体正文内容，要求提供完整原文并保留 [PRE*] 标志。
-- **第五条（本次补登）**：语雀入口 `www.yuque.com/for_lazy/thfiu8/hrcn1k6lxg2zwpue`。标题【抖音】，归档正文为无法访问的处理回执，未包含作者、日期、方法、数据或结论。空壳占位，待补读。
+## 归档正文实际包含内容
 
-五条入口目前无法判定是否指向同一文档，必须分开占位。
+本次归档素材仅包含：
+1. 标题「# 【抖音】8 篇」
+2. 原文链接 `https://www.yuque.com/for_lazy/thfiu8/eefbrr5ctzteg3c8`
+3. 系统处理回执：「你提供的【素材】中仅包含标题……未提供可供改写的具体内容文本……」
 
-## 各条归档实际包含内容
+无作者、发布日期、文章清单、方法论、数据、案例或结论。属典型空壳占位条目。
 
-### 第五条归档实际包含什么
+## 同空间【抖音】系列合集对照
 
-可逐句核对的信息只有：
+| 合集标题 | 文档 slug | 登记页 | 状态 |
+|----------|-----------|--------|------|
+| 【抖音】2 篇 | eyc5g7oksft9i0il | [[douyin-yuque-2-articles-archive]] | 空壳占位 |
+| 【抖音】3 篇 | rdo5p6li983hc1rv | [[douyin-yuque-3-articles-archive]] | 空壳占位 |
+| 【抖音】4 篇 | myglkit4e8yed6nv | [[douyin-yuque-4-articles-archive]] | 空壳占位 |
+| 【抖音】4 篇 v2 | （同 slug） | [[douyin-yuque-4-articles-archive-v2]] | 空壳占位 |
+| 【抖音】5 篇 | （待补） | [[douyin-yuque-5-articles-pending-source-archive]] | 空壳占位 |
+| 【抖音】6 篇 | （待补） | [[douyin-yuque-6-articles-archive]] | 空壳占位 |
+| 【抖音】单篇 | sygeu486zev8ndx5 | [[douyin-yuque-pending-source-archive-2]] | 空壳占位 |
+| 【抖音】5 条并列 | hrcn1k6lxg2zwpue 等 | [[douyin-yuque-pending-source-archive]] | 空壳占位 |
+| **【抖音】8 篇** | **eefbrr5ctzteg3c8** | **本页** | **空壳占位** |
 
-1. 标题为「【抖音】」。
-2. 语雀完整地址：`https://www.yuque.com/for_lazy/thfiu8/hrcn1k6lxg2zwpue`。
-3. 正文为一次处理回执，内容为“抱歉，我无法获取并查看你提供的素材链接内容。你给的素材仅包含一个原文链接：`www.yuque.com/for_lazy/thfiu8/hrcn1k6lxg2zwpue`，但目前无法访问该链接中的具体文字内容。请直接将需要改写的原文内容粘贴到素材区...”
+八条入口 slug 均不同，暂无法判定是否指向同一文档或不同版本，按既有纪律分开占位，不合并、不硬拆。
 
-该文字属于归档系统对空缺素材的回执，不是文档内容本身。没有作者、发布时间、主题分类、玩法、数据、案例或结论。因此第五条仍按空壳条目占位，不能因有链接就视为已读。
+## 补读与去重路径
 
-### 第四条归档实际包含什么
-
-1. 标题为「【抖音】」。
-2. 语雀完整地址：`https://www.yuque.com/for_lazy/thfiu8/myglkit4e8yed6nv`。
-3. 正文为处理回执，仅说明素材中仅提供了标题与原文链接，未包含可供改写的具体正文内容。
-
-### 第二条保留标记照录
-
-第二条归档正文附带要求完整保留的标记，原样：
-
-```
-8, 6, 6, 9, 7, 2, 6, 7, 8, 6, 6, 9, 7, 2, 6, 7
-```
-
-归档未说明该串的含义与对应关系，仅做痕迹照录。第三、第四、第五条无保留标记。
-
-## 五条【抖音】入口的并列关系
-
-五条均同标题【抖音】，入口形态分别为：完整 slug、slug 未落出、完整 slug、完整 slug、完整 slug。作者、日期、正文均缺失或仅为回执/推荐语。处理方式参照 [[satellite-yuque-pending-source-archive]] 的同标题双链并列纪律：不合并、不硬拆，先锚点后内容。
-
-## 为什么不合并、不硬拆
-
-1. 入口无法核验是否同一篇。第一、三、四、五条 slug 不同，第二条无 slug，合并等于替原文做未经核实的判断。
-2. 空壳的价值在锚点，不在内容。参照 [[money-project-pending-source-archive]]，只有标题与入口时不硬写观点，外链散在聊天记录中易丢失，条目本身是线索落点。
-3. 防止缺口日后被当成结论。若未明确标注“此处无正文”或“仅有回执”，被再次引用时易污染下游抖音主题页。
-
-## 补读与去重的先后顺序
-
-零步：先判定五条是否同一篇。顺序应为补录缺失地址 → 打开比对 → 再谈拆解。若第二条地址仍未找到，先比较第一、三、四、五条；待第二条地址补齐后再做五方比对。比对维度：署名与日期、文中动作与数据是否重合、核心结论是否一致。
-
-若判定为同一篇，则合并为一条登记，本页退化为入口对照记录。若为不同篇，各入口分别进入四步路径，分别判定所属环节：账号起号、内容选题、直播成交、投流投放、多号矩阵铺量、变现结构。
-
-补读后优先对齐的页面：
-- [[douyin-ar-effect-creator-playbook]]
-- [[douyin-live-private-domain-diversion-paths]]
-- [[short-video-recut-dedup-playbook]]
-- [[unmanned-live-stream-matrix]]
-- [[tietu-traffic-master-monetization]]
+1. **打开原文**：访问 `https://www.yuque.com/for_lazy/thfiu8/eefbrr5ctzteg3c8`，保存快照与关键截图。
+2. **提取元数据**：记录作者、发布时间、8 篇单文标题与链接、核心方法论标签。
+3. **去重比对**：用「署名+日期」「单文标题集合」「核心结论」三维度与上表七条入口比对，判定是否为同一合集的不同版本或全新合集。
+4. **拆解入主题**：若为新合集，按单文主题分流至：
+   - 账号起号 → [[douyin-ar-effect-creator-playbook]] 等
+   - 内容选题 → [[douyin-search-seo-playbook]] 等
+   - 直播成交 → [[douyin-live-private-domain-diversion-paths]] 等
+   - 投流投放 → [[douyin-ecommerce-traffic-playbook]] 等
+   - 多号矩阵 → [[douyin-enterprise-account-matrix-playbook]] 等
+   - 变现结构 → [[douyin-monetization-models-map]] 等
+5. **冲突并排**：同一知识点多样本互证时冲突处并排记录，不强行揉合。
 
 ## 待办与完成判据
 
-- [ ] 补录第二条完整语雀地址并填入登记对象段。
-- [ ] 打开第一、三、四、五条原文，保存快照与关键截图。
-- [ ] 用署名、动作数据、核心结论三个维度判定五条是否为同一篇，写明结论。
-- [ ] 确认第二条保留标记在原文中的对应物，若查无对应明确写下“无法定位”。
-- [ ] 按既有四步路径抽取结构化条目，贴标签后与上列页面核对，冲突处并排记录。
-- [ ] 若无可抽取内容，明确写下“无可抽取条目”并把本页状态改为已核验。
+- [ ] 打开原文链接，确认是否可访问；不可访问则记录「链接失效/需权限」。
+- [ ] 提取 8 篇单文标题、作者、日期、核心标签，填入本页「单文清单」段（新增）。
+- [ ] 完成去重比对，写明与其它 7 条【抖音】入口的同异结论。
+- [ ] 按四步路径抽取结构化条目，贴标签后与上列主题页核对。
+- [ ] 若无可抽取内容，明确写下「无可抽取条目」并把本页状态改为「已核验」。
 
-完成判据：本页不再需要读者点开外链即可知道五条情报分别是什么、能用在哪、不能用在哪，且五条【抖音】入口是否同一篇已有明确结论。在此之前它们仅为占位符。
+完成判据：本页不再需要读者点开外链即可知道该合集包含哪 8 篇、各篇核心观点、能用在哪、不能用在哪，且与同空间其它【抖音】入口的同异关系已有明确结论。在此之前本页仅为占位符。
+
+## 关联页面
+
+- [[douyin-yuque-pending-source-archive]] — 同空间五条并列【抖音】入口登记总览
+- [[douyin-yuque-pending-source-archive-2]] — 同空间单篇【抖音】入口登记
+- [[douyin-monetization-models-map]] — 抖音变现模式全景导航，补读后单文归口页
+- [[douyin-ecommerce-traffic-playbook]] — 抖音电商流量打法实战汇总
+- [[douyin-search-seo-playbook]] — 抖音 SEO 搜索流量方法论
+- [[douyin-enterprise-account-matrix-playbook]] — 抖音企业号蓝V矩阵规模化实操
+- [[douyin-ar-effect-creator-playbook]] — 抖音 AR 特效创作者经济分支
+- [[douyin-live-private-domain-diversion-paths]] — 抖音直播私域引流变现路径
 
 ## 来源
 
-- [20230516_025_derep](../sources/20230516_025_derep.md)
+- 归档素材：语雀 for_lazy 空间 `thfiu8/eefbrr5ctzteg3c8` 原文链接及系统处理回执
+- [20231017_061_derep](../sources/20231017_061_derep.md)

@@ -2060,3 +2060,4 @@
 ## [2026-11-23] ingest | 20231017_058_derep -> knowledge-payment-partnership-commission-guide.md, private-domain-high-ticket-conversion-sop.md, wechat-official-account-voyage-playbook.md
 ## [2026-11-23] ingest | 20231017_059_derep -> lin-haiyan-photographer-private-domain-shimo-archive.md, private-domain-flash-group-live-conversion-playbook.md
 ## [2026-11-23] ingest | 20231017_060_derep -> knowledge-payment-low-ticket-community-beginner-playbook.md, knowledge-planet-low-ticket-launch-playbook.md
+## [2026-11-23] ingest | 20231017_061_derep -> douyin-yuque-pending-source-archive.md
