@@ -2118,3 +2118,4 @@
 ## [2026-11-23] ingest | 20231017_116_derep -> free-book-giveaway-mom-traffic-monetization-playbook.md
 ## [2026-11-23] ingest | 20231017_117_derep -> pinduoduo-no-inventory-playbook.md, pinduoduo-no-inventory-store-group-feishu-archive.md
 ## [2026-11-23] ingest | 20231017_118_derep -> ownership-operating-rights-dual-drive-playbook.md, organization-standardization-and-talent-discipline.md, food-service-operational-levers-playbook.md
+## [2026-11-23] ingest | 20231017_119_derep -> brc20-inscription-practical-playbook.md
