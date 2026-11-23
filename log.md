@@ -2153,3 +2153,4 @@
 ## [2026-11-24] ingest | 20231031_010_derep -> ai-viral-writing-prompt-workflow-playbook.md
 ## [2026-11-24] ingest | 20231031_011_derep -> money-cognition-yuque-pending-source-archive.md
 ## [2026-11-24] ingest | 20231031_012_derep -> execution-over-ideas.md
+## [2026-11-24] ingest | 20231031_013_derep -> longge-club-community-values-culture.md
