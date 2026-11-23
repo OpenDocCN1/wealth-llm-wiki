@@ -12,14 +12,15 @@ tags:
 - 合集归档
 - agent-engineering
 date: 2025-01-15
-updated: '2026-11-22'
+updated: '2026-11-24'
 ---
 
 ## 情报源基本信息
 
 - **收藏空间**：语雀 `for_lazy`
 - **合集标题**：【赚钱心态】4 篇
-- **聚合入口**：[www.yuque.com/for_lazy/thfiu8/qngy7tg547vrxtnt](https://www.yuque.com/for_lazy/thfiu8/qngy7tg547vrxtnt)
+- **聚合入口**：[www.yuque.com/for_lazy/thfiu8/sgurvg91grxe0ky9](https://www.yuque.com/for_lazy/thfiu8/sgurvg91grxe0ky9)
+- **备用入口**：[www.yuque.com/for_lazy/thfiu8/qngy7tg547vrxtnt](https://www.yuque.com/for_lazy/thfiu8/qngy7tg547vrxtnt) (历史版本记录)
 - **登记状态**：待补读（原文链接可达，但正文内容未导入知识库，单篇标题与核心论点待逐篇拆解）
 - **归档分类**：agent-engineering / 认知升级 / 赚钱认知体系
 
@@ -67,8 +68,9 @@ updated: '2026-11-22'
 ## 来源溯源标记
 
 - [PRE*] 来源：语雀 `for_lazy` 空间合集《【赚钱心态】4 篇》
-- [PRE*] 入口链接：`www.yuque.com/for_lazy/thfiu8/qngy7tg547vrxtnt`
+- [PRE*] 入口链接：`www.yuque.com/for_lazy/thfiu8/sgurvg91grxe0ky9`
+- [PRE*] 备用链接：`www.yuque.com/for_lazy/thfiu8/qngy7tg547vrxtnt`
 - [PRE*] 登记日期：2025-01-15
 - [PRE*] 登记人：数字知识库策展人（自动化归档）
 - [PRE*] 状态：原文未读，空壳占位，待补读拆解
-- [20230926_10_derep](../sources/20230926_10_derep.md)
+- [20231031_023_derep](../sources/20231031_023_derep.md)
