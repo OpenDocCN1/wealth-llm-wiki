@@ -2141,3 +2141,4 @@
 ## [2026-11-23] ingest | 20231017_139_derep -> solver-vs-definer-mindset.md, ai-questioning-six-level-framework.md
 ## [2026-11-23] ingest | 20231017_140_derep -> competitor-based-seo-cold-start-playbook.md, seo-foundational-mindset-methodology.md
 ## [2026-11-23] ingest | 20231031_000_derep -> longge-weekly-report-archive.md, monthly-opportunity-analysis-report-202310.md
+## [2026-11-23] ingest | 20231031_001_derep -> boss-must-read-3articles-yuque-pending-source-archive.md
