@@ -2071,3 +2071,4 @@
 ## [2026-11-23] ingest | 20231017_069_derep -> douyin-ecommerce-traffic-playbook.md, douyin-shop-no-inventory-feishu-archive.md
 ## [2026-11-23] ingest | 20231017_070_derep -> xianyu-yuque-pending-source-archive.md
 ## [2026-11-23] ingest | 20231017_071_derep -> xianyu-projector-screen-case-study.md, xianyu-xiaoyu-feishu-archive.md
+## [2026-11-23] ingest | 20231017_072_derep -> xianyu-yuanchang-no-inventory-tencent-doc-archive.md
