@@ -2098,3 +2098,4 @@
 ## [2026-11-23] ingest | 20231017_096_derep -> (无沉淀)
 ## [2026-11-23] ingest | 20231017_097_derep -> guo-yaotian-civil-servant-virtual-resource-playbook.md, guo-yaotian-civil-servant-feishu-archive.md
 ## [2026-11-23] ingest | 20231017_098_derep -> high-ticket-education-conversion-assets.md, freelance-transition-case-library.md
+## [2026-11-23] ingest | 20231017_099_derep -> fanfan-money-circle-newbie-30x-roi-case.md, ai-resume-optimization-side-hustle-playbook.md, ai-writing-side-hustle-practice-case.md
