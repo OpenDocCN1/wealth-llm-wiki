@@ -2176,3 +2176,4 @@
 ## [2026-11-24] ingest | 20231031_033_derep -> chatgpt-plus-registration-archive.md, chatgpt-plus-usdt-virtual-card-subscription.md
 ## [2026-11-24] ingest | 20231031_034_derep -> chatgpt-drum-pass-flower-writing-feishu-archive.md
 ## [2026-11-24] ingest | 20231031_035_derep -> chinese-llm-competitive-landscape.md, baidu-wenxin-practical-review.md, baidu-wenxin-ecosystem-feishu-archive.md
+## [2026-11-24] ingest | 20231031_036_derep -> liberal-arts-ai-team-role.md, ai-era-job-to-task-shift.md
