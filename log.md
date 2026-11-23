@@ -2134,3 +2134,4 @@
 ## [2026-11-23] ingest | 20231017_132_derep -> ethereum-dominance-swallowing-blockchain-world.md
 ## [2026-11-23] ingest | 20231017_133_derep -> guoyun-ji-woyun-strategic-opportunity.md
 ## [2026-11-23] ingest | 20231017_134_derep -> reading-insight-aha-moment.md
+## [2026-11-23] ingest | 20231017_135_derep -> longge-collection-zeng-ming-business-intelligence-38-judgments.md
