@@ -2078,3 +2078,4 @@
 ## [2026-11-23] ingest | 20231017_076_derep -> (无沉淀)
 ## [2026-11-23] ingest | 20231017_077_derep -> xiaohongshu-muge-6month-700k-feishu-archive.md
 ## [2026-11-23] ingest | 20231017_078_derep -> xiaohongshu-study-abroad-small-team-case.md, xiaohongshu-operation-playbook.md, campus-private-domain-channel-hierarchy.md
+## [2026-11-23] ingest | 20231017_079_derep -> xiaohongshu-parttime-jewelry-dropshipping-playbook.md
