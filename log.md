@@ -2113,3 +2113,4 @@
 ## [2026-11-23] ingest | 20231017_111_derep -> local-tutoring-intermediary-playbook.md, intermediary-first-period-fee-model.md
 ## [2026-11-23] ingest | 20231017_112_derep -> official-document-side-hustle-playbook.md, in-system-side-business-boundary-playbook.md
 ## [2026-11-23] ingest | 20231017_113_derep -> private-domain-cps-seven-models-playbook.md, cps-knowledge-product-distribution-playbook.md
+## [2026-11-23] ingest | 20231017_114_derep -> hanghai-volunteer-entry-playbook.md
