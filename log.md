@@ -2154,3 +2154,4 @@
 ## [2026-11-24] ingest | 20231031_011_derep -> money-cognition-yuque-pending-source-archive.md
 ## [2026-11-24] ingest | 20231031_012_derep -> execution-over-ideas.md
 ## [2026-11-24] ingest | 20231031_013_derep -> longge-club-community-values-culture.md
+## [2026-11-24] ingest | 20231031_014_derep -> longge-club-community-values-culture.md, longge-paid-community-zero-to-one-playbook.md, longge-interview-yuque-pending-source-archive.md
