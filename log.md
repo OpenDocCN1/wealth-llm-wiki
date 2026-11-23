@@ -2129,3 +2129,4 @@
 ## [2026-11-23] ingest | 20231017_127_derep -> jobs-1985-playboy-interview-archive.md
 ## [2026-11-23] ingest | 20231017_128_derep -> longge-macro-talk-05-hindsight-bias-cycle-turning.md
 ## [2026-11-23] ingest | 20231017_129_derep -> ai-era-job-to-task-shift.md, llm-native-workforce-disruption.md, ai-commercialization-essential-thinking.md
+## [2026-11-23] ingest | 20231017_130_derep -> yuque-longge-overseas-investment-whitepaper-archive.md, longge-collection-10year-asset-allocation-manual.md, rmb-depreciation-overseas-asset-hedge.md
