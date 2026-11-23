@@ -2107,3 +2107,4 @@
 ## [2026-11-23] ingest | 20231017_105_derep -> light-asset-entrepreneurship-principles.md, information-gap-and-circle-reaction-gap.md
 ## [2026-11-23] ingest | 20231017_106_derep -> vertical-mindmap-writing-voyage-prep.md, live-stream-to-vertical-mindmap-workflow.md
 ## [2026-11-23] ingest | 20231017_107_derep -> private-domain-high-ticket-conversion-sop.md, paid-consulting-monetization-framework.md
+## [2026-11-23] ingest | 20231017_108_derep -> light-asset-entrepreneurship-principles.md, mom-vlog-local-alliance-playbook.md, business-model-design-10m-scale.md
