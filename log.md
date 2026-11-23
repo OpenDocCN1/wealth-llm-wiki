@@ -2108,3 +2108,4 @@
 ## [2026-11-23] ingest | 20231017_106_derep -> vertical-mindmap-writing-voyage-prep.md, live-stream-to-vertical-mindmap-workflow.md
 ## [2026-11-23] ingest | 20231017_107_derep -> private-domain-high-ticket-conversion-sop.md, paid-consulting-monetization-framework.md
 ## [2026-11-23] ingest | 20231017_108_derep -> light-asset-entrepreneurship-principles.md, mom-vlog-local-alliance-playbook.md, business-model-design-10m-scale.md
+## [2026-11-23] ingest | 20231017_109_derep -> no-card-payment-project-100-day-case-study.md, video-account-short-video-ad-300k-case.md
