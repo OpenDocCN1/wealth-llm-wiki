@@ -2127,3 +2127,4 @@
 ## [2026-11-23] ingest | 20231017_125_derep -> exponential-growth-startup-north-star.md
 ## [2026-11-23] ingest | 20231017_126_derep -> money-cognition-distilled-list.md, ruin-risk-management-playbook.md
 ## [2026-11-23] ingest | 20231017_127_derep -> jobs-1985-playboy-interview-archive.md
+## [2026-11-23] ingest | 20231017_128_derep -> longge-macro-talk-05-hindsight-bias-cycle-turning.md
