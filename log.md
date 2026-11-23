@@ -2110,3 +2110,4 @@
 ## [2026-11-23] ingest | 20231017_108_derep -> light-asset-entrepreneurship-principles.md, mom-vlog-local-alliance-playbook.md, business-model-design-10m-scale.md
 ## [2026-11-23] ingest | 20231017_109_derep -> no-card-payment-project-100-day-case-study.md, video-account-short-video-ad-300k-case.md
 ## [2026-11-23] ingest | 20231017_110_derep -> kuaishou-ip-clip-ecommerce-playbook.md
+## [2026-11-23] ingest | 20231017_111_derep -> local-tutoring-intermediary-playbook.md, intermediary-first-period-fee-model.md
