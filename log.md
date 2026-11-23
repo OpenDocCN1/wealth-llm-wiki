@@ -2171,3 +2171,4 @@
 ## [2026-11-24] ingest | 20231031_028_derep -> ai-12articles-yuque-pending-source-archive.md
 ## [2026-11-24] ingest | 20231031_029_derep -> rpa-heygen-batch-digital-human-playbook.md, heygen-movio-7month-1m-arr-playbook.md, ai-digital-human-cost-collapse-and-content-ceiling.md
 ## [2026-11-24] ingest | 20231031_030_derep -> ai-digital-human-cost-collapse-and-content-ceiling.md, ai-digital-human-cognitive-douyin-feishu-archive.md
+## [2026-11-24] ingest | 20231031_031_derep -> xianfu-ai-video-remix-tool-case.md, short-video-recut-dedup-playbook.md, batch-video-production-tool-capabilities.md
