@@ -2142,3 +2142,4 @@
 ## [2026-11-23] ingest | 20231017_140_derep -> competitor-based-seo-cold-start-playbook.md, seo-foundational-mindset-methodology.md
 ## [2026-11-23] ingest | 20231031_000_derep -> longge-weekly-report-archive.md, monthly-opportunity-analysis-report-202310.md
 ## [2026-11-23] ingest | 20231031_001_derep -> boss-must-read-3articles-yuque-pending-source-archive.md
+## [2026-11-24] ingest | 20231031_002_derep -> startup-entity-selection-equity-structure-playbook.md, joint-venture-partnership-boundary.md, organization-standardization-and-talent-discipline.md
