@@ -2082,3 +2082,4 @@
 ## [2026-11-23] ingest | 20231017_080_derep -> canva-bulk-create-content-matrix-playbook.md
 ## [2026-11-23] ingest | 20231017_081_derep -> xiaohongshu-womens-clothing-high-frequency-testing-playbook.md, xiaohongshu-high-ticket-designer-clothing-matrix.md, xiaohongshu-newbie-pitfalls-analysis.md
 ## [2026-11-23] ingest | 20231017_082_derep -> xiaohongshu-operation-playbook.md, xiaohongshu-paid-acquisition-sop.md, xiaohongshu-haozi-qinglan-1m-case-feishu-archive.md
+## [2026-11-23] ingest | 20231017_083_derep -> xiaohongshu-account-throttling-detection.md, xiaofei-xiaohongshu-throttling-rules-feishu-archive.md
