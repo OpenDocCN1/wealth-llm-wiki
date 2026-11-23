@@ -2066,3 +2066,4 @@
 ## [2026-11-23] ingest | 20231017_064_derep -> douyin-koubo-3-playbook.md, hunter-liyinshe-eight-year-pit-record.md, douyin-ecommerce-traffic-playbook.md
 ## [2026-11-23] ingest | 20231017_065_derep -> douyin-silver-haired-booklist-playbook.md
 ## [2026-11-23] ingest | 20231017_066_derep -> influencer-bd-live-commerce-playbook.md, douyin-ecommerce-traffic-playbook.md, ad-placement-pitfalls-practical-guide.md
+## [2026-11-23] ingest | 20231017_067_derep -> douyin-local-real-estate-brokerage-case.md
