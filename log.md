@@ -2158,3 +2158,4 @@
 ## [2026-11-24] ingest | 20231031_015_derep -> long-term-presistence-credibility.md, execution-over-ideas.md
 ## [2026-11-24] ingest | 20231031_016_derep -> writing-thinking-three-tiers-playbook.md, writing-five-core-basic-skills.md, daily-writing-compounding-system.md
 ## [2026-11-24] ingest | 20231031_017_derep -> university-lecture-student-engagement-gap.md, practice-first-education-model.md, ordinary-family-college-major-selection.md
+## [2026-11-24] ingest | 20231031_018_derep -> professional-service-firm-evolution-framework.md
