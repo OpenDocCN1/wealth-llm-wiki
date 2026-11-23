@@ -2115,3 +2115,4 @@
 ## [2026-11-23] ingest | 20231017_113_derep -> private-domain-cps-seven-models-playbook.md, cps-knowledge-product-distribution-playbook.md
 ## [2026-11-23] ingest | 20231017_114_derep -> hanghai-volunteer-entry-playbook.md
 ## [2026-11-23] ingest | 20231017_115_derep -> game-companion-play-studio-playbook.md
+## [2026-11-23] ingest | 20231017_116_derep -> free-book-giveaway-mom-traffic-monetization-playbook.md
