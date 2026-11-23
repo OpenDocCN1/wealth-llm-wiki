@@ -2055,3 +2055,4 @@
 ## [2026-11-23] ingest | 20231017_053_derep -> ai-avatar-customization-monetization-playbook.md, video-account-holiday-avatar-feishu-archive.md
 ## [2026-11-23] ingest | 20231017_054_derep -> workplace-personal-ip-monetization-playbook.md, gallup-strengths-sales-community-playbook.md, sales-trainer-corporate-pivot-playbook.md
 ## [2026-11-23] ingest | 20231017_055_derep -> project-witness-group-cold-start.md
+## [2026-11-23] ingest | 20231017_056_derep -> li-sinian-moments-warm-ip-feishu-archive.md, xin-jin-copywriting-moments-ip-playbook.md, logical-thread-moments-posting.md
