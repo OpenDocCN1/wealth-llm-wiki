@@ -2146,3 +2146,4 @@
 ## [2026-11-24] ingest | 20231031_003_derep -> company-registration-free-diy-guide.md
 ## [2026-11-24] ingest | 20231031_004_derep -> joint-venture-partnership-boundary.md
 ## [2026-11-24] ingest | 20231031_005_derep -> money-skills-yuque-pending-source-archive.md
+## [2026-11-24] ingest | 20231031_006_derep -> microsoft-linkedin-generative-ai-certificate-guide.md
