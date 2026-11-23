@@ -2105,3 +2105,4 @@
 ## [2026-11-23] ingest | 20231017_103_derep -> personal-knowledge-management-30-tips.md
 ## [2026-11-23] ingest | 20231017_104_derep -> dewu-single-account-monetization-feishu-archive.md, dewu-xiaohongshu-sync-monetization-playbook.md
 ## [2026-11-23] ingest | 20231017_105_derep -> light-asset-entrepreneurship-principles.md, information-gap-and-circle-reaction-gap.md
+## [2026-11-23] ingest | 20231017_106_derep -> vertical-mindmap-writing-voyage-prep.md, live-stream-to-vertical-mindmap-workflow.md
