@@ -2072,3 +2072,4 @@
 ## [2026-11-23] ingest | 20231017_070_derep -> xianyu-yuque-pending-source-archive.md
 ## [2026-11-23] ingest | 20231017_071_derep -> xianyu-projector-screen-case-study.md, xianyu-xiaoyu-feishu-archive.md
 ## [2026-11-23] ingest | 20231017_072_derep -> xianyu-yuanchang-no-inventory-tencent-doc-archive.md
+## [2026-11-23] ingest | 20231017_073_derep -> xianyu-3c-digital-vertical-playbook.md, xianyu-no-inventory-zero-to-one.md, xianyu-beginner-product-selection.md
