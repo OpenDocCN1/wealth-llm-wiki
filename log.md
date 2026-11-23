@@ -2090,3 +2090,4 @@
 ## [2026-11-23] ingest | 20231017_088_derep -> web3-monetization-practitioner-framework.md, web3-newbie-disk-sense-methodology.md, web3-20-monetization-methods-archive.md
 ## [2026-11-23] ingest | 20231017_089_derep -> seo-foundational-mindset-methodology.md, competitor-based-seo-cold-start-playbook.md
 ## [2026-11-23] ingest | 20231017_090_derep -> cross-border-blue-ocean-product-selection.md, amazon-refined-placement-small-team-playbook.md
+## [2026-11-23] ingest | 20231017_091_derep -> b2b-foreign-trade-beginner-entry-playbook.md
