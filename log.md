@@ -2126,3 +2126,4 @@
 ## [2026-11-23] ingest | 20231017_124_derep -> human-advantage-beyond-iq-ai-era.md, ai-era-judgment-force-core-competency.md
 ## [2026-11-23] ingest | 20231017_125_derep -> exponential-growth-startup-north-star.md
 ## [2026-11-23] ingest | 20231017_126_derep -> money-cognition-distilled-list.md, ruin-risk-management-playbook.md
+## [2026-11-23] ingest | 20231017_127_derep -> jobs-1985-playboy-interview-archive.md
