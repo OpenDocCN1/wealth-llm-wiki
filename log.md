@@ -2182,3 +2182,4 @@
 ## [2026-11-24] ingest | 20231031_039_derep -> video-account-yuque-20-articles-archive.md
 ## [2026-11-24] ingest | 20231031_040_derep -> wechat-content-compliance-and-niche-selection.md
 ## [2026-11-24] ingest | 20231031_041_derep -> video-account-short-video-hangcar-paid-traffic-playbook.md, video-account-paid-hangcar-zhikong-feishu-archive.md
+## [2026-11-24] ingest | 20231031_042_derep -> chatgpt-queen-number-viral-prompt-playbook.md, ai-queen-number-story-viral-matrix-playbook.md, nuan-nuan-ai-queen-number-viral-feishu-archive.md
