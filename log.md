@@ -2136,3 +2136,4 @@
 ## [2026-11-23] ingest | 20231017_134_derep -> reading-insight-aha-moment.md
 ## [2026-11-23] ingest | 20231017_135_derep -> longge-collection-zeng-ming-business-intelligence-38-judgments.md
 ## [2026-11-23] ingest | 20231017_136_derep -> (无沉淀)
+## [2026-11-23] ingest | 20231017_137_derep -> friend-tech-bonding-curve-tokenomics.md, web3-monetization-practitioner-framework.md
