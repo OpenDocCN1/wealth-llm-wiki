@@ -2061,3 +2061,4 @@
 ## [2026-11-23] ingest | 20231017_059_derep -> lin-haiyan-photographer-private-domain-shimo-archive.md, private-domain-flash-group-live-conversion-playbook.md
 ## [2026-11-23] ingest | 20231017_060_derep -> knowledge-payment-low-ticket-community-beginner-playbook.md, knowledge-planet-low-ticket-launch-playbook.md
 ## [2026-11-23] ingest | 20231017_061_derep -> douyin-yuque-pending-source-archive.md
+## [2026-11-23] ingest | 20231017_062_derep -> fenghuang-factory-worker-douyin-ecommerce-case-feishu-archive.md, factory-worker-to-douyin-ecommerce-transition-case.md, douyin-ecommerce-traffic-playbook.md
