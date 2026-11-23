@@ -2100,3 +2100,4 @@
 ## [2026-11-23] ingest | 20231017_098_derep -> high-ticket-education-conversion-assets.md, freelance-transition-case-library.md
 ## [2026-11-23] ingest | 20231017_099_derep -> fanfan-money-circle-newbie-30x-roi-case.md, ai-resume-optimization-side-hustle-playbook.md, ai-writing-side-hustle-practice-case.md
 ## [2026-11-23] ingest | 20231017_100_derep -> chain-store-holiday-private-domain-campaign-playbook.md, physical-store-offline-event-playbook.md, offline-store-online-refined-operations-playbook.md
+## [2026-11-23] ingest | 20231017_101_derep -> snatch-deal-business-playbook.md, luhuo-arbitrage-case-feishu-archive.md
