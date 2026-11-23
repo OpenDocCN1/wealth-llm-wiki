@@ -2157,3 +2157,4 @@
 ## [2026-11-24] ingest | 20231031_014_derep -> longge-club-community-values-culture.md, longge-paid-community-zero-to-one-playbook.md, longge-interview-yuque-pending-source-archive.md
 ## [2026-11-24] ingest | 20231031_015_derep -> long-term-presistence-credibility.md, execution-over-ideas.md
 ## [2026-11-24] ingest | 20231031_016_derep -> writing-thinking-three-tiers-playbook.md, writing-five-core-basic-skills.md, daily-writing-compounding-system.md
+## [2026-11-24] ingest | 20231031_017_derep -> university-lecture-student-engagement-gap.md, practice-first-education-model.md, ordinary-family-college-major-selection.md
