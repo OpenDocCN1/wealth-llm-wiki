@@ -2277,3 +2277,4 @@
 ## [2026-11-25] ingest | 20231031_134_derep -> tiktok-shop-southeast-asia-content-brand-playbook.md
 ## [2026-11-25] ingest | 20231031_135_derep -> israel-palestine-conflict-historical-overview.md
 ## [2026-11-25] ingest | 20231031_136_derep -> reddit-entrepreneur-income-intelligence.md
+## [2026-11-25] ingest | 20231031_137_derep -> dongfang-zhenxuan-paid-membership-case.md
