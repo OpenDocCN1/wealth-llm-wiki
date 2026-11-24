@@ -812,6 +812,7 @@
 - [[money-community-7day-playbook-filter-archive]] `情报源登记` `待补读` `外链入口` `飞书` `老猪` `虚十七` `赚钱社区` `信息筛选` `过滤机制` `选择困难` `机会适配` `复盘` `agent-engineering` — 登记老猪（虚十七）加入赚钱社区七天的复盘外链：从高信息密度带来的选择困难，到「机会多不等于适配多」、先搭过滤机制收窄范围再逐层淘汰的已确认口径，完整筛选路径落在飞书文档待补读。
 - [[money-making-five-levels-framework]] `赚钱模型` `层级` `资产` `资源` `规则` `概率` `老冒` — 老冒提出的赚钱五层级框架，系统梳理从出卖时间到概率博弈的核心逻辑、边界区分与进阶路径，并关联知识库中相关实战页面。
 - [[money-mindset-11articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `赚钱心态` `for_lazy` `agent-engineering` — 登记语雀 for_lazy 空间下《赚钱心态》11 篇合集外链情报源，固化聚合入口与待补读状态
+- [[money-mindset-2articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `赚钱心态` `for_lazy` `合集归档` — 登记语雀 for_lazy 空间下《赚钱心态》2 篇合集外链情报源，固化聚合入口与待补读状态
 - [[money-mindset-3articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `赚钱心态` `for_lazy` `agent-engineering` — 登记语雀 for_lazy 空间下《赚钱心态》3篇合集外链情报源，固化聚合入口与待补读状态，关联已沉淀的赚钱心态结构化知识页面。
 - [[money-mindset-4articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `赚钱心态` `for_lazy` `合集归档` `agent-engineering` — 登记语雀 for_lazy 空间下《赚钱心态》4 篇合集外链情报源，固化聚合入口与待补读状态，关联既有心态三支柱、四篇精读等结构化知识页面。
 - [[money-mindset-6articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `赚钱心态` `for_lazy` `合集归档` `agent-engineering` — 固化聚合入口与待补读状态，记录六大核心心态结论摘要
