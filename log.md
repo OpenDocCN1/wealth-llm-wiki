@@ -2300,3 +2300,4 @@
 ## [2026-11-25] ingest | 20231107_03_derep -> freelancer-20-traits-feishu-source-archive.md, freelance-transition-case-library.md
 ## [2026-11-25] ingest | 20231107_04_derep -> hao-bus-2019-annual-meeting-case-feishu-archive.md, ceo-annual-meeting-leadership-playbook.md
 ## [2026-11-25] ingest | 20231107_05_derep -> company-registration-free-diy-guide.md
+## [2026-11-25] ingest | 20231107_06_derep -> rpa-chatgpt-auto-report-keyword-feishu-archive.md, web-rpa-tool-selection-and-troubleshooting.md
