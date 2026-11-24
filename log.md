@@ -2216,3 +2216,4 @@
 ## [2026-11-24] ingest | 20231031_073_derep -> xiaohongshu-1v1-coaching-playbook.md, paid-consulting-monetization-framework.md, knowledge-payment-delivery-playbook.md
 ## [2026-11-24] ingest | 20231031_074_derep -> xiaohongshu-buyer-economy-playbook.md
 ## [2026-11-24] ingest | 20231031_075_derep -> xiaohongshu-traffic-underlying-logic.md
+## [2026-11-24] ingest | 20231031_076_derep -> xiaohongshu-operation-playbook.md, xiaohongshu-graphic-cover-design-playbook.md, xiaohongshu-private-message-diversion-playbook.md
