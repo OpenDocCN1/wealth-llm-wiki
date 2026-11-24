@@ -2236,3 +2236,4 @@
 ## [2026-11-24] ingest | 20231031_093_derep -> offline-physical-pending-source-archive.md
 ## [2026-11-24] ingest | 20231031_094_derep -> fried-chicken-stall-side-hustle-town-case.md, meituan-ranking-gold-medal-playbook.md
 ## [2026-11-24] ingest | 20231031_095_derep -> dental-clinic-paid-advertising-playbook.md, ad-placement-pitfalls-practical-guide.md, local-life-matrix-account-operation.md
+## [2026-11-24] ingest | 20231031_096_derep -> city-homestay-quick-start-feishu-archive.md
