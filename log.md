@@ -2194,3 +2194,4 @@
 ## [2026-11-24] ingest | 20231031_051_derep -> wechat-content-compliance-and-niche-selection.md, wechat-traffic-master-throttling-recovery.md, queen-number-seo-copy-paste-playbook.md
 ## [2026-11-24] ingest | 20231031_052_derep -> tai-feng-gpt-magic-master-feishu-archive.md, chatgpt-writing-instruction-method-playbook.md, wechat-content-compliance-and-niche-selection.md
 ## [2026-11-24] ingest | 20231031_053_derep -> queen-number-semi-auto-material-library-playbook.md, content-factory-rpa-ai-playbook.md, wechat-official-account-viral-system-hub.md
+## [2026-11-24] ingest | 20231031_054_derep -> video-account-creator-revenue-sharing-playbook.md
