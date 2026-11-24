@@ -2245,3 +2245,4 @@
 ## [2026-11-24] ingest | 20231031_102_derep -> other-yuque-pending-source-archive.md
 ## [2026-11-24] ingest | 20231031_103_derep -> xianyu-foreign-currency-card-proxy-playbook.md
 ## [2026-11-24] ingest | 20231031_104_derep -> xiaohongshu-zero-inventory-store-startup.md, debt-turnaround-dad-21months-case.md
+## [2026-11-24] ingest | 20231031_105_derep -> huoyubai-mom-baby-supply-chain-yuque-archive.md
