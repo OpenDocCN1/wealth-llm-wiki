@@ -2256,3 +2256,4 @@
 ## [2026-11-24] ingest | 20231031_113_derep -> corporate-employee-parttime-selfmedia-100k-case.md, private-domain-team-scaling-playbook.md, video-account-creator-revenue-sharing-playbook.md
 ## [2026-11-24] ingest | 20231031_114_derep -> bank-month-end-deposit-arbitrage.md, bank-custom-negotiated-deposits.md
 ## [2026-11-24] ingest | 20231031_115_derep -> shi-yu-mooncake-short-video-sales-feishu-archive.md
+## [2026-11-24] ingest | 20231031_116_derep -> snatch-deal-business-playbook.md, credit-card-scalping-combined-model.md
