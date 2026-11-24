@@ -2229,3 +2229,4 @@
 ## [2026-11-24] ingest | 20231031_086_derep -> tiktok-shop-local-vs-crossborder-strategy.md, tiktok-shop-us-product-selection-pipiads-playbook.md, home-security-camera-tiktok-shop-us-case-wyze.md
 ## [2026-11-24] ingest | 20231031_087_derep -> outbound-payment-infrastructure-playbook.md
 ## [2026-11-24] ingest | 20231031_088_derep -> outbound-payment-infrastructure-playbook.md
+## [2026-11-24] ingest | 20231031_089_derep -> web3going-dca-100week-experiment-playbook.md
