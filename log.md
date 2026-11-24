@@ -2211,3 +2211,4 @@
 ## [2026-11-24] ingest | 20231031_068_derep -> xiaohongshu-zero-inventory-store-startup.md, xiaohongshu-no-inventory-supply-chain-playbook.md, xiaohongshu-content-driven-health-case.md
 ## [2026-11-24] ingest | 20231031_069_derep -> private-domain-high-ticket-conversion-sop.md, group-sale-launch-playbook.md, overseas-travel-high-ticket-launch-case.md
 ## [2026-11-24] ingest | 20231031_070_derep -> shu-hao-xiaohongshu-single-product-368k-strategy.md, xiaohongshu-funnel-selection-method.md, shu-hao-xiaohongshu-matrix-operation.md
+## [2026-11-24] ingest | 20231031_071_derep -> xiaohongshu-matrix-chatgpt-dedup-automation-playbook.md
