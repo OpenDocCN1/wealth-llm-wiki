@@ -2302,3 +2302,4 @@
 ## [2026-11-25] ingest | 20231107_05_derep -> company-registration-free-diy-guide.md
 ## [2026-11-25] ingest | 20231107_06_derep -> rpa-chatgpt-auto-report-keyword-feishu-archive.md, web-rpa-tool-selection-and-troubleshooting.md
 ## [2026-11-25] ingest | 20231107_07_derep -> ai-ppt-tools-practical-guide.md
+## [2026-11-25] ingest | 20231107_08_derep -> content-sharing-self-doubt-overcoming.md, daily-writing-compounding-system.md, content-output-reading-thinking-loop.md
