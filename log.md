@@ -2215,3 +2215,4 @@
 ## [2026-11-24] ingest | 20231031_072_derep -> college-student-children-programming-xiaohongshu-private-domain-case.md, xiaohongshu-operation-playbook.md, private-domain-high-ticket-conversion-sop.md
 ## [2026-11-24] ingest | 20231031_073_derep -> xiaohongshu-1v1-coaching-playbook.md, paid-consulting-monetization-framework.md, knowledge-payment-delivery-playbook.md
 ## [2026-11-24] ingest | 20231031_074_derep -> xiaohongshu-buyer-economy-playbook.md
+## [2026-11-24] ingest | 20231031_075_derep -> xiaohongshu-traffic-underlying-logic.md
