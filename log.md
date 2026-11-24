@@ -2243,3 +2243,4 @@
 ## [2026-11-24] ingest | 20231031_100_derep -> digital-collectibles-fund-pool-scam-playbook.md, mev-scam-script-warning.md, business-dark-side-and-integrity-line.md
 ## [2026-11-24] ingest | 20231031_101_derep -> song-teacher-0to1-closed-loop-feishu-archive.md, song-teacher-private-domain-course-feishu-archive.md, private-domain-course-selling-song-teacher-case.md
 ## [2026-11-24] ingest | 20231031_102_derep -> other-yuque-pending-source-archive.md
+## [2026-11-24] ingest | 20231031_103_derep -> xianyu-foreign-currency-card-proxy-playbook.md
