@@ -2264,3 +2264,4 @@
 ## [2026-11-24] ingest | 20231031_121_derep -> wang-yongchao-first-money-feishu-archive.md, niche-selection-traffic-customer-value-filter.md
 ## [2026-11-24] ingest | 20231031_122_derep -> star-collection-yuque-pending-source-archive.md
 ## [2026-11-24] ingest | 20231031_123_derep -> business-strategy-boundary-and-second-curve.md
+## [2026-11-25] ingest | 20231031_124_derep -> drip-irrigation-universal-light-asset-scale-case.md, light-asset-entrepreneurship-principles.md, business-model-design-10m-scale.md
