@@ -859,7 +859,7 @@
 - [[other-yuque-eighth-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `for_lazy` `其他合集` `零散实战` — 登记语雀 for_lazy 空间下第八个『其他』主题合集外链情报源，固化聚合入口与待补读状态，归类为难以标准化分类的零散实战洞察库
 - [[other-yuque-fifth-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `for_lazy` `其他合集` `零散实战` — 登记语雀 for_lazy 空间下第五个『其他』主题合集外链，固化聚合入口与待补读状态，归类为难以标准化分类的零散实战洞察库。
 - [[other-yuque-fourth-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `for_lazy` `其他合集` `零散实战` — 登记语雀 for_lazy 空间下《【其他】9 篇》合集外链情报源，固化聚合入口与待补读状态
-- [[other-yuque-pending-source-archive]] `情报源登记` `待补读` `空壳条目` `语雀` `外链入口` `归档占位` `话题讨论` `for_lazy` `agent-engineering` — 登记 for_lazy 语雀收藏夹下《【话题讨论】》外链情报源，固化入口地址与待补读状态，维持空壳条目占位不虚构。
+- [[other-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `for_lazy` `其他合集` `零散实战` `合集归档` `agent-engineering` — 登记语雀 for_lazy 空间下「其他」分类 23 篇合集外链情报源，固化聚合入口与待补读状态，归属 agent-engineering 知识体系
 - [[other-yuque-second-pending-source-archive]] `情报源登记` `待补读` `空壳条目` `语雀` `外链入口` `归档占位` `其他` `同标题双链` `引导语` `杂货铺` `地址差异` `agent-engineering` — 补登第二条仅有标题【其他】与语雀外链 ioco4tluubmpq2i5、正文只有一段「把零散知识点收进杂货铺」引导语的待补读情报源；与既有【其他】入口 wypam3nl1st37p9m 并列成同标题双链，本次归档不含任何方法、数据或结论。
 - [[other-yuque-seventh-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `for_lazy` `其他合集` `零散实战` — 登记语雀 for_lazy 空间下「其他」主题第 7 个合集（7 篇）外链情报源，固化聚合入口与待补读状态，归类为难以标准化分类的零散实战洞察库。
 - [[other-yuque-sixth-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `for_lazy` `其他合集` `零散实战` — 登记语雀 for_lazy 空间下第六个「其他」主题合集外链（6篇，zp0yas43ha960ezi），固化聚合入口与待补读状态，归类为难以标准化分类的零散实战洞察库
