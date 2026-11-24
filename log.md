@@ -2290,3 +2290,4 @@
 ## [2026-11-25] ingest | 20231031_147_derep -> data-organization-monetization-playbook.md, knowledge-payment-low-ticket-community-beginner-playbook.md
 ## [2026-11-25] ingest | 20231031_148_derep -> aigc-13-non-consensus-commercialization-insights.md, midjourney-commercial-product-prompting.md, ai-commercial-applications-practical-assessment.md
 ## [2026-11-25] ingest | 20231031_149_derep -> xiaohongshu-no-inventory-supply-chain-playbook.md, xiaohongshu-advanced-compliant-store-group-playbook.md
+## [2026-11-25] ingest | 20231031_150_derep -> offline-traffic-service-provider-playbook.md, physical-store-acquisition-ten-rules.md, douyin-local-service-storefront-playbook.md
