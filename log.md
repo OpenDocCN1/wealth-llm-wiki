@@ -2280,3 +2280,4 @@
 ## [2026-11-25] ingest | 20231031_137_derep -> dongfang-zhenxuan-paid-membership-case.md
 ## [2026-11-25] ingest | 20231031_138_derep -> zhenfund-succession-chinese-vc-case.md
 ## [2026-11-25] ingest | 20231031_139_derep -> smb-succession-rollup-platform-playbook.md
+## [2026-11-25] ingest | 20231031_140_derep -> fengxiangbiao-crowding-and-co-creation.md, fengxiangbiao-newbie-mindmap-guide.md
