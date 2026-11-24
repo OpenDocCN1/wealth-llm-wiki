@@ -2185,3 +2185,4 @@
 ## [2026-11-24] ingest | 20231031_042_derep -> chatgpt-queen-number-viral-prompt-playbook.md, ai-queen-number-story-viral-matrix-playbook.md, nuan-nuan-ai-queen-number-viral-feishu-archive.md
 ## [2026-11-24] ingest | 20231031_043_derep -> chatgpt-wechat-emotional-viral-writing-six-steps.md, wechat-official-account-viral-system-hub.md, maoge-wechat-viral-system-feishu-archive.md
 ## [2026-11-24] ingest | 20231031_044_derep -> li-baiwan-video-account-zero-to-120k-playbook.md
+## [2026-11-24] ingest | 20231031_045_derep -> daily-writing-compounding-system.md, long-term-presistence-credibility.md, knowledge-payment-low-ticket-community-beginner-playbook.md
