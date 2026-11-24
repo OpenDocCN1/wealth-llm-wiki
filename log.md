@@ -2231,3 +2231,4 @@
 ## [2026-11-24] ingest | 20231031_088_derep -> outbound-payment-infrastructure-playbook.md
 ## [2026-11-24] ingest | 20231031_089_derep -> web3going-dca-100week-experiment-playbook.md
 ## [2026-11-24] ingest | 20231031_090_derep -> seo-foundational-mindset-methodology.md, competitor-based-seo-cold-start-playbook.md, semrush-keyword-research-traps.md
+## [2026-11-24] ingest | 20231031_091_derep -> cosmos-atom-liquid-staking-arbitrage-playbook.md

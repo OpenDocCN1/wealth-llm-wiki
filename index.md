@@ -1544,6 +1544,7 @@
 - [[blockchain-c-model-first-million-case]] `C模式` `区块链` `传销裂变` `内容创作` `首个百万` `实操复盘` `风控教训` `2017-2018` — 2017-2018年区块链C模式（类传销/裂变模式）实操复盘：作者凭借内容创作能力包装项目、招募合伙人、操盘运营，两个月跑通首个百万的完整链路复盘与风控教训。
 - [[brc20-inscription-practical-playbook]] `BRC20` `铭文` `Ordinals` `打新` `清水哥` `星星之火` `龙哥盟` `实战复盘` `情报获取` `新人入门` `风控` — 清水哥（星星之火社群主理人）2023年9月25日分享实录：从龙哥盟入圈，三个月深耕BRC20铭文生态，系统梳理情报获取、打新实操、踩坑复盘、经验沉淀及新人从零布局的完整方法论。eths最高700倍、OSH 115倍、tab 115倍实战成绩背后的认知框架与可复用打法。
 - [[brc20-vmpx-guateng-practical-review-archive]] `BRC20` `路遥` `实战复盘` `新人入门` `轻装上阵` `以小博大` `龙哥盟` `Web3小航海` `风险提示` `外链归档` — 归档路遥通过龙哥盟小航海入圈后三个月在 BRC20 生态锁定 300 万收益的实战复盘，拓宽从单一 VMPX 案例到 BRC20 新人轻装上阵、以小博大的通用打法库。
+- [[cosmos-atom-liquid-staking-arbitrage-playbook]] `Cosmos` `ATOM` `流动性质押` `Liquid Staking` `pSTAKE Finance` `stkAtom` `套利` `循环复利` `借币对冲` `风控` `实战手册` `DeFi` — 基于实测复盘的 Cosmos 生态 ATOM 流动性质押套利玩法：通过 pSTAKE Finance 将 ATOM 换为 stkAtom，利用 21-25 天解质押周期循环复利，实测年化 55%-65%。包含完整四步操作 SOP、借币对冲币价下跌风险的实操方案、Gas 成本测算、风控要点及评论区风险提示的结构化沉淀。
 - [[crypto-code-profit-opportunities-archive]] `MEV` `抢跑` `算法搬砖` `节点魔改` `加密交易` `技术掘金` `风险提示` — 归档子布《从技术的角度看币圈的一些赚钱机会》外链，梳理 MEV 抢跑、算法搬砖、魔改节点底层代码三条技术掘金主线，并整理评论区关于盗币脚本、算力内卷与工程门槛的风险提醒。
 - [[ethereum-dominance-swallowing-blockchain-world]] `以太坊` `L2扩容` `区块链架构` `行业演化` `龙哥盟` `EIP-4844` `模块化区块链` — 探讨以太坊可能演化为吞并全行业的主导力量，而非分层共存的主网+L2体系。基于龙哥收藏夹2023年10月文章整理，分析以太坊终局形态的两种竞争性叙事及其对L2生态、比特币生态、跨链互操作性的深远影响。
 - [[friend-tech-bonding-curve-tokenomics]] `Friend.tech` `SocialFi` `Bonding Curve` `社交代币` `Tokenomics` `博弈论` `积分激励` `需求曲线误读` — 拆解 Friend.tech 的键价格曲线数学模型、10% 手续费分成机制与积分激励设计，分析其作为社交代币实验的博弈结构、需求曲线误读风险及可持续性边界。
