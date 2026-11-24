@@ -2259,3 +2259,4 @@
 ## [2026-11-24] ingest | 20231031_116_derep -> snatch-deal-business-playbook.md, credit-card-scalping-combined-model.md
 ## [2026-11-24] ingest | 20231031_117_derep -> script-marketing-campaign-playbook.md, paid-community-entry-and-circle-strategy.md, zero-resource-newbie-action-startup.md
 ## [2026-11-24] ingest | 20231031_118_derep -> software-copyright-agency-side-hustle-playbook.md
+## [2026-11-24] ingest | 20231031_119_derep -> chain-store-decoration-delivery-productization-playbook.md, operations-efficiency-tool-substitution.md, knowledge-organization-frameworks.md
