@@ -2192,3 +2192,4 @@
 ## [2026-11-24] ingest | 20231031_049_derep -> video-account-shop-influencer-distribution-playbook.md
 ## [2026-11-24] ingest | 20231031_050_derep -> yuan-ying-queen-number-viral-camp-feishu-archive.md
 ## [2026-11-24] ingest | 20231031_051_derep -> wechat-content-compliance-and-niche-selection.md, wechat-traffic-master-throttling-recovery.md, queen-number-seo-copy-paste-playbook.md
+## [2026-11-24] ingest | 20231031_052_derep -> tai-feng-gpt-magic-master-feishu-archive.md, chatgpt-writing-instruction-method-playbook.md, wechat-content-compliance-and-niche-selection.md
