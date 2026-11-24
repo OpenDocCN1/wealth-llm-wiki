@@ -2296,3 +2296,4 @@
 ## [2026-11-25] ingest | 202311 -> monthly-opportunity-analysis-report-202311.md, longge-weekly-report-archive.md
 ## [2026-11-25] ingest | 20231107_00_derep -> longge-weekly-report-archive.md
 ## [2026-11-25] ingest | 20231107_01_derep -> longge-weekly-report-archive.md
+## [2026-11-25] ingest | 20231107_02_derep -> money-skills-yuque-pending-source-archive.md
