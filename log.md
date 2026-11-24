@@ -2287,3 +2287,4 @@
 ## [2026-11-25] ingest | 20231031_144_derep -> time-management-principles-and-practice.md, now-ism-time-management-three-part-method.md, three-tier-effort-allocation.md
 ## [2026-11-25] ingest | 20231031_145_derep -> douyin-search-seo-playbook.md, linghufeng-douyin-seo-case-study.md
 ## [2026-11-25] ingest | 20231031_146_derep -> digital-nomad-lifestyle-income-playbook.md
+## [2026-11-25] ingest | 20231031_147_derep -> data-organization-monetization-playbook.md, knowledge-payment-low-ticket-community-beginner-playbook.md
