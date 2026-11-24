@@ -2272,3 +2272,4 @@
 ## [2026-11-25] ingest | 20231031_129_derep -> longge-business-blueprint-design-principles-wechat-archive.md
 ## [2026-11-25] ingest | 20231031_130_derep -> career-education-pediatrician-for-kids.md
 ## [2026-11-25] ingest | 20231031_131_derep -> tesla-strategic-logic-case.md
+## [2026-11-25] ingest | 20231031_132_derep -> career-transition-gap-limiting-beliefs.md, self-media-side-hustle-defense.md
