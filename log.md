@@ -2298,3 +2298,4 @@
 ## [2026-11-25] ingest | 20231107_01_derep -> longge-weekly-report-archive.md
 ## [2026-11-25] ingest | 20231107_02_derep -> money-skills-yuque-pending-source-archive.md
 ## [2026-11-25] ingest | 20231107_03_derep -> freelancer-20-traits-feishu-source-archive.md, freelance-transition-case-library.md
+## [2026-11-25] ingest | 20231107_04_derep -> hao-bus-2019-annual-meeting-case-feishu-archive.md, ceo-annual-meeting-leadership-playbook.md
