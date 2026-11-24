@@ -2251,3 +2251,4 @@
 ## [2026-11-24] ingest | 20231031_108_derep -> temu-0-to-1-100k-case-feishu-archive.md
 ## [2026-11-24] ingest | 20231031_109_derep -> wewei-newbie-4x-roi-case-feishu-archive.md, longge-club-community-values-culture.md
 ## [2026-11-24] ingest | 20231031_110_derep -> xianyu-no-inventory-zero-to-one.md
+## [2026-11-24] ingest | 20231031_111_derep -> corporate-to-freelance-transition-playbook.md, independent-teaching-business-playbook.md, knowledge-worker-health-management-playbook.md
