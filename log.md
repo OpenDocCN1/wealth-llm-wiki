@@ -2283,3 +2283,4 @@
 ## [2026-11-25] ingest | 20231031_140_derep -> fengxiangbiao-crowding-and-co-creation.md, fengxiangbiao-newbie-mindmap-guide.md
 ## [2026-11-25] ingest | 20231031_141_derep -> hanghai-video-account-fan-growth-playbook.md
 ## [2026-11-25] ingest | 20231031_142_derep -> li-cheng-sonic-video-account-methodology.md, video-account-natural-flow-ecommerce-complete-playbook.md, video-account-newbie-zero-to-first-sale-case.md
+## [2026-11-25] ingest | 20231031_143_derep -> web3-cycle-survival-four-pillars.md
