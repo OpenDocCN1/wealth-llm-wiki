@@ -2246,3 +2246,4 @@
 ## [2026-11-24] ingest | 20231031_103_derep -> xianyu-foreign-currency-card-proxy-playbook.md
 ## [2026-11-24] ingest | 20231031_104_derep -> xiaohongshu-zero-inventory-store-startup.md, debt-turnaround-dad-21months-case.md
 ## [2026-11-24] ingest | 20231031_105_derep -> huoyubai-mom-baby-supply-chain-yuque-archive.md
+## [2026-11-24] ingest | 20231031_106_derep -> local-secondhand-toy-mom-acquisition-playbook.md, local-life-matrix-account-operation.md, community-group-buying-3dot0-team-store-playbook.md
