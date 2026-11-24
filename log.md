@@ -2196,3 +2196,4 @@
 ## [2026-11-24] ingest | 20231031_053_derep -> queen-number-semi-auto-material-library-playbook.md, content-factory-rpa-ai-playbook.md, wechat-official-account-viral-system-hub.md
 ## [2026-11-24] ingest | 20231031_054_derep -> video-account-creator-revenue-sharing-playbook.md
 ## [2026-11-24] ingest | 20231031_055_derep -> wechat-official-account-voyage-playbook.md, content-creation-strategic-framework.md
+## [2026-11-24] ingest | 20231031_056_derep -> wechat-video-content-commercialization.md, video-account-natural-flow-ecommerce-complete-playbook.md, video-account-newbie-zero-to-first-sale-case.md
