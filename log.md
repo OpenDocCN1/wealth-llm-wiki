@@ -2225,3 +2225,4 @@
 ## [2026-11-24] ingest | 20231031_082_derep -> xiaohongshu-career-ip-jobsearch-playbook.md
 ## [2026-11-24] ingest | 20231031_083_derep -> xiaohongshu-tata-video-repurposing-no-inventory-kdocs-archive.md
 ## [2026-11-24] ingest | 20231031_084_derep -> xiaohongshu-operation-playbook.md, xiaohongshu-privacy-encryption-feishu-archive.md
+## [2026-11-24] ingest | 20231031_085_derep -> overseas-projects-10-articles-yuque-for-lazy-pending-source-archive.md
