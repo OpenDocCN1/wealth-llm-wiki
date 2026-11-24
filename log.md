@@ -2254,3 +2254,4 @@
 ## [2026-11-24] ingest | 20231031_111_derep -> corporate-to-freelance-transition-playbook.md, independent-teaching-business-playbook.md, knowledge-worker-health-management-playbook.md
 ## [2026-11-24] ingest | 20231031_112_derep -> youxiaozhang-luhuo-piaowu-feishu-archive.md
 ## [2026-11-24] ingest | 20231031_113_derep -> corporate-employee-parttime-selfmedia-100k-case.md, private-domain-team-scaling-playbook.md, video-account-creator-revenue-sharing-playbook.md
+## [2026-11-24] ingest | 20231031_114_derep -> bank-month-end-deposit-arbitrage.md, bank-custom-negotiated-deposits.md
