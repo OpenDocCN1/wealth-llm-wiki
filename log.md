@@ -2307,3 +2307,4 @@
 ## [2026-11-25] ingest | 20231107_10_derep -> chatgpt-assisted-crawler-workflow.md
 ## [2026-11-25] ingest | 20231107_11_derep -> money-cognition-5articles-yuque-pending-source-archive.md
 ## [2026-11-25] ingest | 20231107_12_derep -> apology-art-and-crisis-management.md
+## [2026-11-25] ingest | 20231107_13_derep -> ma-song-startup-lesson-31-founding-small-company.md
