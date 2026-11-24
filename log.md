@@ -2279,3 +2279,4 @@
 ## [2026-11-25] ingest | 20231031_136_derep -> reddit-entrepreneur-income-intelligence.md
 ## [2026-11-25] ingest | 20231031_137_derep -> dongfang-zhenxuan-paid-membership-case.md
 ## [2026-11-25] ingest | 20231031_138_derep -> zhenfund-succession-chinese-vc-case.md
+## [2026-11-25] ingest | 20231031_139_derep -> smb-succession-rollup-platform-playbook.md
