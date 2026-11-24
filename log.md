@@ -2297,3 +2297,4 @@
 ## [2026-11-25] ingest | 20231107_00_derep -> longge-weekly-report-archive.md
 ## [2026-11-25] ingest | 20231107_01_derep -> longge-weekly-report-archive.md
 ## [2026-11-25] ingest | 20231107_02_derep -> money-skills-yuque-pending-source-archive.md
+## [2026-11-25] ingest | 20231107_03_derep -> freelancer-20-traits-feishu-source-archive.md, freelance-transition-case-library.md
