@@ -2222,3 +2222,4 @@
 ## [2026-11-24] ingest | 20231031_079_derep -> xiaohongshu-xiaofei-material-repurposing-diversion-feishu-archive.md
 ## [2026-11-24] ingest | 20231031_080_derep -> xiaohongshu-xiaofei-find-firsthand-supplier-feishu-archive.md
 ## [2026-11-24] ingest | 20231031_081_derep -> local-matchmaking-operational-playbook.md, community-offline-meetup-system.md, single-economy-hiking-club-playbook.md
+## [2026-11-24] ingest | 20231031_082_derep -> xiaohongshu-career-ip-jobsearch-playbook.md
