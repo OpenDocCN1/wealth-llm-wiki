@@ -2238,3 +2238,4 @@
 ## [2026-11-24] ingest | 20231031_095_derep -> dental-clinic-paid-advertising-playbook.md, ad-placement-pitfalls-practical-guide.md, local-life-matrix-account-operation.md
 ## [2026-11-24] ingest | 20231031_096_derep -> city-homestay-quick-start-feishu-archive.md
 ## [2026-11-24] ingest | 20231031_097_derep -> high-ticket-retail-matrix-private-domain-playbook.md, local-life-matrix-account-operation.md, physical-store-online-refined-operations-playbook.md
+## [2026-11-24] ingest | 20231031_098_derep -> knowledge-payment-yuque-pending-source-archive.md
