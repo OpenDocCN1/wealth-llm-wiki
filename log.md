@@ -2269,3 +2269,4 @@
 ## [2026-11-25] ingest | 20231031_126_derep -> liu-run-business-methodology.md
 ## [2026-11-25] ingest | 20231031_127_derep -> longge-ai-product-landscape-4259-ranking.md
 ## [2026-11-25] ingest | 20231031_128_derep -> silk-road-ancient-globalization-framework.md, historical-narrative-selection-framework.md
+## [2026-11-25] ingest | 20231031_129_derep -> longge-business-blueprint-design-principles-wechat-archive.md
