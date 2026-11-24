@@ -2218,3 +2218,4 @@
 ## [2026-11-24] ingest | 20231031_075_derep -> xiaohongshu-traffic-underlying-logic.md
 ## [2026-11-24] ingest | 20231031_076_derep -> xiaohongshu-operation-playbook.md, xiaohongshu-graphic-cover-design-playbook.md, xiaohongshu-private-message-diversion-playbook.md
 ## [2026-11-24] ingest | 20231031_077_derep -> xiaohongshu-traffic-content-strategy-playbook.md
+## [2026-11-24] ingest | 20231031_078_derep -> xiaohongshu-outbound-travel-high-ticket-playbook.md, xiaohongshu-paid-acquisition-sop.md, xiaohongshu-operation-playbook.md
