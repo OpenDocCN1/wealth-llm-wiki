@@ -2240,3 +2240,4 @@
 ## [2026-11-24] ingest | 20231031_097_derep -> high-ticket-retail-matrix-private-domain-playbook.md, local-life-matrix-account-operation.md, physical-store-online-refined-operations-playbook.md
 ## [2026-11-24] ingest | 20231031_098_derep -> knowledge-payment-yuque-pending-source-archive.md
 ## [2026-11-24] ingest | 20231031_099_derep -> newbie-anti-leek-mindset.md, paid-community-entry-and-circle-strategy.md
+## [2026-11-24] ingest | 20231031_100_derep -> digital-collectibles-fund-pool-scam-playbook.md, mev-scam-script-warning.md, business-dark-side-and-integrity-line.md
