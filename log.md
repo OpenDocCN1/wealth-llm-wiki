@@ -2220,3 +2220,4 @@
 ## [2026-11-24] ingest | 20231031_077_derep -> xiaohongshu-traffic-content-strategy-playbook.md
 ## [2026-11-24] ingest | 20231031_078_derep -> xiaohongshu-outbound-travel-high-ticket-playbook.md, xiaohongshu-paid-acquisition-sop.md, xiaohongshu-operation-playbook.md
 ## [2026-11-24] ingest | 20231031_079_derep -> xiaohongshu-xiaofei-material-repurposing-diversion-feishu-archive.md
+## [2026-11-24] ingest | 20231031_080_derep -> xiaohongshu-xiaofei-find-firsthand-supplier-feishu-archive.md
