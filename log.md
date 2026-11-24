@@ -2274,3 +2274,4 @@
 ## [2026-11-25] ingest | 20231031_131_derep -> tesla-strategic-logic-case.md
 ## [2026-11-25] ingest | 20231031_132_derep -> career-transition-gap-limiting-beliefs.md, self-media-side-hustle-defense.md
 ## [2026-11-25] ingest | 20231031_133_derep -> discriminating-mind-self-judgment-anxiety.md, cbt-emotional-journaling-irrational-beliefs.md, solo-travel-cognitive-reset-playbook.md
+## [2026-11-25] ingest | 20231031_134_derep -> tiktok-shop-southeast-asia-content-brand-playbook.md
