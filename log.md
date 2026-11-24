@@ -2208,3 +2208,4 @@
 ## [2026-11-24] ingest | 20231031_065_derep -> live-streaming-time-block-operations-playbook.md
 ## [2026-11-24] ingest | 20231031_066_derep -> xiaohongshu-yuque-19-articles-archive.md
 ## [2026-11-24] ingest | 20231031_067_derep -> xiaohongshu-outbound-travel-high-ticket-playbook.md, xiaohongshu-du-customized-travel-feishu-archive.md
+## [2026-11-24] ingest | 20231031_068_derep -> xiaohongshu-zero-inventory-store-startup.md, xiaohongshu-no-inventory-supply-chain-playbook.md, xiaohongshu-content-driven-health-case.md
