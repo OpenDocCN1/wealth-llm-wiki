@@ -2189,3 +2189,4 @@
 ## [2026-11-24] ingest | 20231031_046_derep -> xiao-haoge-ai-queen-number-matrix-feishu-archive.md
 ## [2026-11-24] ingest | 20231031_047_derep -> chenfeng-wechat-viral-sop.md, wechat-viral-article-niche-deconstruction-playbook.md
 ## [2026-11-24] ingest | 20231031_048_derep -> video-account-shop-influencer-distribution-playbook.md, video-account-factory-distribution-case-feishu-archive.md
+## [2026-11-24] ingest | 20231031_049_derep -> video-account-shop-influencer-distribution-playbook.md
