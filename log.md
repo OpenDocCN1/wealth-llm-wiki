@@ -2261,3 +2261,4 @@
 ## [2026-11-24] ingest | 20231031_118_derep -> software-copyright-agency-side-hustle-playbook.md
 ## [2026-11-24] ingest | 20231031_119_derep -> chain-store-decoration-delivery-productization-playbook.md, operations-efficiency-tool-substitution.md, knowledge-organization-frameworks.md
 ## [2026-11-24] ingest | 20231031_120_derep -> sales-trainer-corporate-pivot-playbook.md, high-net-worth-client-sales-diagnosis.md
+## [2026-11-24] ingest | 20231031_121_derep -> wang-yongchao-first-money-feishu-archive.md, niche-selection-traffic-customer-value-filter.md
