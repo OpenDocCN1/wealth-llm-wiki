@@ -2248,3 +2248,4 @@
 ## [2026-11-24] ingest | 20231031_105_derep -> huoyubai-mom-baby-supply-chain-yuque-archive.md
 ## [2026-11-24] ingest | 20231031_106_derep -> local-secondhand-toy-mom-acquisition-playbook.md, local-life-matrix-account-operation.md, community-group-buying-3dot0-team-store-playbook.md
 ## [2026-11-24] ingest | 20231031_107_derep -> laowu-investment-portfolio-case.md
+## [2026-11-24] ingest | 20231031_108_derep -> temu-0-to-1-100k-case-feishu-archive.md
