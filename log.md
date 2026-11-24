@@ -2207,3 +2207,4 @@
 ## [2026-11-24] ingest | 20231031_064_derep -> douyin-graphic-bandhuo-liu-xiaoyao-feishu-archive.md
 ## [2026-11-24] ingest | 20231031_065_derep -> live-streaming-time-block-operations-playbook.md
 ## [2026-11-24] ingest | 20231031_066_derep -> xiaohongshu-yuque-19-articles-archive.md
+## [2026-11-24] ingest | 20231031_067_derep -> xiaohongshu-outbound-travel-high-ticket-playbook.md, xiaohongshu-du-customized-travel-feishu-archive.md
