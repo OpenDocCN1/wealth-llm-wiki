@@ -2306,3 +2306,4 @@
 ## [2026-11-25] ingest | 20231107_09_derep -> ai-comment-analysis-content-optimization-playbook.md, content-factory-rpa-ai-playbook.md, data-driven-content-topic-selection.md
 ## [2026-11-25] ingest | 20231107_10_derep -> chatgpt-assisted-crawler-workflow.md
 ## [2026-11-25] ingest | 20231107_11_derep -> money-cognition-5articles-yuque-pending-source-archive.md
+## [2026-11-25] ingest | 20231107_12_derep -> apology-art-and-crisis-management.md
