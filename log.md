@@ -2294,3 +2294,4 @@
 ## [2026-11-25] ingest | 20231031_151_derep -> personal-strengths-mining-voyage-playbook.md
 ## [2026-11-25] ingest | 20231031_152_derep -> web3-monetization-practitioner-framework.md, koda-web3-survival-guide.md, web3-airdrop-research-archive.md
 ## [2026-11-25] ingest | 202311 -> monthly-opportunity-analysis-report-202311.md, longge-weekly-report-archive.md
+## [2026-11-25] ingest | 20231107_00_derep -> longge-weekly-report-archive.md

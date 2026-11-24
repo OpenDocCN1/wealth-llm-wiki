@@ -487,17 +487,4 @@ updated: '2026-11-25'
 
 ## 来源
 
-- [20230926_01_derep](../sources/20230926_01_derep.md)
-- [20231017_01_derep](../sources/20231017_01_derep.md)
-- [20231017_000_derep](../sources/20231017_000_derep.md)
-- [20231031_01_derep](../sources/20231031_01_derep.md)
-- [20231031_000_derep](../sources/20231031_000_derep.md)
 - [20231107_00_derep](../sources/20231107_00_derep.md)
-- [20231107_01_derep](../sources/20231107_01_derep.md)
-- [20231114_00_derep](../sources/20231114_00_derep.md)
-- [20231114_01_derep](../sources/20231114_01_derep.md)
-- [20231121_00_derep](../sources/20231121_00_derep.md)
-- [20231121_01_derep](../sources/20231121_01_derep.md)
-- [20231128_00_derep](../sources/20231128_00_derep.md)
-- [20231128_01_derep](../sources/20231128_01_derep.md)
-- [202311](../sources/202311.md)
