@@ -2206,3 +2206,4 @@
 ## [2026-11-24] ingest | 20231031_063_derep -> douyin-darenxiu-viral-script-discovery-playbook.md
 ## [2026-11-24] ingest | 20231031_064_derep -> douyin-graphic-bandhuo-liu-xiaoyao-feishu-archive.md
 ## [2026-11-24] ingest | 20231031_065_derep -> live-streaming-time-block-operations-playbook.md
+## [2026-11-24] ingest | 20231031_066_derep -> xiaohongshu-yuque-19-articles-archive.md

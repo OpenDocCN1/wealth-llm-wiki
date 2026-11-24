@@ -1451,6 +1451,7 @@
 - [[xiaohongshu-yaowen-coach-feishu-archive]] `情报源登记` `待补读` `外链入口` `飞书` `小红书` `电商` `航海教练` `曜文` `内容变现` `agent-engineering` — 登记曜文《📕电商操作指南》飞书文档外链情报源，固化赚钱航海教练身份、四大模块实操框架口径及完整版文档入口，标注待补读状态
 - [[xiaohongshu-yaowen-ecommerce-coach-playbook]] `小红书电商` `曜文` `赚钱航海` `电商教练` `三维定位` `运营模式` `SOP体系` `团队化复制` `内容变现` — 沉淀曜文担任赚钱航海📕电商教练的完整实操框架：自我/商品/内容三维定位、四种运营模式对标、日常时间/内容/账号/输出形式分配、流量逻辑与长线选品及SOP团队化复制体系。
 - [[xiaohongshu-yuque-14-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `小红书` `运营干货` `合集归档` `for_lazy` `内容变现` — 登记语雀 for_lazy 空间下《📕》标题的 14 篇小红书运营干货合集外链情报源，固化聚合入口与待补读状态，归属 agent-engineering 知识体系。
+- [[xiaohongshu-yuque-19-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `小红书` `运营干货` `合集归档` `for_lazy` `内容变现` `agent-engineering` — 登记语雀 for_lazy 空间下《小红书》19 篇合集外链情报源，固化聚合入口与待补读状态，归属 agent-engineering 知识体系
 - [[xiaohongshu-yuque-3-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `小红书` `运营干货` `合集归档` `for_lazy` — 登记语雀 for_lazy 空间下《📕》3 篇小红书运营干货合集外链情报源，固化聚合入口与待补读状态
 - [[xiaohongshu-yuque-4-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `小红书` `for_lazy` `合集归档` `内容变现` — 登记语雀 for_lazy 空间下《📕》4 篇合集外链情报源，固化聚合入口与待补读状态
 - [[xiaohongshu-yuque-6-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `小红书` `for_lazy` `合集归档` `内容变现` `agent-engineering` — 登记语雀 for_lazy 空间下《📕》6 篇合集外链情报源，固化聚合入口与待补读状态，关联小红书运营、选品、引流、变现等结构化知识页面。
