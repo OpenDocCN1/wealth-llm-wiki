@@ -2213,3 +2213,4 @@
 ## [2026-11-24] ingest | 20231031_070_derep -> shu-hao-xiaohongshu-single-product-368k-strategy.md, xiaohongshu-funnel-selection-method.md, shu-hao-xiaohongshu-matrix-operation.md
 ## [2026-11-24] ingest | 20231031_071_derep -> xiaohongshu-matrix-chatgpt-dedup-automation-playbook.md
 ## [2026-11-24] ingest | 20231031_072_derep -> college-student-children-programming-xiaohongshu-private-domain-case.md, xiaohongshu-operation-playbook.md, private-domain-high-ticket-conversion-sop.md
+## [2026-11-24] ingest | 20231031_073_derep -> xiaohongshu-1v1-coaching-playbook.md, paid-consulting-monetization-framework.md, knowledge-payment-delivery-playbook.md
