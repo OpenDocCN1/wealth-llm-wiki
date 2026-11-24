@@ -2199,3 +2199,4 @@
 ## [2026-11-24] ingest | 20231031_056_derep -> wechat-video-content-commercialization.md, video-account-natural-flow-ecommerce-complete-playbook.md, video-account-newbie-zero-to-first-sale-case.md
 ## [2026-11-24] ingest | 20231031_057_derep -> video-account-recommendation-mechanism-coldstart.md, video-account-natural-flow-ecommerce-complete-playbook.md
 ## [2026-11-24] ingest | 20231031_058_derep -> douyin-yuque-pending-source-archive.md
+## [2026-11-24] ingest | 20231031_059_derep -> douyin-ecommerce-traffic-playbook.md, making-money-mindset-vs-entrepreneurship-mindset.md, ip-unified-id-moat.md
