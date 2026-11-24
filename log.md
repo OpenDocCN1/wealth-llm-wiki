@@ -2201,3 +2201,4 @@
 ## [2026-11-24] ingest | 20231031_058_derep -> douyin-yuque-pending-source-archive.md
 ## [2026-11-24] ingest | 20231031_059_derep -> douyin-ecommerce-traffic-playbook.md, making-money-mindset-vs-entrepreneurship-mindset.md, ip-unified-id-moat.md
 ## [2026-11-24] ingest | 20231031_060_derep -> douyin-graphic-ecommerce-critical-analysis.md
+## [2026-11-24] ingest | 20231031_061_derep -> hanghai-douyin-ip-2-feishu-archive.md
