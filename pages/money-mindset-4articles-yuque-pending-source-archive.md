@@ -12,7 +12,7 @@ tags:
 - 合集归档
 - agent-engineering
 date: 2025-01-15
-updated: '2026-11-24'
+updated: '2026-11-26'
 ---
 
 ## 情报源基本信息
@@ -21,8 +21,18 @@ updated: '2026-11-24'
 - **合集标题**：【赚钱心态】4 篇
 - **聚合入口**：[www.yuque.com/for_lazy/thfiu8/sgurvg91grxe0ky9](https://www.yuque.com/for_lazy/thfiu8/sgurvg91grxe0ky9)
 - **备用入口**：[www.yuque.com/for_lazy/thfiu8/qngy7tg547vrxtnt](https://www.yuque.com/for_lazy/thfiu8/qngy7tg547vrxtnt) (历史版本记录)
+- **最新分享入口**：[www.yuque.com/for_lazy/thfiu8/fk68ylzp8g2iiwug](https://www.yuque.com/for_lazy/thfiu8/fk68ylzp8g2iiwug) (社群最新分享链接)
 - **登记状态**：待补读（原文链接可达，但正文内容未导入知识库，单篇标题与核心论点待逐篇拆解）
 - **归档分类**：agent-engineering / 认知升级 / 赚钱认知体系
+
+## 最新分享内容摘要
+
+> 你有没有发现，身边真正赚到钱的人，往往不是最聪明的，也不是最勤奋的，而是心态最稳的？
+> 同样一件事，有人看到的是风险，有人看到的是机会；有人还没开始就自我否定，有人却能一边试错一边成长。差别就在那里。
+>
+> 最近我刷到一个特别值得保存的合集，里面一共打包了4篇关于“赚钱心态”的深度文章。它不是简单喊口号，而是从不同角度拆解普通人在赚钱路上最常踩的心态坑——比如不敢谈钱、害怕失败、总想等准备好了再开始等等。每一篇都像一面镜子，能让你照见自己卡在哪一步。
+>
+> 如果你也常觉得“明明很努力，却总是赚不到钱”，强烈建议你去看原链接里的内容。花不了多长时间，但可能比盲目折腾一年更有启发。
 
 ## 页面定位
 
@@ -70,7 +80,9 @@ updated: '2026-11-24'
 - [PRE*] 来源：语雀 `for_lazy` 空间合集《【赚钱心态】4 篇》
 - [PRE*] 入口链接：`www.yuque.com/for_lazy/thfiu8/sgurvg91grxe0ky9`
 - [PRE*] 备用链接：`www.yuque.com/for_lazy/thfiu8/qngy7tg547vrxtnt`
+- [PRE*] 最新分享链接：`www.yuque.com/for_lazy/thfiu8/fk68ylzp8g2iiwug`
 - [PRE*] 登记日期：2025-01-15
 - [PRE*] 登记人：数字知识库策展人（自动化归档）
 - [PRE*] 状态：原文未读，空壳占位，待补读拆解
 - [20231031_023_derep](../sources/20231031_023_derep.md)
+- [20231114_12_derep](../sources/20231114_12_derep.md)
