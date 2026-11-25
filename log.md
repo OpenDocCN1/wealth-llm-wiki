@@ -2338,3 +2338,4 @@
 ## [2026-11-25] ingest | 20231107_41_derep -> xiaohongshu-fuchaoren-outbound-travel-high-ticket-feishu-archive.md, xiaohongshu-outbound-travel-high-ticket-playbook.md
 ## [2026-11-25] ingest | 20231107_42_derep -> xiaohongshu-weight-loss-ip-monetization-playbook.md, content-cover-design-universal-principles.md
 ## [2026-11-25] ingest | 20231107_43_derep -> xiaohongshu-account-ban-phone-release.md
+## [2026-11-25] ingest | 20231107_44_derep -> xiaohongshu-local-high-ticket-diversion-playbook.md, ershu-low-cost-cold-start-playbook.md
