@@ -2360,3 +2360,4 @@
 ## [2026-11-25] ingest | 20231107_63_derep -> live-stream-to-vertical-mindmap-workflow.md, vertical-mindmap-writing-voyage-prep.md
 ## [2026-11-25] ingest | 20231107_64_derep -> time-management-principles-and-practice.md, energy-based-task-scheduling.md
 ## [2026-11-25] ingest | 20231107_65_derep -> game-mcn-streamer-incubation-playbook.md
+## [2026-11-25] ingest | 20231107_66_derep -> gallup-strengths-sales-community-playbook.md, strengths-based-business-monetization-playbook.md, personal-strengths-mining-voyage-playbook.md
