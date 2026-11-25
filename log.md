@@ -2362,3 +2362,4 @@
 ## [2026-11-25] ingest | 20231107_65_derep -> game-mcn-streamer-incubation-playbook.md
 ## [2026-11-25] ingest | 20231107_66_derep -> gallup-strengths-sales-community-playbook.md, strengths-based-business-monetization-playbook.md, personal-strengths-mining-voyage-playbook.md
 ## [2026-11-25] ingest | 20231107_67_derep -> longge-club-community-values-culture.md, private-domain-team-scaling-playbook.md, zhouzhou-private-domain-turnaround-case.md
+## [2026-11-25] ingest | 20231107_68_derep -> traffic-mindset-framework-playbook.md, wechat-official-account-viral-system-hub.md, commercial-ip-mascot-design-methodology.md
