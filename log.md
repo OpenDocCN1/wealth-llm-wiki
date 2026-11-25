@@ -2356,3 +2356,4 @@
 ## [2026-11-25] ingest | 20231107_59_derep -> xianyu-auto-repair-to-freelance-feishu-archive.md, freelance-transition-case-library.md
 ## [2026-11-25] ingest | 20231107_60_derep -> content-output-reading-thinking-loop.md, knowledge-organization-frameworks.md, reading-insight-aha-moment.md
 ## [2026-11-25] ingest | 20231107_61_derep -> emotional-fans-traffic-lead-generation.md, wanxin-emotional-traffic-feishu-archive.md
+## [2026-11-25] ingest | 20231107_62_derep -> xiaohongshu-baby-food-virtual-resource-feishu-archive.md, xiaohongshu-baby-food-virtual-resource-case.md
