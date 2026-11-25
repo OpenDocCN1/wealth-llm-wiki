@@ -2397,3 +2397,4 @@
 ## [2026-11-26] ingest | 20231114_21_derep -> ai-comedy-script-commercial-order-playbook.md, ai-freelance-content-service-playbook.md
 ## [2026-11-26] ingest | 20231114_22_derep -> ai-instruction-engineering-commercialization.md, xiaohongshu-chatgpt-prompt-template-playbook.md, vertical-ai-prompt-product-case-library.md
 ## [2026-11-26] ingest | 20231114_23_derep -> prompt-chain-methodology.md, structured-prompt-engineering-playbook.md
+## [2026-11-26] ingest | 20231114_24_derep -> printify-pod-operational-playbook.md, ai-commercial-applications-practical-assessment.md
