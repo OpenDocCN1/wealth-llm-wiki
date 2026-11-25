@@ -1,4 +1,5 @@
 ---
+title: 龙哥赚钱周报归档
 description: 记录2023-11-07期龙哥赚钱周报发布情况，延续周度发刊节奏与风向标文档分发机制档案。
 category: agent-engineering
 tags:
@@ -7,7 +8,8 @@ tags:
 - '202311'
 - 风向标
 - 情报源
-updated: '2026-11-25'
+date: '2026-11-25'
+updated: '2026-11-26'
 ---
 ## 页面定位
 
@@ -474,3 +476,4 @@ updated: '2026-11-25'
 
 - [20231107_00_derep](../sources/20231107_00_derep.md)
 - [20231107_01_derep](../sources/20231107_01_derep.md)
+- [20231114_01_derep](../sources/20231114_01_derep.md)

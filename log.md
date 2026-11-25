@@ -2374,3 +2374,4 @@
 ## [2026-11-26] ingest | 20231107_77_derep -> liu-run-business-methodology.md
 ## [2026-11-26] ingest | 20231107_78_derep -> cryptoquant-btc-etf-trillion-dollar-prediction.md
 ## [2026-11-26] ingest | 20231114_00_derep -> (无沉淀)
+## [2026-11-26] ingest | 20231114_01_derep -> longge-weekly-report-archive.md
