@@ -2359,3 +2359,4 @@
 ## [2026-11-25] ingest | 20231107_62_derep -> xiaohongshu-baby-food-virtual-resource-feishu-archive.md, xiaohongshu-baby-food-virtual-resource-case.md
 ## [2026-11-25] ingest | 20231107_63_derep -> live-stream-to-vertical-mindmap-workflow.md, vertical-mindmap-writing-voyage-prep.md
 ## [2026-11-25] ingest | 20231107_64_derep -> time-management-principles-and-practice.md, energy-based-task-scheduling.md
+## [2026-11-25] ingest | 20231107_65_derep -> game-mcn-streamer-incubation-playbook.md
