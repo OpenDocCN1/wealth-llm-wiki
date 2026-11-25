@@ -2331,3 +2331,4 @@
 ## [2026-11-25] ingest | 20231107_34_derep -> queen-number-seo-copy-paste-playbook.md
 ## [2026-11-25] ingest | 20231107_35_derep -> video-account-newbie-zero-to-first-sale-case.md, newbie-focus-exchange-methodology.md, offline-apprenticeship-short-video-ecommerce-playbook.md
 ## [2026-11-25] ingest | 20231107_36_derep -> jingwen-wechat-moments-student-entrepreneurship-feishu-archive.md, college-student-entrepreneurship-community-case-library.md, xiaolu-moments-monetization-6modules-playbook.md
+## [2026-11-25] ingest | 20231107_37_derep -> chenfeng-video-account-marketing-case.md
