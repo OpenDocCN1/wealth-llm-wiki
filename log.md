@@ -2364,3 +2364,4 @@
 ## [2026-11-25] ingest | 20231107_67_derep -> longge-club-community-values-culture.md, private-domain-team-scaling-playbook.md, zhouzhou-private-domain-turnaround-case.md
 ## [2026-11-25] ingest | 20231107_68_derep -> traffic-mindset-framework-playbook.md, wechat-official-account-viral-system-hub.md, commercial-ip-mascot-design-methodology.md
 ## [2026-11-25] ingest | 20231107_69_derep -> thousand-true-fans-ip-building-framework.md, business-model-design-10m-scale.md, brand-authenticity-philosophy.md
+## [2026-11-25] ingest | 20231107_70_derep -> personal-credit-overdue-response-playbook.md
