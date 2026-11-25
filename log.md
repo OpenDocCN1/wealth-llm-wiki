@@ -2322,3 +2322,4 @@
 ## [2026-11-25] ingest | 20231107_25_derep -> chatgpt-marketing-copywriting-need-discovery-playbook.md
 ## [2026-11-25] ingest | 20231107_26_derep -> video-account-yuque-13-articles-archive.md
 ## [2026-11-25] ingest | 20231107_27_derep -> liang-kaopu-gallup-earning-case.md, friends-circle-auto-conversion-system.md, gallup-strengths-sales-community-playbook.md
+## [2026-11-25] ingest | 20231107_28_derep -> zhang-bo-queen-number-viral-feishu-archive.md, wechat-official-account-viral-system-hub.md
