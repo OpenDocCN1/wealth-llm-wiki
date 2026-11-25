@@ -2386,3 +2386,4 @@
 ## [2026-11-26] ingest | 20231114_10_derep -> successful-image-execution-methodology.md
 ## [2026-11-26] ingest | 20231114_11_derep -> growth-anxiety-to-value-creation.md, newbie-money-cognitive-roadmap.md, knowledge-organization-frameworks.md
 ## [2026-11-26] ingest | 20231114_12_derep -> money-mindset-4articles-yuque-pending-source-archive.md
+## [2026-11-26] ingest | 20231114_13_derep -> ma-song-ninth-classroom-epilogue.md, ninth-classroom-alumni-talent-density-case.md, ma-song-startup-lesson-31-founding-small-company.md
