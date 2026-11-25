@@ -2348,3 +2348,4 @@
 ## [2026-11-25] ingest | 20231107_51_derep -> coupang-korea-cross-border-playbook.md, korea-ecommerce-product-selection-methodology.md, coupang-store-model-comparison.md
 ## [2026-11-25] ingest | 20231107_52_derep -> xianyu-pending-source-archive.md
 ## [2026-11-25] ingest | 20231107_53_derep -> xianyu-yuda-factory-direct-case.md
+## [2026-11-25] ingest | 20231107_54_derep -> xianyu-secondhand-book-light-asset-manual-operation.md, xianyu-secondhand-book-refined-operations-playbook.md
