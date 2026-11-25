@@ -2324,3 +2324,4 @@
 ## [2026-11-25] ingest | 20231107_27_derep -> liang-kaopu-gallup-earning-case.md, friends-circle-auto-conversion-system.md, gallup-strengths-sales-community-playbook.md
 ## [2026-11-25] ingest | 20231107_28_derep -> zhang-bo-queen-number-viral-feishu-archive.md, wechat-official-account-viral-system-hub.md
 ## [2026-11-25] ingest | 20231107_29_derep -> jsonchao-queen-number-automation-feishu-archive.md, wechat-official-account-viral-system-hub.md
+## [2026-11-25] ingest | 20231107_30_derep -> private-domain-flash-group-live-conversion-playbook.md, group-sale-launch-playbook.md, friends-circle-auto-conversion-system.md
