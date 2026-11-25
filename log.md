@@ -2317,3 +2317,4 @@
 ## [2026-11-25] ingest | 20231107_20_derep -> ai-5articles-yuque-pending-source-archive.md
 ## [2026-11-25] ingest | 20231107_21_derep -> ai-digital-human-cost-collapse-and-content-ceiling.md, hangzai-chatgpt-digital-human-viral-workflow-feishu-archive.md
 ## [2026-11-25] ingest | 20231107_22_derep -> ai-writing-side-hustle-practice-case.md, ai-freelance-content-service-playbook.md
+## [2026-11-25] ingest | 20231107_23_derep -> chuang-tianxia-ai-writing-monetization-feishu-archive.md, ai-writing-side-hustle-practice-case.md, ai-freelance-content-service-playbook.md
