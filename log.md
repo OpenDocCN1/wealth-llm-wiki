@@ -2370,3 +2370,4 @@
 ## [2026-11-25] ingest | 20231107_73_derep -> douyin-search-seo-playbook.md
 ## [2026-11-25] ingest | 20231107_74_derep -> cps-knowledge-product-distribution-playbook.md
 ## [2026-11-26] ingest | 20231107_75_derep -> short-drama-editing-narrative-templates.md, short-drama-editing-viral-replication-sop.md, short-drama-cps-low-barrier-playbook.md
+## [2026-11-26] ingest | 20231107_76_derep -> star-collection-yuque-pending-source-archive.md
