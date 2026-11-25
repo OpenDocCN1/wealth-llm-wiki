@@ -2398,3 +2398,4 @@
 ## [2026-11-26] ingest | 20231114_22_derep -> ai-instruction-engineering-commercialization.md, xiaohongshu-chatgpt-prompt-template-playbook.md, vertical-ai-prompt-product-case-library.md
 ## [2026-11-26] ingest | 20231114_23_derep -> prompt-chain-methodology.md, structured-prompt-engineering-playbook.md
 ## [2026-11-26] ingest | 20231114_24_derep -> printify-pod-operational-playbook.md, ai-commercial-applications-practical-assessment.md
+## [2026-11-26] ingest | 20231114_25_derep -> video-account-yuque-6-articles-archive.md
