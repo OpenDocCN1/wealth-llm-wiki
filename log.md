@@ -2326,3 +2326,4 @@
 ## [2026-11-25] ingest | 20231107_29_derep -> jsonchao-queen-number-automation-feishu-archive.md, wechat-official-account-viral-system-hub.md
 ## [2026-11-25] ingest | 20231107_30_derep -> private-domain-flash-group-live-conversion-playbook.md, group-sale-launch-playbook.md, friends-circle-auto-conversion-system.md
 ## [2026-11-25] ingest | 20231107_31_derep -> lin-haiyan-photographer-private-domain-shimo-archive.md, nurse-to-photographer-private-domain-case.md, private-domain-existing-contact-reactivation.md
+## [2026-11-25] ingest | 20231107_32_derep -> english-parenting-booklist-account-playbook.md, video-account-creator-revenue-sharing-playbook.md, ai-digital-human-cost-collapse-and-content-ceiling.md
