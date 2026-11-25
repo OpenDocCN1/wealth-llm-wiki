@@ -2314,3 +2314,4 @@
 ## [2026-11-25] ingest | 20231107_17_derep -> money-mindset-2articles-yuque-pending-source-archive.md
 ## [2026-11-25] ingest | 20231107_18_derep -> college-student-community-accelerated-entrepreneurship-case-feishu-archive.md, hangyi-two-year-online-monetization-retrospective.md, college-student-entrepreneurship-community-case-library.md
 ## [2026-11-25] ingest | 20231107_19_derep -> psychological-weight-loss-healing-niche-case.md
+## [2026-11-25] ingest | 20231107_20_derep -> ai-5articles-yuque-pending-source-archive.md
