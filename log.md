@@ -2354,3 +2354,4 @@
 ## [2026-11-25] ingest | 20231107_57_derep -> independent-teaching-business-playbook.md, high-ticket-education-conversion-assets.md, high-school-academic-planning-monetization-case.md
 ## [2026-11-25] ingest | 20231107_58_derep -> crab-broken-leg-private-domain-case.md, in-system-side-business-boundary-playbook.md
 ## [2026-11-25] ingest | 20231107_59_derep -> xianyu-auto-repair-to-freelance-feishu-archive.md, freelance-transition-case-library.md
+## [2026-11-25] ingest | 20231107_60_derep -> content-output-reading-thinking-loop.md, knowledge-organization-frameworks.md, reading-insight-aha-moment.md
