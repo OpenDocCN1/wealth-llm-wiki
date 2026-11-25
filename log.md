@@ -2361,3 +2361,4 @@
 ## [2026-11-25] ingest | 20231107_64_derep -> time-management-principles-and-practice.md, energy-based-task-scheduling.md
 ## [2026-11-25] ingest | 20231107_65_derep -> game-mcn-streamer-incubation-playbook.md
 ## [2026-11-25] ingest | 20231107_66_derep -> gallup-strengths-sales-community-playbook.md, strengths-based-business-monetization-playbook.md, personal-strengths-mining-voyage-playbook.md
+## [2026-11-25] ingest | 20231107_67_derep -> longge-club-community-values-culture.md, private-domain-team-scaling-playbook.md, zhouzhou-private-domain-turnaround-case.md
