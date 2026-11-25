@@ -2332,3 +2332,4 @@
 ## [2026-11-25] ingest | 20231107_35_derep -> video-account-newbie-zero-to-first-sale-case.md, newbie-focus-exchange-methodology.md, offline-apprenticeship-short-video-ecommerce-playbook.md
 ## [2026-11-25] ingest | 20231107_36_derep -> jingwen-wechat-moments-student-entrepreneurship-feishu-archive.md, college-student-entrepreneurship-community-case-library.md, xiaolu-moments-monetization-6modules-playbook.md
 ## [2026-11-25] ingest | 20231107_37_derep -> chenfeng-video-account-marketing-case.md
+## [2026-11-25] ingest | 20231107_38_derep -> wechat-content-compliance-and-niche-selection.md, wechat-viral-article-niche-deconstruction-playbook.md, wechat-article-title-traffic-and-lead-magnet.md
