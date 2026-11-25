@@ -2345,3 +2345,4 @@
 ## [2026-11-25] ingest | 20231107_48_derep -> overseas-tool-site-building-playbook.md, chatgpt-cross-border-account-setup-guide.md
 ## [2026-11-25] ingest | 20231107_49_derep -> tiktok-shop-southeast-asia-content-brand-playbook.md, southeast-asia-cross-border-evolution-playbook.md
 ## [2026-11-25] ingest | 20231107_50_derep -> web3-work-to-earn-career-guide.md
+## [2026-11-25] ingest | 20231107_51_derep -> coupang-korea-cross-border-playbook.md, korea-ecommerce-product-selection-methodology.md, coupang-store-model-comparison.md
