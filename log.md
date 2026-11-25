@@ -2329,3 +2329,4 @@
 ## [2026-11-25] ingest | 20231107_32_derep -> english-parenting-booklist-account-playbook.md, video-account-creator-revenue-sharing-playbook.md, ai-digital-human-cost-collapse-and-content-ceiling.md
 ## [2026-11-25] ingest | 20231107_33_derep -> video-account-creator-revenue-sharing-playbook.md
 ## [2026-11-25] ingest | 20231107_34_derep -> queen-number-seo-copy-paste-playbook.md
+## [2026-11-25] ingest | 20231107_35_derep -> video-account-newbie-zero-to-first-sale-case.md, newbie-focus-exchange-methodology.md, offline-apprenticeship-short-video-ecommerce-playbook.md
