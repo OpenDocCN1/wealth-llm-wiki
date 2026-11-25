@@ -2320,3 +2320,4 @@
 ## [2026-11-25] ingest | 20231107_23_derep -> chuang-tianxia-ai-writing-monetization-feishu-archive.md, ai-writing-side-hustle-practice-case.md, ai-freelance-content-service-playbook.md
 ## [2026-11-25] ingest | 20231107_24_derep -> twitter-ai-account-growth-llm-analysis.md
 ## [2026-11-25] ingest | 20231107_25_derep -> chatgpt-marketing-copywriting-need-discovery-playbook.md
+## [2026-11-25] ingest | 20231107_26_derep -> video-account-yuque-13-articles-archive.md
