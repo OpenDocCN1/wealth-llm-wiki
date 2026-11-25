@@ -2336,3 +2336,4 @@
 ## [2026-11-25] ingest | 20231107_39_derep -> wechat-video-content-commercialization.md, video-account-private-pool-live-commerce-model.md, video-account-short-video-hangcar-paid-traffic-playbook.md
 ## [2026-11-25] ingest | 20231107_40_derep -> xiaohongshu-yuque-6-articles-archive.md
 ## [2026-11-25] ingest | 20231107_41_derep -> xiaohongshu-fuchaoren-outbound-travel-high-ticket-feishu-archive.md, xiaohongshu-outbound-travel-high-ticket-playbook.md
+## [2026-11-25] ingest | 20231107_42_derep -> xiaohongshu-weight-loss-ip-monetization-playbook.md, content-cover-design-universal-principles.md
