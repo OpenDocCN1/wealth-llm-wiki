@@ -2394,3 +2394,4 @@
 ## [2026-11-26] ingest | 20231114_18_derep -> browser-extension-zero-to-one-ai-assisted.md
 ## [2026-11-26] ingest | 20231114_19_derep -> lisa-ai-prompt-engineer-interview-feishu-archive.md
 ## [2026-11-26] ingest | 20231114_20_derep -> ai-enterprise-training-business-loop.md
+## [2026-11-26] ingest | 20231114_21_derep -> ai-comedy-script-commercial-order-playbook.md, ai-freelance-content-service-playbook.md
