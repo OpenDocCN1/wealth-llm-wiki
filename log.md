@@ -2395,3 +2395,4 @@
 ## [2026-11-26] ingest | 20231114_19_derep -> lisa-ai-prompt-engineer-interview-feishu-archive.md
 ## [2026-11-26] ingest | 20231114_20_derep -> ai-enterprise-training-business-loop.md
 ## [2026-11-26] ingest | 20231114_21_derep -> ai-comedy-script-commercial-order-playbook.md, ai-freelance-content-service-playbook.md
+## [2026-11-26] ingest | 20231114_22_derep -> ai-instruction-engineering-commercialization.md, xiaohongshu-chatgpt-prompt-template-playbook.md, vertical-ai-prompt-product-case-library.md
