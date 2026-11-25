@@ -2375,3 +2375,4 @@
 ## [2026-11-26] ingest | 20231107_78_derep -> cryptoquant-btc-etf-trillion-dollar-prediction.md
 ## [2026-11-26] ingest | 20231114_00_derep -> (无沉淀)
 ## [2026-11-26] ingest | 20231114_01_derep -> longge-weekly-report-archive.md
+## [2026-11-26] ingest | 20231114_02_derep -> money-skills-yuque-pending-source-archive.md
