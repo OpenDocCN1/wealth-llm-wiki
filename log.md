@@ -2351,3 +2351,4 @@
 ## [2026-11-25] ingest | 20231107_54_derep -> xianyu-secondhand-book-light-asset-manual-operation.md, xianyu-secondhand-book-refined-operations-playbook.md
 ## [2026-11-25] ingest | 20231107_55_derep -> xianyu-secondhand-book-publication-license.md, xianyu-secondhand-book-refined-operations-playbook.md, xianyu-secondhand-book-project-failure-modes.md
 ## [2026-11-25] ingest | 20231107_56_derep -> other-yuque-19-articles-pending-source-archive.md
+## [2026-11-25] ingest | 20231107_57_derep -> independent-teaching-business-playbook.md, high-ticket-education-conversion-assets.md, high-school-academic-planning-monetization-case.md
