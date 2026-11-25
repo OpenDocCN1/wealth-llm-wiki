@@ -2347,3 +2347,4 @@
 ## [2026-11-25] ingest | 20231107_50_derep -> web3-work-to-earn-career-guide.md
 ## [2026-11-25] ingest | 20231107_51_derep -> coupang-korea-cross-border-playbook.md, korea-ecommerce-product-selection-methodology.md, coupang-store-model-comparison.md
 ## [2026-11-25] ingest | 20231107_52_derep -> xianyu-pending-source-archive.md
+## [2026-11-25] ingest | 20231107_53_derep -> xianyu-yuda-factory-direct-case.md
