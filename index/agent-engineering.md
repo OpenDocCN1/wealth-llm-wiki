@@ -1540,7 +1540,7 @@
 - [[xiaohongshu-yuque-19-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `小红书` `运营干货` `合集归档` `for_lazy` `内容变现` `agent-engineering` — 登记语雀 for_lazy 空间下《小红书》19 篇合集外链情报源，固化聚合入口与待补读状态，归属 agent-engineering 知识体系
 - [[xiaohongshu-yuque-3-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `小红书` `运营干货` `合集归档` `for_lazy` — 登记语雀 for_lazy 空间下《📕》3 篇小红书运营干货合集外链情报源，固化聚合入口与待补读状态
 - [[xiaohongshu-yuque-4-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `小红书` `for_lazy` `合集归档` `内容变现` — 登记语雀 for_lazy 空间下《📕》4 篇合集外链情报源，固化聚合入口与待补读状态
-- [[xiaohongshu-yuque-6-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `小红书` `for_lazy` `合集归档` `内容变现` `agent-engineering` — 登记语雀 for_lazy 空间下《📕》6 篇合集外链情报源，固化聚合入口与待补读状态，关联小红书运营、选品、引流、变现等结构化知识页面。
+- [[xiaohongshu-yuque-6-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `小红书` `for_lazy` `合集归档` `内容变现` `agent-engineering` — 登记语雀 for_lazy 空间下《📕》6 篇小红书运营干货合集外链情报源，固化聚合入口与待补读状态，关联小红书运营、选品、引流、变现等结构化知识页面。
 - [[xiaohongshu-yuque-7-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `小红书` `for_lazy` `合集归档` `内容变现` `agent-engineering` — 登记语雀 for_lazy 空间下《📕》7 篇合集外链情报源，固化聚合入口与待补读状态
 - [[xiaohongshu-yuque-9papers-collection-archive]] `小红书` `运营干货` `情报源登记` `待补读` `外链入口` `语雀` `for_lazy` `📕` `agent-engineering` `社群分发` `红薯地` — 固化 for_lazy 语雀【📕】9篇、【📕 10 篇】、新增【📕 13 篇】三个运营干货合集外链，索引合集入口并标注原文待补读状态；补充『红薯地 10 篇精华合集』社群分享分发实例，确认该合集在语雀外部的二次传播路径与获取方式（评论区领取）
 - [[xiaohongshu-zero-inventory-store-startup]] `小红书` `零库存` `无货源电商` `冷启动` `选品验证` `内容先行` `健康赛道` `平台活动承接` `轻自发货` `矩阵放大` `内容搬运` `账号衰退应对` `直播转型` `二胎奶爸` `负债翻身` `未兰子` `书豪` `江山如畫` `实战复盘` — 融合未兰子两个月26万轻自发货、书豪团队30店矩阵月利20万、江山如畫二胎奶爸3个月百万内容搬运三大核心样本，系统验证小红书零库存/无货源模式下「内容先行→选品验证→冷启动→平台活动承接→供应链切换→矩阵放大→账号衰退应对→直播转型」全生命周期可复用方法论。

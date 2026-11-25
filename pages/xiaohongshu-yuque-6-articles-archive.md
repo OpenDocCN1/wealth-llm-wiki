@@ -1,6 +1,6 @@
 ---
 title: 小红书语雀6篇合集外链情报源归档
-description: 登记语雀 for_lazy 空间下《📕》6 篇合集外链情报源，固化聚合入口与待补读状态，关联小红书运营、选品、引流、变现等结构化知识页面。
+description: 登记语雀 for_lazy 空间下《📕》6 篇小红书运营干货合集外链情报源，固化聚合入口与待补读状态，关联小红书运营、选品、引流、变现等结构化知识页面。
 category: agent-engineering
 tags:
 - 情报源登记
@@ -13,7 +13,7 @@ tags:
 - 内容变现
 - agent-engineering
 date: 2025-08-15
-updated: '2026-11-19'
+updated: '2026-11-25'
 ---
 
 ## 概览
@@ -25,7 +25,7 @@ updated: '2026-11-19'
 - **空间/作者**：for_lazy / thfiu8
 - **文章数量**：6 篇
 - **核心主题**：小红书平台运营、内容生产、变现实操
-- **原文链接**：https://www.yuque.com/for_lazy/thfiu8/xrux36btop930gln
+- **原文链接**：https://www.yuque.com/for_lazy/thfiu8/zqrid3lts0tpn8vl
 - **登记状态**：待补读（原文仅提供合集入口，单篇标题、大纲、方法论均未展开）
 - **归档目的**：固化聚合入口，建立与现有小红书结构化知识页面的交叉引用，便于后续按需拆解入库。
 
@@ -93,4 +93,4 @@ updated: '2026-11-19'
 
 ## 来源
 
-- [20230829_38_derep](../sources/20230829_38_derep.md)
+- [20231107_40_derep](../sources/20231107_40_derep.md)
