@@ -1643,6 +1643,7 @@
 - [[brc20-vmpx-guateng-practical-review-archive]] `BRC20` `路遥` `实战复盘` `新人入门` `轻装上阵` `以小博大` `龙哥盟` `Web3小航海` `风险提示` `外链归档` — 归档路遥通过龙哥盟小航海入圈后三个月在 BRC20 生态锁定 300 万收益的实战复盘，拓宽从单一 VMPX 案例到 BRC20 新人轻装上阵、以小博大的通用打法库。
 - [[cosmos-atom-liquid-staking-arbitrage-playbook]] `Cosmos` `ATOM` `流动性质押` `Liquid Staking` `pSTAKE Finance` `stkAtom` `套利` `循环复利` `借币对冲` `风控` `实战手册` `DeFi` — 基于实测复盘的 Cosmos 生态 ATOM 流动性质押套利玩法：通过 pSTAKE Finance 将 ATOM 换为 stkAtom，利用 21-25 天解质押周期循环复利，实测年化 55%-65%。包含完整四步操作 SOP、借币对冲币价下跌风险的实操方案、Gas 成本测算、风控要点及评论区风险提示的结构化沉淀。
 - [[crypto-code-profit-opportunities-archive]] `MEV` `抢跑` `算法搬砖` `节点魔改` `加密交易` `技术掘金` `风险提示` — 归档子布《从技术的角度看币圈的一些赚钱机会》外链，梳理 MEV 抢跑、算法搬砖、魔改节点底层代码三条技术掘金主线，并整理评论区关于盗币脚本、算力内卷与工程门槛的风险提醒。
+- [[cryptoquant-btc-etf-trillion-dollar-prediction]] `CryptoQuant` `比特币ETF` `机构入场` `市值预测` `链上数据` `合规化` — 链上数据研究机构 CryptoQuant 最新研究显示，比特币现货 ETF 一旦获批，或将为加密货币市场总市值注入约 1 万亿美元增量资金，标志着机构资金入场的关键拐点。
 - [[digital-collectibles-fund-pool-scam-playbook]] `数字藏品` `资金盘` `秦储` `诈骗复盘` `防骗指南` `韭菜心理` `软跑路` `博主背书` `私下交易` `撤退信号` — 资深付费体验官子白复盘在秦储等数字藏品平台亏损50万实录，揭秘博主背书陷阱、资金盘包装话术、韭菜心理画像、软跑路手法，总结8大撤退信号与10条避坑铁律，覆盖发新合成分红赋能套路、老鼠仓恶意炒作、私下交易规避监管等实战防骗手册。
 - [[ethereum-dominance-swallowing-blockchain-world]] `以太坊` `L2扩容` `区块链架构` `行业演化` `龙哥盟` `EIP-4844` `模块化区块链` — 探讨以太坊可能演化为吞并全行业的主导力量，而非分层共存的主网+L2体系。基于龙哥收藏夹2023年10月文章整理，分析以太坊终局形态的两种竞争性叙事及其对L2生态、比特币生态、跨链互操作性的深远影响。
 - [[friend-tech-bonding-curve-tokenomics]] `Friend.tech` `SocialFi` `Bonding Curve` `社交代币` `Tokenomics` `博弈论` `积分激励` `需求曲线误读` — 拆解 Friend.tech 的键价格曲线数学模型、10% 手续费分成机制与积分激励设计，分析其作为社交代币实验的博弈结构、需求曲线误读风险及可持续性边界。

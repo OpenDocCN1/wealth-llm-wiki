@@ -2372,3 +2372,4 @@
 ## [2026-11-26] ingest | 20231107_75_derep -> short-drama-editing-narrative-templates.md, short-drama-editing-viral-replication-sop.md, short-drama-cps-low-barrier-playbook.md
 ## [2026-11-26] ingest | 20231107_76_derep -> star-collection-yuque-pending-source-archive.md
 ## [2026-11-26] ingest | 20231107_77_derep -> liu-run-business-methodology.md
+## [2026-11-26] ingest | 20231107_78_derep -> cryptoquant-btc-etf-trillion-dollar-prediction.md
