@@ -2392,3 +2392,4 @@
 ## [2026-11-26] ingest | 20231114_16_derep -> haobusi-second-entrepreneurship-retrospective.md, joint-venture-partnership-boundary.md, startup-entity-selection-equity-structure-playbook.md
 ## [2026-11-26] ingest | 20231114_17_derep -> ai-9articles-yuque-pending-source-archive.md
 ## [2026-11-26] ingest | 20231114_18_derep -> browser-extension-zero-to-one-ai-assisted.md
+## [2026-11-26] ingest | 20231114_19_derep -> lisa-ai-prompt-engineer-interview-feishu-archive.md
