@@ -2312,3 +2312,4 @@
 ## [2026-11-25] ingest | 20231107_15_derep -> ma-song-startup-lesson-32-100k-social-experiment.md, ma-song-startup-lesson-31-founding-small-company.md
 ## [2026-11-25] ingest | 20231107_16_derep -> ma-song-startup-lesson-33-zero-cost-media-pr.md
 ## [2026-11-25] ingest | 20231107_17_derep -> money-mindset-2articles-yuque-pending-source-archive.md
+## [2026-11-25] ingest | 20231107_18_derep -> college-student-community-accelerated-entrepreneurship-case-feishu-archive.md, hangyi-two-year-online-monetization-retrospective.md, college-student-entrepreneurship-community-case-library.md
