@@ -2367,3 +2367,4 @@
 ## [2026-11-25] ingest | 20231107_70_derep -> personal-credit-overdue-response-playbook.md
 ## [2026-11-25] ingest | 20231107_71_derep -> cross-border-influencer-cold-email-playbook.md, cross-border-marketing-agency-scaling-playbook.md, influencer-bd-live-commerce-playbook.md
 ## [2026-11-25] ingest | 20231107_72_derep -> ecommerce-platform-keyword-layout-playbook.md, douyin-search-seo-playbook.md
+## [2026-11-25] ingest | 20231107_73_derep -> douyin-search-seo-playbook.md
