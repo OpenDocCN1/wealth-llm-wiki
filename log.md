@@ -2380,3 +2380,4 @@
 ## [2026-11-26] ingest | 20231114_04_derep -> aimix-ai-video-mixing-tool-playbook.md, batch-video-production-tool-capabilities.md
 ## [2026-11-26] ingest | 20231114_05_derep -> xiaohongshu-rpa-content-scraping-feishu-archive.md, web-rpa-tool-selection-and-troubleshooting.md
 ## [2026-11-26] ingest | 20231114_06_derep -> wang-yongchao-product-selection-methodology.md, niche-selection-traffic-customer-value-filter.md, xiaohongshu-funnel-selection-method.md
+## [2026-11-26] ingest | 20231114_07_derep -> landing-page-conversion-optimization-playbook.md
