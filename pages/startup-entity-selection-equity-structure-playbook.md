@@ -19,7 +19,7 @@ tags:
 - 薪酬合规
 - 天使投资视角
 date: 2025-01-15
-updated: '2026-11-23'
+updated: '2026-11-26'
 ---
 
 ## 核心定位与适用场景
@@ -447,6 +447,9 @@ END
 **获取方式**：关注昊布斯 🛰️ 号 **Horbes**，发送「合伙避坑」自动回复飞书链接，或直接访问：  
 `https://sv5wqvnml89.feishu.cn/docx/BtkCdTznjogOQgxUMrjcVfV9nce?from=from_copylink`
 
+> 另附昊布斯 2018 年高光年份复盘文档（白手起家三年拿下保时捷帕拉梅拉）：  
+`https://sv5wqvnml89.feishu.cn/docx/QuQidNFwxodY7Ix0kHQcSkfUneq?from=from_copylink`
+
 ---
 
 > **结语**：组织形式是创业的「骨架」，股权架构是「经络」，合伙协议是「免疫系统」，薪酬合规是「血液循环」。骨架搭错、经络不通、免疫失效、血液淤堵，再强的肌肉(业务模型)也发不出力。愿这份指南帮你在起跑线就把「壳」搭对、把「筋」络通、把「毒」过滤、把「血」行顺，后续每一步都走在阳光下。  
@@ -459,4 +462,4 @@ END
 
 ## 来源
 
-- [20231031_002_derep](../sources/20231031_002_derep.md)
+- [20231114_16_derep](../sources/20231114_16_derep.md)
