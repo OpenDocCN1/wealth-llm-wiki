@@ -2388,3 +2388,4 @@
 ## [2026-11-26] ingest | 20231114_12_derep -> money-mindset-4articles-yuque-pending-source-archive.md
 ## [2026-11-26] ingest | 20231114_13_derep -> ma-song-ninth-classroom-epilogue.md, ninth-classroom-alumni-talent-density-case.md, ma-song-startup-lesson-31-founding-small-company.md
 ## [2026-11-26] ingest | 20231114_14_derep -> ma-song-ninth-classroom-epilogue.md, ma-song-startup-lesson-31-founding-small-company.md, ma-song-startup-lesson-32-100k-social-experiment.md
+## [2026-11-26] ingest | 20231114_15_derep -> ma-song-startup-lesson-33-zero-cost-media-pr.md, ma-song-ninth-classroom-epilogue.md
