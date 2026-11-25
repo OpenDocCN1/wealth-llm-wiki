@@ -2341,3 +2341,4 @@
 ## [2026-11-25] ingest | 20231107_44_derep -> xiaohongshu-local-high-ticket-diversion-playbook.md, ershu-low-cost-cold-start-playbook.md
 ## [2026-11-25] ingest | 20231107_45_derep -> xiaohongshu-outbound-travel-high-ticket-playbook.md, xiaohongshu-better-me-outbound-travel-feishu-archive.md, fengxiangbiao-newbie-mindmap-guide.md
 ## [2026-11-25] ingest | 20231107_46_derep -> xiaohongshu-newbie-custom-travel-100k-case-feishu-archive.md, xiaohongshu-outbound-travel-high-ticket-playbook.md
+## [2026-11-25] ingest | 20231107_47_derep -> overseas-projects-4-articles-yuque-for-lazy-pending-source-archive.md
