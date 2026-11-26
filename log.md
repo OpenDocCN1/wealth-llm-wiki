@@ -2414,3 +2414,4 @@
 ## [2026-11-26] ingest | 20231114_38_derep -> xiaohongshu-xiaofei-viral-monetization-feishu-archive.md
 ## [2026-11-26] ingest | 20231114_39_derep -> overseas-projects-3-articles-yuque-for-lazy-pending-source-archive.md
 ## [2026-11-26] ingest | 20231114_40_derep -> overseas-tiktok-ip-coaching-playbook.md, outbound-payment-infrastructure-playbook.md, knowledge-payment-partnership-commission-guide.md
+## [2026-11-26] ingest | 20231114_41_derep -> web3going-training-camp-methodology.md, web3-monetization-practitioner-framework.md
