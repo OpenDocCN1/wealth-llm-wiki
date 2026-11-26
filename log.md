@@ -2409,3 +2409,4 @@
 ## [2026-11-26] ingest | 20231114_33_derep -> xiaohongshu-store-rpa-automation-playbook.md
 ## [2026-11-26] ingest | 20231114_34_derep -> xiaohongshu-no-inventory-supply-chain-playbook.md
 ## [2026-11-26] ingest | 20231114_35_derep -> xiaohongshu-zero-inventory-store-startup.md, xiaohongshu-xiaofei-crab-private-domain-feishu-archive.md
+## [2026-11-26] ingest | 20231114_36_derep -> xiaohongshu-xiaofei-seven-deadly-sins-lust-traffic-feishu-archive.md
