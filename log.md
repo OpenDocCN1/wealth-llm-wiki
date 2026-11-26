@@ -2482,3 +2482,4 @@
 ## [2026-11-27] ingest | 20231121_39_derep -> xiaohongshu-traffic-diversion-ban-feishu-archive.md
 ## [2026-11-27] ingest | 20231121_40_derep -> xiaohongshu-traffic-diversion-ban-feishu-archive.md, xiaohongshu-account-ban-phone-release.md
 ## [2026-11-27] ingest | 20231121_41_derep -> xiaohongshu-low-follower-explosive-product-selection.md
+## [2026-11-27] ingest | 20231121_42_derep -> xiaohongshu-ecommerce-strategic-reflections.md, xiaohongshu-newbie-pitfalls-analysis.md, xiaohongshu-operation-playbook.md
