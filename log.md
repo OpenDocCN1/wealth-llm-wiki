@@ -2436,3 +2436,4 @@
 ## [2026-11-26] ingest | 20231114_60_derep -> private-domain-brand-flash-sale-group-playbook.md, private-domain-existing-contact-reactivation.md, private-domain-cultivation-operation.md
 ## [2026-11-26] ingest | 20231114_61_derep -> hnw-insurance-marital-asset-protection.md, high-net-worth-client-sales-diagnosis.md, wealth-succession-private-board-playbook.md
 ## [2026-11-26] ingest | 20231114_62_derep -> entrepreneurial-debt-management-playbook.md, debt-turnaround-dad-21months-case.md, ruin-risk-management-playbook.md
+## [2026-11-26] ingest | 20231114_63_derep -> fengxiong-warp-ai-terminal-feishu-archive.md, fengxiong-ai-entrepreneurship-8month-case.md
