@@ -2440,3 +2440,4 @@
 ## [2026-11-26] ingest | 20231114_64_derep -> star-collection-yuque-pending-source-archive.md
 ## [2026-11-26] ingest | 20231114_65_derep -> facebook-ads-shopify-beginner-100k-case-study.md
 ## [2026-11-26] ingest | 20231114_66_derep -> zhang-ying-luck-vs-skill-investment-philosophy.md
+## [2026-11-26] ingest | 20231121_00_derep -> longge-weekly-report-archive.md, monthly-opportunity-analysis-report-202311.md
