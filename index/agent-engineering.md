@@ -872,7 +872,7 @@
 - [[money-mindset-2articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `赚钱心态` `for_lazy` `合集归档` — 登记语雀 for_lazy 空间下《赚钱心态》2 篇合集外链情报源，固化聚合入口与待补读状态
 - [[money-mindset-3articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `赚钱心态` `for_lazy` `agent-engineering` — 登记语雀 for_lazy 空间下《赚钱心态》3篇合集外链情报源，固化聚合入口与待补读状态，关联已沉淀的赚钱心态结构化知识页面。
 - [[money-mindset-4articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `赚钱心态` `for_lazy` `合集归档` `agent-engineering` — 登记语雀 for_lazy 空间下《赚钱心态》4 篇合集外链情报源，固化聚合入口与待补读状态，关联既有心态三支柱、四篇精读等结构化知识页面。
-- [[money-mindset-6articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `赚钱心态` `for_lazy` `合集归档` `agent-engineering` — 固化聚合入口与待补读状态，记录六大核心心态结论摘要
+- [[money-mindset-6articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `赚钱心态` `for_lazy` `合集归档` `agent-engineering` — 更新语雀 for_lazy 空间下《赚钱心态》6 篇合集的情报源描述，补充集合整体绪论：强调心态决定财富上限、认知校正优于投机技巧、六篇文章覆盖认知/选择/行动/坚持四大底层维度的结构化摘要。
 - [[money-mindset-8articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `赚钱心态` `for_lazy` `合集归档` — 归档语雀 for_lazy 空间下《赚钱心态》8 篇合集外链情报源，固化聚合入口与待补读状态，关联同系列 3/5/11/12 篇版本及心态三支柱、四篇精读等结构化知识页面。
 - [[money-mindset-9articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `赚钱心态` `for_lazy` `合集归档` `agent-engineering` — 登记语雀 for_lazy 空间下《赚钱心态》9 篇合集外链情报源，固化聚合入口与待补读状态
 - [[money-mindset-four-part-reflection]] `赚钱心态` `认知重塑` `安稳陷阱` `配得感` `长期主义` `面子与里子` `心态转换` `语雀归档` `精读复盘` — 对语雀《赚钱心态》四篇系列笔记的精读复盘，提炼安稳陷阱、配得感、长期主义、面子与里子四大核心心态转换锚点，梳理心态重塑与财富积累的内在逻辑。

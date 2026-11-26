@@ -2515,3 +2515,4 @@
 ## [2026-11-27] ingest | 20231128_08_derep -> brand-authenticity-philosophy.md
 ## [2026-11-27] ingest | 20231128_09_derep -> business-model-design-10m-scale.md, douyin-ecommerce-traffic-playbook.md
 ## [2026-11-27] ingest | 20231128_10_derep -> self-media-ecological-niche-playbook.md
+## [2026-11-27] ingest | 20231128_11_derep -> money-mindset-6articles-yuque-pending-source-archive.md
