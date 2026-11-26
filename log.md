@@ -2475,3 +2475,4 @@
 ## [2026-11-26] ingest | 20231121_32_derep -> xiaosage-video-account-shop-ban-rebuild-feishu-archive.md, xiaosage-video-account-500k-feishu-archive.md
 ## [2026-11-26] ingest | 20231121_33_derep -> video-account-paid-traffic-product-mix-playbook.md
 ## [2026-11-26] ingest | 20231121_34_derep -> xiaohongshu-yuque-8-articles-archive.md
+## [2026-11-27] ingest | 20231121_35_derep -> xiaohongshu-newbie-pitfalls-analysis.md, xiaohongshu-funnel-selection-method.md, xiaohongshu-zero-inventory-store-startup.md
