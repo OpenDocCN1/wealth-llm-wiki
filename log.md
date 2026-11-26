@@ -2427,3 +2427,4 @@
 ## [2026-11-26] ingest | 20231114_51_derep -> xiebuyuan-night-school-private-domain-case.md, xiebuyuan-night-school-feishu-archive.md, xiebuyuan-xiaohongshu-matrix-case.md
 ## [2026-11-26] ingest | 20231114_52_derep -> military-history-long-video-playbook.md, content-creation-strategic-framework.md
 ## [2026-11-26] ingest | 20231114_53_derep -> toutiao-news-media-dormant-account-monetization.md
+## [2026-11-26] ingest | 20231114_54_derep -> traffic-storage-snowball-playbook.md, wechat-official-account-voyage-playbook.md, long-term-presistence-credibility.md

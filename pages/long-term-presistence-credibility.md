@@ -244,7 +244,7 @@ graph TD
 ---
 
 ## 来源溯源与延伸阅读
-- [20231114_30_derep](../sources/20231114_30_derep.md)
+- [20231114_54_derep](../sources/20231114_54_derep.md)
 ### 样本一：逆熵增者
 - **一手复盘文档**：[飞书文档完整版](https://grkhqdru9g.feishu.cn/docx/FNtOd1KBTotUFJxpLG7cr8cen1d)
 - **前两次精华分享**：[第一期](https://t.zsxq.com/13cbfeOzJ) · [第二期](https://t.zsxq.com/13KBqNYYy)
@@ -282,4 +282,3 @@ graph TD
 > **可复制的不是他们的运气，是他们的纪律；值得押注的不是他们的天赋，是他们的信用账户余额。**
 > 
 > 愿我们在各自的赛道上，都能把内卷熬成稀缺席位，既遇得到光，也成得了光。
-- [20231031_045_derep](../sources/20231031_045_derep.md)
