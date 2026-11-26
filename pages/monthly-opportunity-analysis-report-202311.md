@@ -26,7 +26,7 @@ updated: '2026-11-26'
 本报告基于 **2023年11月龙哥赚钱周报** 四期（1107、1114、1121、1128）共 280+ 条情报源，剔除无明确商机噪音后，识别出 **13 大核心变现模型**，聚类为 50+ 个可落地的软件方案/服务方向。报告旨在为个人创业者、小微团队、内容创作者提供结构化的商机判定依据与执行锚点。
 
 > **统计口径**：四期合计原始条目约 280 条，有效商机条目约 190 条，覆盖 AI 工程化、内容电商、私域运营、知识付费、跨境出海、本地生活等核心赛道。
-> **情报源确认**：第 3 期（1121）已确认同步至语雀平台，完整原文可在语雀查阅；四期周报均归档于语雀「龙哥赚钱周报」专题合集。
+> **情报源确认**：第 3 期（1121）已确认同步至语雀平台，完整原文可在语雀查阅；四期周报均归档于语雀「龙哥赚钱周报」专题合集。第 3 期发刊记录显示「想要解锁更多风向标内容，记得看另一个文档分享」，确认风向标文档分发机制与周报并行运行。
 
 ---
 
@@ -37,7 +37,7 @@ updated: '2026-11-26'
 | 1 | **副业项目拆解与陪跑训练营** | 普通人寻找可执行副业、缺乏落地路径 | 项目拆解文档、选品数据库、陪跑训练营、标准化 SOP | #副业入门 #陪跑 #选品 #SOP | [[monthly-opportunity-analysis-report-202310]]、[[light-start-validation-and-upstream-bet-risk]] |
 | 2 | **内容创作者全链路赋能** | 选题、产出、涨粉、矩阵化、变现 | 代运营、爆款拆解库、内容工具订阅、带货/广告分成 | #内容运营 #爆款拆解 #矩阵号 #流量主 | [[content-factory-rpa-ai-playbook]]、[[wechat-official-account-viral-system-hub]] |
 | 3 | **创业者/小公司基建服务** | 找伙伴、写 BP、注册经营、财税合规 | 工商财税代办、BP 代写、经营 SaaS、股权架构设计 | #公司注册 #BP写作 #财税合规 #股权 | [[company-registration-free-diy-guide]]、[[startup-entity-selection-equity-structure-playbook]] |
-| 4 | **生成式 AI 内容生产效率工具** | 文案、配图、PPT、评论分析、IP 运营 | AI 代运营、提示词售卖、垂直场景 AI 工具订阅 | #AI写作 #AI绘画 #提示词工程 #数字人 | [[ai-content-factory-rpa-ai-playbook]]、[[structured-prompt-engineering-playbook]] |
+| 4 | **生成式 AI 内容生产效率工具** | 文案、配图、PPT、评论分析、IP 运营 | AI 代运营、提示词售卖、垂直场景 AI 工具订阅 | #AI写作 #AI绘图 #提示词工程 #数字人 | [[ai-content-factory-rpa-ai-playbook]]、[[structured-prompt-engineering-playbook]] |
 | 5 | **知识付费产品化与分销体系** | 经验/技能产品化为课程、社群、陪跑 | 课程制作、社群运营 SaaS、分销裂变、高客单转化 | #知识付费 #课程变现 #社群运营 #高客单 | [[knowledge-payment-delivery-playbook]]、[[cps-knowledge-product-distribution-playbook]] |
 | 6 | **RPA/自动化脚本与工具模板** | 重复性操作自动化（图文跟款、爆文、数据抓取） | 自动化脚本交付、RPA 工具模板、代做服务 | #RPA #自动化 #影刀 #批量处理 | [[rpa-chatgpt-content-automation-training-camp-case]]、[[web-rpa-tool-selection-and-troubleshooting]] |
 | 7 | **获客投放与营销自动化** | 广告投放、私域引流、转化链路优化 | 代投放、营销自动化 SaaS、获客 SOP、SEO 服务 | #广告投放 #私域引流 #SEO #转化率 | [[ad-placement-pitfalls-practical-guide]]、[[xiaohongshu-ad-placement-creative-stability-guide]] |
@@ -72,7 +72,7 @@ updated: '2026-11-26'
 
 ### 第 3 期（20231121）· 57 条有效情报
 - **Top 3 模型**：副业项目拆解（13）、内容创作者赋能（11）、知识付费分销（9）
-- **情报源**：已确认同步至语雀平台，完整原文可在语雀「龙哥赚钱周报」合集查阅
+- **情报源**：已确认同步至语雀平台，完整原文可在语雀「龙哥赚钱周报」合集查阅。发刊记录提示「想要解锁更多风向标内容，记得看另一个文档分享」，印证风向标文档作为周报补充情报源的分发机制。
 - **亮点项目**：
   - 36 个让私域成交率翻倍的实战指南（[[private-domain-high-ticket-conversion-sop]]）
   - 风向标使用说明：赋能不同段位赚钱人（[[fengxiangbiao-newbie-mindmap-guide]]）
@@ -208,4 +208,4 @@ updated: '2026-11-26'
 
 ## 来源
 
-- [20231121_00_derep](../sources/20231121_00_derep.md)
+- [20231121_01_derep](../sources/20231121_01_derep.md)
