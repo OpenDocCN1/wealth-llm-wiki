@@ -2429,3 +2429,4 @@
 ## [2026-11-26] ingest | 20231114_53_derep -> toutiao-news-media-dormant-account-monetization.md
 ## [2026-11-26] ingest | 20231114_54_derep -> traffic-storage-snowball-playbook.md, wechat-official-account-voyage-playbook.md, long-term-presistence-credibility.md
 ## [2026-11-26] ingest | 20231114_55_derep -> community-dating-partner-selection-playbook.md, qiao-bangzhu-private-domain-manual-resource-archive.md
+## [2026-11-26] ingest | 20231114_56_derep -> haobusi-second-entrepreneurship-retrospective.md, haobusi-undercover-billionaire-feishu-archive.md
