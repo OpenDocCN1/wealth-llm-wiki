@@ -2461,3 +2461,4 @@
 ## [2026-11-26] ingest | 20231121_18_derep -> ai-7articles-yuque-pending-source-archive.md
 ## [2026-11-26] ingest | 20231121_19_derep -> gpts-custom-creation-feishu-archive.md, gpts-no-code-custom-creation-playbook.md
 ## [2026-11-26] ingest | 20231121_20_derep -> gpts-xiaoe-usage-guide-feishu-archive.md
+## [2026-11-26] ingest | 20231121_21_derep -> ai-assisted-career-transition-research.md, ai-career-transition-feishu-archive.md, career-transition-gap-limiting-beliefs.md
