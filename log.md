@@ -2431,3 +2431,4 @@
 ## [2026-11-26] ingest | 20231114_55_derep -> community-dating-partner-selection-playbook.md, qiao-bangzhu-private-domain-manual-resource-archive.md
 ## [2026-11-26] ingest | 20231114_56_derep -> haobusi-second-entrepreneurship-retrospective.md, haobusi-undercover-billionaire-feishu-archive.md
 ## [2026-11-26] ingest | 20231114_57_derep -> business-interview-production-playbook.md
+## [2026-11-26] ingest | 20231114_58_derep -> bink-zhouyi-guoxue-live-monetization-feishu-archive.md
