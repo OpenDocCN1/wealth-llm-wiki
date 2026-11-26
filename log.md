@@ -2476,3 +2476,4 @@
 ## [2026-11-26] ingest | 20231121_33_derep -> video-account-paid-traffic-product-mix-playbook.md
 ## [2026-11-26] ingest | 20231121_34_derep -> xiaohongshu-yuque-8-articles-archive.md
 ## [2026-11-27] ingest | 20231121_35_derep -> xiaohongshu-newbie-pitfalls-analysis.md, xiaohongshu-funnel-selection-method.md, xiaohongshu-zero-inventory-store-startup.md
+## [2026-11-27] ingest | 20231121_36_derep -> xiaohongshu-monetization-quadrant-and-cases.md, xiaohongshu-data-tool-viral-model-reverse-engineering.md, xiaohongshu-rare-monetization-discovery-playbook.md
