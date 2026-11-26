@@ -917,6 +917,7 @@
 - [[organization-standardization-and-talent-discipline]] `薪酬绩效重构` `底薪绩效提成` `员工收入递增设计` `宣讲落地SOP` `岗位属性测算` `工作量测算` `蛋糕店案例` `组织标准化` `人才纪律` `刘宁培` `昊布斯` `发工资错误清单` `合伙退出机制` `公司注册规范` — 补入蛋糕店薪酬绩效重构实操细节：从纯底薪转为底薪+绩效+提成，员工到手收入递增设计、宣讲落地SOP、岗位属性与工作量测算方法；融合昊布斯总结的发工资十二种错误方式实战清单，作为反面教材验证标准化动作的落地边界。
 - [[other-yuque-10-articles-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `for_lazy` `其他合集` `零散实战` `合集归档` — 登记语雀 for_lazy 空间下『其他』主题 10 篇合集外链情报源，固化聚合入口与待补读状态，归类为难以标准化分类的零散实战洞察库
 - [[other-yuque-13-articles-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `for_lazy` `其他合集` `零散实战` — 登记语雀 for_lazy 空间下『其他』主题合集的 13 篇文章外链情报源，固化聚合入口与待补读状态，归类为难以标准化分类的零散实战洞察库。
+- [[other-yuque-14-articles-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `for_lazy` `其他合集` `零散实战` `合集归档` `agent-engineering` — 登记语雀 for_lazy 空间下『其他』分类 14 篇合集外链情报源，固化聚合入口与待补读状态，归类于 agent-engineering 体系
 - [[other-yuque-15-articles-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `for_lazy` `其他合集` `零散实战` `合集归档` — 登记语雀 for_lazy 空间下『其他』分类 15 篇合集外链情报源，固化聚合入口与待补读状态，归类于 agent-engineering 体系
 - [[other-yuque-19-articles-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `for_lazy` `其他合集` `零散实战` `合集归档` — 登记语雀 for_lazy 空间下「其他」分类 19 篇合集外链情报源，固化聚合入口与待补读状态，归属 agent-engineering 知识体系
 - [[other-yuque-9-articles-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `for_lazy` `其他合集` `零散实战` `合集归档` — 登记语雀 for_lazy 空间下『其他』主题 9 篇合集外链情报源，固化聚合入口与待补读状态，归类为难以标准化分类的零散实战洞察库

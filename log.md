@@ -2422,3 +2422,4 @@
 ## [2026-11-26] ingest | 20231114_46_derep -> (无沉淀)
 ## [2026-11-26] ingest | 20231114_47_derep -> xiaohongshu-local-high-ticket-diversion-playbook.md, xiaohongshu-operation-playbook.md, xiaohongshu-suzi-companion-playbook.md
 ## [2026-11-26] ingest | 20231114_48_derep -> bakery-chain-tier4-private-domain-case.md, physical-store-acquisition-ten-rules.md, private-domain-cultivation-operation.md
+## [2026-11-26] ingest | 20231114_49_derep -> other-yuque-14-articles-pending-source-archive.md
