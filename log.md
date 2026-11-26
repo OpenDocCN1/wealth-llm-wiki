@@ -2499,3 +2499,4 @@
 ## [2026-11-27] ingest | 20231121_56_derep -> wechat-pay-merchant-points-arbitrage-playbook.md
 ## [2026-11-27] ingest | 20231121_57_derep -> self-media-ecological-niche-playbook.md, playbook-filter-by-personal-fit.md, content-operator-scout-model.md
 ## [2026-11-27] ingest | 20231121_58_derep -> kuaituantuan-wechat-group-buying-playbook.md, kuaituantuan-newbie-dropout-steps.md, kuaituantuan-supplier-vetting-and-trust-retention.md
+## [2026-11-27] ingest | 20231121_59_derep -> paid-community-entry-and-circle-strategy.md, self-media-ecological-niche-playbook.md, low-price-community-conversion-playbook.md
