@@ -2451,3 +2451,4 @@
 ## [2026-11-26] ingest | 20231121_08_derep -> brand-performance-integration-time-dimension.md, ad-placement-pitfalls-practical-guide.md
 ## [2026-11-26] ingest | 20231121_09_derep -> joint-venture-partnership-boundary.md, startup-entity-selection-equity-structure-playbook.md
 ## [2026-11-26] ingest | 20231121_10_derep -> military-history-crisis-leadership-playbook.md
+## [2026-11-26] ingest | 20231121_11_derep -> money-mindset-three-hearts.md
