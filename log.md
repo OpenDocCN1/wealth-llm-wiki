@@ -2497,3 +2497,4 @@
 ## [2026-11-27] ingest | 20231121_54_derep -> yingdao-rpa-beginner-learning-guide.md
 ## [2026-11-27] ingest | 20231121_55_derep -> dewu-product-seeding-monetization-playbook.md
 ## [2026-11-27] ingest | 20231121_56_derep -> wechat-pay-merchant-points-arbitrage-playbook.md
+## [2026-11-27] ingest | 20231121_57_derep -> self-media-ecological-niche-playbook.md, playbook-filter-by-personal-fit.md, content-operator-scout-model.md
