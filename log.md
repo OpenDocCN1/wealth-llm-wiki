@@ -2399,3 +2399,4 @@
 ## [2026-11-26] ingest | 20231114_23_derep -> prompt-chain-methodology.md, structured-prompt-engineering-playbook.md
 ## [2026-11-26] ingest | 20231114_24_derep -> printify-pod-operational-playbook.md, ai-commercial-applications-practical-assessment.md
 ## [2026-11-26] ingest | 20231114_25_derep -> video-account-yuque-6-articles-archive.md
+## [2026-11-26] ingest | 20231114_26_derep -> video-account-single-product-live-playbook.md, video-account-anchor-60points-training-playbook.md, video-account-natural-flow-ecommerce-complete-playbook.md
