@@ -2455,3 +2455,4 @@
 ## [2026-11-26] ingest | 20231121_12_derep -> business-model-design-10m-scale.md, ai-era-judgment-force-core-competency.md, kuangchao-holding-10year-case-study.md
 ## [2026-11-26] ingest | 20231121_13_derep -> freelance-transition-case-library.md, newbie-money-cognitive-roadmap.md, bond-subscription-playbook.md
 ## [2026-11-26] ingest | 20231121_14_derep -> carrot-problem-cognitive-filter.md, people-pleaser-boundary-building.md
+## [2026-11-26] ingest | 20231121_15_derep -> core-action-isolation-assembly-line-design.md
