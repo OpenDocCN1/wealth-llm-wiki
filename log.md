@@ -2407,3 +2407,4 @@
 ## [2026-11-26] ingest | 20231114_31_derep -> queen-number-traffic-main-aggregation.md, queen-number-algorithm-feishu-archive.md
 ## [2026-11-26] ingest | 20231114_32_derep -> xiaohongshu-yuque-6-articles-archive.md
 ## [2026-11-26] ingest | 20231114_33_derep -> xiaohongshu-store-rpa-automation-playbook.md
+## [2026-11-26] ingest | 20231114_34_derep -> xiaohongshu-no-inventory-supply-chain-playbook.md
