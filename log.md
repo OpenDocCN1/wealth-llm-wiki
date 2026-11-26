@@ -2458,3 +2458,4 @@
 ## [2026-11-26] ingest | 20231121_15_derep -> core-action-isolation-assembly-line-design.md
 ## [2026-11-26] ingest | 20231121_16_derep -> knowledge-organization-frameworks.md, reading-insight-aha-moment.md, content-output-reading-thinking-loop.md
 ## [2026-11-26] ingest | 20231121_17_derep -> yeye-gallup-strengths-self-acceptance.md, organization-standardization-and-talent-discipline.md, entrepreneur-inner-game-and-confidence.md
+## [2026-11-26] ingest | 20231121_18_derep -> ai-7articles-yuque-pending-source-archive.md

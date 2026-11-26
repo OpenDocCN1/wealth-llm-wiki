@@ -12,7 +12,7 @@ tags:
 - for_lazy
 - 合集归档
 date: 2025-01-15
-updated: '2026-11-22'
+updated: '2026-11-26'
 ---
 
 ## 概览
@@ -30,6 +30,7 @@ updated: '2026-11-22'
 | **内容范围** | AI 方向相关思考与实践 |
 | **登记性质** | 情报源登记 / 待补读 / 空壳占位 |
 | **关联体系** | `agent-engineering` |
+| **原文链接** | <https://www.yuque.com/for_lazy/thfiu8/dce72sfdbi6x3lgs> |
 
 ## 状态说明
 
@@ -50,6 +51,7 @@ updated: '2026-11-22'
 | 13 篇版 | [[ai-13articles-yuque-pending-source-archive]] | 待补读 |
 | 14 篇版 | [[ai-14articles-yuque-pending-source-archive]] | 空壳占位，原文链接待补齐 |
 | 17 篇版 | [[ai-17articles-yuque-pending-source-archive]] | 待补读 |
+| 18 篇版 | [[ai-18articles-yuque-pending-source-archive]] | 待补读 |
 
 > **说明**：不同篇幅版本可能反映收藏时间节点差异，或为同一主题的不同筛选切片。后续补读时建议按版本逐一核对去重。
 
@@ -72,8 +74,8 @@ updated: '2026-11-22'
 
 ## 备注
 
-本页面不包含具体文章链接（语雀外链通常为 `yuque.com/...` 格式），补读时请直接在语雀客户端打开 `for_lazy` 空间查找《AI 相关》合集。若后续获取到具体外链地址，将更新至本页面或拆解至对应主题页。
+本页面固化聚合入口与待补读状态。若后续获取到具体单篇标题与外链地址，将更新至本页面或拆解至对应主题页。
 
 ## 来源
 
-- [20230926_15_derep](../sources/20230926_15_derep.md)
+- [20231121_18_derep](../sources/20231121_18_derep.md)
