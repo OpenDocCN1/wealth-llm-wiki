@@ -2505,3 +2505,4 @@
 ## [2026-11-27] ingest | 20231121_62_derep -> social-comparison-illusion-reality-gap.md
 ## [2026-11-27] ingest | 20231121_63_derep -> traffic-mindset-framework-playbook.md, private-domain-cultivation-operation.md
 ## [2026-11-27] ingest | 20231128_00_derep -> monthly-opportunity-analysis-report-202311.md
+## [2026-11-27] ingest | 20231128_01_derep -> longge-weekly-report-archive.md, monthly-opportunity-analysis-report-202311.md
