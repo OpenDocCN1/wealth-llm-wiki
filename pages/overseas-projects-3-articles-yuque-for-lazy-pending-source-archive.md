@@ -12,7 +12,7 @@ tags:
 - 合集归档
 - agent-engineering
 date: 2025-01-15
-updated: '2026-11-22'
+updated: '2026-11-26'
 ---
 
 ## 概览
@@ -44,6 +44,8 @@ updated: '2026-11-22'
 - [[overseas-projects-5-articles-yuque-pending-source-archive]] — 语雀 for_lazy 空间下《海外项目》5 篇合集外链，同属空壳占位类归档
 - [[overseas-projects-2-articles-yuque-pending-source-archive]] — 语雀公开文档中关于出海项目的2篇合集外链情报源
 - [[overseas-projects-8-articles-yuque-pending-source-archive]] — 语雀 for_lazy 空间下《海外项目》8 篇合集外链情报源
+- [[overseas-projects-10-articles-yuque-for-lazy-pending-source-archive]] — 语雀 for_lazy 空间下《海外项目》10 篇合集外链情报源
+- [[overseas-projects-4-articles-yuque-for-lazy-pending-source-archive]] — 语雀 for_lazy 空间下《海外项目》4 篇合集外链情报源
 
 ### 潜在关联的结构化知识页面（补读后可拆解入内）
 - [[overseas-blog-affiliate-ai-content-production]] — 海外 Affiliate 独立博客、英文产品评测、ChatGPT 生产流水线
@@ -64,7 +66,9 @@ updated: '2026-11-22'
 ## 版本记录
 
 - 2025-01-15：创建登记页，固化聚合入口与待补读状态，建立交叉引用索引
+- 2026-11-22：合并归档文章内容，补全概览与处理建议，强化交叉引用
 
 ## 来源
 
 - [20230920_56_derep](../sources/20230920_56_derep.md)
+- [20231114_39_derep](../sources/20231114_39_derep.md)

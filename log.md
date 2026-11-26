@@ -2412,3 +2412,4 @@
 ## [2026-11-26] ingest | 20231114_36_derep -> xiaohongshu-xiaofei-seven-deadly-sins-lust-traffic-feishu-archive.md
 ## [2026-11-26] ingest | 20231114_37_derep -> official-document-side-hustle-playbook.md, xiaohongshu-private-message-diversion-playbook.md, competitor-deconstruction-project-discovery.md
 ## [2026-11-26] ingest | 20231114_38_derep -> xiaohongshu-xiaofei-viral-monetization-feishu-archive.md
+## [2026-11-26] ingest | 20231114_39_derep -> overseas-projects-3-articles-yuque-for-lazy-pending-source-archive.md
