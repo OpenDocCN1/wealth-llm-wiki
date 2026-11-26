@@ -2485,3 +2485,4 @@
 ## [2026-11-27] ingest | 20231121_42_derep -> xiaohongshu-ecommerce-strategic-reflections.md, xiaohongshu-newbie-pitfalls-analysis.md, xiaohongshu-operation-playbook.md
 ## [2026-11-27] ingest | 20231121_43_derep -> xianyu-pending-source-archive.md
 ## [2026-11-27] ingest | 20231121_44_derep -> xianyu-secondhand-book-refined-operations-playbook.md, xianyu-beginner-product-selection.md, xianyu-secondhand-book-laoqu-zero-to-one-feishu-archive.md
+## [2026-11-27] ingest | 20231121_45_derep -> nutritionist-monetization-basic-playbook.md
