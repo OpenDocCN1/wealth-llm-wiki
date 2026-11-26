@@ -2445,3 +2445,4 @@
 ## [2026-11-26] ingest | 20231121_02_derep -> money-skills-yuque-pending-source-archive.md
 ## [2026-11-26] ingest | 20231121_03_derep -> longge-club-usage-mastery.md, hanghai-volunteer-entry-playbook.md, fengxiangbiao-newbie-mindmap-guide.md
 ## [2026-11-26] ingest | 20231121_04_derep -> android-rpa-social-media-automation-playbook.md, rpa-competitor-monitoring-yingdao-feishu-archive.md
+## [2026-11-26] ingest | 20231121_05_derep -> private-domain-closing-36-tips-playbook.md
