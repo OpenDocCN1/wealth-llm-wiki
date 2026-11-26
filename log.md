@@ -2438,3 +2438,4 @@
 ## [2026-11-26] ingest | 20231114_62_derep -> entrepreneurial-debt-management-playbook.md, debt-turnaround-dad-21months-case.md, ruin-risk-management-playbook.md
 ## [2026-11-26] ingest | 20231114_63_derep -> fengxiong-warp-ai-terminal-feishu-archive.md, fengxiong-ai-entrepreneurship-8month-case.md
 ## [2026-11-26] ingest | 20231114_64_derep -> star-collection-yuque-pending-source-archive.md
+## [2026-11-26] ingest | 20231114_65_derep -> facebook-ads-shopify-beginner-100k-case-study.md
