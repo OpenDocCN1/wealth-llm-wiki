@@ -2503,3 +2503,4 @@
 ## [2026-11-27] ingest | 20231121_60_derep -> star-collection-yuque-pending-source-archive.md
 ## [2026-11-27] ingest | 20231121_61_derep -> xiaoyuzhou-nail-selfservice-high-margin-feishu-archive.md
 ## [2026-11-27] ingest | 20231121_62_derep -> social-comparison-illusion-reality-gap.md
+## [2026-11-27] ingest | 20231121_63_derep -> traffic-mindset-framework-playbook.md, private-domain-cultivation-operation.md
