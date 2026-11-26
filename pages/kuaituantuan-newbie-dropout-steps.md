@@ -14,7 +14,7 @@ tags:
 - 社群团购
 - 新手避坑
 date: 2026-01-06
-updated: '2026-11-22'
+updated: '2026-11-27'
 ---
 
 ## 核心案例速览
@@ -152,10 +152,6 @@ updated: '2026-11-22'
 
 > **下一步行动**：打开快团团后台，找一款你今晚晚餐就会吃、且愿意推给闺蜜的单品，按「Day 1–Day 7 行动清单」跑一遍。跑通了，再来谈放大。
 
----
-
 ## 来源
 
-- 归档文章：职场宝妈从0到150万GMV复盘（见任务输入正文）
-- 关联既有页面：[[kuaituantuan-supplier-vetting-and-trust-retention]]、[[kuaituantuan-wechat-group-buying-playbook]]、[[kuaituantuan-newbie-dropout-steps]] 等
-- [20230926_25_derep](../sources/20230926_25_derep.md)
+- [20231121_58_derep](../sources/20231121_58_derep.md)
