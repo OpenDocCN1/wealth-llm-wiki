@@ -2471,3 +2471,4 @@
 ## [2026-11-26] ingest | 20231121_28_derep -> douyin-solo-live-course-sales-playbook.md
 ## [2026-11-26] ingest | 20231121_29_derep -> (无沉淀)
 ## [2026-11-26] ingest | 20231121_30_derep -> video-account-phone-webcam-setup-playbook.md
+## [2026-11-26] ingest | 20231121_31_derep -> wechat-official-account-ecpm-optimization-playbook.md, queen-number-traffic-main-aggregation.md
