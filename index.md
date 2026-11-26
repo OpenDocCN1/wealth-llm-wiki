@@ -965,7 +965,7 @@
 - [[overseas-projects-3-articles-source-archive]] `情报源登记` `待补读` `外链入口` `海外项目` `静水流深` `英文工具站` `Wise套利` `联盟营销` `跨境电商` `出海工具站` `龙哥盟` `赚钱航海` — 登记静水流深《海外项目》系列第三篇合集外链情报源，固化聚合入口与待补读状态，关联英文工具站、Wise套利、联盟营销等海外项目实战复盘结构化页面。
 - [[overseas-projects-3-articles-yuque-for-lazy-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `海外项目` `for_lazy` `合集归档` `agent-engineering` — 登记语雀 for_lazy 空间下《海外项目》3 篇合集外链情报源，固化聚合入口与待补读状态
 - [[overseas-projects-4-articles-yuque-for-lazy-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `海外项目` `出海项目` `合集归档` `for_lazy` — 登记语雀 for_lazy 空间下《海外项目》4 篇合集外链情报源，固化聚合入口与待补读状态
-- [[overseas-projects-5-articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `海外项目` `for_lazy` `合集归档` — 登记语雀 for_lazy 空间下《海外项目》5 篇合集外链情报源，固化聚合入口与待补读状态。原文为一键收藏入口，未展开单篇标题与方法论，属空壳占位类归档。
+- [[overseas-projects-5-articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `海外项目` `for_lazy` `合集归档` `社群推荐` `赚钱学社` — 登记语雀 for_lazy 空间下《海外项目》5 篇合集外链情报源，固化聚合入口与待补读状态。补充社群分享推荐背书与传播路径，原文为一键收藏入口，未展开单篇标题与方法论，属空壳占位类归档。
 - [[overseas-projects-8-articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `海外项目` `合集归档` `for_lazy` `agent-engineering` — 登记语雀 for_lazy 空间下《海外项目》8 篇合集外链情报源，固化聚合入口与待补读状态，归类于 agent-engineering 体系。
 - [[overseas-projects-three-articles-archive]] `情报源登记` `实战复盘` `海外项目` `静水流深` `英文工具站` `toolfy.ai` `Wise套利` `联盟营销` `跨境电商` `出海工具站` `龙哥盟` `赚钱航海` `agent-engineering` — 归档静水流深在社群分享的英文工具站实战案例，确认站点为toolfy.ai，半年跑通月流水数十万、利润率90%+、拒绝百万级收购的高确定性案例，作为《海外项目》系列第三篇「英文工具站教练身份、Wise推荐套利实操」的最新实证佐证。
 - [[overseas-tiktok-ip-coaching-playbook]] `TikTok出海` `知识付费` `个人IP打造` `跨境收款` `私域运营` `阿米巴合伙人` `邮件营销` `团队扩张` `多平台分发` `硬件网络搭建` — 基于 5 人核心团队年入千万实战复盘，拆解从选品定位、硬件网络账号搭建、多平台内容分发、海外私域承接、跨境收款迂回、课程平台选型、阿米巴合伙人分润、邮件营销闭环到团队扩张的全链路方法论。
