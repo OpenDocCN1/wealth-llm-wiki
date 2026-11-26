@@ -2502,3 +2502,4 @@
 ## [2026-11-27] ingest | 20231121_59_derep -> paid-community-entry-and-circle-strategy.md, self-media-ecological-niche-playbook.md, low-price-community-conversion-playbook.md
 ## [2026-11-27] ingest | 20231121_60_derep -> star-collection-yuque-pending-source-archive.md
 ## [2026-11-27] ingest | 20231121_61_derep -> xiaoyuzhou-nail-selfservice-high-margin-feishu-archive.md
+## [2026-11-27] ingest | 20231121_62_derep -> social-comparison-illusion-reality-gap.md
