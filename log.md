@@ -2465,3 +2465,4 @@
 ## [2026-11-26] ingest | 20231121_22_derep -> rpa-heygen-batch-digital-human-playbook.md
 ## [2026-11-26] ingest | 20231121_23_derep -> gpts-no-code-custom-creation-playbook.md
 ## [2026-11-26] ingest | 20231121_24_derep -> gpts-store-aggregation-playbook.md
+## [2026-11-26] ingest | 20231121_25_derep -> programmer-to-ai-prompt-engineer-transition-playbook.md, career-transition-gap-limiting-beliefs.md, ai-era-job-to-task-shift.md
