@@ -2496,3 +2496,4 @@
 ## [2026-11-27] ingest | 20231121_53_derep -> erfangdong-residential-rental-playbook.md, homestay-subletting-mom-entrepreneurship-playbook.md
 ## [2026-11-27] ingest | 20231121_54_derep -> yingdao-rpa-beginner-learning-guide.md
 ## [2026-11-27] ingest | 20231121_55_derep -> dewu-product-seeding-monetization-playbook.md
+## [2026-11-27] ingest | 20231121_56_derep -> wechat-pay-merchant-points-arbitrage-playbook.md
