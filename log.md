@@ -2489,3 +2489,4 @@
 ## [2026-11-27] ingest | 20231121_46_derep -> overseas-projects-5-articles-yuque-pending-source-archive.md
 ## [2026-11-27] ingest | 20231121_47_derep -> temu-full-management-failure-case-study.md
 ## [2026-11-27] ingest | 20231121_48_derep -> douyin-live-clip-authorization-ecommerce-playbook.md
+## [2026-11-27] ingest | 20231121_49_derep -> mev-scam-script-warning.md, web3-newbie-disk-sense-methodology.md, furucombo-defi-arbitrage-learning-playbook.md
