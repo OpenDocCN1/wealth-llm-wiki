@@ -2491,3 +2491,5 @@
 ## [2026-11-27] ingest | 20231121_48_derep -> douyin-live-clip-authorization-ecommerce-playbook.md
 ## [2026-11-27] ingest | 20231121_49_derep -> mev-scam-script-warning.md, web3-newbie-disk-sense-methodology.md, furucombo-defi-arbitrage-learning-playbook.md
 ## [2026-11-27] ingest | 20231121_50_derep -> indie-site-traffic-channel-decomposition.md, seo-foundational-mindset-methodology.md, ai-assisted-fullstack-web-workflow.md
+## [2026-11-27] ingest | 20231121_51_derep -> web3-airdrop-premium-account-playbook.md
+## [2026-11-27] ingest | 20231121_52_derep -> (无沉淀)
