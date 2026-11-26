@@ -2453,3 +2453,4 @@
 ## [2026-11-26] ingest | 20231121_10_derep -> military-history-crisis-leadership-playbook.md
 ## [2026-11-26] ingest | 20231121_11_derep -> money-mindset-three-hearts.md
 ## [2026-11-26] ingest | 20231121_12_derep -> business-model-design-10m-scale.md, ai-era-judgment-force-core-competency.md, kuangchao-holding-10year-case-study.md
+## [2026-11-26] ingest | 20231121_13_derep -> freelance-transition-case-library.md, newbie-money-cognitive-roadmap.md, bond-subscription-playbook.md
