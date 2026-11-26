@@ -2447,3 +2447,4 @@
 ## [2026-11-26] ingest | 20231121_04_derep -> android-rpa-social-media-automation-playbook.md, rpa-competitor-monitoring-yingdao-feishu-archive.md
 ## [2026-11-26] ingest | 20231121_05_derep -> private-domain-closing-36-tips-playbook.md
 ## [2026-11-26] ingest | 20231121_06_derep -> fengxiangbiao-newbie-mindmap-guide.md
+## [2026-11-26] ingest | 20231121_07_derep -> money-cognition-3articles-yuque-pending-source-archive.md
