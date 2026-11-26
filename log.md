@@ -2487,3 +2487,4 @@
 ## [2026-11-27] ingest | 20231121_44_derep -> xianyu-secondhand-book-refined-operations-playbook.md, xianyu-beginner-product-selection.md, xianyu-secondhand-book-laoqu-zero-to-one-feishu-archive.md
 ## [2026-11-27] ingest | 20231121_45_derep -> nutritionist-monetization-basic-playbook.md
 ## [2026-11-27] ingest | 20231121_46_derep -> overseas-projects-5-articles-yuque-pending-source-archive.md
+## [2026-11-27] ingest | 20231121_47_derep -> temu-full-management-failure-case-study.md
