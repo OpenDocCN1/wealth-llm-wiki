@@ -2468,3 +2468,5 @@
 ## [2026-11-26] ingest | 20231121_25_derep -> programmer-to-ai-prompt-engineer-transition-playbook.md, career-transition-gap-limiting-beliefs.md, ai-era-job-to-task-shift.md
 ## [2026-11-26] ingest | 20231121_26_derep -> douyin-graphic-secondary-creation-ecommerce-playbook.md
 ## [2026-11-26] ingest | 20231121_27_derep -> qingyi-douyin-tuan-gou-flash-sale-feishu-archive.md, group-sale-launch-playbook.md
+## [2026-11-26] ingest | 20231121_28_derep -> douyin-solo-live-course-sales-playbook.md
+## [2026-11-26] ingest | 20231121_29_derep -> (无沉淀)
