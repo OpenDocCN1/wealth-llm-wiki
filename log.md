@@ -2509,3 +2509,4 @@
 ## [2026-11-27] ingest | 20231128_02_derep -> money-skills-yuque-pending-source-archive.md
 ## [2026-11-27] ingest | 20231128_03_derep -> ticktick-gtd-daily-planning-playbook.md
 ## [2026-11-27] ingest | 20231128_04_derep -> weitoutiao-ai-writing-monetization-playbook.md, yingdao-rpa-beginner-learning-guide.md, weitoutiao-yingdao-rpa-feishu-archive.md
+## [2026-11-27] ingest | 20231128_05_derep -> content-output-reading-thinking-loop.md
