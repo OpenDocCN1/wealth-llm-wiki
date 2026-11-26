@@ -2432,3 +2432,4 @@
 ## [2026-11-26] ingest | 20231114_56_derep -> haobusi-second-entrepreneurship-retrospective.md, haobusi-undercover-billionaire-feishu-archive.md
 ## [2026-11-26] ingest | 20231114_57_derep -> business-interview-production-playbook.md
 ## [2026-11-26] ingest | 20231114_58_derep -> bink-zhouyi-guoxue-live-monetization-feishu-archive.md
+## [2026-11-26] ingest | 20231114_59_derep -> knowledge-payment-zhilan-bottom-logic.md, group-sale-launch-playbook.md, andrew-knowledge-management-coach-case.md
