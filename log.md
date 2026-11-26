@@ -2410,3 +2410,4 @@
 ## [2026-11-26] ingest | 20231114_34_derep -> xiaohongshu-no-inventory-supply-chain-playbook.md
 ## [2026-11-26] ingest | 20231114_35_derep -> xiaohongshu-zero-inventory-store-startup.md, xiaohongshu-xiaofei-crab-private-domain-feishu-archive.md
 ## [2026-11-26] ingest | 20231114_36_derep -> xiaohongshu-xiaofei-seven-deadly-sins-lust-traffic-feishu-archive.md
+## [2026-11-26] ingest | 20231114_37_derep -> official-document-side-hustle-playbook.md, xiaohongshu-private-message-diversion-playbook.md, competitor-deconstruction-project-discovery.md
