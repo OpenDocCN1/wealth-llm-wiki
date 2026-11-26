@@ -2452,3 +2452,4 @@
 ## [2026-11-26] ingest | 20231121_09_derep -> joint-venture-partnership-boundary.md, startup-entity-selection-equity-structure-playbook.md
 ## [2026-11-26] ingest | 20231121_10_derep -> military-history-crisis-leadership-playbook.md
 ## [2026-11-26] ingest | 20231121_11_derep -> money-mindset-three-hearts.md
+## [2026-11-26] ingest | 20231121_12_derep -> business-model-design-10m-scale.md, ai-era-judgment-force-core-competency.md, kuangchao-holding-10year-case-study.md
