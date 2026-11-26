@@ -2406,3 +2406,4 @@
 ## [2026-11-26] ingest | 20231114_30_derep -> queen-number-traffic-main-aggregation.md, long-term-presistence-credibility.md
 ## [2026-11-26] ingest | 20231114_31_derep -> queen-number-traffic-main-aggregation.md, queen-number-algorithm-feishu-archive.md
 ## [2026-11-26] ingest | 20231114_32_derep -> xiaohongshu-yuque-6-articles-archive.md
+## [2026-11-26] ingest | 20231114_33_derep -> xiaohongshu-store-rpa-automation-playbook.md
