@@ -2439,3 +2439,4 @@
 ## [2026-11-26] ingest | 20231114_63_derep -> fengxiong-warp-ai-terminal-feishu-archive.md, fengxiong-ai-entrepreneurship-8month-case.md
 ## [2026-11-26] ingest | 20231114_64_derep -> star-collection-yuque-pending-source-archive.md
 ## [2026-11-26] ingest | 20231114_65_derep -> facebook-ads-shopify-beginner-100k-case-study.md
+## [2026-11-26] ingest | 20231114_66_derep -> zhang-ying-luck-vs-skill-investment-philosophy.md
