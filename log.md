@@ -2417,3 +2417,4 @@
 ## [2026-11-26] ingest | 20231114_41_derep -> web3going-training-camp-methodology.md, web3-monetization-practitioner-framework.md
 ## [2026-11-26] ingest | 20231114_42_derep -> independent-site-operating-models-playbook.md, cross-border-platform-selection-guide.md
 ## [2026-11-26] ingest | 20231114_43_derep -> (无沉淀)
+## [2026-11-26] ingest | 20231114_44_derep -> xianyu-beginner-product-selection.md, xianyu-secondhand-book-refined-operations-playbook.md
