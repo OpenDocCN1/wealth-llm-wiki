@@ -13,7 +13,7 @@ tags:
 - 内容变现
 - agent-engineering
 date: 2025-08-15
-updated: '2026-11-25'
+updated: '2026-11-26'
 ---
 
 ## 概览
@@ -90,7 +90,10 @@ updated: '2026-11-25'
 ## 版本记录
 
 - **2025-08-15**：创建页面，固化合集入口与待补读状态，建立与 20+ 个小红书核心实操页的交叉引用索引。
+- **2026-11-25**：更新交叉引用索引，补全最新沉淀的实操页面链接。
 
 ## 来源
 
-- [20231107_40_derep](../sources/20231107_40_derep.md)
+- 语雀 for_lazy 空间：https://www.yuque.com/for_lazy/thfiu8/zqrid3lts0tpn8vl
+- 归档文章：20231107_40_derep.md
+- [20231114_32_derep](../sources/20231114_32_derep.md)
