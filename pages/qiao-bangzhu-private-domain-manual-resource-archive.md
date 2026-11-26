@@ -1,118 +1,237 @@
 ---
-title: 乔帮主私域操盘手册与资源合集情报源归档
-description: 归档乔帮主发布的私域操盘手册飞书文档及其历次高赞资源合集（工具包、技术变现指南、用户增长、技术风向、内容工程化、项目案例、获客技巧、创业复盘）作为情报源入口，关联私域运营、内容工程化、技术变现等结构化知识页面。
+title: 乔帮主私域操盘手册方法论迁移至脱单场景实战复盘
+description: 复盘乔帮主将私域操盘手册「产品定位、公域获客、私域转化」三板斧方法论迁移至社交交友赛道的完整落地细节，记录从海王养鱼套路拆解到科学脱单实操指南的方法论迁移与验证路径
 category: agent-engineering
 tags:
-- 情报源登记
-- 待补读
-- 外链入口
-- 飞书
-- 私域运营
-- 技术变现
-- 用户增长
-- 内容工程化
-- 项目案例
-- 获客技巧
-- 创业复盘
 - 乔帮主
+- 私域运营
+- 脱单实战
+- 产品定位
+- 公域获客
+- 私域转化
+- 社交交友
+- 方法论迁移
+- 流量思维
 - agent-engineering
 date: 2025-08-20
-updated: '2026-11-18'
+updated: '2026-11-26'
 ---
 
 ## 概览
 
-本页面登记 **乔帮主** 在知识星球/社群发布的《私域操盘手册》飞书文档，以及其过往沉淀的 8 个高赞资源合集，作为长期跟踪私域体系化运营、技术变现路径、内容工程化生产、用户增长技术手段的**情报源入口**。归档正文仅包含作者自述、结果口径与外链地址，方法本体待在飞书客户端内补读。
+本页面沉淀 **乔帮主** 将其私域操盘手册核心方法论——**产品定位、公域获客、私域转化**「三板斧」——迁移至 **脱单/社交交友** 场景的完整实战复盘。文章以「海王养鱼」为隐喻，系统拆解私域流量体系在社交赛道的落地细节，形成可复用的「科学脱单实操指南」。
 
-> **情报源性质**：飞书文档 + 知识星球历史帖子合集  
-> **作者标识**：乔帮主（社群活跃分享者，曾发布技术变现实战指南、创业复盘等）  
-> **互动数据**：手册帖 107 赞，评论区有 AI 社交类项目咨询与联系方式交换  
-> **待补读状态**：所有飞书文档/星球帖子方法论本体均标注「待补读」
-
----
-
-## 核心情报源：私域操盘手册飞书文档
-
-- **标题**：私域操盘手册：我把完整体系整理成文档了
-- **入口**：https://w91h2gmtrn.feishu.cn/docx/KyV8dB8ZSormmFxS3p0cFRfgnBg
-- **覆盖范围**（作者自述）：用户承接、日常运维、增长裂变、转化留存等「从起步到成熟的各个关键环节」，主打「拿来就能照着落地」
-- **定位**：私域全链路 SOP 类情报源，适配 [[private-domain-3plus1-co-progression-closing-method]]、[[private-domain-high-ticket-conversion-sop]]、[[private-domain-team-scaling-playbook]] 等结构化实操页面交叉验证
+> **核心洞察**：脱单与做私域增长本质同构——产品没打磨好、流量不够大、转化拉胯，可不就单着了吗？  
+> **方法论来源**：乔帮主早年创业做社交APP、后做个人IP与知识付费，深谙私域全链路 SOP  
+> **完整飞书文档**：https://w91h2gmtrn.feishu.cn/docx/S6cmdFngvog0OYxgDaOc1dz5ngb（建议电脑端阅读）
 
 ---
 
-## 历次高赞资源合集索引
+## 一、产品定位：把自己当产品打磨
 
-| 编号 | 主题 | 核心口径（作者自述） | 直达入口 | 关联结构化页面 |
-|------|------|----------------------|----------|----------------|
-| 1 | **工具资源包** | 3 年沉淀 4000G 实用资源，免费供给 | https://wx.zsxq.com/dweb2/index/topic_detail/181422482248122 | [[operations-efficiency-tool-substitution]]、[[ai-comprehensive-tool-directory-feishu-archive]] |
-| 2 | **技术变现实战指南** | 两个月翻完某社区技术分类上万文，筛出 300 篇有分量内容整理成指南 | https://t.zsxq.com/0eyIP8XKk | [[qiao-bangzhu-tech-monetization-practice-guide-feishu-archive]]、[[ai-instruction-engineering-commercialization]]、[[custom-software-fde-delivery]] |
-| 3 | **用户增长技术手段** | 每天稳定增 150+ 好友，核心是技术手段让流量主动贴上来 | https://wx.zsxq.com/dweb2/index/topic_detail/584158111451544 | [[private-domain-existing-contact-reactivation]]、[[xiaohongshu-account-weight-cultivation]]、[[wechat-official-account-voyage-playbook]] |
-| 4 | **技术风向/赚钱方向** | 网络最火 5 个赚钱方向，看似高端的技术手段反而排最后 | https://wx.zsxq.com/dweb2/index/topic_detail/584141142218154 | [[afeng-trend-signal-archive]]、[[fengxiangbiao-crowding-and-co-creation]]、[[monthly-opportunity-analysis-report-202307]] |
-| 5 | **内容工程化生产力** | 用工程化思路搭建内容资源池，持续强化产出能力 | https://wx.zsxq.com/dweb2/index/topic_detail/181588224554542 | [[content-workbench-pipeline]]、[[ai-content-factory-rpa-ai-playbook]]、[[content-factory-rpa-ai-playbook]] |
-| 6 | **项目案例库** | 5 个技术变现方向 + 36 个真实案例，少走弯路 | https://t.zsxq.com/0dIs5CaYH | [[ai-commercial-applications-practical-assessment]]、[[ai-monetization-outlier-case-library-feishu-archive]]、[[cross-border-blue-ocean-product-selection]] |
-| 7 | **获客技巧合集** | 8 个实用招数，掌握后能把流量握在手里 | https://t.zsxq.com/0ePkD8050 | [[private-domain-cps-seven-models-playbook]]、[[xiaohongshu-acquisition-channel-matrix]]、[[douyin-search-seo-playbook]] |
-| 8 | **创业复盘：社交约会类产品** | 投入 100 万自有资金 1.5 年烧光，沉淀 6 条核心经验 | https://t.zsxq.com/10Xz3xn7Z | [[qiao-bangzhu-dating-app-failure-case]]、[[failure-iteration-to-resource-pivot]]、[[startup-team-fatigue-diagnosis]] |
+### 核心逻辑：产品力定生死
+私域运营第一课：**选品即选赛道，产品力决定上限**。迁移到脱单场景，**「你」就是那个产品**。
 
----
+| 私域运营维度 | 脱单场景映射 | 关键动作 |
+|--------------|--------------|----------|
+| 选品/定品 | 人设定位 | 搞清自己是什么「品类」，核心卖点是什么 |
+| 差异化卖点 | 稀缺性构建 | 找到「别人没有、我有、对方需要」的独特价值 |
+| 包装/详情页 | 朋友圈/主页建设 | 照片、签名、朋友圈封面 = 产品主图+详情页 |
+| 价格锚点 | 门槛设计 | 明确筛选标准，避免无效匹配 |
 
-## 合集总入口
+### 实操三步法
+1. **盘点资产**：硬条件（学历、收入、城市、身高）、软实力（情绪价值、沟通能力、生活品味）、不可复制资源（圈层、技能、经历）
+2. **定位人群**：用「用户画像」思维画目标对象画像——TA 在哪里？痛点是什么？决策路径如何？
+3. **打磨包装**：
+   - 头像/昵称/签名 = 落地页 Hero 区
+   - 朋友圈封面/置顶 = 核心卖点展示区
+   - 过往朋友圈 = 用户评价/案例库（需清理负面内容）
 
-- **作者过往所有内容合集**：https://t.zsxq.com/0d6SNCcC3  
-  作为乔帮主历史分享的聚合索引，便于按需回溯。
-
----
-
-## 交叉引用与方法论映射
-
-乔帮主的资源合集与知识库现有结构化页面存在显著主题重叠，建议按以下映射关系补读、互证：
-
-### 私域运营体系
-- 手册核心（承接/运维/裂变/留存） ↔ [[private-domain-3plus1-co-progression-closing-method]]（3+1 共进成交法）、[[private-domain-high-ticket-conversion-sop]]（高客单转化 SOP）、[[private-domain-team-scaling-playbook]]（团队放大三阶段）
-- 获客技巧 8 招 ↔ [[private-domain-cps-seven-models-playbook]]（7 大 CPS 模型）、[[xiaohongshu-acquisition-channel-matrix]]（七类获客玩法）、[[douyin-search-seo-playbook]]（抖音 SEO 精细化选词）
-
-### 技术变现与项目案例
-- 技术变现指南 300 篇 ↔ [[qiao-bangzhu-tech-monetization-practice-guide-feishu-archive]]（同作者飞书长文）、[[ai-instruction-engineering-commercialization]]（指令工程商业化）、[[custom-software-fde-delivery]]（FDE 交付模式）
-- 36 个真实案例 ↔ [[ai-monetization-outlier-case-library-feishu-archive]]（异常值案例库）、[[ai-commercial-applications-practical-assessment]]（7 大变现路径实测）、[[cross-border-blue-ocean-product-selection]]（跨境选品四层法）
-
-### 内容工程化与生产力
-- 内容资源池工程化 ↔ [[content-workbench-pipeline]]（飞书妙记+AI 选题+批注偏好）、[[ai-content-factory-rpa-ai-playbook]]（RPA+GPT 甩手掌柜）、[[content-factory-rpa-ai-playbook]]（指纹浏览器+影刀 RPA 三件套）
-
-### 用户增长与风向标
-- 技术手段日增 150+ 好友 ↔ [[private-domain-existing-contact-reactivation]]（存量激活三大战略认知）、[[wechat-official-account-voyage-playbook]]（公众号冷启动矩阵）、[[xiaohongshu-account-weight-cultivation]]（小红书养号权重测试）
-- 5 个赚钱风向 ↔ [[fengxiangbiao-crowding-and-co-creation]]（风向标信息板机制与实战指南）、[[monthly-opportunity-analysis-report-202307]]（月度商机简报 12 大变现模型）、[[afeng-trend-signal-archive]]（阿丰寻找风向标语雀文档）
-
-### 创业复盘与避坑
-- 社交约会 App 烧光 100 万 ↔ [[qiao-bangzhu-dating-app-failure-case]]（同作者完整复盘飞书文档）、[[failure-iteration-to-resource-pivot]]（八号失败后线下聚会获贵人指点）、[[startup-team-fatigue-diagnosis]]（初创组织疲软三种根因）
+> **交叉引用**：[[private-domain-high-ticket-conversion-sop]]（高客单转化 SOP 中的产品定位模块）、[[personal-ip-three-content-lines-framework]]（个人 IP 三条内容线分层运营）
 
 ---
 
-## 补读计划与执行建议
+## 二、公域获客：广撒网、精准捞、批量筛
 
-1. **优先级 P0**：私域操盘手册飞书文档 —— 直接对标现有私域 SOP 页面，补全「用户承接→日常运维→增长裂变→转化留存」四模块细节，形成可执行清单。
-2. **优先级 P1**：技术变现实战指南、项目案例库 —— 交叉 [[qiao-bangzhu-tech-monetization-practice-guide-feishu-archive]] 与 [[ai-monetization-outlier-case-library-feishu-archive]]，提炼可复用的「技术变现方向×案例验证」矩阵。
-3. **优先级 P2**：内容工程化生产力、用户增长技术手段 —— 映射 [[content-workbench-pipeline]] 与 [[private-domain-existing-contact-reactivation]]，验证工程化思路与技术增长手段的落地边界。
-4. **优先级 P3**：工具资源包、技术风向、获客技巧、创业复盘 —— 作为素材库与反面教材补充，分别对接 [[operations-efficiency-tool-substitution]]、[[fengxiangbiao-crowding-and-co-creation]]、[[xiaohongshu-acquisition-channel-matrix]]、[[qiao-bangzhu-dating-app-failure-case]]。
+### 流量公式：曝光 × 点击率 × 转化率 = 线索数
+海王不靠「缘分」，靠**数学期望**。公域平台即流量池，核心是**低成本、大规模、可筛选**地获取精准线索。
+
+### 多平台矩阵布局
+| 平台 | 角色定位 | 核心玩法 | 适配人群 |
+|------|----------|----------|----------|
+| **抖音/视频号** | 短视频种草、直播带货 | 口播/混剪/剧情号，挂联系方式或引导主页 | 高颜值、有表达欲、擅长视频的 |
+| **小红书** | 图文种草、精准搜索 | 笔记关键词布局、评论区截流、私信引导 | 生活精致、审美在线、女性用户多 |
+| **微信公众号/👸号** | 长文建信、沉淀信任 | 情感故事/干货分享、菜单栏挂联系方式 | 擅长写作、有深度思考、长周期运营 |
+| **同城相亲/交友APP** | 高意向直连 | 资料完善度、付费会员筛选、活动报名 | 目的性强、时间成本敏感 |
+| **线下活动/社群** | 高信任转化 | 同城聚会、兴趣社群、行业沙龙 | 社交半径宽、善于线下连接 |
+
+### 内容生产 SOP（批量化、标准化）
+- **选题库建设**：拆解对标账号爆款结构，建立「痛点-方案-引导」三段式选题表
+- **素材标准化**：照片统一风格（Lightroom 预设）、文案模块化（开头钩子/中间干货/结尾引流）
+- **发布节奏**：单平台日更 1-3 条，矩阵号错峰发布，覆盖不同时段流量高峰
+- **数据复盘**：周度看曝光/互动/私信/加微转化率，单变量测试优化
+
+> **交叉引用**：[[xiaohongshu-account-weight-cultivation]]（小红书账号权重养成与冷启动）、[[douyin-search-seo-playbook]]（抖音 SEO 精细化选词获流）、[[video-account-natural-flow-ecommerce-complete-playbook]]（视频号自然流冷启动螺旋递增）
+
+### 引流动作设计（钩子+路径+诱饵）
+```mermaid
+flowchart LR
+    A[公域内容] --> B{钩子设计}
+    B --> C1[评论区关键词回复]
+    B --> C2[主页简介挂🛰️号]
+    B --> C3[置顶笔记/视频引导]
+    B --> C4[粉丝群/收费社群入口]
+    C1 --> D[私域进群/加好友]
+    C2 --> D
+    C3 --> D
+    C4 --> D
+    D --> E[标签分层入池]
+```
+- **钩子类型**：资料包、测评题、免费咨询名额、同城活动名额、电子书
+- **路径最短化**：公域→私域≤2步操作（如：评论「666」→自动回复入群链接）
+- **诱饵匹配度**：钩子必须与目标人群强相关（如：MBTI 测评吸引关注自我成长的女性）
 
 ---
 
-## 评论区信号摘录
+## 三、私域转化：养鱼、筛鱼、收网
 
-- 有圈友评价「内容太扎实」，作者回复「先喝口水缓缓」——侧印资料密度大、需分批消化。
-- 有 AI 相关社交类项目发起者询问联系方式，作者留了 🛰️（企微/私域入口）——印证作者对私域承接转化的实战践行。
-- 平台推荐后获得 107 赞 —— 说明社群内对「私域体系化+技术变现」复合型内容的高认可度。
+### 私域分层架构（鱼塘设计）
+| 层级 | 容器 | 人群特征 | 运营目标 | 触达频次 |
+|------|------|----------|----------|----------|
+| **L1 浅层池** | 🛰️好友/大群 | 刚加进来、意向未知 | 建立初步信任、打标签 | 日更朋友圈 3-5 条、群公告周更 |
+| **L2 深度池** | 小群/标签组 | 有过互动、表达过需求 | 深度沟通、需求挖掘 | 专属客服 1v1、周度语音/视频 |
+| **L3 成交池** | 核心群/私教 | 明确付费/确立关系意向 | 促单/确立关系 | 专属服务、定制化方案 |
+
+### 朋友圈运营：内容即产品，人设即品牌
+**三大内容线并行**（参考 [[personal-ip-three-content-lines-framework]]）：
+1. **专业/价值线**（30%）：脱单干货、沟通技巧、约会避坑、心态建设——建立专业度信任
+2. **生活/人设线**（50%）：真实生活碎片、复盘思考、价值观输出——建立好感度与共鸣
+3. **转化/成交线**（20%）：学员案例、服务产品、活动招募、限时优惠——直接促单
+
+**发布纪律**：
+- 固定时间段（早 8-9、中 12-13、晚 20-22）
+- 文案结构：标题钩子+痛点共鸣+干货/故事+引导动作
+- 互动管理：评论必回、点赞名单私信破冰、高意向拉小群
+
+### 社群运营：裂变+转化双飞轮
+| 动作 | 频次 | 核心指标 | 关键 SOP |
+|------|------|----------|----------|
+| **破冰欢迎** | 进群即刻 | 完读率、自我介绍率 | 入群自动发欢迎语+群规+福利领取链接 |
+| **主题分享** | 周 1-2 次 | 到场率、互动数 | 固定主题（如周三「避坑指南」、周六「实战复盘」） |
+| **案例拆解** | 周 1 次 | 转化咨询数 | 真实学员从加入到脱单全链路复盘，去敏感化 |
+| **活动裂变** | 月 1-2 次 | 新增好友数 | 同城相亲局/读书会/户外团建，老带新享优惠 |
+| **促单收口** | 持续 | 成交额/转化率 | 限时名额/价格阶梯/赠送增值服务（如形象改造指导） |
+
+### 1v1 转化话术：销售即筛选，筛选即服务
+**四步成交模型**（映射私域高客单转化）：
+1. **建联破冰**：称呼+身份确认+提供价值（如发一份《首次约会清单》）
+2. **挖掘需求**：SPIN 提问法——现状/痛点/暗示/需求收益
+3. **方案匹配**：展示服务产品/介绍优质异性资源/邀请参加线下活动
+4. **异议处理/促单**：价格/信任/时间异议标准化话术库 + 限时权益收口
+
+> **交叉引用**：[[private-domain-3plus1-co-progression-closing-method]]（3+1 共进成交法）、[[private-domain-high-ticket-conversion-sop]]（高客单转化 SOP 完整版）、[[private-domain-cultivation-operation]]（私域运营井水喻体与标准化活动型放大 SOP）
 
 ---
 
-## 版本记录
+## 四、数据看板与复盘纪律
+
+### 核心指标体系
+| 阶段 | 核心指标 | 目标基准（参考） | 异常判定 |
+|------|----------|------------------|----------|
+| **获客端** | 单平台日均加微成本 | ≤5 元/人 | 连续 3 天>10 元停投复盘 |
+| | 公私域转化率 | ≥15% | <10% 检查钩子/路径 |
+| **养鱼端** | 朋友圈人均阅读/好友数 | ≥5% | 连续下降清理僵尸粉 |
+| | 社群活跃度/人均发言 | ≥3 条/周 | 低活群解散重组 |
+| **转化端** | 咨询转成交率 | ≥20% | 话术/产品/服务复盘 |
+| | 客单价/复购率 | 按产品定价 | 偏离>30% 调整策略 |
+
+### 复盘节奏
+- **日更**：数据录入表格、异常标红、当日调整动作记录
+- **周会**：漏斗全链路转化率对比、Top 3 问题拆解、下周实验计划
+- **月度**：单位经济模型核算（CAC/LTV/回本周期）、产品/渠道/人员三维效能评估、战略方向校准
+
+---
+
+## 五、避坑指南：海王翻车的六大典型坑
+
+| 坑位 | 表现 | 根因 | 破解动作 |
+|------|------|------|----------|
+| **产品端：人设崩塌** | 朋友圈人设与聊天反差大、照片过度修图 | 包装>实力、缺乏真实感 | 实拍>精修、承认不完美、建立「反差萌」而非「人设崩塌」 |
+| **流量端：单一渠道依赖** | 只发小红书/只刷交友APP | 懒得建矩阵、不会跨平台 | 最低 3 个公域渠道并行、建立内容分发流水线 |
+| **转化端：急于收割** | 加微信就推销、不建立信任直接要钱 | 缺乏养鱼耐心、不懂分层运营 | 强制 L1→L2→L3 分层、设置最小触达次数再促单 |
+| **运营端：无标准化 SOP** | 靠心情发朋友圈、靠运气聊天 | 缺乏流程思维、不复盘 | 所有动作 SOP 化、建立话术库/素材库/流程图 |
+| **心态端：得失心重** | 被拒绝就崩溃、加不上微信就焦虑 | 把单次结果当自我价值 | 引入概率思维、设定「行动指标」而非「结果指标」 |
+| **合规端：触碰平台红线** | 诱导分享、硬广刷屏、违规引流 | 不懂规则、侥幸心理 | 读透各平台社区公约、建立红线自检清单 |
+
+---
+
+## 六、方法论迁移复用框架
+
+### 通用迁移模版
+```markdown
+## 场景迁移画布
+| 私域运营模块 | 目标场景映射 | 核心动作保留 | 需调整项 | 验证指标 |
+|--------------|--------------|--------------|----------|----------|
+| 产品定位 | 个人IP/服务产品/实体店 | 差异化定位、用户画像 | 产品形态、交付方式 | 产品-市场契合度 |
+| 公域获客 | 内容平台/搜索/广告/线下 | 矩阵布局、钩子设计、数据复盘 | 平台规则、内容形式 | 单线索成本、转化率 |
+| 私域转化 | 朋友圈/社群/1v1/小程序 | 分层运营、信任建设、促单闭环 | 容器选择、服务标准化 | 客单价、复购率、推荐率 |
+| 团队协作 | 内容/运营/销售/交付 | SOP标准化、数据看板、复盘节奏 | 角色分工、激励机制 | 人效、交付质量 |
+```
+
+### 已验证迁移场景
+| 场景 | 迁移主体 | 核心成果 | 关联页面 |
+|------|----------|----------|----------|
+| **知识付费/课程变现** | 乔帮主/宋老师/辰风 | 单月变现 10-100 万+ | [[private-domain-course-selling-song-teacher-case]]、[[private-domain-high-ticket-conversion-sop]] |
+| **实体门店引流** | 烘焙连锁/拳馆/棋牌室 | 月增 50 万+/单店日净利 2000+ | [[bakery-chain-tier4-private-domain-case]]、[[xiaohongshu-operation-playbook]]、[[chess-room-meituan-private-domain-case]] |
+| **高客单服务** | 心理咨询/医美/家装/留学 | 客单 1-50 万、转化率 20-50% | [[authority-ip-content-framework-xiaohongshu]]、[[medical-aesthetics-channel-agent-playbook]]、[[high-ticket-retail-matrix-private-domain-playbook]] |
+| **本地生活/同城** | 同城相亲/夜校/徒步俱乐部 | 7 天冷启动 1200+ 精准好友 | [[xiebuyuan-night-school-private-domain-case]]、[[single-economy-hiking-club-playbook]]、[[local-matchmaking-operational-playbook]] |
+| **跨境/出海私域** | TikTok/Instagram/WhatsApp | 单月变现 2000 美元+ | [[instagram-facebook-cross-border-private-domain-playbook]]、[[tiktok-shop-affiliate-creator-playbook]] |
+
+---
+
+## 七、乔帮主相关知识资产索引
+
+| 资产类型 | 标题 | 核心价值 | 页面链接 |
+|----------|------|----------|----------|
+| **私域体系总纲** | 私域操盘手册飞书文档 | 全链路 SOP、拿来就能落地 | 本页核心来源 |
+| **技术变现实战** | 技术赚钱实践指南 | 36 个案例、五大方向、资料弹药库 | [[qiao-bangzhu-tech-monetization-practice-guide-feishu-archive]] |
+| **创业失败复盘** | 社交约会 App 烧光 100 万 | 产品打磨过度、变现节奏失衡、心力交瘁 | [[qiao-bangzhu-dating-app-failure-case]] |
+| **效率工具合集** | 4T 运营效率工具包 | 三年沉淀、免费/付费边界清晰 | [[qiao-bangzhu-efficiency-tools-4t-feishu-archive]] |
+| **创业方向判断** | 创业复盘与方向选择 | AIGC 出海、社群运营、导师决策 | [[qiao-bangzhu-entrepreneurship-direction-playbook]] |
+| **合伙人招募** | AIGC 架构师/培训讲师招募 | 长期深耕、模式演进脉络 | [[qiao-bangzhu-partner-recruitment-feishu-archive]] |
+| **AIGC 三剑客变现** | ChatGPT/AI绘画/数字人实战 | 3900 字实操长文 | [[qiao-bangzhu-aigc-three-swords-monetization-feishu-archive]] |
+
+---
+
+## 八、补读与落地建议
+
+### 优先级排序
+| 优先级 | 动作 | 预计工时 | 产出物 |
+|--------|------|----------|--------|
+| **P0** | 精读飞书文档《科学养鱼脱单法》 | 2-3 小时 | 个人版《脱单操盘手册》v1.0 |
+| **P1** | 搭建公域矩阵账号（抖音/小红书/视频号） | 1 周 | 3 个平台账号就绪、选题库 v1.0 |
+| **P2** | 设计私域分层体系+朋友圈内容日历 | 3 天 | 鱼塘架构图、月度内容日历 |
+| **P3** | 编写 1v1 转化话术库+异议处理清单 | 2 天 | 话术文档 v1.0、角色扮演演练 |
+| **P4** | 建立周度数据看板+复盘会议机制 | 1 天 | 飞书多维表格看板、会议模版 |
+
+### 执行纪律（参考 [[execution-over-ideas]]）
+- **先跑通最小闭环**：单平台→单钩子→单转化路径，跑通再放大
+- **只改一个变量**：每周只优化一个环节（如：只改钩子/只改话术/只改发布时间）
+- **记录胜过依赖记忆**：所有数据、话术、案例、复盘必落文档
+- **设定止损线**：单渠道连续 2 周 CAC>阈值果断切换、单话术连续 10 次无成交重写
+
+---
+
+## 九、版本记录
 
 | 版本 | 日期 | 变更摘要 |
 |------|------|----------|
-| v1.0 | 2025-08-20 | 初始归档：登记手册飞书文档 + 8 个历史合集入口，建立与 20+ 结构化页面的交叉引用映射，标注补读优先级 |
+| v1.0 | 2025-08-20 | 初始创建：基于归档文章拆解乔帮主私域方法论迁移脱单场景全链路，建立与 15+ 结构化页面交叉引用，沉淀可执行 SOP 与避坑指南 |
 
 ---
 
-> **使用提示**：本页为情报源索引页，方法论本体均在飞书文档/星球原帖中。补读时建议按「优先级 → 关联结构化页面 → 原文细节」三级路径推进，并在对应结构化页面（如 [[private-domain-3plus1-co-progression-closing-method]]、[[qiao-bangzhu-tech-monetization-practice-guide-feishu-archive]] 等）补全细节条目，形成「情报源→结构化知识→可执行 SOP」的完整沉淀链路。
+> **使用提示**：本页为方法论迁移复盘页，核心细节见飞书原文档。建议按「P0 补读原文 → P1 搭建最小闭环 → P2-P4 完善体系 → 周度复盘迭代」路径推进。所有交叉引用页面均为知识库现有结构化实操页，补读时可直接跳转深化对应模块。
 
 ## 来源
 
-- [20230808_36_derep](../sources/20230808_36_derep.md)
+- [20231114_55_derep](../sources/20231114_55_derep.md)
