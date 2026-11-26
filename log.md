@@ -2493,3 +2493,4 @@
 ## [2026-11-27] ingest | 20231121_50_derep -> indie-site-traffic-channel-decomposition.md, seo-foundational-mindset-methodology.md, ai-assisted-fullstack-web-workflow.md
 ## [2026-11-27] ingest | 20231121_51_derep -> web3-airdrop-premium-account-playbook.md
 ## [2026-11-27] ingest | 20231121_52_derep -> (无沉淀)
+## [2026-11-27] ingest | 20231121_53_derep -> erfangdong-residential-rental-playbook.md, homestay-subletting-mom-entrepreneurship-playbook.md
