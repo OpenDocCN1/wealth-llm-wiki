@@ -2513,3 +2513,4 @@
 ## [2026-11-27] ingest | 20231128_06_derep -> haobusi-second-meetup-commercial-mindset-feishu-archive.md, haobusi-second-entrepreneurship-retrospective.md
 ## [2026-11-27] ingest | 20231128_07_derep -> money-cognition-3articles-yuque-pending-source-archive.md
 ## [2026-11-27] ingest | 20231128_08_derep -> brand-authenticity-philosophy.md
+## [2026-11-27] ingest | 20231128_09_derep -> business-model-design-10m-scale.md, douyin-ecommerce-traffic-playbook.md
