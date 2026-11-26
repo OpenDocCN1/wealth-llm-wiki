@@ -2425,3 +2425,4 @@
 ## [2026-11-26] ingest | 20231114_49_derep -> other-yuque-14-articles-pending-source-archive.md
 ## [2026-11-26] ingest | 20231114_50_derep -> fengxiangbiao-crowding-and-co-creation.md, light-start-validation-and-upstream-bet-risk.md, playbook-filter-by-personal-fit.md
 ## [2026-11-26] ingest | 20231114_51_derep -> xiebuyuan-night-school-private-domain-case.md, xiebuyuan-night-school-feishu-archive.md, xiebuyuan-xiaohongshu-matrix-case.md
+## [2026-11-26] ingest | 20231114_52_derep -> military-history-long-video-playbook.md, content-creation-strategic-framework.md
