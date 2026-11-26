@@ -2507,3 +2507,4 @@
 ## [2026-11-27] ingest | 20231128_00_derep -> monthly-opportunity-analysis-report-202311.md
 ## [2026-11-27] ingest | 20231128_01_derep -> longge-weekly-report-archive.md, monthly-opportunity-analysis-report-202311.md
 ## [2026-11-27] ingest | 20231128_02_derep -> money-skills-yuque-pending-source-archive.md
+## [2026-11-27] ingest | 20231128_03_derep -> ticktick-gtd-daily-planning-playbook.md
