@@ -2404,3 +2404,4 @@
 ## [2026-11-26] ingest | 20231114_28_derep -> wechat-official-account-ecpm-optimization-playbook.md, wechat-content-compliance-and-niche-selection.md, wechat-article-title-traffic-and-lead-magnet.md
 ## [2026-11-26] ingest | 20231114_29_derep -> video-account-realname-binding-compliance-feishu-archive.md, video-account-realname-binding-limit-bypass-playbook.md
 ## [2026-11-26] ingest | 20231114_30_derep -> queen-number-traffic-main-aggregation.md, long-term-presistence-credibility.md
+## [2026-11-26] ingest | 20231114_31_derep -> queen-number-traffic-main-aggregation.md, queen-number-algorithm-feishu-archive.md
