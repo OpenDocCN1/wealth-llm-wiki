@@ -2443,3 +2443,4 @@
 ## [2026-11-26] ingest | 20231121_00_derep -> longge-weekly-report-archive.md, monthly-opportunity-analysis-report-202311.md
 ## [2026-11-26] ingest | 20231121_01_derep -> monthly-opportunity-analysis-report-202311.md
 ## [2026-11-26] ingest | 20231121_02_derep -> money-skills-yuque-pending-source-archive.md
+## [2026-11-26] ingest | 20231121_03_derep -> longge-club-usage-mastery.md, hanghai-volunteer-entry-playbook.md, fengxiangbiao-newbie-mindmap-guide.md
