@@ -2448,3 +2448,4 @@
 ## [2026-11-26] ingest | 20231121_05_derep -> private-domain-closing-36-tips-playbook.md
 ## [2026-11-26] ingest | 20231121_06_derep -> fengxiangbiao-newbie-mindmap-guide.md
 ## [2026-11-26] ingest | 20231121_07_derep -> money-cognition-3articles-yuque-pending-source-archive.md
+## [2026-11-26] ingest | 20231121_08_derep -> brand-performance-integration-time-dimension.md, ad-placement-pitfalls-practical-guide.md
