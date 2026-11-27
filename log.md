@@ -2543,3 +2543,4 @@
 ## [2026-11-27] ingest | 20231128_36_derep -> xiaohongshu-traffic-diagnosis-playbook.md, xiaohongshu-xiaofei-unban-appeal-logic-feishu-archive.md
 ## [2026-11-27] ingest | 20231128_37_derep -> xiaohongshu-xiaofei-product-conversion-rate-feishu-archive.md
 ## [2026-11-27] ingest | 20231128_38_derep -> xiaohongshu-career-ip-jobsearch-playbook.md
+## [2026-11-27] ingest | 20231128_39_derep -> xiaohongshu-ip-differentiation-methodology.md
