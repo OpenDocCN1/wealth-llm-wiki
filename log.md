@@ -2580,3 +2580,4 @@
 ## [2026-11-27] ingest | 20231205_01_derep -> longge-weekly-report-archive.md
 ## [2026-11-27] ingest | 20231205_02_derep -> money-cognition-5articles-yuque-pending-source-archive.md
 ## [2026-11-27] ingest | 20231205_03_derep -> charlie-munger-mental-models-wisdom.md
+## [2026-11-27] ingest | 20231205_04_derep -> charlie-munger-mental-models-wisdom.md, circle-of-competence-delegation-playbook.md
