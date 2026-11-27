@@ -994,6 +994,7 @@
 - [[ordinary-people-team-recruitment-playbook]] `普通人战队` `拉新实战` `分层目标` `数据推演` `长周期运营` `SOP分工` `价值感聚人` `微信群风控` `锁单设计` `佣金激励` `社群裂变` `新人带新` `龙哥盟` `IDO老徐` — 拆解无大V普通人团队如何通过分层目标设定、数据推演、长周期SOP运营、价值感聚人、风控应对、佣金激励与新人裂变，在龙哥盟418拉新活动中从零起步冲上榜单第三名的完整实操复盘。
 - [[organization-standardization-and-talent-discipline]] `组织标准化` `人才纪律` `团队建设` `绩效管理` `SOP沉淀` `薪酬绩效重构` `底薪绩效提成` `宣讲落地SOP` `岗位工作量测算` `盈亏平衡点测算` `刘宁培` `叶叶` `昊布斯` `小团队冷启动` `管理觉醒` `双样本互证` `亲戚安排避坑` `人才密度` — 融合刘宁培人才管理三部曲（机制跟着战略走、薪酬股权组合拳激励、关键节点SOP加优胜劣汰提升人才密度）与叶叶团队建设实战、蛋糕店薪酬绩效重构实操、昊布斯发工资十二种错误方式反面清单，验证组织标准化与人才纪律在小团队冷启动期的双样本互证路径。
 - [[other-yuque-10-articles-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `for_lazy` `其他合集` `零散实战` `合集归档` — 登记语雀 for_lazy 空间下『其他』主题 10 篇合集外链情报源，固化聚合入口与待补读状态，归类为难以标准化分类的零散实战洞察库
+- [[other-yuque-11-articles-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `for_lazy` `其他合集` `零散实战` `合集归档` `agent-engineering` — 登记语雀 for_lazy 空间下「其他」分类 11 篇合集外链情报源，固化聚合入口与待补读状态，归属 agent-engineering 知识体系
 - [[other-yuque-13-articles-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `for_lazy` `其他合集` `零散实战` — 登记语雀 for_lazy 空间下『其他』主题合集的 13 篇文章外链情报源，固化聚合入口与待补读状态，归类为难以标准化分类的零散实战洞察库。
 - [[other-yuque-14-articles-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `for_lazy` `其他合集` `零散实战` `合集归档` `agent-engineering` — 登记语雀 for_lazy 空间下『其他』分类 14 篇合集外链情报源，固化聚合入口与待补读状态，归类于 agent-engineering 体系
 - [[other-yuque-15-articles-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `for_lazy` `其他合集` `零散实战` `合集归档` — 登记语雀 for_lazy 空间下『其他』分类 15 篇合集外链情报源，固化聚合入口与待补读状态，归类于 agent-engineering 体系
