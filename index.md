@@ -591,6 +591,7 @@
 - [[gpt4v-image-recognition-test-feishu-archive]] `GPT-4V` `图像识别` `灰度测试` `飞书文档` `拒答规律` `越狱绕过` `分批放量` `多模态` — 归档 GPT-4V 图像识别灰度测试实测飞书文档，固化测试场景截图、拒答规律、越狱绕过尝试及获取资格的分批放量节奏
 - [[gpts-custom-creation-feishu-archive]] `情报源登记` `待补读` `外链入口` `飞书` `GPTs` `定制GPT` `无代码创建` `GPT Store` `变现` `熊猫Jay` `AI应用` `agent-engineering` — 登记熊猫Jay分享的《从零开始，手把手做你的首个定制GPT》飞书教程外链情报源，固化GPTs无代码创建、GPT Store变现等核心口径与待补读状态
 - [[gpts-no-code-custom-creation-playbook]] `GPTs` `OpenAI` `无代码开发` `AI助手构建` `GPT Store` `变现路径` `提示词工程` `知识库上传` `能力插件` `低门槛创业` — 系统梳理基于 OpenAI GPTs 功能的无代码定制 GPT 创建全流程：从 Create 标签页对话式生成、Configure 标签页指令与 Conversation starters 自动生成、Code Interpreter 必开才能跑代码、发布后通过 Edit/Update 迭代的完整实操细节，并以 Image Wizard 与 PDF Tools 两个实战案例为注脚
+- [[gpts-queen-number-benchmark-replication-playbook]] `GPTs` `微信公众号` `👸号` `爆款复刻` `知识库` `提示词工程` `内容生产流水线` `流量主变现` `情感赛道` `矩阵化运营` — 利用GPTs知识库功能上传对标爆款文章，实现微信公众号（👸号）爆款风格复刻与批量生产的完整实操工作流：从历史文章导出、GPTs定制配置、知识库构建到选题/标题/大纲/正文全链路生成，附工具链与避坑指南。
 - [[gpts-store-aggregation-playbook]] `GPTs` `WordPress` `数据采集` `Chrome插件` `向量化检索` `ChatGPT插件` `AI工程化` `站点聚合` — 复盘从零搭建 GPTs 汇总站（gpt-stores.com）的全流程：WordPress 快速起站、全网采集 chat.openai.com/g/g- 链接、Google 插件批量抓取结构化数据、向量化处理与 Chrome 插件嵌入 ChatGPT 实现站内检索的完整实操路径
 - [[gpts-xiaoe-usage-guide-feishu-archive]] `情报源登记` `待补读` `外链入口` `飞书` `GPTs` `小鹅老师` `AI应用` `agent-engineering` — 登记小鹅老师《GPTs 食用指南》飞书外链情报源，固化GPTs玩法入口与待补读状态
 - [[graceful-money-collection]] `知识付费` `付费咨询` `边界建立` `客户筛选` `朋友圈运营` `反思写作` `标准化沟通` `资质调研` `免费咨询止损` `高价值问题` `有偿服务` `内容变现` — 补充付费咨询场景下的四步边界建立与筛选框架：朋友圈种观念、反思写作筛客、标准化沟通压成本、付费前调研资质，形成从免费咨询止损到高价值问题导向有偿的完整操作范式。
