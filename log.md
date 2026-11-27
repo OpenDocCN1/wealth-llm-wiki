@@ -2553,3 +2553,4 @@
 ## [2026-11-27] ingest | 20231128_46_derep -> knowledge-payment-yuque-pending-source-archive.md
 ## [2026-11-27] ingest | 20231128_47_derep -> yeye-birthday-recharge-iron-fan-case.md, personal-ip-trust-monetization-principles.md, paid-community-entry-and-circle-strategy.md
 ## [2026-11-27] ingest | 20231128_48_derep -> knowledge-payment-consumer-playbook.md
+## [2026-11-27] ingest | 20231128_49_derep -> paid-community-entry-and-circle-strategy.md, private-domain-cultivation-operation.md, enterprise-training-trust-credentials.md
