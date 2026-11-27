@@ -2567,3 +2567,4 @@
 ## [2026-11-27] ingest | 20231128_60_derep -> xiaobaotong-column-launch-playbook.md
 ## [2026-11-27] ingest | 20231128_61_derep -> personal-pension-system-comprehensive-guide.md, personal-pension-promotion-feishu-archive.md
 ## [2026-11-27] ingest | 20231128_62_derep -> personal-income-tax-refund-guide.md
+## [2026-11-27] ingest | 20231128_63_derep -> community-group-buying-3dot0-team-store-playbook.md, community-renovation-group-buying-feishu-archive.md
