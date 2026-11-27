@@ -2564,3 +2564,4 @@
 ## [2026-11-27] ingest | 20231128_57_derep -> middle-aged-elderly-guoxue-knowledge-payment-case.md, middle-aged-elderly-knowledge-payment-group8-feishu-archive.md, team-collaboration-project-breakdown-methodology.md
 ## [2026-11-27] ingest | 20231128_58_derep -> ozon-russia-cross-border-playbook.md
 ## [2026-11-27] ingest | 20231128_59_derep -> knowledge-payment-zhilan-bottom-logic.md, personal-ip-three-content-lines-framework.md, knowledge-payment-delivery-playbook.md
+## [2026-11-27] ingest | 20231128_60_derep -> xiaobaotong-column-launch-playbook.md
