@@ -2573,3 +2573,4 @@
 ## [2026-11-27] ingest | 20231128_66_derep -> longge-yuque-4-articles-collection-archive.md
 ## [2026-11-27] ingest | 20231128_67_derep -> immersive-translate-bilingual-ebook-playbook.md
 ## [2026-11-27] ingest | 20231128_68_derep -> playbook-filter-by-personal-fit.md
+## [2026-11-27] ingest | 20231128_69_derep -> niu-daji-subscription-brand-consulting-case.md, professional-service-firm-evolution-framework.md
