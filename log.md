@@ -2552,3 +2552,4 @@
 ## [2026-11-27] ingest | 20231128_45_derep -> xianyu-platform-traffic-logic.md, xianyu-no-inventory-zero-to-one.md, xianyu-no-inventory-strategic-assessment.md
 ## [2026-11-27] ingest | 20231128_46_derep -> knowledge-payment-yuque-pending-source-archive.md
 ## [2026-11-27] ingest | 20231128_47_derep -> yeye-birthday-recharge-iron-fan-case.md, personal-ip-trust-monetization-principles.md, paid-community-entry-and-circle-strategy.md
+## [2026-11-27] ingest | 20231128_48_derep -> knowledge-payment-consumer-playbook.md
