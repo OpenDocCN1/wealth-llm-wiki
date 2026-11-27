@@ -2584,3 +2584,4 @@
 ## [2026-11-27] ingest | 20231205_05_derep -> mentor-seeking-help-methodology.md, social-resource-control-through-trust.md, community-contribution-to-trust-and-income.md
 ## [2026-11-27] ingest | 20231205_06_derep -> nutritionist-monetization-basic-playbook.md, psychological-weight-loss-healing-niche-case.md
 ## [2026-11-27] ingest | 20231205_07_derep -> organization-standardization-and-talent-discipline.md
+## [2026-11-27] ingest | 20231205_08_derep -> money-skills-yuque-pending-source-archive.md
