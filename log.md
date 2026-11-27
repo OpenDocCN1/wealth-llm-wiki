@@ -2531,3 +2531,4 @@
 ## [2026-11-27] ingest | 20231128_24_derep -> gpt-driven-feature-development-playbook.md, fengxiong-gpt-feature-dev-feishu-archive.md
 ## [2026-11-27] ingest | 20231128_25_derep -> (无沉淀)
 ## [2026-11-27] ingest | 20231128_26_derep -> chuanqi-game-livestream-cps-playbook.md
+## [2026-11-27] ingest | 20231128_27_derep -> short-video-interview-ip-incubation-playbook.md, business-interview-production-playbook.md, personal-ip-three-content-lines-framework.md
