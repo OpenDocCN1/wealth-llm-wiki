@@ -2594,3 +2594,4 @@
 ## [2026-11-28] ingest | 20231205_15_derep -> ganyu-hanghai-first-result-case.md, chatgpt-account-plus-service-playbook.md, heygen-credits-tool-distribution-playbook.md
 ## [2026-11-28] ingest | 20231205_16_derep -> entrepreneur-inner-game-and-confidence.md, ruin-risk-management-playbook.md, process-as-reward.md
 ## [2026-11-28] ingest | 20231205_17_derep -> community-operations-long-term-playbook.md, health-product-private-domain-light-ops-playbook.md
+## [2026-11-28] ingest | 20231205_18_derep -> ai-3articles-yuque-pending-source-archive.md
