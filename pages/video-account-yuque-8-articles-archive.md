@@ -12,7 +12,7 @@ tags:
 - 合集归档
 - 内容变现
 date: 2025-01-15
-updated: '2026-11-16'
+updated: '2026-11-28'
 ---
 
 ## 概览
@@ -28,7 +28,7 @@ updated: '2026-11-16'
 | **文档标题** | `【🛰️】8 篇` |
 | **文章数量** | 8 篇 |
 | **主题范围** | 视频号（🛰️）相关专题 |
-| **访问入口** | https://www.yuque.com/for_lazy/thfiu8/au60menyrp23wipt |
+| **访问入口** | https://www.yuque.com/for_lazy/thfiu8/gnuhy7nol68yk48l |
 | **登记状态** | 待补读 |
 | **归档日期** | 2025-01-15 |
 
@@ -40,7 +40,7 @@ updated: '2026-11-16'
 >
 > 入口放下面，先收藏不迷路👇
 >
-> https://www.yuque.com/for_lazy/thfiu8/au60menyrp23wipt
+> https://www.yuque.com/for_lazy/thfiu8/gnuhy7nol68yk48l
 
 ## 待补读事项
 
@@ -54,6 +54,13 @@ updated: '2026-11-16'
 ### 同系列语雀合集归档
 - [[video-account-yuque-3-articles-archive]] — 语雀 `for_lazy` 空间下《🛰️》3 篇合集外链情报源
 - [[video-account-yuque-4-articles-archive]] — 语雀 `for_lazy` 空间下《🛰️》（视频号）主题 4 篇文章合集外链情报源
+- [[video-account-yuque-5-articles-archive]] — 语雀 `for_lazy` 空间下《🛰️》视频号专题合集 5 篇外链情报源
+- [[video-account-yuque-6-articles-archive]] — 语雀 `for_lazy` 空间下《【🛰️】6 篇》视频号专题合集外链情报源
+- [[video-account-yuque-7-articles-archive]] — 语雀 `for_lazy` 空间下《【🛰️】7 篇》视频号专题合集外链情报源
+- [[video-account-yuque-13-articles-archive]] — 语雀 `for_lazy` 空间下《【🛰️】13 篇》视频号专题合集外链情报源
+- [[video-account-yuque-14-articles-archive]] — 语雀 `for_lazy` 空间下《【🛰️】14 篇》视频号专题合集外链情报源
+- [[video-account-yuque-19-articles-archive]] — 语雀 `for_lazy` 空间下《【🛰️】19 篇》视频号专题合集外链情报源
+- [[video-account-yuque-20-articles-archive]] — 语雀 `for_lazy` 空间下《【🛰️】20 篇》视频号专题合集外链情报源
 
 ### 视频号结构化实操页面
 - [[video-account-cold-start-and-monetization]] — 视频号 ChatGPT 冷启动养号、直播数据、私域沉淀、内容变现全链路
@@ -63,6 +70,8 @@ updated: '2026-11-16'
 - [[video-account-positioning-5step-method]] — 视频号垂直定位五步法与账号基础设置清单
 - [[video-account-recommendation-mechanism-coldstart]] — 视频号推荐机制核心差异与冷启动实操纪律
 - [[video-account-short-video-2day-50k-case]] — 视频号短视频带货两天冲 5 万+ 播放极速冷启动复盘
+- [[video-account-single-product-live-playbook]] — 视频号单品直播 7 大打法模型、人货场极端化、60 分主播养成体系
+- [[video-account-paid-traffic-product-mix-playbook]] — 视频号付费投放六大品类分类法、四层货盘结构、三频共振起号模型
 
 ### 其他平台视频号情报源
 - [[chatgpt-video-account-10day-archive]] — 轻松学长视频号做 ChatGPT 账号 10 天复盘飞书外链
@@ -77,4 +86,4 @@ updated: '2026-11-16'
 
 ## 来源
 
-- [20230718_025_derep](../sources/20230718_025_derep.md)
+- [20231205_26_derep](../sources/20231205_26_derep.md)
