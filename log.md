@@ -2555,3 +2555,4 @@
 ## [2026-11-27] ingest | 20231128_48_derep -> knowledge-payment-consumer-playbook.md
 ## [2026-11-27] ingest | 20231128_49_derep -> paid-community-entry-and-circle-strategy.md, private-domain-cultivation-operation.md, enterprise-training-trust-credentials.md
 ## [2026-11-27] ingest | 20231128_50_derep -> other-yuque-15-articles-pending-source-archive.md
+## [2026-11-27] ingest | 20231128_51_derep -> vertical-mindmap-writing-voyage-prep.md
