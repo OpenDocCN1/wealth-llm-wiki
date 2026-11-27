@@ -2538,3 +2538,4 @@
 ## [2026-11-27] ingest | 20231128_31_derep -> kaka-ai-queen-number-39day-case-feishu-archive.md, ai-queen-number-viral-prompt-playbook.md
 ## [2026-11-27] ingest | 20231128_32_derep -> longge-club-newbie-queen-number-112w-viral-feishu-archive.md, longge-club-newbie-queen-number-112w-viral-case.md
 ## [2026-11-27] ingest | 20231128_33_derep -> earning-capability-internalization.md
+## [2026-11-27] ingest | 20231128_34_derep -> xiaohongshu-yuque-5-articles-archive.md

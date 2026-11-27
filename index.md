@@ -1661,6 +1661,7 @@
 - [[xiaohongshu-yuque-19-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `小红书` `运营干货` `合集归档` `for_lazy` `内容变现` `agent-engineering` — 登记语雀 for_lazy 空间下《小红书》19 篇合集外链情报源，固化聚合入口与待补读状态，归属 agent-engineering 知识体系
 - [[xiaohongshu-yuque-3-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `小红书` `运营干货` `合集归档` `for_lazy` — 登记语雀 for_lazy 空间下《📕》3 篇小红书运营干货合集外链情报源，固化聚合入口与待补读状态
 - [[xiaohongshu-yuque-4-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `小红书` `for_lazy` `合集归档` `内容变现` — 登记语雀 for_lazy 空间下《📕》4 篇合集外链情报源，固化聚合入口与待补读状态
+- [[xiaohongshu-yuque-5-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `小红书` `运营干货` `合集归档` `for_lazy` `内容变现` `agent-engineering` — 登记语雀 for_lazy 空间下《📕》5 篇小红书运营干货合集外链情报源，固化聚合入口与待补读状态
 - [[xiaohongshu-yuque-6-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `小红书` `for_lazy` `合集归档` `内容变现` `agent-engineering` — 登记语雀 for_lazy 空间下《📕》6 篇小红书运营干货合集外链情报源，固化聚合入口与待补读状态，关联小红书运营、选品、引流、变现等结构化知识页面。
 - [[xiaohongshu-yuque-7-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `小红书` `for_lazy` `合集归档` `内容变现` `agent-engineering` — 登记语雀 for_lazy 空间下《📕》7 篇合集外链情报源，固化聚合入口与待补读状态
 - [[xiaohongshu-yuque-8-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `小红书` `运营干货` `合集归档` `for_lazy` `内容变现` — 登记语雀 for_lazy 空间下《【📕】8 篇》小红书运营干货合集外链情报源，固化聚合入口与待补读状态，归属 agent-engineering 知识体系
