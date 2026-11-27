@@ -2570,3 +2570,4 @@
 ## [2026-11-27] ingest | 20231128_63_derep -> community-group-buying-3dot0-team-store-playbook.md, community-renovation-group-buying-feishu-archive.md
 ## [2026-11-27] ingest | 20231128_64_derep -> content-creation-strategic-framework.md, content-factory-rpa-ai-playbook.md, seo-foundational-mindset-methodology.md
 ## [2026-11-27] ingest | 20231128_65_derep -> douyin-commercial-content-positioning-playbook.md, baiyang-seo-wechat-subscription-case.md, enterprise-short-video-inhouse-vs-outsource-decision.md
+## [2026-11-27] ingest | 20231128_66_derep -> longge-yuque-4-articles-collection-archive.md
