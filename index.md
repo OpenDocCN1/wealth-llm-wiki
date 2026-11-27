@@ -24,6 +24,7 @@
 - [[ai-18articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `AI相关` `for_lazy` `合集归档` — 登记语雀 for_lazy 空间下《AI 相关》18 篇精选合集外链情报源，固化聚合入口与待补读状态
 - [[ai-4articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `AI相关` `for_lazy` `合集归档` — 登记语雀 for_lazy 空间下《AI 相关》4 篇合集外链情报源，固化聚合入口与待补读状态
 - [[ai-5articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `AI相关` `for_lazy` `合集归档` — 登记语雀 for_lazy 空间下《AI 相关》5 篇合集外链情报源，固化聚合入口与待补读状态
+- [[ai-6articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `AI相关` `for_lazy` `合集归档` — 登记语雀 for_lazy 空间下《AI 相关》6 篇合集外链情报源，固化聚合入口与待补读状态，归属 agent-engineering 知识体系
 - [[ai-7articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `AI相关` `for_lazy` `合集归档` — 登记语雀 for_lazy 空间下《AI 相关》7 篇合集外链情报源，固化聚合入口与待补读状态，归类于 agent-engineering 体系
 - [[ai-9articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `AI变现` `副业项目灵感` `异常值案例库` `for_lazy` — 登记语雀 for_lazy 空间下《AI 相关》文章合集的三个版本外链（9 篇版、8 篇版、7 篇版），固化聚合入口与待补读状态。原文为一键收藏入口，未展开单篇标题与方法论，属空壳占位类归档。
 - [[ai-agents-paradigm-shift-software-2]] `AI Agents` `Software 2.0` `Software 3.0` `黄仁勋` `英伟达` `大语言模型` `智能体编排` `工具调用` `任务规划` `人机协作` `自动化流水线` `Router Assistant` `ChatPAN` `调度型智能体` `执行型智能体` `多助手协同` `多体智能` `群体智慧` `涌现智能` — 系统梳理 AI Agents 如何将大语言模型从内容生成工具升级为通用问题求解器，推动软件从「确定性执行」向「可能性探索」演进的核心逻辑、技术路线与商业化落地图谱。深度融合黄仁勋「软件 3.0」战略愿景：AI 将软件开发从手写代码推向数据与算法共同驱动，英伟达 GPU 从图形加速器转型为智能引擎，成为新计算平台基石。补充 AI Agent 调度型与执行型双分类、Router Assistant 任务编排模式及 ChatPAN 多助手协同的工程化落地实证，引入「多体智能/群体智慧」作为比单体智能更具工程落地潜力的核心论点。

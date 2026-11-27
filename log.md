@@ -2522,3 +2522,4 @@
 ## [2026-11-27] ingest | 20231128_15_derep -> caier-technician-skill-monetization-case.md
 ## [2026-11-27] ingest | 20231128_16_derep -> nei-xiao-breakthrough-boundary-framework.md, xianyu-secondhand-book-refined-operations-playbook.md, growth-anxiety-to-value-creation.md
 ## [2026-11-27] ingest | 20231128_17_derep -> bond-subscription-playbook.md, longge-member-investment-progression-case.md
+## [2026-11-27] ingest | 20231128_18_derep -> ai-6articles-yuque-pending-source-archive.md
