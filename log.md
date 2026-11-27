@@ -2544,3 +2544,4 @@
 ## [2026-11-27] ingest | 20231128_37_derep -> xiaohongshu-xiaofei-product-conversion-rate-feishu-archive.md
 ## [2026-11-27] ingest | 20231128_38_derep -> xiaohongshu-career-ip-jobsearch-playbook.md
 ## [2026-11-27] ingest | 20231128_39_derep -> xiaohongshu-ip-differentiation-methodology.md
+## [2026-11-27] ingest | 20231128_40_derep -> dewu-yuque-2-articles-pending-source-archive.md
