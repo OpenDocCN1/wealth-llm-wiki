@@ -2599,3 +2599,4 @@
 ## [2026-11-28] ingest | 20231205_20_derep -> ai-writing-side-hustle-practice-case.md, ai-freelance-content-service-playbook.md, gpt-article-writing-1m-case-feishu-archive.md
 ## [2026-11-28] ingest | 20231205_21_derep -> ai-project-observation-dual-pitch-events-feishu-archive.md
 ## [2026-11-28] ingest | 20231205_22_derep -> (无沉淀)
+## [2026-11-28] ingest | 20231205_23_derep -> douyin-graphic-traffic-first-storytelling-playbook.md
