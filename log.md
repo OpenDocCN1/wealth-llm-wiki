@@ -2520,3 +2520,4 @@
 ## [2026-11-27] ingest | 20231128_13_derep -> execution-over-ideas.md, growth-anxiety-to-value-creation.md, xianyu-xiaoyu-depression-recovery-case.md
 ## [2026-11-27] ingest | 20231128_14_derep -> social-capital-structural-holes-intermediary.md, social-resource-control-through-trust.md
 ## [2026-11-27] ingest | 20231128_15_derep -> caier-technician-skill-monetization-case.md
+## [2026-11-27] ingest | 20231128_16_derep -> nei-xiao-breakthrough-boundary-framework.md, xianyu-secondhand-book-refined-operations-playbook.md, growth-anxiety-to-value-creation.md
