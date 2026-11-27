@@ -2610,3 +2610,4 @@
 ## [2026-11-28] ingest | 20231205_31_derep -> wechat-article-title-traffic-and-lead-magnet.md, wechat-viral-article-niche-deconstruction-playbook.md, wechat-official-account-viral-system-hub.md
 ## [2026-11-28] ingest | 20231205_32_derep -> (无沉淀)
 ## [2026-11-28] ingest | 20231205_33_derep -> xiaolu-moments-monetization-6modules-playbook.md, personal-ip-three-content-lines-framework.md
+## [2026-11-28] ingest | 20231205_34_derep -> video-account-live-sensitive-words-batch-tool-feishu-archive.md
