@@ -2587,3 +2587,4 @@
 ## [2026-11-27] ingest | 20231205_08_derep -> money-skills-yuque-pending-source-archive.md
 ## [2026-11-28] ingest | 20231205_09_derep -> android-rpa-social-media-automation-playbook.md, yingdao-rpa-beginner-learning-guide.md
 ## [2026-11-28] ingest | 20231205_10_derep -> xiaohongshu-xiaofei-business-opportunity-discovery-feishu-archive.md, business-opportunity-discovery-monetization-framework.md
+## [2026-11-28] ingest | 20231205_11_derep -> project-evaluation-three-rulers-five-steps.md
