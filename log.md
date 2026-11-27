@@ -2546,3 +2546,4 @@
 ## [2026-11-27] ingest | 20231128_39_derep -> xiaohongshu-ip-differentiation-methodology.md
 ## [2026-11-27] ingest | 20231128_40_derep -> dewu-yuque-2-articles-pending-source-archive.md
 ## [2026-11-27] ingest | 20231128_41_derep -> dewu-product-seeding-monetization-playbook.md, dewu-xiaohongshu-sync-monetization-playbook.md, dewu-video-revenue-playbook.md
+## [2026-11-27] ingest | 20231128_42_derep -> fengxiao-hanghai-virtual-materials-case-feishu-archive.md, dewu-paid-community-launch-case.md
