@@ -2621,3 +2621,4 @@
 ## [2026-11-28] ingest | 20231205_42_derep -> xianyu-4-articles-collection-archive.md
 ## [2026-11-28] ingest | 20231205_43_derep -> xianyu-no-inventory-zero-to-one.md, xianyu-part-time-side-hustle-case.md
 ## [2026-11-28] ingest | 20231205_44_derep -> xianyu-secondhand-book-high-ticket-data-selection.md, xianyu-secondhand-book-refined-operations-playbook.md, xianyu-mofan-high-ticket-feishu-archive.md
+## [2026-11-28] ingest | 20231205_45_derep -> xianyu-secondhand-book-publication-license.md, publication-business-license-self-application-guide.md
