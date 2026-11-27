@@ -2535,3 +2535,4 @@
 ## [2026-11-27] ingest | 20231128_28_derep -> video-account-yuque-5-articles-archive.md
 ## [2026-11-27] ingest | 20231128_29_derep -> queen-number-algorithm-feishu-archive.md, wechat-official-account-ecpm-optimization-playbook.md, wechat-official-account-cold-start-diversion-playbook.md
 ## [2026-11-27] ingest | 20231128_30_derep -> video-account-today-topic-traffic-feishu-archive.md
+## [2026-11-27] ingest | 20231128_31_derep -> kaka-ai-queen-number-39day-case-feishu-archive.md, ai-queen-number-viral-prompt-playbook.md
