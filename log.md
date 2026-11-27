@@ -2557,3 +2557,4 @@
 ## [2026-11-27] ingest | 20231128_50_derep -> other-yuque-15-articles-pending-source-archive.md
 ## [2026-11-27] ingest | 20231128_51_derep -> vertical-mindmap-writing-voyage-prep.md
 ## [2026-11-27] ingest | 20231128_52_derep -> fanfan-pinduoduo-ai-writing-shop-case.md, ai-freelance-content-service-playbook.md, fanfan-money-circle-newbie-30x-roi-case.md
+## [2026-11-27] ingest | 20231128_53_derep -> middle-aged-elderly-guoxue-knowledge-payment-feishu-archive.md, middle-aged-elderly-guoxue-knowledge-payment-case.md, silver-hair-paid-content-market.md
