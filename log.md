@@ -2590,3 +2590,4 @@
 ## [2026-11-28] ingest | 20231205_11_derep -> project-evaluation-three-rulers-five-steps.md
 ## [2026-11-28] ingest | 20231205_12_derep -> cross-border-email-management-playbook.md
 ## [2026-11-28] ingest | 20231205_13_derep -> money-mindset-four-core-principles.md
+## [2026-11-28] ingest | 20231205_14_derep -> ma-song-negative-payoff-decision.md, ruin-risk-management-playbook.md, strategy-and-loss-prevention-playbook.md
