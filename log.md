@@ -2617,3 +2617,4 @@
 ## [2026-11-28] ingest | 20231205_38_derep -> xiaohongshu-outbound-travel-high-ticket-playbook.md, xiaohongshu-voyage-outbound-travel-feishu-archive.md
 ## [2026-11-28] ingest | 20231205_39_derep -> xiaohongshu-operation-playbook.md, personal-ip-three-content-lines-framework.md, knowledge-payment-delivery-playbook.md
 ## [2026-11-28] ingest | 20231205_40_derep -> xiaohongshu-xiaofei-traffic-diversion-cognitive-feishu-archive.md, xiaohongshu-traffic-diversion-cognitive-framework.md
+## [2026-11-28] ingest | 20231205_41_derep -> authority-ip-content-framework-xiaohongshu.md, xiaohongshu-authority-ip-benchmarking-methodology.md
