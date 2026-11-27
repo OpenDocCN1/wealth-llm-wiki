@@ -199,6 +199,7 @@
 - [[business-timing-location-people]] `下沉市场` `县城选址` `房租成本` `利润率反超` `熟人社会` `品牌排外性` `合规成本` `商场进驻` `天时地利人和` `实体店经营` — 基于唐山乐亭县城餐饮实战复盘，拆解县城生意「地利」的三大核心逻辑：极低房租导致的利润率反超、熟人市场对外来品牌的天然排外屏障、商场托底合规成本的避坑路径。印证「天时地利人和」中地利在下沉市场的决定性权重，并给出选址决策清单。
 - [[business-transaction-three-layers]] `商业模式分层` `高客单咨询` `知识付费` `传统生意` `业务复盘` `分层升级` `需求兑现` — 将生意交易拆解为服务单人(高客单咨询)、面对群体(知识付费)、满足大众刚需(传统生意)三层运行模式的核心心法框架，并结合作者业务复盘给出分层升级路径。
 - [[caicai-chatgpt-11-logics-feishu-archive]] `情报源登记` `待补读` `外链入口` `飞书` `语雀` `ChatGPT` `提示词工程` `底层逻辑` `非技术背景` `万字教程` `菜菜` `内容变现` `agent-engineering` — 登记菜菜万字教程《别再抱怨 ChatGPT 答案不靠谱了：先搞懂这 11 个底层逻辑》的飞书与语雀外链入口，固化非技术背景用户可直接上手的核心逻辑框架与待补读状态
+- [[caicai-chatgpt-copy-detail-enhancement-feishu-archive]] `情报源登记` `待补读` `外链入口` `飞书` `菜菜` `ChatGPT` `推广文案` `提示词工程` `说服力提升` `内容营销` `三节课` `agent-engineering` — 登记菜菜 2023-11-24 分享的《用 ChatGPT 让推广文案的细节更扎实，说服力直接拉满》飞书外链情报源，固化其 12 年内容营销背景、三节课讲师身份及待补读状态
 - [[caicai-chatgpt-midcareer-pivot-feishu-archive]] `菜菜` `ChatGPT` `中年危机` `职业转型` `内容运营` `三节课` `AI变现` `二胎妈妈` `飞书外链` `情报源登记` — 登记菜菜（38岁二胎妈妈、内容运营）借助 ChatGPT 从降薪裁员危机转型为三节课特邀讲师、累计助力3000+学员的实战复盘飞书外链情报源
 - [[caicai-chatgpt-novel-writing-training-feishu-archive]] `情报源登记` `待补读` `外链入口` `飞书` `ChatGPT` `小说写作` `训练打法` `GPT-4` `菜菜` `内容变现` — 登记菜菜 2023-10-07 分享的《用 ChatGPT 写小说训练打法》飞书外链情报源，固化需 GPT-4 运行的系统化小说生产训练思路入口与待补读状态
 - [[caier-technician-skill-monetization-case]] `采耳技术` `服务业变现` `技能变现` `个人品牌` `蓝领创业` `匠心精神` `客户留存` `高溢价服务` `四川大姐` `上海案例` — 复盘一位四川大姐通过采耳技术在上海实现月入1.5万的完整路径：零基础低成本入行、匠心钻研建立个人品牌、医学自学拓展服务边界、自备工具耗材提升客单体验，最终形成高留存、高溢价的服务业技能变现闭环。
@@ -250,7 +251,7 @@
 - [[chatgpt-first-7k-monetization-feishu-archive]] `情报源登记` `待补读` `外链入口` `飞书` `ChatGPT` `内容变现` `agent-engineering` `00后` `大学生` `试错` `第一笔变现` — 登记进阶的阿讯 2023-05-08 《从零到7K：一个00后大学生用ChatGPT完成的第一笔变现复盘》飞书外链情报源，固化入圈时间、试错心态与7K结果口径，方法本体待补读。
 - [[chatgpt-kaimuleiji-viral-title-feishu-archive]] `情报源登记` `待补读` `外链入口` `飞书` `ChatGPT` `爆款标题` `开幕雷击` `标题要素` `提示词工程` `内容变现` — 登记 ChatGPT 批量生成「开幕雷击」级爆款标题的飞书外链情报源，固化七大标题要素（金钱、数字、性暗示、走捷径、死亡暴力、反常现象、民族情绪）与完整训练方法入口
 - [[chatgpt-live-streaming-script-feishu-archive]] `情报源登记` `待补读` `外链入口` `飞书` `ChatGPT` `直播带货` `话术生成` `敏感词查询` `直播模型` `内容变现` `agent-engineering` — 登记风清媛 2023-06-13《让 ChatGPT 帮你写出会卖货的直播台词》飞书外链情报源，固化直播模型喂养、敏感词查询工具链与保姆级实操教程入口
-- [[chatgpt-marketing-copywriting-need-discovery-playbook]] `ChatGPT` `营销文案` `需求挖掘` `痛点分析` `提示词工程` `文案生产工作流` `AI辅助创作` — 用 ChatGPT 将产品功能映射为用户痛点需求，输出可落地的营销文案生产工作流
+- [[chatgpt-marketing-copywriting-need-discovery-playbook]] `ChatGPT` `营销文案` `需求挖掘` `痛点分析` `提示词工程` `文案生产工作流` `AI辅助创作` `细节增强说服力` `菜菜` — 用 ChatGPT 将产品功能映射为用户痛点需求，输出可落地的营销文案生产工作流；新增菜菜「细节增强说服力」提示词技法作为文案润色强化环节的可复用节点
 - [[chatgpt-message-editing-batch-workflow]] `ChatGPT` `提示词工程` `批量处理` `上下文管理` `工作流沉淀` `人机协作` — 通过修改 ChatGPT 对话历史中的用户消息，实现「指令固定、材料可替换」的批量处理模式，避免重复敲提示词、保持上下文隔离、支持多轮任务可回溯。
 - [[chatgpt-novel-promotion-opening-feishu-archive]] `情报源登记` `待补读` `外链入口` `飞书` `ChatGPT` `小说推文` `提示词工程` `批量改写` `内容变现` — 登记《1 分钟 10 篇！如何用 ChatGPT 改写小说推文开头》飞书文档外链情报源，固化作者实战背景、效率口径与完整教程入口
 - [[chatgpt-novel-promotion-opening-rewrite-playbook]] `ChatGPT` `小说推文` `提示词工程` `批量改写` `内容变现` `AI工作流` `SOP` — 系统梳理用 ChatGPT 批量改写小说推文开头的提示词工程与标准化 SOP，实现 1 分钟产出 10 条开头、效率翻倍的可复用操作手册；关联小说推文变现、AI 内容工厂、提示词工程等既有知识页面。
@@ -262,6 +263,7 @@
 - [[chatgpt-plugins-launch-internet-access-archive]] `chatgpt` `插件` `联网` `webpilot` `实战案例` — ChatGPT 插件联网能力上线公告与生态实战补充：新增 WebPilot 插件实操案例作为联网能力落地的具体实证
 - [[chatgpt-plus-registration-archive]] `ChatGPT` `Plus订阅` `苹果支付` `账单地址` `支付宝充值券` `免税州` `实操避坑` — 补充 ChatGPT Plus 订阅时苹果渠道支付失败的两种实操解法：修改美区免税州账单地址、支付宝购买苹果充值券兑换后付费
 - [[chatgpt-plus-usdt-virtual-card-subscription]] `ChatGPT Plus` `支付宝` `苹果礼品卡` `美区 Apple ID` `跨境支付` `替代方案` `低门槛订阅` — 详细记录国内用户通过支付宝购买苹果礼品卡、充值美区 Apple ID 余额、再订阅 ChatGPT Plus 的完整实操路径，作为无海外信用卡场景下的低门槛替代支付方案，覆盖前置条件、操作步骤、避坑要点与多方案对照。
+- [[chatgpt-promotional-copy-detail-enhancement-playbook]] `ChatGPT` `推广文案` `提示词工程` `说服力提升` `目标人群画像` `可执行手段` `菜菜` `内容营销` `SOP` `agent-engineering` — 沉淀菜菜实战的 ChatGPT 推广文案细节增强方法论：通过具体化目标人群画像与赋予方案可执行手段，显著提升文案说服力的提示词工程与操作 SOP。
 - [[chatgpt-prompt-calibration-layers]] `ChatGPT` `提示词工程` `五轴校准体系` `爆款文章改写` `OCR图文识别` `角色设定` `大纲提炼` `分段改写` `金句强化` `伪原创生产` `会读ReadFlow` `渐进式阅读` `AI摘要` `内容生产流水线` `提示词校准` `结构化Prompt` `身份四问` `人物DNA` `CMOL模型` `场景植入` — 基于五轴校准体系（认知策略-结构-语境-语言-身份），结合 OCR 图文识别、角色设定、大纲提炼、分段改写与金句强化，构建完整的 GPT 爆款文章改写流水线，验证在伪原创生产场景的落地效果。
 - [[chatgpt-python-crawler-beginner-archive]] `情报源登记` `待补读` `外链入口` `飞书` `ChatGPT` `Python爬虫` `提示词` `Excel合并` `零基础入门` `多样本互证` `龙哥实证` `亮仔实证` `agent-engineering` — 登记青澈君 2023-03-20、龙哥 2023-08-29、亮仔 2023-09-21 三份亲身实测文章，固化零基础用 ChatGPT 写爬虫的完整闭环口径：从装 Python、定位 class 标签、Prompt 打磨到 Excel 合并导出的全链路实证，形成三样本互证的可复用入门情报源。
 - [[chatgpt-queen-number-viral-prompt-playbook]] `AI👸号` `微信公众号` `爆文提示词` `流量主变现` `情感赛道` `提示词工程` `SOP` `零基础起号` `矩阵化运营` `暖暖团队` — 暖暖团队基于GPT的微信公众号（👸号）情感故事赛道矩阵实战复盘：从账号注册、对标拆解、提示词迭代到矩阵化量产，15天冷启动达成90%入池率、单篇230万阅读、日营收2.1万+，沉淀可复用的AI辅助爆文生产SOP与提示词工程方法论。
