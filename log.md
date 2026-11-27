@@ -2556,3 +2556,4 @@
 ## [2026-11-27] ingest | 20231128_49_derep -> paid-community-entry-and-circle-strategy.md, private-domain-cultivation-operation.md, enterprise-training-trust-credentials.md
 ## [2026-11-27] ingest | 20231128_50_derep -> other-yuque-15-articles-pending-source-archive.md
 ## [2026-11-27] ingest | 20231128_51_derep -> vertical-mindmap-writing-voyage-prep.md
+## [2026-11-27] ingest | 20231128_52_derep -> fanfan-pinduoduo-ai-writing-shop-case.md, ai-freelance-content-service-playbook.md, fanfan-money-circle-newbie-30x-roi-case.md
