@@ -2524,3 +2524,4 @@
 ## [2026-11-27] ingest | 20231128_17_derep -> bond-subscription-playbook.md, longge-member-investment-progression-case.md
 ## [2026-11-27] ingest | 20231128_18_derep -> ai-6articles-yuque-pending-source-archive.md
 ## [2026-11-27] ingest | 20231128_19_derep -> xiaohongshu-private-message-diversion-playbook.md, xiaohongshu-low-risk-diversion-feishu-archive.md, xiaohongshu-gpt-diversion-tool-playbook.md
+## [2026-11-27] ingest | 20231128_20_derep -> private-domain-course-selling-song-teacher-case.md, song-teacher-private-domain-course-feishu-archive.md
