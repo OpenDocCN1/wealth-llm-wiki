@@ -2607,3 +2607,4 @@
 ## [2026-11-28] ingest | 20231205_28_derep -> video-account-natural-flow-ecommerce-complete-playbook.md, video-account-shop-influencer-distribution-playbook.md, video-account-anchor-60points-training-playbook.md
 ## [2026-11-28] ingest | 20231205_29_derep -> li-baiwan-video-account-zero-to-120k-playbook.md, li-baiwan-video-account-120k-feishu-archive.md
 ## [2026-11-28] ingest | 20231205_30_derep -> yangmei-queen-number-30day-case-feishu-archive.md, queen-number-follower-growth-playbook.md, wechat-official-account-cold-start-diversion-playbook.md
+## [2026-11-28] ingest | 20231205_31_derep -> wechat-article-title-traffic-and-lead-magnet.md, wechat-viral-article-niche-deconstruction-playbook.md, wechat-official-account-viral-system-hub.md
