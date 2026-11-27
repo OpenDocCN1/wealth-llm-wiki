@@ -2550,3 +2550,4 @@
 ## [2026-11-27] ingest | 20231128_43_derep -> xianyu-pending-source-archive.md
 ## [2026-11-27] ingest | 20231128_44_derep -> xianyu-beginner-product-selection.md, xianyu-no-inventory-zero-to-one.md, xianyu-platform-traffic-logic.md
 ## [2026-11-27] ingest | 20231128_45_derep -> xianyu-platform-traffic-logic.md, xianyu-no-inventory-zero-to-one.md, xianyu-no-inventory-strategic-assessment.md
+## [2026-11-27] ingest | 20231128_46_derep -> knowledge-payment-yuque-pending-source-archive.md

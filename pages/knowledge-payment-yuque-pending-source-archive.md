@@ -14,7 +14,7 @@ tags:
 - 分成模型
 - 用户付费心理
 date: 2026-11-10
-updated: '2026-11-24'
+updated: '2026-11-27'
 ---
 
 ## 概述
@@ -93,8 +93,12 @@ updated: '2026-11-24'
 - [[money-mindset-4articles-yuque-pending-source-archive]] — 赚钱心态 4 篇合集
 - [[knowledge-payment-4deepread-collection-archive]] — 知识付费 4 篇精读合集（市场现状、产品形态、变现路径、用户心智）
 
-## 来源
+## 归档来源
 
 - 语雀 for_lazy 空间《知识付费》3 篇合集外链（原文链接待补齐）
 - 归档正文来源：[20230516_040_derep](../sources/20230516_040_derep.md)
 - [20231031_098_derep](../sources/20231031_098_derep.md)
+
+## 来源
+
+- [20231128_46_derep](../sources/20231128_46_derep.md)
