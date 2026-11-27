@@ -2585,3 +2585,4 @@
 ## [2026-11-27] ingest | 20231205_06_derep -> nutritionist-monetization-basic-playbook.md, psychological-weight-loss-healing-niche-case.md
 ## [2026-11-27] ingest | 20231205_07_derep -> organization-standardization-and-talent-discipline.md
 ## [2026-11-27] ingest | 20231205_08_derep -> money-skills-yuque-pending-source-archive.md
+## [2026-11-28] ingest | 20231205_09_derep -> android-rpa-social-media-automation-playbook.md, yingdao-rpa-beginner-learning-guide.md
