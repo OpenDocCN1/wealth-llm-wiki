@@ -2603,3 +2603,4 @@
 ## [2026-11-28] ingest | 20231205_24_derep -> douyin-local-service-storefront-playbook.md
 ## [2026-11-28] ingest | 20231205_25_derep -> douyin-local-service-storefront-playbook.md
 ## [2026-11-28] ingest | 20231205_26_derep -> video-account-yuque-8-articles-archive.md
+## [2026-11-28] ingest | 20231205_27_derep -> video-account-natural-flow-ecommerce-complete-playbook.md, video-account-single-product-live-playbook.md, hanghai-video-account-fan-growth-playbook.md
