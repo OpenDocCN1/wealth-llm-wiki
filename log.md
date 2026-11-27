@@ -2577,3 +2577,4 @@
 ## [2026-11-27] ingest | 20231128_70_derep -> dan-sullivan-10x-vs-2x-framework.md
 ## [2026-11-27] ingest | 202312 -> monthly-opportunity-analysis-report-202312.md, software-solution-groups-202312.md
 ## [2026-11-27] ingest | 20231205_00_derep -> longge-weekly-report-archive.md
+## [2026-11-27] ingest | 20231205_01_derep -> longge-weekly-report-archive.md
