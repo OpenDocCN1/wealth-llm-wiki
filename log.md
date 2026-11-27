@@ -2548,3 +2548,4 @@
 ## [2026-11-27] ingest | 20231128_41_derep -> dewu-product-seeding-monetization-playbook.md, dewu-xiaohongshu-sync-monetization-playbook.md, dewu-video-revenue-playbook.md
 ## [2026-11-27] ingest | 20231128_42_derep -> fengxiao-hanghai-virtual-materials-case-feishu-archive.md, dewu-paid-community-launch-case.md
 ## [2026-11-27] ingest | 20231128_43_derep -> xianyu-pending-source-archive.md
+## [2026-11-27] ingest | 20231128_44_derep -> xianyu-beginner-product-selection.md, xianyu-no-inventory-zero-to-one.md, xianyu-platform-traffic-logic.md
