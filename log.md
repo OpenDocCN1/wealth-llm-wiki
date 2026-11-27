@@ -2613,3 +2613,4 @@
 ## [2026-11-28] ingest | 20231205_34_derep -> video-account-live-sensitive-words-batch-tool-feishu-archive.md
 ## [2026-11-28] ingest | 20231205_35_derep -> friend-circle-auto-conversion-system.md
 ## [2026-11-28] ingest | 20231205_36_derep -> xiaohongshu-unmanned-live-streaming-playbook.md
+## [2026-11-28] ingest | 20231205_37_derep -> xiaohongshu-viral-video-deconstruction-framework.md, xiaohongshu-monetization-quadrant-and-cases.md, xiaohongshu-home-decor-niche-playbook.md
