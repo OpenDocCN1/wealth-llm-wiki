@@ -2518,3 +2518,4 @@
 ## [2026-11-27] ingest | 20231128_11_derep -> money-mindset-6articles-yuque-pending-source-archive.md
 ## [2026-11-27] ingest | 20231128_12_derep -> laoqu-three-year-entrepreneurship-retrospective.md, freelance-transition-case-library.md, xianyu-secondhand-book-refined-operations-playbook.md
 ## [2026-11-27] ingest | 20231128_13_derep -> execution-over-ideas.md, growth-anxiety-to-value-creation.md, xianyu-xiaoyu-depression-recovery-case.md
+## [2026-11-27] ingest | 20231128_14_derep -> social-capital-structural-holes-intermediary.md, social-resource-control-through-trust.md
