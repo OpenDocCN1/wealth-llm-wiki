@@ -2527,3 +2527,4 @@
 ## [2026-11-27] ingest | 20231128_20_derep -> private-domain-course-selling-song-teacher-case.md, song-teacher-private-domain-course-feishu-archive.md
 ## [2026-11-27] ingest | 20231128_21_derep -> chatgpt-active-choice-framing-copywriting-playbook.md, chatgpt-active-choice-framing-feishu-archive.md
 ## [2026-11-27] ingest | 20231128_22_derep -> chatgpt-promotional-copy-detail-enhancement-playbook.md, caicai-chatgpt-copy-detail-enhancement-feishu-archive.md, chatgpt-marketing-copywriting-need-discovery-playbook.md
+## [2026-11-27] ingest | 20231128_23_derep -> chatgpt-zapier-email-automation-playbook.md
