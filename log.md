@@ -2591,3 +2591,4 @@
 ## [2026-11-28] ingest | 20231205_12_derep -> cross-border-email-management-playbook.md
 ## [2026-11-28] ingest | 20231205_13_derep -> money-mindset-four-core-principles.md
 ## [2026-11-28] ingest | 20231205_14_derep -> ma-song-negative-payoff-decision.md, ruin-risk-management-playbook.md, strategy-and-loss-prevention-playbook.md
+## [2026-11-28] ingest | 20231205_15_derep -> ganyu-hanghai-first-result-case.md, chatgpt-account-plus-service-playbook.md, heygen-credits-tool-distribution-playbook.md
