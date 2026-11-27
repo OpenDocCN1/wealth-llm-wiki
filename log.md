@@ -2627,3 +2627,4 @@
 ## [2026-11-28] ingest | 20231205_48_derep -> saas-tool-account-proxy-monetization-playbook.md
 ## [2026-11-28] ingest | 20231205_49_derep -> facebook-marketplace-cross-border-playbook.md
 ## [2026-11-28] ingest | 20231205_50_derep -> other-yuque-11-articles-pending-source-archive.md
+## [2026-11-28] ingest | 20231205_51_derep -> libai-self-media-three-pan-framework.md
