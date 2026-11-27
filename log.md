@@ -2619,3 +2619,4 @@
 ## [2026-11-28] ingest | 20231205_40_derep -> xiaohongshu-xiaofei-traffic-diversion-cognitive-feishu-archive.md, xiaohongshu-traffic-diversion-cognitive-framework.md
 ## [2026-11-28] ingest | 20231205_41_derep -> authority-ip-content-framework-xiaohongshu.md, xiaohongshu-authority-ip-benchmarking-methodology.md
 ## [2026-11-28] ingest | 20231205_42_derep -> xianyu-4-articles-collection-archive.md
+## [2026-11-28] ingest | 20231205_43_derep -> xianyu-no-inventory-zero-to-one.md, xianyu-part-time-side-hustle-case.md
