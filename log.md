@@ -2625,3 +2625,4 @@
 ## [2026-11-28] ingest | 20231205_46_derep -> xianyu-listing-eight-elements.md, xianyu-beginner-product-selection.md, xianyu-no-inventory-zero-to-one.md
 ## [2026-11-28] ingest | 20231205_47_derep -> overseas-projects-2-articles-pending-source-archive.md
 ## [2026-11-28] ingest | 20231205_48_derep -> saas-tool-account-proxy-monetization-playbook.md
+## [2026-11-28] ingest | 20231205_49_derep -> facebook-marketplace-cross-border-playbook.md
