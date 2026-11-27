@@ -2561,3 +2561,4 @@
 ## [2026-11-27] ingest | 20231128_54_derep -> book-publishing-strategic-asset-playbook.md, book-social-commerce-marketing-playbook.md, competitor-deconstruction-project-discovery.md
 ## [2026-11-27] ingest | 20231128_55_derep -> multi-channel-intelligence-gathering-playbook.md, fengxiangbiao-newbie-mindmap-guide.md, longge-club-usage-mastery.md
 ## [2026-11-27] ingest | 20231128_56_derep -> hanghai-volunteer-entry-playbook.md, longge-club-community-values-culture.md, community-participation-motivation-layers.md
+## [2026-11-27] ingest | 20231128_57_derep -> middle-aged-elderly-guoxue-knowledge-payment-case.md, middle-aged-elderly-knowledge-payment-group8-feishu-archive.md, team-collaboration-project-breakdown-methodology.md
