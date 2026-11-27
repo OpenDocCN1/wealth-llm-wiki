@@ -2600,3 +2600,4 @@
 ## [2026-11-28] ingest | 20231205_21_derep -> ai-project-observation-dual-pitch-events-feishu-archive.md
 ## [2026-11-28] ingest | 20231205_22_derep -> (无沉淀)
 ## [2026-11-28] ingest | 20231205_23_derep -> douyin-graphic-traffic-first-storytelling-playbook.md
+## [2026-11-28] ingest | 20231205_24_derep -> douyin-local-service-storefront-playbook.md
