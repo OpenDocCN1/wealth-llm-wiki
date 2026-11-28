@@ -2707,3 +2707,4 @@
 ## [2026-11-28] ingest | 20231212_62_derep -> tourist-show-ticket-agency-playbook.md, queueing-service-operations-playbook.md, offline-service-brokerage-playbook.md
 ## [2026-11-28] ingest | 20231212_63_derep -> kuaishou-unmanned-live-ecommerce-playbook.md
 ## [2026-11-28] ingest | 20231212_64_derep -> red-envelope-cover-side-hustle-case.md, content-first-monetization-playbook.md, lingyan-red-envelope-cover-feishu-archive.md
+## [2026-11-28] ingest | 20231212_65_derep -> nutritionist-monetization-basic-playbook.md
