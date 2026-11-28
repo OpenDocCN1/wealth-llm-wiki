@@ -53,3 +53,4 @@ updated: '2026-11-28'
 ## 来源
 
 - [20231205_50_derep](../sources/20231205_50_derep.md)
+- [20231212_55_derep](../sources/20231212_55_derep.md)
