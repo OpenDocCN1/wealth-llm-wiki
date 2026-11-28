@@ -2654,3 +2654,4 @@
 ## [2026-11-28] ingest | 20231212_09_derep -> andrew-knowledge-management-coach-case.md, knowledge-organization-frameworks.md, content-output-reading-thinking-loop.md
 ## [2026-11-28] ingest | 20231212_10_derep -> yingdao-rpa-wechat-moments-scheduling-feishu-archive.md, wechat-moments-scheduled-posting-rpa-playbook.md, yingdao-rpa-beginner-learning-guide.md
 ## [2026-11-28] ingest | 20231212_11_derep -> layoff-negotiation-compensation-maximization.md
+## [2026-11-28] ingest | 20231212_12_derep -> private-domain-high-ticket-conversion-sop.md
