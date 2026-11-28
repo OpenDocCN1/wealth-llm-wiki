@@ -2652,3 +2652,4 @@
 ## [2026-11-28] ingest | 20231212_07_derep -> brand-co-branding-six-layer-framework.md, celebrity-endorsement-semiotics-kuleshov-effect.md, commercial-ip-mascot-design-methodology.md
 ## [2026-11-28] ingest | 20231212_08_derep -> money-skills-yuque-pending-source-archive.md
 ## [2026-11-28] ingest | 20231212_09_derep -> andrew-knowledge-management-coach-case.md, knowledge-organization-frameworks.md, content-output-reading-thinking-loop.md
+## [2026-11-28] ingest | 20231212_10_derep -> yingdao-rpa-wechat-moments-scheduling-feishu-archive.md, wechat-moments-scheduled-posting-rpa-playbook.md, yingdao-rpa-beginner-learning-guide.md
