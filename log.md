@@ -2687,3 +2687,4 @@
 ## [2026-11-28] ingest | 20231212_42_derep -> xiaohongshu-yaowen-ecommerce-coach-playbook.md, xiaohongshu-no-inventory-supply-chain-playbook.md
 ## [2026-11-28] ingest | 20231212_43_derep -> xiaohongshu-yaowen-ecommerce-coach-playbook.md, xiaohongshu-yaowen-coach-feishu-archive.md
 ## [2026-11-28] ingest | 20231212_44_derep -> xiaohongshu-paid-acquisition-sop.md, xiaohongshu-keyword-tool-viral-topic-selection.md, xiaohongshu-ad-placement-creative-stability-guide.md
+## [2026-11-28] ingest | 20231212_45_derep -> xiaohongshu-ju-guang-blue-ocean-opportunity-feishu-archive.md, xiaohongshu-ju-guang-opportunity-discovery-playbook.md
