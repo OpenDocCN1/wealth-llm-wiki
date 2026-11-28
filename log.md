@@ -2721,3 +2721,4 @@
 ## [2026-11-29] ingest | 20231219_03_derep -> fast-slow-money-fit.md, making-money-mindset-vs-entrepreneurship-mindset.md
 ## [2026-11-29] ingest | 20231219_04_derep -> big-tech-executive-startup-failure-patterns.md, career-transition-gap-limiting-beliefs.md, entrepreneur-inner-game-and-confidence.md
 ## [2026-11-29] ingest | 20231219_05_derep -> tutorial-process-design-perspective-methodology.md
+## [2026-11-29] ingest | 20231219_06_derep -> money-skills-yuque-pending-source-archive.md
