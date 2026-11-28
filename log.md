@@ -2738,3 +2738,4 @@
 ## [2026-11-29] ingest | 20231219_20_derep -> mid-tier-creator-generative-ai-empowerment.md, thousand-true-fans-ip-building-framework.md
 ## [2026-11-29] ingest | 20231219_21_derep -> feishu-meeting-ai-transcription-workflow.md
 ## [2026-11-29] ingest | 20231219_22_derep -> video-account-yuque-9-articles-archive.md
+## [2026-11-29] ingest | 20231219_23_derep -> pinduoduo-video-mcn-operations-playbook.md, video-account-natural-flow-ecommerce-complete-playbook.md, video-account-oral-broadcast-coaching-case.md
