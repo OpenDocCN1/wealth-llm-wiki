@@ -2659,3 +2659,4 @@
 ## [2026-11-28] ingest | 20231212_14_derep -> health-product-private-domain-light-ops-playbook.md, private-domain-oral-broadcast-conversion-playbook.md
 ## [2026-11-28] ingest | 20231212_15_derep -> money-mindset-4articles-yuque-pending-source-archive.md
 ## [2026-11-28] ingest | 20231212_16_derep -> longge-paid-community-zero-to-one-playbook.md, dan-sullivan-10x-vs-2x-framework.md, solopreneur-one-person-company-playbook.md
+## [2026-11-28] ingest | 20231212_17_derep -> amay-grassroots-entrepreneurship-retrospective.md
