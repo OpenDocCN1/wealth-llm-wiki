@@ -2647,3 +2647,4 @@
 ## [2026-11-28] ingest | 20231212_02_derep -> startup-entity-selection-equity-structure-playbook.md, haobusi-second-entrepreneurship-retrospective.md
 ## [2026-11-28] ingest | 20231212_03_derep -> mcn-anchor-equity-binding-model.md
 ## [2026-11-28] ingest | 20231212_04_derep -> money-cognition-3articles-yuque-pending-source-archive.md
+## [2026-11-28] ingest | 20231212_05_derep -> product-three-ones-positioning-framework.md, product-advantage-whole-niche.md, playbook-filter-by-personal-fit.md
