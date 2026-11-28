@@ -2741,3 +2741,4 @@
 ## [2026-11-29] ingest | 20231219_23_derep -> pinduoduo-video-mcn-operations-playbook.md, video-account-natural-flow-ecommerce-complete-playbook.md, video-account-oral-broadcast-coaching-case.md
 ## [2026-11-29] ingest | 20231219_24_derep -> family-education-video-account-private-domain-playbook.md, family-education-high-ticket-business-model.md, video-account-paid-traffic-product-mix-playbook.md
 ## [2026-11-29] ingest | 20231219_25_derep -> gpts-queen-number-benchmark-replication-playbook.md, chatgpt-queen-number-viral-prompt-playbook.md, wcpluspro-queen-number-data-extraction.md
+## [2026-11-29] ingest | 20231219_26_derep -> friend-circle-auto-conversion-system.md, private-domain-3plus1-co-progression-closing-method.md, longge-club-community-values-culture.md
