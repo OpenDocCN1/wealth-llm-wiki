@@ -2729,3 +2729,4 @@
 ## [2026-11-29] ingest | 20231219_11_derep -> xiaohongshu-rpa-content-scraping-feishu-archive.md
 ## [2026-11-29] ingest | 20231219_12_derep -> rpa-boss-zhipin-celebrity-clips-recruitment-feishu-archive.md
 ## [2026-11-29] ingest | 20231219_13_derep -> money-mindset-3articles-yuque-pending-source-archive.md
+## [2026-11-29] ingest | 20231219_14_derep -> newbie-anti-leek-mindset.md, business-dark-side-and-integrity-line.md, community-contribution-to-trust-and-income.md
