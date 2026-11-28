@@ -2675,3 +2675,4 @@
 ## [2026-11-28] ingest | 20231212_30_derep -> gpts-no-code-custom-creation-playbook.md, gpts-knowledge-base-from-queen-articles-playbook.md
 ## [2026-11-28] ingest | 20231212_31_derep -> wechat-official-account-traffic-playbook.md, wechat-official-account-viral-system-hub.md, baiyang-seo-wechat-subscription-case.md
 ## [2026-11-28] ingest | 20231212_32_derep -> video-account-shop-influencer-distribution-playbook.md
+## [2026-11-28] ingest | 20231212_33_derep -> video-account-live-sensitive-words-batch-tool-feishu-archive.md
