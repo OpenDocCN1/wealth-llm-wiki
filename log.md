@@ -2701,3 +2701,4 @@
 ## [2026-11-28] ingest | 20231212_56_derep -> rvc-voice-cloning-niche-monetization-beartao-feishu-archive.md, ai-singing-voice-cloning-tutorial.md
 ## [2026-11-28] ingest | 20231212_57_derep -> paid-community-co-learning-playbook.md, private-domain-flash-group-live-conversion-playbook.md, partner-model-high-ticket-knowledge-playbook.md
 ## [2026-11-28] ingest | 20231212_58_derep -> commercial-copywriting-freelance-playbook.md
+## [2026-11-28] ingest | 20231212_59_derep -> rpa-knowledge-worker-automation-playbook.md
