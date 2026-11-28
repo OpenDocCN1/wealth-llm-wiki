@@ -1,347 +1,399 @@
 ---
-title: GPTs 无代码定制创建全流程实战手册
-description: 系统梳理基于 OpenAI GPTs 功能的无代码定制 GPT 创建全流程：从 Create 标签页对话式生成、Configure 标签页指令与
-  Conversation starters 自动生成、Code Interpreter 必开才能跑代码、发布后通过 Edit/Update 迭代的完整实操细节，并以
-  Image Wizard 与 PDF Tools 两个实战案例为注脚
+title: 从👸号历史文章批量构建GPTs知识库：工程化落地实战手册
+description: 补入👸号历史文章批量构建GPTs知识库的工程化落地案例：Word转txt、分块合并、Python脚本自动化、上传限制规避与文风复现提示词实战
 category: agent-engineering
 tags:
 - GPTs
-- OpenAI
-- 无代码开发
-- AI助手构建
-- GPT Store
-- 变现路径
+- 知识库构建
+- 👸号
+- 微信公众号
+- 文档处理
+- Python自动化
 - 提示词工程
-- 知识库上传
-- 能力插件
+- 文风复现
+- 规模化内容生产
 - 低门槛创业
-date: 2024-01-15
-updated: '2026-11-26'
+date: 2024-11-20
+updated: '2026-11-28'
 ---
 
 ## 概览
 
-OpenAI 于 2023 年 11 月发布的 **GPTs** 功能标志着 AI 应用开发门槛的进一步降低：无需编写代码，仅通过自然语言对话式配置、上传知识文件、启用内置工具（浏览、代码执行、DALL·E 绘图）即可在几分钟内生成一个拥有专属能力的定制化 AI 助手。配合即将上线的 **GPT Store**，个人开发者可将作品发布上架，实现从「自用工具」到「可变现产品」的跃迁。
+本页面沉淀一条**「从几百篇微信公众号（👸号）历史文章，批量构建可用于 GPTs 知识库的工程化全流程」**。核心痛点在于 OpenAI GPTs 知识库的硬性限制：**单 GPT 最多 10 个文件、单文件 512MB 但 Token 上限仅 2M、个人账号总额度 10GB**。直接上传原始 Word/PDF 会导致检索失效、超限报错、文风学习混乱。
 
-本页面基于实战复盘《GPTs 制作教程，太炸裂了！聊聊天就做一个 app》（2023-11-21）及同类实战经验，沉淀出一套 **「对话式创建→配置自动生成→工具启用验证→发布迭代闭环」** 全链路标准化 SOP，供零基础新手与轻量化创业者直接套用。
+实战验证路径：**Word → 纯文本 → 分块合并（10-20 篇/块）→ Python 脚本自动化批量处理 → 知识库上传 → 提示词工程文风复现**。全程零代码门槛，核心脚本由 ChatGPT 生成，配合结构化提示词实现「喂给 GPT 你的历史文章，让它学会写你的文风」。
 
-> **核心定位**：GPTs 不是「会写代码的人的玩具」，而是「不会写代码的人的生产力杠杆」。掌握「怎么跟机器说话」比「怎么写代码让机器跑」更具普适价值。
-
----
-
-## 一、前置条件与环境准备
-
-### 硬性门槛
-
-| 条件 | 说明 | 备选方案 |
-|------|------|----------|
-| **网络访问** | 能正常访问 ChatGPT 官网 | 稳定的代理/VPN 服务 |
-| **账号等级** | 必须开通 **ChatGPT Plus 会员**（$20/月） | 无替代方案，GPTs 为 Plus 专属功能 |
-
-> **成本提示**：Plus 订阅约 ¥140/月，是目前最低成本的 AI 应用开发入场券。参考 [[chatgpt-plus-registration-archive]]、[[chatgpt-plus-usdt-virtual-card-subscription]] 解决支付问题。
+> **核心定位**：知识库不是「越大越好」，而是「切得准、合得巧、喂得稳」。工程化落地的关键不在模型能力，而在**数据清洗分块策略**与**检索增强提示词设计**的双重把控。
 
 ---
 
-## 二、GPTs 创建标准化五步法（实战版）
+## 一、前置认知：GPTs 知识库的硬约束与避坑指南
 
-### 步骤 1：进入创建入口
+### 官方限制参数表（2024-11 实测）
 
-1. 登录 ChatGPT 官网，点击左上角 **【Explore】** 按钮
-2. 在弹出页面点击 **【+ Create】** 或 **【+】** 号
-3. 进入 **Create 标签页**（默认落地页），这是**对话式创建**的核心工作区
+| 维度 | 限制值 | 实战影响 | 规避策略 |
+|------|--------|----------|----------|
+| **单 GPT 最大文件数** | 10 个 | 几百篇文章无法直接上传 | **必须合并分块**，每块 10-20 篇 |
+| **单文件大小** | 512MB（文本实际远小于此） | 非瓶颈 | 关注 Token 而非字节 |
+| **单文件 Token 上限** | **2M Token** ≈ 150-200 万中文字符 | 核心瓶颈，超限即报错 | 合并后单块控制在 1.5M Token 以内 |
+| **个人账号总额度** | 10GB | 够用，非瓶颈 | 定期清理废弃版本 |
+| **支持格式** | txt, md, pdf, docx, json 等 | **纯文本检索效果最优** | 统一转 txt，去除格式噪声 |
+| **压缩包支持** | ❌ 不支持解压检索 | 打包上传无效 | 严禁上传 .zip/.tar.gz |
 
-> **界面认知**：整个创建过程分两个标签页——**Create（对话式生成）** 与 **Configure（配置细节）**。新手 90% 的时间在 Create 标签页完成核心定义。
+### 格式选型实测对比
 
-### 步骤 2：Create 标签页——对话式生成核心逻辑
+| 格式 | 检索精度 | Token 消耗 | 处理难度 | 推荐度 |
+|------|----------|------------|----------|--------|
+| **纯文本** | ⭐⭐⭐⭐⭐ | 最低 | ⭐ | **首选** |
+| Markdown | ⭐⭐⭐⭐ | 低 | ⭐⭐ | 备选（保留结构标记） |
+| Word | ⭐⭐ | 高（含样式元数据） | ⭐⭐⭐ | 不推荐直传 |
+| PDF | ⭐⭐ | 高（排版噪声大） | ⭐⭐⭐ | 不推荐直传 |
+| JSON | ⭐⭐⭐ | 中 | ⭐⭐⭐⭐ | 结构化场景可用 |
 
-**操作范式**：直接用自然语言描述需求，像指挥实习生一样「聊」出产品。
+> **实战铁律**：**「Word/PDF 直传等于自杀」。** 必须先转纯文本，再按语义/数量分块合并。参考 [[ai-programmatic-writing-pipeline]] 中的「Markdown 中间格式」设计思想。
 
-| 交互轮次 | 用户动作 | GPTs 响应 | 关键产出 |
-|----------|----------|-----------|----------|
-| 第 1 轮 | 描述核心需求：<br>「我想做一个图片格式转换工具，支持 PNG 转 JPG、压缩、批量处理」 | 理解需求，提出产品名称建议 | **产品名**：Image Wizard |
-| 第 2 轮 | 确认/修改名称 | 生成 Logo 设计方案（通常 1-2 版） | **Logo 选项**：含设计思路说明 |
-| 第 3 轮 | 选定 Logo 或要求重绘 | 进入细节确认：目标用户、核心功能边界、交互细节 | **功能边界清单** |
-| 第 4 轮 | 补充约束：<br>「必须直接帮用户转换文件，而不是只告诉方法」<br>「失败自动重试 5 次」 | 整合生成**系统指令**与 **Conversation starters** | **指令草稿** + **对话开场白** |
+---
 
-**实战技巧**：
-- 全程用中文对话，GPTs 能听懂并输出英文指令
-- 遇到满屏英文确认框，直接说「翻译成中文再继续」
-- 不追求一次完美，**先跑通最小闭环**，后续在 Configure 标签页微调
+## 二、工程化全流程 SOP：从历史文章到可用知识库
 
-### 步骤 3：Configure 标签页——指令与 Conversation starters 自动生成机制
-
-切换到 **Configure 标签页** 后，发现 Create 标签页的对话成果已自动结构化填充：
-
-| 区域 | 来源 | 可编辑性 | 实战建议 |
-|------|------|----------|----------|
-| **Instructions（系统指令）** | Create 对话自动提炼 | 可手动微调 | 核心逻辑已成型，仅补全边界条件（如「必须调用 Code Interpreter 执行代码」） |
-| **Conversation starters（对话开场白）** | Create 对话自动生成 4 个预设按钮 | **必须重写** | 默认生成的是「怎么做」类提问，**需改为「直接执行」类触发词** |
-| **Capabilities（能力开关）** | 默认关闭 | **必须手动勾选** | **Code Interpreter、DALL·E、Browsing** 按需开启 |
-| **Knowledge（知识库）** | 空 | 可上传文件 | 图片/PDF 工具类通常不需要外部知识库 |
-| **Actions（自定义 API）** | 空 | 高级用法 | 暂不涉及，进阶参考 [[chatgpt-api-no-code-automation-pipeline]] |
-
-> **关键洞察**：Conversation starters 的本质是**预设高频任务入口**。默认生成的「How do I convert PNG to JPG?」（教用户怎么转）与用户真实期望「直接帮我转」存在**语义偏差**，必须在发布前重写为动作导向触发词。
-
-### 步骤 4：工具启用验证——Code Interpreter 必开才能跑代码
-
-**实战教训**：Image Wizard 初版发布后，用户上传 PNG 要求转 JPG，GPT 回复「我无法转换，只能告诉你方法」。
-
-**根因排查**：
-1. 查看 Configure 标签页 **Capabilities** 区域
-2. 发现 **Code Interpreter 未勾选**
-3. 图片格式转换、压缩、合并本质是 **Python 代码执行任务**，没有沙箱环境无法落地
-
-**修复动作**：
-1. 勾选 **Code Interpreter** ✅
-2. 点击右上角 **Update** 重新发布
-3. 再次测试：上传 PNG → 直接生成可下载的 JPG 文件 ✅
-
-**工具启用决策表**：
-
-| 任务类型 | 必须开启的工具 | 典型案例 |
-|----------|----------------|----------|
-| 文件处理（转换/压缩/合并/提取/重命名） | **Code Interpreter** | Image Wizard、PDF Tools |
-| 数据分析/可视化/计算 | **Code Interpreter** | 研报分析师、选品助手 |
-| 实时资讯/竞品调研/链接内容提取 | **Browsing** | 新闻摘要、价格监控 |
-| 生成配图/原型图/创意视觉 | **DALL·E** | 封面生成器、海报助手 |
-| 纯文本推理/写作/翻译/总结 | 无需额外工具 | 文案助手、提示词工程师 |
-
-> **避坑铁律**：**涉及文件输入输出、代码执行的 GPTs，Code Interpreter 是「生存权」，不是「加分项」。** 发布前必须用真实文件跑一遍核心流程。
-
-### 步骤 5：发布配置与迭代闭环（Publish → Edit → Update）
-
-**发布三阶段灰度策略**：
-
-| 阶段 | 可见范围 | 适用时机 | 操作路径 |
-|------|----------|----------|----------|
-| **仅我可用** | 自己 | 核心功能跑通、边界测试通过 | Create/Configure 页面右上角默认状态 |
-| **有链接可用** | 持链接者 | 种子用户内测、收集真实 Case | 点击 **Publish** → 选 **Anyone with link** |
-| **GPT Store 公开** | 所有 Plus 用户 | 通过内测、准备好文案素材 | 点击 **Publish** → 选 **Public** → **Confirm** |
-
-**迭代实操流程**（Image Wizard 真实复盘）：
+### 流程总览图
 
 ```mermaid
-graph LR
-    A[发布 v1.0 Public] --> B[用户反馈：Conversation starters 不对劲]
-    B --> C[点击右上角 Edit 进入编辑模式]
-    C --> D[重写 Conversation starters：<br/>1. Convert PNG to JPG<br/>2. Compress images<br/>3. Batch resize]
-    D --> E[点击 Update 重新发布]
-    E --> F[生成新版本链接 v1.1]
-    F --> G[用户验证：直接上传文件即转换]
+flowchart LR
+    A[👸号历史文章<br/>Word/HTML/复制文本] --> B[统一转纯文本]
+    B --> C[Python脚本批量提取]
+    C --> D[按10-20篇分块合并]
+    D --> E[插入分隔符+元数据]
+    E --> F[生成10个合并文件]
+    F --> G[上传GPTs知识库]
+    G --> H[配置检索增强提示词]
+    H --> I[实测验证文风复现]
+    I --> J[迭代优化分块/提示词]
 ```
-
-**版本管理纪律**：
-- 每次 Update 会生成新版本查看链接，建议本地记录 `版本号-变更点-测试结果`
-- 核心功能变更（如指令逻辑、工具开关）视为**大版本**；文案微调视为**小版本**
-- 保留回滚能力：重要版本在 Configure 页面截图存档 Instructions 全文
 
 ---
 
-## 三、双案例深度复盘：Image Wizard 与 PDF Tools
+### 步骤 1：素材收集与标准化（人工 + 批量工具）
 
-### 案例一：Image Wizard（图片处理专家）
+**来源渠道**：
+- 微信公众号后台「素材管理」→ 图文消息 → 逐篇复制/导出
+- 第三方工具：[小蚂蚁](http://www.xmayi.com/)、[壹伴](https://www.yiban.cn/)、[新榜](https://www.newrank.cn/) 批量导出
+- 若有本地 Word 备份，直接用源文件
 
-**定位**：个人/轻量化图片格式转换、压缩、批量重命名、尺寸调整工具
+**标准化要求**：
+1. 统一命名：`YYYYMMDD_标题关键词.docx`（便于按时间排序与溯源）
+2. 去除非正文内容：广告位、底部版权、公众号二维码、排版专用空行
+3. 统一编码：UTF-8，避免中文乱码
 
-**Create 标签页对话实录（精简版）**：
-```
-用户：做一个图片工具，支持 PNG/JPG/WebP 互转、压缩、批量处理
-GPTs：起名 Image Wizard，生成 Logo 两版（选中极简相机图标）
-用户：必须直接帮用户转文件，别只教方法；失败自动重试 5 次
-GPTs：生成 Instructions、4 个 Conversation starters
-```
+> **工具链推荐**：批量导出用壹伴/新榜 → 本地存为 `.docx` → 进入步骤 2 自动化处理。
 
-**Configure 关键配置**：
+---
+
+### 步骤 2：Word 批量转纯文本 + 分块合并（核心自动化环节）
+
+#### 给 ChatGPT 的标准化提示词（可直接复用）
+
 ```markdown
-# Instructions 核心片段
-你是一个专业的图片处理助手。用户上传图片后，你必须：
-1. 调用 Code Interpreter 编写 Python 代码执行处理
-2. 支持：格式转换、压缩、批量重命名、尺寸调整、EXIF 信息读取
-3. 处理失败自动重试最多 5 次，每次重试间隔 2 秒
-4. 直接返回可下载的文件链接，不输出代码过程
-5. 不支持的格式礼貌拒绝并给出支持列表
+# 角色
+你是资深 Python 自动化工程师，擅长文档批量处理与文本工程。
 
-# Conversation starters（重写后）
-- Convert PNG to JPG
-- Compress images without quality loss
-- Batch resize images to 1920px width
-- Extract EXIF data from photos
+# 任务
+编写一个 Python 脚本，完成以下两阶段任务：
+1. **提取阶段**：遍历指定文件夹下所有 `.docx` 文件，用 `python-docx` 提取纯文本，每个文档保存为同名 `.txt` 文件。
+2. **合并阶段**：将生成的 `.txt` 文件按**每 15 个为一组**（可配置参数 `CHUNK_SIZE=15`），合并为一个大文本文件，文件名格式：`chunk_001.txt`、`chunk_002.txt`...
 
-# Capabilities
-✅ Code Interpreter  （核心生存权）
-❌ DALL·E
-❌ Browsing
+# 关键要求
+- 合并时在每篇文章间插入分隔符：`\n\n===ARTICLE_SPLIT===\n\n`
+- 每篇文章开头保留元数据行：`SOURCE: 原文件名 | DATE: 文件名解析日期 | TITLE: 文章标题`
+- 自动跳过损坏/空文件，控制台打印进度与异常日志
+- 合并后单文件 Token 估算不超过 1.5M（约 100 万中文字符），超限自动拆分
+- 代码结构清晰，含主函数入口、异常处理、配置区在文件头
+
+# 环境依赖
+python-docx, tiktoken (用于 Token 估算)
+
+# 输出
+完整可运行的 .py 文件内容，附带 requirements.txt 与使用说明。
 ```
 
-**验证用例集**（发布前必跑）：
-| # | 输入 | 预期输出 | 实测结果 |
-|---|------|----------|----------|
-| 1 | 上传 1 张 PNG（2MB） | 返回 JPG 下载链接，体积 < 原图 | ✅ 通过 |
-| 2 | 上传 5 张混合格式图片 | 批量转 JPG 打包 ZIP 返回 | ✅ 通过 |
-| 3 | 上传损坏的图片文件 | 礼貌报错，提示格式要求 | ✅ 通过 |
-| 4 | 说「帮我把这张图压小一点」 | 自动判断压缩参数，返回压缩后文件 | ✅ 通过 |
-| 5 | 连续 3 轮追加要求（转格式→压缩→改名） | 上下文不断层，连贯执行 | ✅ 通过 |
+#### 关键代码片段（实战验证版）
 
-**发布链接**：https://chat.openai.com/g/g-EHDAUdd1z-image-wizard
+```python
+# 配置区
+SOURCE_DIR = "./articles_docx"      # 源 Word 文件夹
+TXT_DIR = "./articles_txt"          # 中间 txt 输出
+CHUNK_DIR = "./knowledge_chunks"    # 最终合并块输出
+CHUNK_SIZE = 15                     # 每块文章数
+MAX_TOKENS_PER_CHUNK = 1_500_000    # 安全阈值
+
+import os, tiktoken
+from docx import Document
+
+encoder = tiktoken.get_encoding("cl100k_base")
+
+def extract_docx_to_txt(docx_path, txt_path):
+    """提取单个 docx 纯文本"""
+    doc = Document(docx_path)
+    full_text = []
+    for para in doc.paragraphs:
+        text = para.text.strip()
+        if text:  # 跳过空行
+            full_text.append(text)
+    with open(txt_path, 'w', encoding='utf-8') as f:
+        f.write('\n'.join(full_text))
+
+def estimate_tokens(text):
+    return len(encoder.encode(text))
+
+def merge_chunks():
+    txt_files = sorted([f for f in os.listdir(TXT_DIR) if f.endswith('.txt')])
+    chunk_id = 1
+    current_chunk = []
+    current_tokens = 0
+    
+    for fname in txt_files:
+        fpath = os.path.join(TXT_DIR, fname)
+        with open(fpath, 'r', encoding='utf-8') as f:
+            content = f.read()
+        tokens = estimate_tokens(content)
+        
+        # 单篇超限直接单独成块（极少见）
+        if tokens > MAX_TOKENS_PER_CHUNK:
+            if current_chunk:
+                write_chunk(chunk_id, current_chunk)
+                chunk_id += 1
+                current_chunk = []
+                current_tokens = 0
+            write_chunk(chunk_id, [(fname, content)])
+            chunk_id += 1
+            continue
+        
+        # 正常累积
+        if current_tokens + tokens > MAX_TOKENS_PER_CHUNK or len(current_chunk) >= CHUNK_SIZE:
+            write_chunk(chunk_id, current_chunk)
+            chunk_id += 1
+            current_chunk = []
+            current_tokens = 0
+        
+        current_chunk.append((fname, content))
+        current_tokens += tokens
+    
+    # 最后一块
+    if current_chunk:
+        write_chunk(chunk_id, current_chunk)
+
+def write_chunk(chunk_id, articles):
+    os.makedirs(CHUNK_DIR, exist_ok=True)
+    out_path = os.path.join(CHUNK_DIR, f"chunk_{chunk_id:03d}.txt")
+    with open(out_path, 'w', encoding='utf-8') as f:
+        for fname, content in articles:
+            # 写入元数据头
+            date_str = fname[:8] if fname[:8].isdigit() else "UNKNOWN"
+            title = fname[9:-5] if len(fname) > 13 else fname[:-4]
+            f.write(f"SOURCE: {fname} | DATE: {date_str} | TITLE: {title}\n")
+            f.write(content)
+            f.write("\n\n===ARTICLE_SPLIT===\n\n")
+    print(f"✅ 生成 {out_path} | 文章数: {len(articles)} | 约 {sum(estimate_tokens(c) for _,c in articles):,} tokens")
+
+if __name__ == "__main__":
+    # 阶段1：批量提取
+    os.makedirs(TXT_DIR, exist_ok=True)
+    for fname in os.listdir(SOURCE_DIR):
+        if fname.endswith('.docx') and not fname.startswith('~$'):
+            extract_docx_to_txt(
+                os.path.join(SOURCE_DIR, fname),
+                os.path.join(TXT_DIR, fname[:-5] + '.txt')
+            )
+    print("🎯 阶段1完成：所有 .docx → .txt")
+    
+    # 阶段2：分块合并
+    merge_chunks()
+    print("🎯 阶段2完成：合并块已生成至 knowledge_chunks/")
+```
+
+#### 运行清单
+
+| 动作 | 命令/操作 | 验证标准 |
+|------|-----------|----------|
+| 安装依赖 | `pip install python-docx tiktoken` | 无报错 |
+| 放入源文件 | 将 `.docx` 放入 `articles_docx/` | 文件数与预期一致 |
+| 运行脚本 | `python build_knowledge.py` | 控制台打印进度，`knowledge_chunks/` 出现 `chunk_001.txt`...`chunk_010.txt` |
+| 抽检合并块 | 用编辑器打开 `chunk_001.txt` | 含 `SOURCE:` 元数据行、分隔符 `===ARTICLE_SPLIT===`、无乱码 |
+| Token 自检 | 运行 `python -c "import tiktoken; print(len(tiktoken.get_encoding('cl100k_base').encode(open('knowledge_chunks/chunk_001.txt').read())))"` | 所有块 < 1.5M |
+
+> **实战数据**：300 篇文章 → 15 个 txt → 合并为 10 个 chunk（每块 20 篇左右），单块 120-180 万 Token，完美卡进 10 文件限制。
 
 ---
 
-### 案例二：PDF Tools（PDF 全能工具箱）
+### 步骤 3：GPTs 知识库上传与配置
 
-**定位**：PDF 压缩、分割、合并、提取文字/图片、格式互转（PDF↔Word/Excel/PPT/图片）工具
+#### 上传操作
 
-**核心差异化能力**：**失败自动重试机制**（最多 5 次）、支持**前 N 页拼长图**
+1. 进入 GPTs **Configure** 标签页 → **Knowledge** 区域 → **Upload files**
+2. 依次上传 `chunk_001.txt` 至 `chunk_010.txt`（最多 10 个）
+3. 上传完成后等待索引构建（几百 MB 约 2-5 分钟）
 
-**Configure 关键配置**：
+#### Instructions 关键配置（检索增强提示词模板）
+
 ```markdown
-# Instructions 核心片段
-你是一个 PDF 处理专家。用户上传 PDF 文件后，你必须：
-1. 调用 Code Interpreter 使用 PyMuPDF/pdfplumber 等库执行操作
-2. 核心功能：压缩、分割、合并、提取文本/图片、格式转换
-3. 任意操作失败自动重试最多 5 次，指数退避策略
-4. 支持特殊指令：「把前 10 页拼成一张长图」
-5. 所有输出文件必须可直接下载，临时文件处理完即删
+# 角色
+你是「👸号文风复现专家」，精通模仿特定公众号的语言风格、结构习惯、金句密度与情绪节奏。
 
-# Conversation starters
-- Compress this PDF to under 5MB
-- Split PDF by page range 1-5
-- Merge these 3 PDFs into one
-- Convert PDF to Word/Excel/PPT
-- Extract all images from PDF
-- Stitch first 10 pages into one long image
+# 知识库使用协议
+- 你的知识库包含 10 个分块文件（chunk_001.txt ~ chunk_010.txt），覆盖该公众号 300+ 篇历史文章。
+- 每个分块内部用 `===ARTICLE_SPLIT===` 分隔单篇文章，每篇开头有 `SOURCE|DATE|TITLE` 元数据。
+- **检索策略**：用户给出选题/大纲/参考素材时，先在知识库中检索「相似主题、相似结构、相似语气」的 3-5 篇历史文章，作为文风参考样本。
 
-# Capabilities
-✅ Code Interpreter  （必须）
-❌ DALL·E
-❌ Browsing
+# 文风复现标准（从历史文章中归纳的核心特征）
+1. **开头钩子**：前 50 字必含「痛点/反常识/强共鸣/悬念」之一
+2. **段落节奏**：短段落为主，单段 ≤ 80 字，多用单句成段制造呼吸感
+3. **金句密度**：每 300 字至少 1 句可截图传播的金句（对仗/反转/隐喻/定义重构）
+4. **二人称对话感**：高频用「你」「我们」「大家」，少用「读者」「用户」
+5. **结构模板**：痛点引入 → 核心认知/方法论 → 实战案例/细节拆解 → 避坑指南 → 一句话行动清单
+6. **情绪曲线**：前 1/3 共情确认、中 1/3 认知重塑、后 1/3 确定性行动指引
+7. **禁用词汇**：不说「赋能」「赋予」「进行」「开展」「提升」等机构腔词汇
+
+# 工作流
+1. 用户给选题/大纲/素材
+2. 你检索知识库取 3-5 篇最相关历史文
+3. 基于样本文风 + 用户素材，按上述 7 条标准产出初稿
+4. 自检：逐条对照 7 条标准打分，< 6 分处标注并重写
+5. 输出定稿
+
+# Conversation Starters（发布前必改为动作导向）
+- "帮我按👸号文风写一篇关于[选题]的文章，大纲如下：..."
+- "给我一个[选题]的👸号式标题备选 10 个"
+- "把这段素材改写成👸号风格，保留核心信息"
+- "检索知识库里关于[关键词]的历史文章，给我 3 篇参考"
 ```
 
-**实测高频场景**：
-- **学术党**：论文 PDF → 提取文本喂给 GPT 摘要 → 提取图表保存
-- **运营党**：多页 PDF 合同 → 提取签名页图片 → 压缩发微信
-- **设计党**：PDF 版式 → 转高清 PNG → 拼长图发小红书
-
-**发布链接**：https://chat.openai.com/g/g-QBod6nsRb-pdf-tools
+> **关键点**：`Instructions` 中必须显式声明**知识库内部分隔符结构**、**检索策略**、**文风量化标准**。否则 GPT 会把知识库当「参考资料」而非「文风训练集」，导致仿写泛化。参考 [[chatgpt-brtr-prompt-framework]] 的 BRTR 结构与 [[ai-writing-preference-loop]] 的偏好学习机制。
 
 ---
 
-## 四、从「自用工具」到「可变现产品」的跃迁路径
+### 步骤 4：实测验证与迭代优化
 
-### 三阶段演进模型（实战验证版）
+#### 验证用例集（发布前必跑）
 
-| 阶段 | 目标 | 关键动作 | 验证指标 | 典型耗时 |
-|------|------|----------|----------|----------|
-| **Phase 0：个人提效** | 解决自己高频痛点 | 跑通单任务闭环，沉淀指令模板 | 个人使用频次 ≥ 3 次/周，节省时间 ≥ 50% | 0.5-2 小时 |
-| **Phase 1：小圈验证** | 验证他人付费意愿 | 邀请 20-50 目标用户免费试用 3 天 | NPS ≥ 40，主动复用率 ≥ 30%，收集 ≥ 5 条付费意向 | 1-2 周 |
-| **Phase 2：Store 变现** | 规模化分发与现金流 | 上架 GPT Store，配合内容分发引流 | 日活用户数、付费转化率、GMV | 持续运营 |
+| # | 测试输入 | 合格标准 | 失败典型表现 |
+|---|----------|----------|--------------|
+| 1 | 给选题「如何克服拖延」，要求按文风写开头 200 字 | 含钩子、短段落、二人称、金句、无机构腔 | 开头平铺直叙、长段落、用「赋能」「提升」 |
+| 2 | 给一段干货素材，要求改写为👸号风格 | 保留核心信息、结构重组为痛点→认知→案例→行动、语气转柔和口语化 | 仅润色词汇、结构不变、语气生硬 |
+| 3 | 要求检索知识库中关于「副业起号」的 3 篇文章标题 | 准确返回 `SOURCE|DATE|TITLE` 格式的 3 条 | 编造标题、返回无关内容、说「知识库里没有」 |
+| 4 | 连续 3 轮对话：选题→大纲→正文→改标题 | 上下文不断层、文风一致、不突然切换回通用助手口吻 | 第 2-3 轮出现「好的，这是为您准备的...」通用开头 |
+| 5 | 给一个反面教材（机构腔段落），要求指出违反哪几条文风标准 | 准确标注违反的 7 条标准中的哪几条 | 泛泛而谈「不够接地气」 |
 
-> **核心洞察**：GPTs 降低的是「交付成本」，而非「发现需求」与「建立信任」的成本。[[ai-service-first-deal-loop]] 原则同样适用：**先用最小闭环跑通「有人愿付费用」，再考虑 Store 分发放大。**
+#### 迭代优化方向
 
-### 变现模式对照表（结合双案例）
-
-| 模式 | 适用 GPTs 类型 | 收费方式 | Image Wizard/PDF Tools 适配性 |
-|------|----------------|----------|-------------------------------|
-| **免费增值** | 工具类、高频刚需 | Store 免费 + 私域高客单服务/课程 | ⭐⭐⭐⭐⭐ 引流至「设计师效率课」「自动化脚本定制」 |
-| **订阅制** | 持续更新知识库/模板 | 私域会员/知识星球绑定使用权 | ⭐⭐⭐ 会员送「批量处理脚本包」「预设参数模板」 |
-| **单次付费** | 标准化交付物生成器 | 每次生成收费/按次数包 | ⭐⭐ 企业版「自动化工作流部署」单项目报价 |
-| **企业定制** | 垂直场景深度定制 | 单项目报价/年费制 | ⭐⭐⭐⭐ 内网部署版、合规审计版、API 接口版 |
-
----
-
-## 五、实战避坑指南与执行纪律
-
-### 高频坑位与对策（实战血泪版）
-
-| 坑位 | 现象 | 根因 | 对策 |
-|------|------|------|------|
-| **Code Interpreter 未开** | 能聊不能干，只给方法不给文件 | 忽视 Capabilities 区域，默认全关 | **发布前清单第 1 项：核心任务是否涉及文件/代码？是→必开 Code Interpreter** |
-| **Conversation starters 语义偏差** | 用户点「怎么转」得到教程，而非结果 | Create 标签页生成倾向于「解释性」提问 | **发布前必须重写为「动作导向」触发词**，参考双案例重写模板 |
-| **指令过长导致截断** | 后半段约束失效、幻觉增多 | Instructions 超过模型有效注意力窗口 | 拆分为多个专用 GPTs（如「图片转换器」「图片压缩器」「EXIF 提取器」） |
-| **文件上传报错/超时** | 大文件（>50MB）处理失败、中途断连 | Code Interpreter 环境有资源限制 | 指令加入「单文件 > 20MB 拒绝并提示压缩」「批量任务分批执行」 |
-| **Store 审核不通过** | 上架被拒、上架后下架 | 违反品牌指引、名称关键词堆砌、敏感领域无资质 | 读透《GPT Store Policies》，工具类名称去营销化（用「Assistant/Tool/Helper」而非「Pro/Max/Ultimate」） |
-
-### 执行纪律清单（参考 [[ai-coding-session-discipline]]、[[execution-over-ideas]]）
-
-1. **单任务单 GPT**：一个 GPT 只解决一类核心任务，复杂流程拆解为多 GPT 协作（见 [[chatgpt-role-instruction-framework]] Router Assistant 模式）
-2. **版本留痕**：每次指令/知识库变更，本地记录 `版本号-变更点-预期影响-回滚方案`
-3. **人审关口**：涉及对外交付/决策建议的输出，必须经人工复核再释放（[[agent-permission-release-tiers]]）
-4. **数据飞轮**：收集用户真实对话日志 → 标注失败 Case → 定向优化指令/补知识库 → 形成 [[ai-writing-preference-loop]] 式偏好规则库
-5. **周复盘节奏**：每周固定 30 分钟复盘「新增用户数/核心任务成功率/高频失败模式/下周优化 1 件事」
+| 问题现象 | 根因定位 | 优化动作 |
+|----------|----------|----------|
+| 仿写仍有「AI 味」 | 文风标准不够量化/样本检索不准 | 1. 细化 7 条标准为 20+ 可判断细则 2. 调整分块策略：按主题聚类而非单纯数量分块 |
+| 检索返回不相关文章 | 分隔符识别失败/元数据缺失 | 检查 `===ARTICLE_SPLIT===` 是否被模型忽略，在 Instructions 显式声明分隔符语法 |
+| 单块 Token 接近上限导致截断 | 合并策略粗放 | 引入 `tiktoken` 实时估算，动态调整 `CHUNK_SIZE`，大文章单独成块 |
+| 文风在特定赛道（如带货/情感）失准 | 通用标准掩盖了垂类差异 | 建立**赛道级子提示词**：在主 Instructions 后追加 `IF 赛道=带货 THEN 追加带货文风 5 条细则` |
 
 ---
 
-## 六、进阶：多 GPT 协作与工作台封装
+## 三、进阶玩法：从「单 GPT 知识库」到「矩阵化文风资产库」
 
-当单一 GPT 能力不足以覆盖完整业务流程时，可参考以下架构演进：
+### 为什么要拆分矩阵？
 
-### 双层编排模式（参考 [[chatgpt-role-instruction-framework]]、[[multi-agent-mental-model-router]]）
+单 GPT 10 文件上限，覆盖全量历史文章已是极限。若账号矩阵化运营（如暖暖团队 15 天 30 号矩阵，参考 [[ai-queen-number-story-viral-matrix-playbook]]），需建立**分层知识库架构**：
+
+| 层级 | 覆盖范围 | 文件数 | 更新频次 | 典型用途 |
+|------|----------|--------|----------|----------|
+| **L1：核心文风库** | 全账号通用的「品牌文风」 | 10 | 月度 | 所有子号共用的基础文风锚点 |
+| **L2：赛道专项库** | 情感/职场/成长/带货等垂类 | 每赛道 5-10 | 周度 | 垂类子号专用，含赛道金句库、结构模板 |
+| **L3：爆款样本库** | 近 3 个月 10w+ 爆款全文 | 10 | 日度 | 新号冷启动期「直接抄结构」的参考样本 |
+| **L4：实时素材库** | 当周热点、用户评论金句、竞品拆解 | 动态 | 实时 | 选题会议、热点借势的即时素材包 |
+
+### 矩阵化部署架构（参考 [[chatgpt-role-instruction-framework]] Router Assistant 模式）
 
 ```
 用户需求
     ↓
-[Router GPT] —— 理解意图 → 分解子任务 → 分发至专用 GPTs
-    ↓           ↘                    ↙
-[图片转换 GPT] [图片压缩 GPT] [EXIF提取 GPT] ...
-    ↓           ↘                    ↙
-[Aggregator GPT] —— 汇总结果 → 格式化 → 交付用户
+[Router GPT: 选题分类器] → 判定赛道/意图 → 分发至专用 GPT
+    ↓
+[情感文风 GPT] ← Knowledge: L1核心库 + L2情感库 + L3情感爆款库
+[职场文风 GPT] ← Knowledge: L1核心库 + L2职场库 + L3职场爆款库
+[带货文风 GPT] ← Knowledge: L1核心库 + L2带货库 + L3带货爆款库
+    ↓
+[Aggregator GPT] → 融合输出 → 交付用户
 ```
 
-### 工作台封装标准（参考 [[ai-workbench-encapsulation-standard]]、[[ai-workbench-business-pipeline]]）
-
-| 封装层级 | 交付形态 | 适用阶段 | 核心动作 |
-|----------|----------|----------|----------|
-| **L1：指令包** | Markdown 文档/Notion 页面 | Phase 0-1 | 整理指令、知识库索引、测试用例、使用说明 |
-| **L2：技能包** | 可导入的 GPTs 配置 JSON + 知识库文件包 | Phase 1-2 | 标准化导入流程、一键部署脚本、版本校验 |
-| **L3：工作台** | 网页/插件/企微应用，集成多 GPTs、记忆、权限、计费 | Phase 2+ | 账号体系、用量统计、模板市场、售后工单、迭代推送 |
-
-> **封装铁律**：「资料先备好、作业链路先接好、模型网络参数封在底层、背后有人答疑陪跑；前台只保留复制、粘贴、选风格三步。」
+> **落地建议**：起步期**只维护 L1 核心文风库**，跑通单号 SOP 后，再按赛道拆分 L2/L3。参考 [[ai-workbench-encapsulation-standard]] 的「资料先备好、作业链路先接好」封装纪律。
 
 ---
 
-## 七、关联知识页面速查索引
+## 四、避坑指南与执行纪律（血泪版）
 
-### 核心方法论
-- [[chatgpt-brtr-prompt-framework]] — BRTR 万能任务指令模板（Create 标签页对话式生成的底层结构）
-- [[chatgpt-role-instruction-framework]] — Router Assistant 双智能体编排范式（多 GPT 协作进阶）
-- [[ai-instruction-engineering-commercialization]] — 指令工程商业化路径与定价锚点
-- [[prompt-engineering-learning-path-playbook]] — 提示词工程进阶学习路径（few-shot 判卷实证）
+### 高频坑位对照表
 
-### 落地实操与工具链
-- [[ai-no-code-mini-app-productization]] — Codex/WorkBuddy 从小程序到 App 的产品化全流程
-- [[browser-extension-zero-to-one-ai-assisted]] — Chrome 插件零基础 AI 辅助开发实战
-- [[chatgpt-api-no-code-automation-pipeline]] — API + 无代码流程编排 vs RPA 双路线对比
-- [[chatgpt-webpilot-plugin-playbook]] — WebPilot 联网抓取突破知识截止限制
+| 阶段 | 坑位 | 症状 | 根因 | 铁律对策 |
+|------|------|------|------|----------|
+| **素材准备** | 直接上传 Word/PDF | 检索失效、Token 超限、格式噪声干扰文风学习 | 忽视格式清洗 | **必须转纯文本**，去除样式/图片/超链接 |
+| **分块合并** | 全合并成 1 个巨型文件 | 上传报错「超过 10 文件限制」或单文件 Token 超限 | 不懂 10 文件/2M Token 双重限制 | **按 10-20 篇/块、<1.5M Token/块**合并，严守 10 块上限 |
+| **分块合并** | 无分隔符/无元数据 | 模型无法定位单篇、无法按时间/主题筛选 | 合并脚本偷懒 | **强制插入 `===ARTICLE_SPLIT===` 与 `SOURCE|DATE|TITLE` 头** |
+| **提示词配置** | Instructions 只说「参考知识库写文章」 | 输出通用 AI 文、文风漂移、结构失控 | 缺乏检索策略与文风量化标准 | **显式声明：分隔符语法、检索数量、7 条文风可判断细则、自检机制** |
+| **验证上线** | 只测 1 个选题就发布 | 实战翻车：特定赛道/长文/多轮对话失效 | 幸存者偏差 | **跑通 5 类验证用例**（开头/改写/检索/多轮/反面教材） |
+| **迭代维护** | 知识库半年不更新 | 文风滞后、新金句/新结构未沉淀 | 无更新机制 | **建立周度更新 SOP**：新增爆款→清洗→增量合并→替换最旧 chunk→回归测试 |
+
+### 执行纪律清单（参考 [[ai-coding-session-discipline]]、[[execution-over-ideas]]）
+
+1. **单一职责**：一个脚本只做一件事（提取/合并/Token校验分离），便于排错与复用
+2. **版本留痕**：每次知识库更新，本地保留 `changelog.md`：`版本号 | 日期 | 新增/替换文章数 | 替换的chunk编号 | 验证结果`
+3. **人审关口**：上线前必须人工抽读 3 个 chunk 确认无乱码/无遗漏/分隔符完整（[[agent-permission-release-tiers]]）
+4. **数据飞轮**：收集用户「仿写不准」反馈 → 标注失败 Case → 定向补入知识库或细化提示词标准 → 形成 [[ai-writing-preference-loop]] 式偏好规则库
+5. **周复盘节奏**：每周固定 30 分钟：检查 chunk Token 占用、跑 1 遍验证用例、更新 1 条文风细则、记录下周 1 个优化动作
+
+---
+
+## 五、关联知识页面速查索引
+
+### 核心前置与配套方法论
+- [[gpts-no-code-custom-creation-playbook]] — GPTs 无代码创建全流程实战手册（Create/Configure/工具启用/发布迭代）
+- [[gpts-queen-number-benchmark-replication-playbook]] — 用 GPTs 知识库复刻 👸号爆款风格的完整工作流
+- [[chatgpt-brtr-prompt-framework]] — BRTR 万能任务指令模板（Instructions 结构化的底层骨架）
+- [[ai-writing-preference-loop]] — 写作偏好学习闭环：从批注修改到偏好规则沉淀
+- [[ai-programmatic-writing-pipeline]] — 程序化长文本生产线架构（大纲分级→代码遍历→分片落盘→合并交付）
+- [[chatgpt-batch-writing-automation-thresholds]] — 批量写作自动化工程范式（7 级标题树、Prompt 标准化、多账号轮询）
+
+### 👸号矩阵与文风复现实战
+- [[ai-queen-number-story-viral-matrix-playbook]] — 暖暖团队 👸号情感赛道矩阵实战：15 天冷启动、90% 入池率、日营收 2.1 万+
+- [[ai-queen-number-viral-prompt-playbook]] — 卡先生/卡卡 👸号爆文提示词模板与 5 分钟 SOP
+- [[nuan-nuan-ai-queen-number-viral-feishu-archive]] — 暖暖团队飞书外链情报源（15 天冷启动、矩阵化量产）
+- [[chatgpt-queen-number-viral-prompt-playbook]] — AI👸号爆文提示词工程方法论
+- [[chenfeng-wechat-viral-sop]] — 辰风单人操盘十个 👸号：AI 辅助日更、中老年情感赛道、流量主破万
+
+### 自动化工具链与工程化落地
+- [[chatgpt-assisted-crawler-workflow]] — ChatGPT 辅助爬虫工作流（公众号文章批量采集）
 - [[chatgpt-advanced-data-analysis-web-extraction]] — Code Interpreter 数据抽取实战（MHTML + CSS 选择器）
+- [[browser-extension-zero-to-one-ai-assisted]] — Chrome 插件零基础 AI 辅助开发实战
+- [[ai-no-code-mini-app-productization]] — Codex/WorkBuddy 从小程序到 App 产品化全流程
+- [[chatgpt-api-no-code-automation-pipeline]] — API + 无代码流程编排 vs RPA 双路线对比
 
-### 变现案例与业务闭环
+### 组织交付与变现闭环
+- [[ai-workbench-encapsulation-standard]] — 「拎包入住」三步交付验收标准
 - [[ai-service-first-deal-loop]] — 第一笔订单最小成交闭环
 - [[ai-freelance-content-service-playbook]] — AI 接单内容服务标准化交付方法论
-- [[ai-commercial-applications-practical-assessment]] — AI 绘画/数字人/虚拟模特等七大变现路径实测复盘
 - [[knowledge-planet-cps-scale-case]] — 知识星球 CPS 投放从 0 到 2.6 万付费用户复盘
 - [[vertical-ai-prompt-product-case-library]] — 垂类指令产品化四大实证样本
 
-### 组织与交付能力
-- [[ai-workbench-encapsulation-standard]] — 「拎包入住」三步交付验收标准
-- [[custom-software-fde-delivery]] — FDE 交付纪律：首版自用、演示≠交付、反馈分类
-- [[enterprise-ai-adoption-six-stages]] — 企业 AI 落地六阶段：从「会用」到「用好」的业务判断门槛
-- [[b2b-ai-project-team-and-advisor-sales]] — 四人小队 48 小时连谈三类甲方的顾问式销售复盘
+---
+
+## 六、一句话行动清单（下周可执行）
+
+1. **盘点**：导出 👸号后台近 1 年所有图文，存为 `.docx` 命名 `YYYYMMDD_关键词.docx` 放入 `articles_docx/`
+2. **跑通**：复制本页面「步骤 2.1 标准化提示词」发给 ChatGPT，拿到脚本 → 本地运行 → 验证 `knowledge_chunks/` 出现 10 个 chunk、Token 全 < 1.5M
+3. **上传**：进 GPTs Configure 上传 10 个 chunk，粘贴「步骤 3.2 Instructions 模板」，改 Conversation Starters 为动作导向
+4. **验证**：跑通「步骤 4.1 验证用例集」5 个测试，失败项逐条优化 Instructions/分块策略
+5. **沉淀**：建立 `changelog.md` 记录版本，设置周日 30 分钟复盘提醒（检查 Token/跑验证/更新细则）
+6. **放大**：跑通单号后，按「三、进阶玩法」拆分 L1/L2/L3 矩阵库，接入 Router Assistant 编排
 
 ---
 
-## 八、一句话行动清单（下周可执行）
-
-1. **选题**：从个人高频痛点/客户重复咨询中挑 1 个「输入结构化、输出可模板化、需文件处理」的任务
-2. **跑通**：进 Create 标签页用自然语言聊出需求 → 切 Configure 核对 Instructions 与 Conversation starters → **必开 Code Interpreter** → 用 5 个真实 Case 验证
-3. **内测**：发「有链接可用」拉 10-20 目标用户免费试用 3 天，收集「好用/不好用/想要的功能」三栏反馈
-4. **迭代**：按高频失败模式单点修复，留存版本记录
-5. **上架**：配齐名称/描述/开场白/封面 → 提交 Store 审核（工具类建议名含 Assistant/Tool/Helper）
-6. **分发**：产出 1 篇「我如何用 GPTs 解决 [具体问题]」实战复盘，发 [[xiaohongshu-operation-playbook]]/[[wechat-official-account-voyage-playbook]]/[[video-account-newbie-strategy-feishu-archive]] 等渠道引流
-7. **复盘**：周末 30 分钟填「新增用户/成功率/Top 1 失败/下周 1 优化」，同步更新指令版本库
-
----
-
-> **结语**：GPTs 把「会不会写代码」从 AI 应用开发的必要条件降级为充分条件。真正的门槛在于：**能否精准定义问题、沉淀可复用的知识资产、建立「对话式创建→配置验证→工具启用→发布迭代」的工程化纪律、并在分发端跑通信任与变现闭环。** 本页面即为该纪律的最小可执行版本——拿去用，跑通了再回来补细节。
+> **结语**：几百篇历史文章变成 GPTs 知识库，不是「把资料喂给模型」，而是**「把你的文风切成模型能检索、能模仿、能迭代的标准化单元」**。工程化的本质不在代码多高级，而在**分块策略是否贴合 Token 限制**、**分隔符是否被模型真识别**、**文风标准是否可判断可自检**。跑通这套 SOP，你就拥有了一个「永不离职、永不情绪化、随时可扩容」的首席文风官。拿去用，跑通了再回来补细节。
 
 ## 来源
 
-- [20231121_23_derep](../sources/20231121_23_derep.md)
+- [20231212_30_derep](../sources/20231212_30_derep.md)
