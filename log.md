@@ -2722,3 +2722,4 @@
 ## [2026-11-29] ingest | 20231219_04_derep -> big-tech-executive-startup-failure-patterns.md, career-transition-gap-limiting-beliefs.md, entrepreneur-inner-game-and-confidence.md
 ## [2026-11-29] ingest | 20231219_05_derep -> tutorial-process-design-perspective-methodology.md
 ## [2026-11-29] ingest | 20231219_06_derep -> money-skills-yuque-pending-source-archive.md
+## [2026-11-29] ingest | 20231219_07_derep -> yingdao-rpa-wechat-viral-matrix-feishu-archive.md
