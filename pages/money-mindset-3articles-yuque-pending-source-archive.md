@@ -11,7 +11,7 @@ tags:
 - for_lazy
 - agent-engineering
 date: 2025-08-23
-updated: '2026-11-19'
+updated: '2026-11-29'
 ---
 
 ## 概览
@@ -54,4 +54,4 @@ updated: '2026-11-19'
 
 ## 来源
 
-- [20230829_10_derep](../sources/20230829_10_derep.md)
+- [20231219_13_derep](../sources/20231219_13_derep.md)
