@@ -2748,3 +2748,4 @@
 ## [2026-11-29] ingest | 20231219_30_derep -> friends-circle-auto-conversion-system.md
 ## [2026-11-29] ingest | 20231219_31_derep -> red-envelope-cover-side-hustle-case.md, low-price-community-conversion-playbook.md, friends-circle-auto-conversion-system.md
 ## [2026-11-29] ingest | 20231219_32_derep -> kuaishou-yuque-pending-source-archive.md
+## [2026-11-29] ingest | 20231219_33_derep -> kuaishou-unmanned-live-ecommerce-playbook.md, kuaishou-magnetic-gold-bull-advertising-playbook.md
