@@ -2641,3 +2641,4 @@
 ## [2026-11-28] ingest | 20231205_62_derep -> star-collection-yuque-pending-source-archive.md
 ## [2026-11-28] ingest | 20231205_63_derep -> japan-qe-no-inflation-case-study.md
 ## [2026-11-28] ingest | 20231205_64_derep -> douyin-search-seo-playbook.md, douyin-b2b-lead-generation-playbook.md
+## [2026-11-28] ingest | 20231205_65_derep -> joint-venture-partnership-boundary.md
