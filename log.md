@@ -2657,3 +2657,4 @@
 ## [2026-11-28] ingest | 20231212_12_derep -> private-domain-high-ticket-conversion-sop.md
 ## [2026-11-28] ingest | 20231212_13_derep -> xiao-yan-chiangmai-digital-nomad-guide-feishu-archive.md
 ## [2026-11-28] ingest | 20231212_14_derep -> health-product-private-domain-light-ops-playbook.md, private-domain-oral-broadcast-conversion-playbook.md
+## [2026-11-28] ingest | 20231212_15_derep -> money-mindset-4articles-yuque-pending-source-archive.md
