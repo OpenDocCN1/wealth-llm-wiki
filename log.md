@@ -2646,3 +2646,4 @@
 ## [2026-11-28] ingest | 20231212_01_derep -> startup-team-fatigue-diagnosis.md, organization-standardization-and-talent-discipline.md, business-decision-emotional-discipline.md
 ## [2026-11-28] ingest | 20231212_02_derep -> startup-entity-selection-equity-structure-playbook.md, haobusi-second-entrepreneurship-retrospective.md
 ## [2026-11-28] ingest | 20231212_03_derep -> mcn-anchor-equity-binding-model.md
+## [2026-11-28] ingest | 20231212_04_derep -> money-cognition-3articles-yuque-pending-source-archive.md
