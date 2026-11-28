@@ -2677,3 +2677,4 @@
 ## [2026-11-28] ingest | 20231212_32_derep -> video-account-shop-influencer-distribution-playbook.md
 ## [2026-11-28] ingest | 20231212_33_derep -> video-account-live-sensitive-words-batch-tool-feishu-archive.md
 ## [2026-11-28] ingest | 20231212_34_derep -> (无沉淀)
+## [2026-11-28] ingest | 20231212_35_derep -> douyin-local-service-storefront-playbook.md, douyin-home-service-industry-playbook.md, douyin-search-seo-playbook.md
