@@ -2698,3 +2698,4 @@
 ## [2026-11-28] ingest | 20231212_53_derep -> wd-web3-two-bankruptcies-10m-feishu-archive.md
 ## [2026-11-28] ingest | 20231212_54_derep -> indie-tool-mvp-passive-income-loop.md, niche-overseas-software-6step.md
 ## [2026-11-28] ingest | 20231212_55_derep -> other-yuque-11-articles-pending-source-archive.md
+## [2026-11-28] ingest | 20231212_56_derep -> rvc-voice-cloning-niche-monetization-beartao-feishu-archive.md, ai-singing-voice-cloning-tutorial.md
