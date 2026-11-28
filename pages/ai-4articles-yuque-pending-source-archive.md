@@ -11,7 +11,7 @@ tags:
 - for_lazy
 - 合集归档
 date: 2025-01-15
-updated: '2026-11-17'
+updated: '2026-11-29'
 ---
 
 ## 概况
@@ -28,10 +28,11 @@ updated: '2026-11-17'
 | **文章数量** | 4 篇 |
 | **原文链接（首次归档）** | [www.yuque.com/for_lazy/thfiu8/yt99gfg7pg8otepf](https://www.yuque.com/for_lazy/thfiu8/yt99gfg7pg8otepf) |
 | **原文链接（2023-07-11 归档）** | [www.yuque.com/for_lazy/thfiu8/hgt3b8y9i8bn2uoe](https://www.yuque.com/for_lazy/thfiu8/hgt3b8y9i8bn2uoe) |
+| **原文链接（最新归档）** | [www.yuque.com/for_lazy/thfiu8/oa8uv3s9sly1w5kp](https://www.yuque.com/for_lazy/thfiu8/oa8uv3s9sly1w5kp) |
 | **归档状态** | 待补读（空壳占位） |
 | **标签** | #情报源登记 #待补读 #外链入口 #语雀 #AI相关 #for_lazy |
 
-> ⚠️ **链接差异说明**：两次归档发现的入口链接不同（`yt99gfg7pg8otepf` vs `hgt3b8y9i8bn2uoe`），疑为语雀同一合集的不同版本或分享链接。补读时需以可访问链接为准，并核对是否为同一内容。
+> ⚠️ **链接差异说明**：三次归档发现的入口链接不同（`yt99gfg7pg8otepf` vs `hgt3b8y9i8bn2uoe` vs `oa8uv3s9sly1w5kp`），疑为语雀同一合集的不同版本或分享链接。补读时需以可访问链接为准，并核对是否为同一内容。
 
 ## 待补读清单
 
@@ -65,5 +66,4 @@ updated: '2026-11-17'
 
 ## 来源
 
-- [20230711_101_derep](../sources/20230711_101_derep.md)
-- [20230718_107_derep](../sources/20230718_107_derep.md)
+- [20231219_17_derep](../sources/20231219_17_derep.md)

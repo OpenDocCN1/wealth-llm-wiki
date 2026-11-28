@@ -2732,3 +2732,4 @@
 ## [2026-11-29] ingest | 20231219_14_derep -> newbie-anti-leek-mindset.md, business-dark-side-and-integrity-line.md, community-contribution-to-trust-and-income.md
 ## [2026-11-29] ingest | 20231219_15_derep -> ma-song-marketing-notes-product-highlights.md
 ## [2026-11-29] ingest | 20231219_16_derep -> transparent-rules-vs-hidden-discrimination.md, brand-authenticity-philosophy.md
+## [2026-11-29] ingest | 20231219_17_derep -> ai-4articles-yuque-pending-source-archive.md
