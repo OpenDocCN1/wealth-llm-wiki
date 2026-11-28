@@ -2665,3 +2665,4 @@
 ## [2026-11-28] ingest | 20231212_20_derep -> ai-3articles-yuque-pending-source-archive.md
 ## [2026-11-28] ingest | 20231212_21_derep -> search-craft-ai-prerequisite.md
 ## [2026-11-28] ingest | 20231212_22_derep -> aigc-13-non-consensus-commercialization-insights.md, ai-commercialization-essential-thinking.md, dan-sullivan-10x-vs-2x-framework.md
+## [2026-11-28] ingest | 20231212_23_derep -> gpt4v-sketch-to-code-workflow.md, xiaohongshu-graphic-cover-design-playbook.md, content-cover-design-universal-principles.md
