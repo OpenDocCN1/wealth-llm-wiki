@@ -2648,3 +2648,4 @@
 ## [2026-11-28] ingest | 20231212_03_derep -> mcn-anchor-equity-binding-model.md
 ## [2026-11-28] ingest | 20231212_04_derep -> money-cognition-3articles-yuque-pending-source-archive.md
 ## [2026-11-28] ingest | 20231212_05_derep -> product-three-ones-positioning-framework.md, product-advantage-whole-niche.md, playbook-filter-by-personal-fit.md
+## [2026-11-28] ingest | 20231212_06_derep -> human-nature-duality-business-self.md, execution-over-ideas.md, knowledge-payment-zhilan-bottom-logic.md
