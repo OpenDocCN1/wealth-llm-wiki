@@ -2643,3 +2643,4 @@
 ## [2026-11-28] ingest | 20231205_64_derep -> douyin-search-seo-playbook.md, douyin-b2b-lead-generation-playbook.md
 ## [2026-11-28] ingest | 20231205_65_derep -> joint-venture-partnership-boundary.md
 ## [2026-11-28] ingest | 20231212_00_derep -> longge-weekly-report-archive.md
+## [2026-11-28] ingest | 20231212_01_derep -> startup-team-fatigue-diagnosis.md, organization-standardization-and-talent-discipline.md, business-decision-emotional-discipline.md
