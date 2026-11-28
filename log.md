@@ -2672,3 +2672,4 @@
 ## [2026-11-28] ingest | 20231212_27_derep -> video-account-natural-flow-ecommerce-complete-playbook.md, short-drama-cps-low-barrier-playbook.md, video-account-freelance-halfyear-retrospective-feishu-archive.md
 ## [2026-11-28] ingest | 20231212_28_derep -> video-account-zhishi-newbie-high-conversion-feishu-archive.md
 ## [2026-11-28] ingest | 20231212_29_derep -> yi-xiaoliang-queen-number-10k-reads-feishu-archive.md
+## [2026-11-28] ingest | 20231212_30_derep -> gpts-no-code-custom-creation-playbook.md, gpts-knowledge-base-from-queen-articles-playbook.md
