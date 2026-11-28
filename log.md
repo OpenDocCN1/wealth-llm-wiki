@@ -2629,3 +2629,4 @@
 ## [2026-11-28] ingest | 20231205_50_derep -> other-yuque-11-articles-pending-source-archive.md
 ## [2026-11-28] ingest | 20231205_51_derep -> libai-self-media-three-pan-framework.md
 ## [2026-11-28] ingest | 20231205_52_derep -> real-estate-single-side-agency-model.md, buyer-agent-startup-guide.md, seller-agent-operational-playbook.md
+## [2026-11-28] ingest | 20231205_53_derep -> red-envelope-cover-side-hustle-case.md, cold-niche-traffic-system-case-study.md
