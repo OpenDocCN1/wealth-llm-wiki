@@ -2669,3 +2669,4 @@
 ## [2026-11-28] ingest | 20231212_24_derep -> video-account-yuque-9-articles-archive.md
 ## [2026-11-28] ingest | 20231212_25_derep -> xiao-xiao-video-account-1-5-year-retrospective-feishu-archive.md, video-account-anchor-60points-training-playbook.md, video-account-natural-flow-ecommerce-complete-playbook.md
 ## [2026-11-28] ingest | 20231212_26_derep -> video-account-paid-traffic-product-mix-playbook.md
+## [2026-11-28] ingest | 20231212_27_derep -> video-account-natural-flow-ecommerce-complete-playbook.md, short-drama-cps-low-barrier-playbook.md, video-account-freelance-halfyear-retrospective-feishu-archive.md
