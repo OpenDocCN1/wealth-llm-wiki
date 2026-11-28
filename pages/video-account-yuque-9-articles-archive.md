@@ -13,7 +13,7 @@ tags:
 - 内容变现
 - agent-engineering
 date: '2025-01-15'
-updated: '2026-11-28'
+updated: '2026-11-29'
 ---
 
 ## 概览
@@ -31,9 +31,10 @@ updated: '2026-11-28'
 - **平台**：语雀
 - **空间**：`for_lazy`
 - **合集标题**：`🛰️好文合集（9 篇）`
-- **原文入口**：语雀平台内部链接（待补齐具体 URL）
+- **原文入口**：<https://www.yuque.com/for_lazy/thfiu8/rcocn9yhigsxbc1f>
 - **采集日期**：2025-01-15（登记日期）
-- [20231212_24_derep](../sources/20231212_24_derep.md)
+- **归档来源**：`20231212_24_derep.md`
+- [20231219_22_derep](../sources/20231219_22_derep.md)
 ## 内容状态
 
 | 维度 | 说明 |
