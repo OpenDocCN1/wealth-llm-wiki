@@ -2752,3 +2752,4 @@
 ## [2026-11-29] ingest | 20231219_34_derep -> kuaishou-magnet-star-beginner-feishu-archive.md
 ## [2026-11-29] ingest | 20231219_35_derep -> xiaohongshu-yuque-9-articles-archive.md
 ## [2026-11-29] ingest | 20231219_36_derep -> xiaohongshu-xiaoyi-ip-case-feishu-archive.md, xiaohongshu-operation-playbook.md, xiaohongshu-viral-content-production-system.md
+## [2026-11-29] ingest | 20231219_37_derep -> xiaohongshu-funnel-selection-method.md, xiaohongshu-vxiaodao-operational-details-feishu-archive.md
