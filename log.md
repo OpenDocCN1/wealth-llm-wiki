@@ -2683,3 +2683,4 @@
 ## [2026-11-28] ingest | 20231212_38_derep -> xiaohongshu-travel-voyage-tianxinyi-feishu-archive.md, xiaohongshu-voyage-outbound-travel-feishu-archive.md
 ## [2026-11-28] ingest | 20231212_39_derep -> xiaohongshu-zero-inventory-store-startup.md, xiaohongshu-navel-orange-zero-inventory-feishu-archive.md
 ## [2026-11-28] ingest | 20231212_40_derep -> broker-new-client-arbitrage-playbook.md, information-gap-and-circle-reaction-gap.md, legitimate-information-gap-monetization.md
+## [2026-11-28] ingest | 20231212_41_derep -> xiaohongshu-outbound-travel-high-ticket-playbook.md, xiaohongshu-linfeng-outbound-travel-case-feishu-archive.md
