@@ -2726,3 +2726,4 @@
 ## [2026-11-29] ingest | 20231219_08_derep -> rpa-competitor-monitoring-yingdao-feishu-archive.md, yingdao-rpa-beginner-learning-guide.md
 ## [2026-11-29] ingest | 20231219_09_derep -> yingdao-rpa-concert-ticket-scalping-case.md
 ## [2026-11-29] ingest | 20231219_10_derep -> yingdao-rpa-chatgpt-rate-limit-bypass-feishu-archive.md
+## [2026-11-29] ingest | 20231219_11_derep -> xiaohongshu-rpa-content-scraping-feishu-archive.md
