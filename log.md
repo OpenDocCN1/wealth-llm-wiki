@@ -2759,3 +2759,4 @@
 ## [2026-11-29] ingest | 20231219_41_derep -> xiaohongshu-unmanned-live-streaming-playbook.md, xiaohongshu-unmanned-live-product-linking-feishu-archive.md
 ## [2026-11-29] ingest | 20231219_42_derep -> xiaohongshu-unmanned-live-streaming-playbook.md, douyin-to-xiaohongshu-project-replication.md
 ## [2026-11-29] ingest | 20231219_43_derep -> workplace-personal-ip-monetization-playbook.md, professional-service-firm-evolution-framework.md, enterprise-training-trust-credentials.md
+## [2026-11-29] ingest | 20231219_44_derep -> xiaohongshu-pet-science-popularization-playbook.md, xiaohongshu-xiabing-pet-science-feishu-archive.md
