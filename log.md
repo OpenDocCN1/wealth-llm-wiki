@@ -2734,3 +2734,4 @@
 ## [2026-11-29] ingest | 20231219_16_derep -> transparent-rules-vs-hidden-discrimination.md, brand-authenticity-philosophy.md
 ## [2026-11-29] ingest | 20231219_17_derep -> ai-4articles-yuque-pending-source-archive.md
 ## [2026-11-29] ingest | 20231219_18_derep -> docker-chatgpt-mirror-setup-feishu-archive.md
+## [2026-11-29] ingest | 20231219_19_derep -> ai-cohort-training-delivery.md, chatgpt-offline-bootcamp-feishu-archive.md
