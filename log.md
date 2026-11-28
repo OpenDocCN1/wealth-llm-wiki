@@ -2745,3 +2745,4 @@
 ## [2026-11-29] ingest | 20231219_27_derep -> video-account-aging-effect-monetization-playbook.md, video-account-aging-effect-feishu-archive.md
 ## [2026-11-29] ingest | 20231219_28_derep -> video-account-ai-digital-human-oral-broadcast-cold-start-playbook.md, d-id-image-digital-human-playbook.md
 ## [2026-11-29] ingest | 20231219_29_derep -> nurse-to-photographer-private-domain-case.md, lin-haiyan-photographer-private-domain-shimo-archive.md
+## [2026-11-29] ingest | 20231219_30_derep -> friends-circle-auto-conversion-system.md
