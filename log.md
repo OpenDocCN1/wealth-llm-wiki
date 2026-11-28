@@ -2680,3 +2680,4 @@
 ## [2026-11-28] ingest | 20231212_35_derep -> douyin-local-service-storefront-playbook.md, douyin-home-service-industry-playbook.md, douyin-search-seo-playbook.md
 ## [2026-11-28] ingest | 20231212_36_derep -> douyin-local-service-storefront-playbook.md, douyin-search-seo-playbook.md, short-video-local-life-brand-growth-framework.md
 ## [2026-11-28] ingest | 20231212_37_derep -> xiaohongshu-yuque-8-articles-archive.md
+## [2026-11-28] ingest | 20231212_38_derep -> xiaohongshu-travel-voyage-tianxinyi-feishu-archive.md, xiaohongshu-voyage-outbound-travel-feishu-archive.md
