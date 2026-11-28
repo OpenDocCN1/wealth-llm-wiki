@@ -2691,3 +2691,4 @@
 ## [2026-11-28] ingest | 20231212_46_derep -> xianyu-4-articles-collection-archive.md
 ## [2026-11-28] ingest | 20231212_47_derep -> xianyu-cool-fish-sister-feishu-archive.md, xianyu-no-inventory-zero-to-one.md
 ## [2026-11-28] ingest | 20231212_48_derep -> xianyu-yuda-factory-direct-case.md, xianyu-yuda-factory-direct-feishu-archive.md, xianyu-3c-digital-vertical-playbook.md
+## [2026-11-28] ingest | 20231212_49_derep -> xianyu-platform-traffic-logic.md
