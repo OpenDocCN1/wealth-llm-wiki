@@ -2736,3 +2736,4 @@
 ## [2026-11-29] ingest | 20231219_18_derep -> docker-chatgpt-mirror-setup-feishu-archive.md
 ## [2026-11-29] ingest | 20231219_19_derep -> ai-cohort-training-delivery.md, chatgpt-offline-bootcamp-feishu-archive.md
 ## [2026-11-29] ingest | 20231219_20_derep -> mid-tier-creator-generative-ai-empowerment.md, thousand-true-fans-ip-building-framework.md
+## [2026-11-29] ingest | 20231219_21_derep -> feishu-meeting-ai-transcription-workflow.md
