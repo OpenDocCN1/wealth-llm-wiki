@@ -2695,3 +2695,4 @@
 ## [2026-11-28] ingest | 20231212_50_derep -> xianyu-no-inventory-zero-to-one.md, xianyu-platform-traffic-logic.md, xianyu-beginner-4k-month-feishu-archive.md
 ## [2026-11-28] ingest | 20231212_51_derep -> (无沉淀)
 ## [2026-11-28] ingest | 20231212_52_derep -> overseas-knowledge-payment-youtube-webinar-case.md, paid-consulting-monetization-framework.md, knowledge-payment-delivery-playbook.md
+## [2026-11-28] ingest | 20231212_53_derep -> wd-web3-two-bankruptcies-10m-feishu-archive.md
