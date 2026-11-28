@@ -2635,3 +2635,4 @@
 ## [2026-11-28] ingest | 20231205_56_derep -> personal-ip-three-content-lines-framework.md, content-sharing-self-doubt-overcoming.md
 ## [2026-11-28] ingest | 20231205_57_derep -> short-drama-cps-industry-chain-analysis.md, short-drama-entry-archetypes-analysis.md, growth-stage-discipline-and-traffic-efficiency.md
 ## [2026-11-28] ingest | 20231205_58_derep -> career-transition-zero-experience-methodology.md
+## [2026-11-28] ingest | 20231205_59_derep -> saas-pm-knowledge-payment-case-study.md, knowledge-payment-delivery-playbook.md, private-domain-high-ticket-conversion-sop.md
