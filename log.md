@@ -2685,3 +2685,4 @@
 ## [2026-11-28] ingest | 20231212_40_derep -> broker-new-client-arbitrage-playbook.md, information-gap-and-circle-reaction-gap.md, legitimate-information-gap-monetization.md
 ## [2026-11-28] ingest | 20231212_41_derep -> xiaohongshu-outbound-travel-high-ticket-playbook.md, xiaohongshu-linfeng-outbound-travel-case-feishu-archive.md
 ## [2026-11-28] ingest | 20231212_42_derep -> xiaohongshu-yaowen-ecommerce-coach-playbook.md, xiaohongshu-no-inventory-supply-chain-playbook.md
+## [2026-11-28] ingest | 20231212_43_derep -> xiaohongshu-yaowen-ecommerce-coach-playbook.md, xiaohongshu-yaowen-coach-feishu-archive.md
