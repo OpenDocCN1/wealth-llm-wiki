@@ -2663,3 +2663,4 @@
 ## [2026-11-28] ingest | 20231212_18_derep -> commercial-ethics-disclosure-principle.md, compliant-substitute-and-brand-halo-playbook.md, brand-authenticity-philosophy.md
 ## [2026-11-28] ingest | 20231212_19_derep -> execution-over-ideas.md
 ## [2026-11-28] ingest | 20231212_20_derep -> ai-3articles-yuque-pending-source-archive.md
+## [2026-11-28] ingest | 20231212_21_derep -> search-craft-ai-prerequisite.md
