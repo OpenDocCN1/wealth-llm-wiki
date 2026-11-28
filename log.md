@@ -2766,3 +2766,4 @@
 ## [2026-11-29] ingest | 20231219_48_derep -> tiktok-jewelry-cross-border-playbook.md, tiktok-shop-local-vs-crossborder-strategy.md, tiktok-shop-southeast-asia-content-brand-playbook.md
 ## [2026-11-29] ingest | 20231219_49_derep -> shein-full-management-side-hustle-playbook.md, shein-full-management-feishu-archive.md
 ## [2026-11-29] ingest | 20231219_50_derep -> other-yuque-8-articles-pending-source-archive.md
+## [2026-11-29] ingest | 20231219_51_derep -> red-envelope-cover-side-hustle-case.md, low-price-community-conversion-playbook.md, bobo-red-envelope-cover-feishu-archive.md
