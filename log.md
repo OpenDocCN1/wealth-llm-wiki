@@ -2661,3 +2661,4 @@
 ## [2026-11-28] ingest | 20231212_16_derep -> longge-paid-community-zero-to-one-playbook.md, dan-sullivan-10x-vs-2x-framework.md, solopreneur-one-person-company-playbook.md
 ## [2026-11-28] ingest | 20231212_17_derep -> amay-grassroots-entrepreneurship-retrospective.md
 ## [2026-11-28] ingest | 20231212_18_derep -> commercial-ethics-disclosure-principle.md, compliant-substitute-and-brand-halo-playbook.md, brand-authenticity-philosophy.md
+## [2026-11-28] ingest | 20231212_19_derep -> execution-over-ideas.md
