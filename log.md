@@ -2712,3 +2712,4 @@
 ## [2026-11-28] ingest | 20231212_67_derep -> star-collection-yuque-pending-source-archive.md
 ## [2026-11-28] ingest | 20231212_68_derep -> business-four-step-methodology.md
 ## [2026-11-28] ingest | 20231212_69_derep -> lenovo-management-methodology.md
+## [2026-11-28] ingest | 20231212_70_derep -> outcome-bias-decision-quality.md
