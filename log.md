@@ -2763,3 +2763,4 @@
 ## [2026-11-29] ingest | 20231219_45_derep -> overseas-direction-4-articles-yuque-pending-source-archive.md
 ## [2026-11-29] ingest | 20231219_46_derep -> amazon-solo-female-low-capital-case-feishu-archive.md
 ## [2026-11-29] ingest | 20231219_47_derep -> tiktok-group-control-practical-guide.md, android-rpa-social-media-automation-playbook.md, web-rpa-tool-selection-and-troubleshooting.md
+## [2026-11-29] ingest | 20231219_48_derep -> tiktok-jewelry-cross-border-playbook.md, tiktok-shop-local-vs-crossborder-strategy.md, tiktok-shop-southeast-asia-content-brand-playbook.md
