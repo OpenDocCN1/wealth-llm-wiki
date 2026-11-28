@@ -2750,3 +2750,4 @@
 ## [2026-11-29] ingest | 20231219_32_derep -> kuaishou-yuque-pending-source-archive.md
 ## [2026-11-29] ingest | 20231219_33_derep -> kuaishou-unmanned-live-ecommerce-playbook.md, kuaishou-magnetic-gold-bull-advertising-playbook.md
 ## [2026-11-29] ingest | 20231219_34_derep -> kuaishou-magnet-star-beginner-feishu-archive.md
+## [2026-11-29] ingest | 20231219_35_derep -> xiaohongshu-yuque-9-articles-archive.md
