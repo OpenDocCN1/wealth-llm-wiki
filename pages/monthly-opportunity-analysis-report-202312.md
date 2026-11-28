@@ -16,7 +16,7 @@ tags:
 - 本地生活
 - 知识付费
 date: 2023-12-31
-updated: '2026-11-27'
+updated: '2026-11-28'
 ---
 
 ## 概览
@@ -350,7 +350,7 @@ updated: '2026-11-27'
 | 补充单文件 | - | `A4VowR5fiitRJwk9UJJcmjIOn56.md` `AVVcdR9dPowYkaxvSL3cQ8Pgnmg.md` `AYREd7qYKoR6xOxp2nIcDMlBnYb.md` `B4qjd46GIoRpUkxB6FycvfuGnJc.md` `B8bdd4mIKo7mA5xDiEicyhVAnMd.md` `BZaTw3Z4iiBFJ4k3LPjcB8jVnep.md` `BqjudGNyKo6Mi8xOVdccI5Arn3b.md` `BrhOdDvBKoalyvxvuJWcztnJnY0.md` `CXdxdRBwQo0UXvxQLDschE2pndd.md` `Cog7dQw6AolHHEx63U1ck2gYnUh.md` `D93Kd24RXoekhWxWJgMcfQC8nNf.md` `Dfx7dLwpno9kWYxqLjRcBx2bn8d.md` `EMj4dzYAlo08nKxUiZecR1ESngg.md` `ESkwd8SlLoUQIGxUUbVcLZeRnkb.md` `ETsIdRXNpoYsmRxaEvBcQ5ipnke.md` `EkcLdKXHSowEJ1xsX67csVhunad.md` `FqIpdNxlPoXw48xbsF0cS3DJnof.md` `GBFzdVwApow0sgxgboDclKotn2e.md` `GTngdLlD8oBPrfxNOlkc29JMn1b.md` `GVjddmZJToqPNhxPzR7crTBzn0S.md` `H2XKdLTlwouvUCxy7XxcETiEnL9.md` `HAFkdRnvaoGGi9xlL06cRnQ1nsg.md` `HNfHdyaiiovVucxhbf4cyNXhnXb.md` `IDR8dATyXopVTJx0FHCceKynnyC.md` `IGgadlE6doqGm7xZn24chTWbnMb.md` `IkHddPGoAocFz9xoskscbYK2nge.md` `IS4uw99hfiU2vykwmEecLxYwnAe.md` `JROHdC0r8oe8g3xlu8Uc5KtrnPd.md` `JdDedPoLCoBNwbx6q3nch21Hntb.md` `KDQWdM096o95XyxPu6fcf7tNnGb.md` `KDRLdDJnhocw9Mxj4oycNgcxnnf.md` `KIIxdokwYoE4uax1Tk4ceTBxnlf.md` `Kl0jw32x8i6uA9kgxbmc9DzWnce.md` `KYjkdyHS4oYSkwxEA6UcZEvhnbh.md` `L2S5dD3troMiI9x47NMcltMknYc.md` `Ldo2ddRvWoSRRyxTpSlcvfJ7nKb.md` `LFwUdIkNwofSttxpbDUcagavnjs.md` `LoGUdYnnmov6SFx1xescAZGGnkh.md` `LpZidqiwvodqYOxeA2pc3rPxnhe.md` `M9lHd769toHVnLxWlC5c5n4dnPq.md` `MtlDdQmBIoUxTSxZ2C4cSucWnZd.md` `MviudsEpSodwmLxG3xXcPqoanTh.md` `N8f0d11z3oU1SdxpMT0czjUYnig.md` `N8KGdu7avoJ301xBBl7cFjl8nWf.md` `N9uidQnNgoqfMaxizGFcnu0cnFg.md` `NH7Jd7Udao5wF4xepkxc7t9andh.md` `NODZdwhjeoHzcWxunMzc4z3RnSd.md` `NrDtd0q2wowN5HxS3JQcpgGZnMg.md` `O0qwdKIFNoMbttxWplZc9MZ5nSh.md` `OcaKd4cw3oylcFxpFrmc1ZovnLu.md` `OCrvdqXjqoXuWWxUcI3cydfznxe.md` `OdH2dA4roo20A3xPO4UcQ3Xvnpf.md` `Oo5SdVUiCoDvG9x3BgDco1mSn2d.md` `OYpUds3R1oOxIXxri1McOX5gnIb.md` `P5xId1tlwoQQrYxh8SKcukUynjh.md` `PjhZdayZHoCFLExTorMctg3vnTe.md` `PLUedZ6nuohf8DxAGuQcCmUgnwg.md` `PNFUdKsQOoJ2uKx7viIc0YkPnWd.md` `PPAqd7pwSoGTq6xG8o4c5RBWnnf.md` `QufidRli3oe1j3xxsQscsq2snHe.md` `Qx1tdb2P7oDZz5xHQKVcDB6JnKh.md` `QYcHddGGcoTPIlx74q4cPAR8nbe.md` `R8bUdBHQcozgYXxdUCgcZSEsnag.md` `RAdYwlKyUivcgMkfCq8cPizunqb.md` `S4AjdGwU6oIVLtx77M6ceJkGn8G.md` `SHp2dGZtLoBQ11x1KaRceprgnOh.md` `StsMdg1p3owcAlxaReWc5aItnTb.md` `SY4udW2AeoG0xGx5McbcSnbdnVi.md` `T6oFdX7hDoW6iwxoayNcRZbIncc.md` `TBEpdgJUMoFDxnxxg5McGyO2nxg.md` `TYnhdKEwOobT8VxtEUqc4E8ZnJb.md` `U2IYdyXKNonD5yxODotcQb0SnAc.md` `UCdRdQzckoAOQ5xZsLwcEVsDnse.md` `UU7cdTZcBoTq4JxJkZAc5Ez8n2M.md` `UXBidROK8ox6F4x1v8QcQzV6nKe.md` `VUkiddmHso93WHx1CuPcO5o0n1b.md` `W6KtdjDzko5o9Kx3wnAcFooxnbg.md` `WD48dMmEEofQmQxb2lccCJ2znsf.md` `WJPddShXfoXqaNxjSurcXEMvnMf.md` `WTjSwajZ1iLcGukMM4UcGSoHnoe.md` `WVyTd9cIwoMbkgxpr6BcLVrTnyg.md` `X9i3dlcDioCQuRxe6I7c5H6NnPe.md` `XdGAwoHuWia5whkqZwicEWKTnBe.md` `XnlLd77nYoZbFZxQADscBo3Jnsh.md` `XwSAd87RDoKkNex60Dxcx0fWnde.md` `YfcbdP3wTo0Afmx1SWycqFEjnsb.md` `YMz7dj80wokDZaxud7tcM04rnIm.md` `YW8Zdsgajo4Yj0xxv1DcWff5nQg.md` `ZBhmdcHXXo3yyOxL9SEccNQrnS7.md` `ZWtFdIbUroy4PXxa0G8c6Ksln7d.md` `ZZd9dYiGlo7Twpx23nFcW8n8n2C.md` |
 
 ---
-- [202312](../sources/202312.md)
+- [20231219_00_derep](../sources/20231219_00_derep.md)
 ## 后续行动建议
 
 1. **优先级排序**：结合团队技术栈、现有流量渠道、现金流承受力，对 12 个分组打分（市场确定性 × 技术可行性 × 变现速度 × 复用系数），选 Top 3 启动 MVP。

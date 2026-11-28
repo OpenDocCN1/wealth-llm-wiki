@@ -2715,3 +2715,4 @@
 ## [2026-11-28] ingest | 20231212_70_derep -> outcome-bias-decision-quality.md
 ## [2026-11-28] ingest | 20231212_71_derep -> weibo-second-rise-operational-case.md, growth-stage-discipline-and-traffic-efficiency.md
 ## [2026-11-28] ingest | 20231212_72_derep -> business-strategy-boundary-and-second-curve.md
+## [2026-11-28] ingest | 20231219_00_derep -> monthly-opportunity-analysis-report-202312.md
