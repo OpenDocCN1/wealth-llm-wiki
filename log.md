@@ -2704,3 +2704,4 @@
 ## [2026-11-28] ingest | 20231212_59_derep -> rpa-knowledge-worker-automation-playbook.md
 ## [2026-11-28] ingest | 20231212_60_derep -> business-model-design-10m-scale.md, growth-stage-discipline-and-traffic-efficiency.md, private-domain-team-scaling-playbook.md
 ## [2026-11-28] ingest | 20231212_61_derep -> university-exam-prep-low-ticket-mass-production-playbook.md, college-student-entrepreneurship-community-case-library.md, university-exam-prep-course-feishu-archive.md
+## [2026-11-28] ingest | 20231212_62_derep -> tourist-show-ticket-agency-playbook.md, queueing-service-operations-playbook.md, offline-service-brokerage-playbook.md
