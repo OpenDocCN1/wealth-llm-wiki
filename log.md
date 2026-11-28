@@ -2713,3 +2713,4 @@
 ## [2026-11-28] ingest | 20231212_68_derep -> business-four-step-methodology.md
 ## [2026-11-28] ingest | 20231212_69_derep -> lenovo-management-methodology.md
 ## [2026-11-28] ingest | 20231212_70_derep -> outcome-bias-decision-quality.md
+## [2026-11-28] ingest | 20231212_71_derep -> weibo-second-rise-operational-case.md, growth-stage-discipline-and-traffic-efficiency.md
