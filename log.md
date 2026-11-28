@@ -2757,3 +2757,4 @@
 ## [2026-11-29] ingest | 20231219_39_derep -> bajin-night-school-xiaohongshu-feishu-archive.md, bajin-night-school-xiaohongshu-single-note-case.md
 ## [2026-11-29] ingest | 20231219_40_derep -> xiaohongshu-live-streaming-underlying-logic-and-traffic.md, xiaohongshu-pc-live-streaming-tutorial-feishu-archive.md
 ## [2026-11-29] ingest | 20231219_41_derep -> xiaohongshu-unmanned-live-streaming-playbook.md, xiaohongshu-unmanned-live-product-linking-feishu-archive.md
+## [2026-11-29] ingest | 20231219_42_derep -> xiaohongshu-unmanned-live-streaming-playbook.md, douyin-to-xiaohongshu-project-replication.md
