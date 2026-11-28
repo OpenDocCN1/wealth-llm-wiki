@@ -2711,3 +2711,4 @@
 ## [2026-11-28] ingest | 20231212_66_derep -> ios-app-store-aso-asa-short-drama-playbook.md
 ## [2026-11-28] ingest | 20231212_67_derep -> star-collection-yuque-pending-source-archive.md
 ## [2026-11-28] ingest | 20231212_68_derep -> business-four-step-methodology.md
+## [2026-11-28] ingest | 20231212_69_derep -> lenovo-management-methodology.md
