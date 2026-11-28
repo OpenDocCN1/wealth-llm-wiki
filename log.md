@@ -2718,3 +2718,4 @@
 ## [2026-11-28] ingest | 20231219_00_derep -> monthly-opportunity-analysis-report-202312.md
 ## [2026-11-28] ingest | 20231219_01_derep -> longge-weekly-report-archive.md
 ## [2026-11-29] ingest | 20231219_02_derep -> money-cognition-3articles-yuque-pending-source-archive.md
+## [2026-11-29] ingest | 20231219_03_derep -> fast-slow-money-fit.md, making-money-mindset-vs-entrepreneurship-mindset.md
