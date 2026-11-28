@@ -2708,3 +2708,4 @@
 ## [2026-11-28] ingest | 20231212_63_derep -> kuaishou-unmanned-live-ecommerce-playbook.md
 ## [2026-11-28] ingest | 20231212_64_derep -> red-envelope-cover-side-hustle-case.md, content-first-monetization-playbook.md, lingyan-red-envelope-cover-feishu-archive.md
 ## [2026-11-28] ingest | 20231212_65_derep -> nutritionist-monetization-basic-playbook.md
+## [2026-11-28] ingest | 20231212_66_derep -> ios-app-store-aso-asa-short-drama-playbook.md
