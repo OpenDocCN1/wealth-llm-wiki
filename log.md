@@ -2724,3 +2724,4 @@
 ## [2026-11-29] ingest | 20231219_06_derep -> money-skills-yuque-pending-source-archive.md
 ## [2026-11-29] ingest | 20231219_07_derep -> yingdao-rpa-wechat-viral-matrix-feishu-archive.md
 ## [2026-11-29] ingest | 20231219_08_derep -> rpa-competitor-monitoring-yingdao-feishu-archive.md, yingdao-rpa-beginner-learning-guide.md
+## [2026-11-29] ingest | 20231219_09_derep -> yingdao-rpa-concert-ticket-scalping-case.md
