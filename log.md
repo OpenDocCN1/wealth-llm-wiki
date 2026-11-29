@@ -2808,3 +2808,4 @@
 ## [2026-11-29] ingest | 20231226_25_derep -> qisheng-douyin-education-live-streaming-academic-planning-feishu-archive.md, high-school-academic-planning-monetization-case.md, independent-teaching-business-playbook.md
 ## [2026-11-29] ingest | 20231226_26_derep -> baidu-search-ads-niche-product-playbook.md
 ## [2026-11-29] ingest | 20231226_27_derep -> baidu-digital-human-live-streaming-playbook.md
+## [2026-11-29] ingest | 20231226_28_derep -> telecom-operator-agent-case.md
