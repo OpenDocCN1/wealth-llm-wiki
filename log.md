@@ -2842,3 +2842,4 @@
 ## [2026-11-29] ingest | 20240103_15_derep -> ai-2articles-yuque-pending-source-archive.md
 ## [2026-11-29] ingest | 20240103_16_derep -> comfyui-beginner-guide-manual.md
 ## [2026-11-29] ingest | 20240103_17_derep -> ai-workplace-email-writing-playbook.md, ai-workplace-email-writing-feishu-archive.md
+## [2026-11-29] ingest | 20240103_18_derep -> douyin-yuque-3-articles-archive.md
