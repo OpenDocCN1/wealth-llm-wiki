@@ -2845,3 +2845,4 @@
 ## [2026-11-29] ingest | 20240103_18_derep -> douyin-yuque-3-articles-archive.md
 ## [2026-11-29] ingest | 20240103_19_derep -> qisheng-douyin-education-live-streaming-academic-planning-feishu-archive.md
 ## [2026-11-29] ingest | 20240103_20_derep -> qianlaoyi-douyin-green-screen-hand-broadcast-feishu-archive.md, douyin-unmanned-live-streaming-playbook.md, video-account-single-product-live-playbook.md
+## [2026-11-29] ingest | 20240103_21_derep -> zhifan-xiaohongshu-black-friday-haul-feishu-archive.md
