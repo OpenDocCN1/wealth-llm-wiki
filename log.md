@@ -2822,3 +2822,4 @@
 ## [2026-11-29] ingest | 20231226_39_derep -> tiktok-disrupts-us-ad-duopoly-analysis.md
 ## [2026-11-29] ingest | 20231226_40_derep -> knowledge-worker-health-management-playbook.md
 ## [2026-11-29] ingest | 20231226_41_derep -> organization-standardization-and-talent-discipline.md
+## [2026-11-29] ingest | 20231226_42_derep -> wang-chuan-investment-philosophy.md
