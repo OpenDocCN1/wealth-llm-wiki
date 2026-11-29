@@ -2817,3 +2817,5 @@
 ## [2026-11-29] ingest | 20231226_34_derep -> video-account-single-product-live-playbook.md, live-streaming-time-block-operations-playbook.md
 ## [2026-11-29] ingest | 20231226_35_derep -> traffic-mindset-framework-playbook.md, long-tail-video-platform-seo-playbook.md, wechat-official-account-cold-start-diversion-playbook.md
 ## [2026-11-29] ingest | 20231226_36_derep -> goal-management-four-step-method.md
+## [2026-11-29] ingest | 20231226_37_derep -> star-collection-yuque-pending-source-archive.md
+## [2026-11-29] ingest | 20231226_38_derep -> bitcoin-accumulation-hodl-philosophy.md
