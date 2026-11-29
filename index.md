@@ -1057,6 +1057,7 @@
 - [[overseas-live-social-app-monetization-infrastructure]] `出海应用` `秀场直播` `社交应用` `虚拟货币体系` `礼物打赏分成` `苹果支付` `谷歌支付` `小开发者减免` `新加坡案例` `变现基建` — 沉淀海外秀场直播/社交应用的虚拟礼物货币体系核心逻辑：公会10%/主播70%/平台20%基础分成模型、提升平台分成的策略空间、以新加坡为例的完整货币体系梳理文档锚点，并补录苹果/谷歌支付小开发者减免费率（年入<100万美元享15%）的关键成本优化信息。
 - [[overseas-projects-10-articles-yuque-for-lazy-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `海外项目` `出海项目` `for_lazy` `合集归档` — 登记语雀 for_lazy 空间下《海外项目》10 篇合集外链情报源，固化聚合入口与待补读状态，归属 agent-engineering 知识体系
 - [[overseas-projects-2-articles-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `出海项目` `合集归档` `agent-engineering` — 登记语雀公开文档中关于出海项目的2篇合集外链情报源，固化聚合入口与待补读状态。一篇偏思路框架，一篇偏落地实操，适合正在筹备出海项目的人员先收藏再深读。
+- [[overseas-projects-2-articles-yuque-for-lazy-third-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `海外项目` `出海项目` `合集归档` `for_lazy` — 登记语雀 for_lazy 空间下《出海相关》2 篇合集外链情报源，固化聚合入口与待补读状态，归属 agent-engineering 知识体系
 - [[overseas-projects-2-articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `出海项目` `合集归档` `agent-engineering` — 登记语雀公开文档中关于出海项目的2篇合集外链情报源，固化聚合入口与待补读状态。一篇偏思路框架，一篇偏落地实操，适合正在筹备出海项目的人员先收藏再深读。
 - [[overseas-projects-3-articles-source-archive]] `情报源登记` `待补读` `外链入口` `海外项目` `静水流深` `英文工具站` `Wise套利` `联盟营销` `跨境电商` `出海工具站` `龙哥盟` `赚钱航海` — 登记静水流深《海外项目》系列第三篇合集外链情报源，固化聚合入口与待补读状态，关联英文工具站、Wise套利、联盟营销等海外项目实战复盘结构化页面。
 - [[overseas-projects-3-articles-yuque-for-lazy-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `海外项目` `for_lazy` `合集归档` `agent-engineering` — 登记语雀 for_lazy 空间下《海外项目》3 篇合集外链情报源，固化聚合入口与待补读状态

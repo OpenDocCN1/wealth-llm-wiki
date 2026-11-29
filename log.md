@@ -2799,3 +2799,4 @@
 ## [2026-11-29] ingest | 20231226_16_derep -> puti-chengjiao-feishu-archive.md, puti-chengjiao-high-ticket-closing-playbook.md
 ## [2026-11-29] ingest | 20231226_17_derep -> xiaohongshu-education-ju-guang-feishu-archive.md
 ## [2026-11-29] ingest | 20231226_18_derep -> xiaohongshu-pediatric-massage-case-study.md, xiaohongshu-pediatric-massage-feishu-archive.md, xiaohongshu-viral-content-production-system.md
+## [2026-11-29] ingest | 20231226_19_derep -> overseas-projects-2-articles-yuque-for-lazy-third-pending-source-archive.md
