@@ -2819,3 +2819,4 @@
 ## [2026-11-29] ingest | 20231226_36_derep -> goal-management-four-step-method.md
 ## [2026-11-29] ingest | 20231226_37_derep -> star-collection-yuque-pending-source-archive.md
 ## [2026-11-29] ingest | 20231226_38_derep -> bitcoin-accumulation-hodl-philosophy.md
+## [2026-11-29] ingest | 20231226_39_derep -> tiktok-disrupts-us-ad-duopoly-analysis.md
