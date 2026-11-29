@@ -2814,3 +2814,4 @@
 ## [2026-11-29] ingest | 20231226_31_derep -> short-drama-cps-industry-chain-analysis.md, short-drama-entry-archetypes-analysis.md, short-drama-industry-insider-playbook.md
 ## [2026-11-29] ingest | 20231226_32_derep -> yingdao-rpa-beginner-learning-guide.md
 ## [2026-11-29] ingest | 20231226_33_derep -> beginner-to-mentor-growth-loop.md, content-factory-rpa-ai-playbook.md, ip-108-methodology-playbook.md
+## [2026-11-29] ingest | 20231226_34_derep -> video-account-single-product-live-playbook.md, live-streaming-time-block-operations-playbook.md
