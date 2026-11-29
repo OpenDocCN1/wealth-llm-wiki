@@ -14,14 +14,14 @@ tags:
 - CPA小课包
 - 教培转型
 date: 2024-01-15
-updated: '2026-11-25'
+updated: '2026-11-29'
 ---
 
 ## 概览：从体制内教师到垂直赛道头部玩家的跃迁路径
 
 **Lemon**（柠檬老师），前体制内教师，2019 年开始尝试副业，2022 年副业收入突破百万，2023 年全职创业聚焦**高中升学规划**赛道，截至 10 月累计变现 **300 万+**。其核心路径为：私域带货 → 闲鱼无货源 → 抖音短视频 → 教培 CPA 小课包手播带货 → **高中升学规划高客单标准化交付**。
 
-> 完整复盘飞书文档：[`vfl52b71kz.feishu.cn/docx/Z9fUdBLAao5oIdxD65ocb0KonVh`](https://vfl52b71kz.feishu.cn/docx/Z9fUdBLAao5oIdxD65ocb0KonVh)
+> 完整复盘飞书文档：[`wq43syvo98.feishu.cn/docx/MviudsEpSodwmLxG3xXcPqoanTh`](https://wq43syvo98.feishu.cn/docx/MviudsEpSodwmLxG3xXcPqoanTh)
 
 ---
 
@@ -300,4 +300,4 @@ Lemon 案例的核心启示：**在教育服务这种重信任、重交付、强
 
 ## 来源
 
-- [20231107_57_derep](../sources/20231107_57_derep.md)
+- [20231226_25_derep](../sources/20231226_25_derep.md)
