@@ -2860,3 +2860,4 @@
 ## [2026-11-29] ingest | 20240103_33_derep -> xiaohongshu-matrix-amoeba-team-model.md, private-domain-high-ticket-conversion-sop.md, xiaohongshu-education-course-matrix-to-private-funnel.md
 ## [2026-11-29] ingest | 20240103_34_derep -> xiaohongshu-traffic-diversion-comprehensive-playbook.md, xiaohongshu-traffic-diversion-cognitive-framework.md
 ## [2026-11-29] ingest | 20240103_35_derep -> xiaohongshu-education-course-matrix-to-private-funnel.md, high-ticket-education-conversion-assets.md, couple-education-entrepreneurship-division-playbook.md
+## [2026-11-29] ingest | 20240103_36_derep -> xiaohongshu-unmanned-live-streaming-playbook.md, xiaohongshu-fanye-unmanned-live-30day-feishu-archive.md
