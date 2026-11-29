@@ -2904,3 +2904,4 @@
 ## [2026-11-30] ingest | 20240109_14_derep -> video-account-yuque-6-articles-archive.md
 ## [2026-11-30] ingest | 20240109_15_derep -> video-account-newbie-90day-40k-case.md, video-account-xuziran-90day-feishu-archive.md
 ## [2026-11-30] ingest | 20240109_16_derep -> anqi-queen-number-viral-writing-coaching-feishu-archive.md, longge-club-community-values-culture.md, ai-queen-number-viral-matrix-playbook.md
+## [2026-11-30] ingest | 20240109_17_derep -> video-account-rural-night-healing-playbook.md, video-account-rural-night-healing-feishu-archive.md
