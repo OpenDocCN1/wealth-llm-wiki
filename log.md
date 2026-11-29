@@ -2896,3 +2896,4 @@
 ## [2026-11-30] ingest | 20240109_06_derep -> core-action-isolation-assembly-line-design.md, founder-delegation-system-design-upgrade.md, business-four-step-methodology.md
 ## [2026-11-30] ingest | 20240109_07_derep -> money-skills-yuque-pending-source-archive.md
 ## [2026-11-30] ingest | 20240109_08_derep -> liang-kaopu-sales-champion-playbook.md, sales-closing-by-objection-dismantling.md, paid-consulting-monetization-framework.md
+## [2026-11-30] ingest | 20240109_09_derep -> web-rpa-tool-selection-and-troubleshooting.md, rpa-mac-cloud-computer-feishu-archive.md
