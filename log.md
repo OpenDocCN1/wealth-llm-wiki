@@ -2797,3 +2797,4 @@
 ## [2026-11-29] ingest | 20231226_14_derep -> xiaohongshu-counterfeit-criminal-liability-case.md, xiaohongshu-monetization-pitfalls.md
 ## [2026-11-29] ingest | 20231226_15_derep -> xiaohongshu-note-publishing-rpa-automation.md, yingdao-rpa-beginner-learning-guide.md, web-rpa-tool-selection-and-troubleshooting.md
 ## [2026-11-29] ingest | 20231226_16_derep -> puti-chengjiao-feishu-archive.md, puti-chengjiao-high-ticket-closing-playbook.md
+## [2026-11-29] ingest | 20231226_17_derep -> xiaohongshu-education-ju-guang-feishu-archive.md
