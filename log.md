@@ -2880,3 +2880,4 @@
 ## [2026-11-30] ingest | 20240103_53_derep -> critical-illness-mutual-aid-claim-case.md, ordinary-person-insurance-configuration-guide.md, ai-pm-insurance-domain-expertise.md
 ## [2026-11-30] ingest | 20240103_54_derep -> hanghai-volunteer-entry-playbook.md, xianyu-xiaohanghai-practical-case.md
 ## [2026-11-30] ingest | 20240103_55_derep -> taoduzhu-dawn-system-growth-methodology.md, annual-review-gap-diagnosis.md
+## [2026-11-30] ingest | 20240103_56_derep -> pinduoduo-no-inventory-playbook.md, pinduoduo-virtual-materials-case-feishu-archive.md
