@@ -2867,3 +2867,4 @@
 ## [2026-11-29] ingest | 20240103_40_derep -> xiaohongshu-no-inventory-supply-chain-playbook.md, xiaohongshu-store-coldstart-high-frequency-content-case.md
 ## [2026-11-29] ingest | 20240103_41_derep -> xianyu-pending-source-archive.md
 ## [2026-11-29] ingest | 20240103_42_derep -> xianyu-listing-eight-elements.md
+## [2026-11-29] ingest | 20240103_43_derep -> xianyu-secondhand-book-refined-operations-playbook.md, xianyu-platform-traffic-logic.md, xianyu-secondhand-book-high-ticket-data-selection.md
