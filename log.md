@@ -2827,3 +2827,4 @@
 ## [2026-11-29] ingest | 20240103_00_derep -> monthly-opportunity-analysis-report-202401.md
 ## [2026-11-29] ingest | 20240103_01_derep -> lazy-money-weekly-report-yuque-archive.md
 ## [2026-11-29] ingest | 20240103_02_derep -> money-cognition-7articles-yuque-pending-source-archive.md
+## [2026-11-29] ingest | 20240103_03_derep -> money-as-helping-others-value-exchange.md, product-advantage-whole-niche.md
