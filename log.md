@@ -2811,3 +2811,4 @@
 ## [2026-11-29] ingest | 20231226_28_derep -> telecom-operator-agent-case.md
 ## [2026-11-29] ingest | 20231226_29_derep -> healing-practitioner-enablement-coaching-playbook.md, private-domain-high-ticket-conversion-sop.md, paid-community-co-learning-playbook.md
 ## [2026-11-29] ingest | 20231226_30_derep -> xiaohongshu-operation-playbook.md, annual-review-gap-diagnosis.md, self-media-side-hustle-defense.md
+## [2026-11-29] ingest | 20231226_31_derep -> short-drama-cps-industry-chain-analysis.md, short-drama-entry-archetypes-analysis.md, short-drama-industry-insider-playbook.md
