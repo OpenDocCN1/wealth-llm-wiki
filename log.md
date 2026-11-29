@@ -2913,3 +2913,4 @@
 ## [2026-11-30] ingest | 20240109_23_derep -> xiaohongshu-paid-course-0to1-playbook.md, xiaohongshu-account-weight-cultivation.md, xiaohongshu-newbie-pitfalls-analysis.md
 ## [2026-11-30] ingest | 20240109_24_derep -> xiaohongshu-rpa-content-scraping-feishu-archive.md, yingdao-rpa-xiaohongshu-low-fans-explosive-product-playbook.md
 ## [2026-11-30] ingest | 20240109_25_derep -> xiaohongshu-maqiao-fishball-feishu-archive.md, xiaohongshu-self-owned-inventory-handmade-case.md
+## [2026-11-30] ingest | 20240109_26_derep -> xiaohongshu-matrix-influencer-ad-playbook.md, xiaohongshu-capcut-remix-workflow.md
