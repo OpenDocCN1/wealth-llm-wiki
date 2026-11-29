@@ -2893,3 +2893,4 @@
 ## [2026-11-30] ingest | 20240109_03_derep -> money-cognition-3articles-yuque-pending-source-archive.md
 ## [2026-11-30] ingest | 20240109_04_derep -> business-four-step-methodology.md
 ## [2026-11-30] ingest | 20240109_05_derep -> money-cognition-distilled-list.md, long-term-presistence-credibility.md, execution-over-ideas.md
+## [2026-11-30] ingest | 20240109_06_derep -> core-action-isolation-assembly-line-design.md, founder-delegation-system-design-upgrade.md, business-four-step-methodology.md
