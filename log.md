@@ -2788,3 +2788,4 @@
 ## [2026-11-29] ingest | 20231226_05_derep -> self-media-ecological-niche-playbook.md, queen-number-traffic-main-aggregation.md, private-domain-team-scaling-playbook.md
 ## [2026-11-29] ingest | 20231226_06_derep -> private-domain-course-selling-song-teacher-case.md, song-teacher-private-domain-course-feishu-archive.md
 ## [2026-11-29] ingest | 20231226_07_derep -> douyin-yuque-4-articles-archive.md
+## [2026-11-29] ingest | 20231226_08_derep -> hr-recruitment-agency-playbook.md
