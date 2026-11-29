@@ -2901,3 +2901,4 @@
 ## [2026-11-30] ingest | 20240109_11_derep -> money-mindset-2articles-yuque-pending-source-archive.md
 ## [2026-11-30] ingest | 20240109_12_derep -> time-management-principles-and-practice.md
 ## [2026-11-30] ingest | 20240109_13_derep -> energy-based-task-scheduling.md, light-start-validation-and-upstream-bet-risk.md, entrepreneur-inner-game-and-confidence.md
+## [2026-11-30] ingest | 20240109_14_derep -> video-account-yuque-6-articles-archive.md
