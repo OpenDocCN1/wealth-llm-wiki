@@ -2804,3 +2804,4 @@
 ## [2026-11-29] ingest | 20231226_21_derep -> liberty-university-edu-email-bulk-application-feishu-archive.md, saas-tool-account-proxy-monetization-playbook.md, google-search-overseas-account-arbitrage-playbook.md
 ## [2026-11-29] ingest | 20231226_22_derep -> other-yuque-14-articles-pending-source-archive.md
 ## [2026-11-29] ingest | 20231226_23_derep -> baidu-search-ads-niche-product-playbook.md, indie-tool-mvp-passive-income-loop.md
+## [2026-11-29] ingest | 20231226_24_derep -> douyin-vertical-niche-ip-matrix.md, personal-ip-three-content-lines-framework.md, private-domain-3plus1-co-progression-closing-method.md
