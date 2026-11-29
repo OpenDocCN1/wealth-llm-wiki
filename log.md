@@ -2833,3 +2833,4 @@
 ## [2026-11-29] ingest | 20240103_06_derep -> longge-yuminhong-entrepreneurship-reflection.md, startup-capital-allocation-discipline.md, joint-venture-partnership-boundary.md
 ## [2026-11-29] ingest | 20240103_07_derep -> business-strategy-boundary-and-second-curve.md
 ## [2026-11-29] ingest | 20240103_08_derep -> hotel-travel-photography-service-playbook.md
+## [2026-11-29] ingest | 20240103_09_derep -> restaurant-franchise-scam-playbook.md
