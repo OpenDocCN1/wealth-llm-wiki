@@ -2889,3 +2889,4 @@
 ## [2026-11-30] ingest | 20240103_62_derep -> tiktok-ads-product-selection-methodology.md, tiktok-shop-us-product-selection-pipiads-playbook.md
 ## [2026-11-30] ingest | 20240109_00_derep -> monthly-opportunity-analysis-report-202401.md
 ## [2026-11-30] ingest | 20240109_01_derep -> bilibili-video-data-analysis-playbook.md, bilibili-video-data-analysis-feishu-archive.md
+## [2026-11-30] ingest | 20240109_02_derep -> monthly-opportunity-analysis-report-202401.md, lazy-money-weekly-report-yuque-archive.md
