@@ -2830,3 +2830,4 @@
 ## [2026-11-29] ingest | 20240103_03_derep -> money-as-helping-others-value-exchange.md, product-advantage-whole-niche.md
 ## [2026-11-29] ingest | 20240103_04_derep -> longge-club-community-values-culture.md
 ## [2026-11-29] ingest | 20240103_05_derep -> ecological-niche-five-levels-framework.md, business-model-design-10m-scale.md, freelance-transition-case-library.md
+## [2026-11-29] ingest | 20240103_06_derep -> longge-yuminhong-entrepreneurship-reflection.md, startup-capital-allocation-discipline.md, joint-venture-partnership-boundary.md
