@@ -2779,3 +2779,4 @@
 ## [2026-11-29] ingest | 20231219_61_derep -> solopreneur-one-person-company-playbook.md, longge-collection-new-individual-entrepreneurship-observations-wechat-archive.md
 ## [2026-11-29] ingest | 20231219_62_derep -> blue-eye-samurai-animation-case-study.md
 ## [2026-11-29] ingest | 20231219_63_derep -> money-cognition-distilled-list.md
+## [2026-11-29] ingest | 20231219_64_derep -> zen-investment-thinking-framework.md
