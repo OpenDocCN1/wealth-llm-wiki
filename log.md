@@ -2906,3 +2906,4 @@
 ## [2026-11-30] ingest | 20240109_16_derep -> anqi-queen-number-viral-writing-coaching-feishu-archive.md, longge-club-community-values-culture.md, ai-queen-number-viral-matrix-playbook.md
 ## [2026-11-30] ingest | 20240109_17_derep -> video-account-rural-night-healing-playbook.md, video-account-rural-night-healing-feishu-archive.md
 ## [2026-11-30] ingest | 20240109_18_derep -> xiaolvshu-wechat-content-monetization-playbook.md, xiaolvshu-xiaohongshu-cross-platform-repurposing.md, content-creation-strategic-framework.md
+## [2026-11-30] ingest | 20240109_19_derep -> mao-han-queen-number-viral-formula-feishu-archive.md
