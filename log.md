@@ -2856,3 +2856,4 @@
 ## [2026-11-29] ingest | 20240103_29_derep -> lazysousuo-yuque-pending-source-archive.md
 ## [2026-11-29] ingest | 20240103_30_derep -> xiaohongshu-matrix-influencer-ad-playbook.md, xiaohongshu-capcut-remix-workflow.md, xiaohongshu-mcn-matrix-ad-monetization-playbook.md
 ## [2026-11-29] ingest | 20240103_31_derep -> better-xiaohongshu-3month-100k-feishu-archive.md
+## [2026-11-29] ingest | 20240103_32_derep -> xiaohongshu-wallpaper-illustration-playbook.md, xiaohongshu-wallpaper-account-feishu-archive.md
