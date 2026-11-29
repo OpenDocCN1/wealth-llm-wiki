@@ -2835,3 +2835,4 @@
 ## [2026-11-29] ingest | 20240103_08_derep -> hotel-travel-photography-service-playbook.md
 ## [2026-11-29] ingest | 20240103_09_derep -> restaurant-franchise-scam-playbook.md
 ## [2026-11-29] ingest | 20240103_10_derep -> core-action-isolation-assembly-line-design.md, food-service-operational-levers-playbook.md, execution-over-ideas.md
+## [2026-11-29] ingest | 20240103_11_derep -> money-skills-yuque-pending-source-archive.md
