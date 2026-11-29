@@ -2869,3 +2869,4 @@
 ## [2026-11-29] ingest | 20240103_42_derep -> xianyu-listing-eight-elements.md
 ## [2026-11-29] ingest | 20240103_43_derep -> xianyu-secondhand-book-refined-operations-playbook.md, xianyu-platform-traffic-logic.md, xianyu-secondhand-book-high-ticket-data-selection.md
 ## [2026-11-29] ingest | 20240103_44_derep -> offline-traffic-service-provider-playbook.md, community-group-buying-3dot0-team-store-playbook.md, courier-station-merchant-radar-agency-playbook.md
+## [2026-11-29] ingest | 20240103_45_derep -> offline-physical-pending-source-archive.md
