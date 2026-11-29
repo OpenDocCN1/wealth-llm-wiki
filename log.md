@@ -2794,3 +2794,4 @@
 ## [2026-11-29] ingest | 20231226_11_derep -> douyin-creative-collection-assistant-feishu-archive.md
 ## [2026-11-29] ingest | 20231226_12_derep -> (无沉淀)
 ## [2026-11-29] ingest | 20231226_13_derep -> xiaohongshu-store-voyage-student-feishu-archive.md, xiaohongshu-unmanned-live-streaming-playbook.md, college-student-community-accelerated-entrepreneurship-case-feishu-archive.md
+## [2026-11-29] ingest | 20231226_14_derep -> xiaohongshu-counterfeit-criminal-liability-case.md, xiaohongshu-monetization-pitfalls.md
