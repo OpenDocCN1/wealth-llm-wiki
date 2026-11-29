@@ -2910,3 +2910,4 @@
 ## [2026-11-30] ingest | 20240109_20_derep -> video-account-creator-revenue-sharing-playbook.md, content-creation-hook-and-holdback.md
 ## [2026-11-30] ingest | 20240109_21_derep -> xiaohongshu-yuque-8-articles-archive.md
 ## [2026-11-30] ingest | 20240109_22_derep -> xiaohongshu-outbound-travel-high-ticket-playbook.md
+## [2026-11-30] ingest | 20240109_23_derep -> xiaohongshu-paid-course-0to1-playbook.md, xiaohongshu-account-weight-cultivation.md, xiaohongshu-newbie-pitfalls-analysis.md
