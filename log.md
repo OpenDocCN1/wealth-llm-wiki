@@ -2784,3 +2784,4 @@
 ## [2026-11-29] ingest | 20231226_01_derep -> caicai-chatgpt-yearend-data-copy-feishu-archive.md
 ## [2026-11-29] ingest | 20231226_02_derep -> (无沉淀)
 ## [2026-11-29] ingest | 20231226_03_derep -> xiaohongshu-ai-moments-private-domain-feishu-archive.md, ai-assisted-wechat-moments-monetization-playbook.md
+## [2026-11-29] ingest | 20231226_04_derep -> video-account-aging-effect-feishu-archive.md, video-account-aging-effect-monetization-playbook.md
