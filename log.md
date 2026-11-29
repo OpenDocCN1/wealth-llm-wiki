@@ -2866,3 +2866,4 @@
 ## [2026-11-29] ingest | 20240103_39_derep -> xiaohongshu-tea-niche-matrix-incubation-playbook.md, xiaohongshu-tea-matrix-feishu-archive.md, xiaohongshu-matrix-amoeba-team-model.md
 ## [2026-11-29] ingest | 20240103_40_derep -> xiaohongshu-no-inventory-supply-chain-playbook.md, xiaohongshu-store-coldstart-high-frequency-content-case.md
 ## [2026-11-29] ingest | 20240103_41_derep -> xianyu-pending-source-archive.md
+## [2026-11-29] ingest | 20240103_42_derep -> xianyu-listing-eight-elements.md
