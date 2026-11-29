@@ -2838,3 +2838,4 @@
 ## [2026-11-29] ingest | 20240103_11_derep -> money-skills-yuque-pending-source-archive.md
 ## [2026-11-29] ingest | 20240103_12_derep -> startup-social-security-subsidy-playbook.md
 ## [2026-11-29] ingest | 20240103_13_derep -> self-developed-graphic-layout-tool-feishu-archive.md
+## [2026-11-29] ingest | 20240103_14_derep -> wechat-apple-dual-account-playbook.md
