@@ -22,6 +22,7 @@
 - [[ai-14articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `AI相关` `for_lazy` `合集归档` — 登记语雀 for_lazy 空间下《AI 相关》14 篇合集外链情报源，固化聚合入口与待补读状态，属空壳占位类归档，原文链接待补齐。
 - [[ai-17articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `AI相关` `for_lazy` `合集归档` — 登记语雀 for_lazy 空间下《AI 相关》17 篇合集外链情报源，固化聚合入口与待补读状态
 - [[ai-18articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `AI相关` `for_lazy` `合集归档` — 登记语雀 for_lazy 空间下《AI 相关》18 篇精选合集外链情报源，固化聚合入口与待补读状态
+- [[ai-2articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `AI相关` `for_lazy` `合集归档` — 固化语雀 for_lazy 空间下「AI 相关」2 篇合集外链情报源聚合入口与待补读状态，归属 agent-engineering 知识体系
 - [[ai-3articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `AI相关` `for_lazy` `合集归档` — 登记语雀 for_lazy 空间下《AI 相关》3 篇合集外链情报源，固化聚合入口与待补读状态
 - [[ai-4articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `AI相关` `for_lazy` `合集归档` — 登记语雀 for_lazy 空间下《AI 相关》4 篇合集外链情报源，固化聚合入口与待补读状态
 - [[ai-5articles-yuque-pending-source-archive]] `情报源登记` `待补读` `外链入口` `语雀` `AI相关` `for_lazy` `合集归档` — 登记语雀 for_lazy 空间下《AI 相关》5 篇合集外链情报源，固化聚合入口与待补读状态
