@@ -2849,3 +2849,4 @@
 ## [2026-11-29] ingest | 20240103_22_derep -> video-account-yuque-6-articles-archive.md
 ## [2026-11-29] ingest | 20240103_23_derep -> feng-queen-number-6figure-feishu-archive.md, feng-queen-number-6figure-case.md, queen-number-traffic-main-aggregation.md
 ## [2026-11-29] ingest | 20240103_24_derep -> longge-club-community-values-culture.md, community-offline-meetup-system.md, insurance-private-domain-community-marketing-case.md
+## [2026-11-29] ingest | 20240103_25_derep -> video-account-natural-flow-ecommerce-complete-playbook.md, video-account-live-script-system-playbook.md
