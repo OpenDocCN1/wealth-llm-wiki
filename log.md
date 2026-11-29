@@ -2858,3 +2858,4 @@
 ## [2026-11-29] ingest | 20240103_31_derep -> better-xiaohongshu-3month-100k-feishu-archive.md
 ## [2026-11-29] ingest | 20240103_32_derep -> xiaohongshu-wallpaper-illustration-playbook.md, xiaohongshu-wallpaper-account-feishu-archive.md
 ## [2026-11-29] ingest | 20240103_33_derep -> xiaohongshu-matrix-amoeba-team-model.md, private-domain-high-ticket-conversion-sop.md, xiaohongshu-education-course-matrix-to-private-funnel.md
+## [2026-11-29] ingest | 20240103_34_derep -> xiaohongshu-traffic-diversion-comprehensive-playbook.md, xiaohongshu-traffic-diversion-cognitive-framework.md
