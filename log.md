@@ -2776,3 +2776,4 @@
 ## [2026-11-29] ingest | 20231219_58_derep -> organization-standardization-and-talent-discipline.md, longge-club-community-values-culture.md, joint-venture-partnership-boundary.md
 ## [2026-11-29] ingest | 20231219_59_derep -> star-collection-yuque-pending-source-archive.md
 ## [2026-11-29] ingest | 20231219_60_derep -> wang-chuan-investment-philosophy.md, systematic-cognitive-enhancement-frameworks.md
+## [2026-11-29] ingest | 20231219_61_derep -> solopreneur-one-person-company-playbook.md, longge-collection-new-individual-entrepreneurship-observations-wechat-archive.md
