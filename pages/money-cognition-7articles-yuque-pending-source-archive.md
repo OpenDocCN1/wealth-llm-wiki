@@ -1,6 +1,6 @@
 ---
 title: 赚钱认知 7 篇合集 - 语雀 for_lazy 情报源登记
-description: 登记语雀 for_lazy 空间下《赚钱认知》7 篇合集外链情报源，固化聚合入口与待补读状态。该合集聚焦赚钱底层思维与认知升级，非碎片化鸡汤，适合副业、创业者慢读细品。
+description: 更新语雀 for_lazy 空间下『赚钱认知』7 篇合集外链情报源，补充懒人搜索👸号分享渠道与最新访问入口
 category: agent-engineering
 tags:
 - 情报源登记
@@ -13,7 +13,7 @@ tags:
 - for_lazy
 - 合集归档
 date: 2025-08-18
-updated: '2026-11-20'
+updated: '2026-11-29'
 ---
 
 ## 概览
@@ -22,8 +22,10 @@ updated: '2026-11-20'
 
 - **合集标题**：【赚钱认知】7 篇
 - **所在空间**：语雀 `for_lazy` 收藏夹
-- **聚合入口**：https://www.yuque.com/for_lazy/thfiu8/fqz8lgix5hcfme2r
-- **备用入口**（来自归档文章）：https://www.yuque.com/for_lazy/thfiu8/sfyps3x0ob6zldfv
+- **聚合入口（原有）**：https://www.yuque.com/for_lazy/thfiu8/fqz8lgix5hcfme2r
+- **备用入口（原有）**：https://www.yuque.com/for_lazy/thfiu8/sfyps3x0ob6zldfv
+- **最新访问入口（新增）**：https://www.yuque.com/for_lazy/thfiu8/qrpmcg12v7ku32t5
+- **分享渠道**：懒人搜索👸号（微信公众号）
 - **内容性质**：认知类合集，非实操 SOP，侧重思维模型与底层逻辑
 - **当前状态**：⏳ **待补读** —— 原文 7 篇标题、核心观点、方法论细节均未展开，需在语雀客户端内逐篇阅读后，再拆解入 [[money-cognition-distilled-list]]、[[money-cognition-ten-principles-framework]] 等结构化知识页面。
 
@@ -74,14 +76,21 @@ updated: '2026-11-20'
 > 我直接把原文入口放这里了，有需要自取：https://www.yuque.com/for_lazy/thfiu8/fqz8lgix5hcfme2r  
 > 先收藏起来，别急着看，找个安静的时间，一篇篇吃透。
 
+> 别再说找不到好资料了！今天分享一份精选合集——主题围绕“赚钱认知”，一共7篇文章。
+> 这份合集由懒人专属群内部共享，出自“懒人搜索”👸号。原文链接我放在下方，直接点开就能看：
+> https://www.yuque.com/for_lazy/thfiu8/qrpmcg12v7ku32t5
+> 先收藏，再慢慢消化，认真读收获更大。
+
 ## 维护备注
 
 - 本页为**情报源占位页**，不虚构原文内容，严格遵守「空壳占位、待补读再拆解」纪律。
 - 若链接失效，请在评论区反馈或通过 `for_lazy` 空间内站搜索「赚钱认知」定位最新入口。
 - 后续若发现该合集与既有 4/8/12 篇版本存在包含关系或重复，请在版本谱系表中备注去重判定结果。
 - **注意**：归档文章中提供了另一入口 `sfyps3x0ob6zldfv`，疑为同一合集的不同版本或历史快照，补读时请以最新可访问版本为准。
+- **本次更新**：新增「懒人搜索」👸号作为分享渠道来源，补充最新访问入口 `qrpmcg12v7ku32t5`，完善多入口互备机制。
 
 ## 来源
 
 - [20230829_02_derep](../sources/20230829_02_derep.md)
 - [20230905_01_derep](../sources/20230905_01_derep.md)
+- [20240103_02_derep](../sources/20240103_02_derep.md)
