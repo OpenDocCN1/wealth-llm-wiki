@@ -2791,3 +2791,5 @@
 ## [2026-11-29] ingest | 20231226_08_derep -> hr-recruitment-agency-playbook.md
 ## [2026-11-29] ingest | 20231226_09_derep -> douyin-k12-education-live-streaming-offline-course-feishu-archive.md, hanghai-volunteer-entry-playbook.md
 ## [2026-11-29] ingest | 20231226_10_derep -> douyin-comment-section-entrepreneurship-fans-diversion-playbook.md, douyin-comment-section-entrepreneurship-fans-feishu-archive.md
+## [2026-11-29] ingest | 20231226_11_derep -> douyin-creative-collection-assistant-feishu-archive.md
+## [2026-11-29] ingest | 20231226_12_derep -> (无沉淀)
