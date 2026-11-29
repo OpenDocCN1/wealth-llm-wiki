@@ -1889,7 +1889,7 @@
 - [[xiaohongshu-yuque-5-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `小红书` `运营干货` `合集归档` `for_lazy` `内容变现` `agent-engineering` — 登记语雀 for_lazy 空间下《📕》5 篇小红书运营干货合集外链情报源，固化聚合入口与待补读状态
 - [[xiaohongshu-yuque-6-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `小红书` `for_lazy` `合集归档` `内容变现` `agent-engineering` — 登记语雀 for_lazy 空间下《📕》6 篇小红书运营干货合集外链情报源，固化聚合入口与待补读状态，关联小红书运营、选品、引流、变现等结构化知识页面。
 - [[xiaohongshu-yuque-7-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `小红书` `for_lazy` `合集归档` `内容变现` `agent-engineering` — 登记语雀 for_lazy 空间下《📕》7 篇合集外链情报源，固化聚合入口与待补读状态
-- [[xiaohongshu-yuque-8-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `小红书` `运营干货` `合集归档` `for_lazy` `内容变现` — 登记语雀 for_lazy 空间下《【📕】8 篇》小红书运营干货合集外链情报源，固化聚合入口与待补读状态，归属 agent-engineering 知识体系
+- [[xiaohongshu-yuque-8-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `小红书` `运营干货` `合集归档` `for_lazy` `内容变现` `懒人搜索` `懒人专属群` — 登记语雀 for_lazy 空间下《【📕】8 篇》小红书运营干货合集外链情报源，固化聚合入口与待补读状态，补充具体外链地址、分享渠道（懒人搜索、懒人专属群）及结果口径，归属 agent-engineering 知识体系
 - [[xiaohongshu-yuque-9-articles-archive]] `情报源登记` `待补读` `外链入口` `语雀` `小红书` `运营干货` `合集归档` `for_lazy` `内容变现` — 登记语雀 for_lazy 空间下《【📕】9 篇》小红书运营干货合集外链情报源，固化聚合入口与待补读状态，归属 agent-engineering 知识体系
 - [[xiaohongshu-yuque-9papers-collection-archive]] `小红书` `运营干货` `情报源登记` `待补读` `外链入口` `语雀` `for_lazy` `📕` `agent-engineering` `社群分发` `红薯地` — 固化 for_lazy 语雀【📕】9篇、【📕 10 篇】、新增【📕 13 篇】三个运营干货合集外链，索引合集入口并标注原文待补读状态；补充『红薯地 10 篇精华合集』社群分享分发实例，确认该合集在语雀外部的二次传播路径与获取方式（评论区领取）
 - [[xiaohongshu-zen-meditation-travel-case]] `小红书` `禅修文旅` `禅旅赛道` `内容获客` `私域转化` `文旅变现` `团队实战` `分销代理` `高客单价` `赛道验证` — 复盘安小安团队在小红书操盘禅修文旅项目，7天仅靠小红书渠道实现7万+变现的完整实战路径，覆盖赛道趋势解读、产品打包逻辑、定价策略、公域引流方法、分销代理体系搭建、私域转化闭环全链路，迭代上一版30天5万+案例。

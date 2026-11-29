@@ -2908,3 +2908,4 @@
 ## [2026-11-30] ingest | 20240109_18_derep -> xiaolvshu-wechat-content-monetization-playbook.md, xiaolvshu-xiaohongshu-cross-platform-repurposing.md, content-creation-strategic-framework.md
 ## [2026-11-30] ingest | 20240109_19_derep -> mao-han-queen-number-viral-formula-feishu-archive.md
 ## [2026-11-30] ingest | 20240109_20_derep -> video-account-creator-revenue-sharing-playbook.md, content-creation-hook-and-holdback.md
+## [2026-11-30] ingest | 20240109_21_derep -> xiaohongshu-yuque-8-articles-archive.md
