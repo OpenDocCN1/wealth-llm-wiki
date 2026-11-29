@@ -2876,3 +2876,4 @@
 ## [2026-11-29] ingest | 20240103_49_derep -> takeout-overlord-meal-business-playbook.md
 ## [2026-11-29] ingest | 20240103_50_derep -> qixiao-2023-yearend-review-feishu-archive.md
 ## [2026-11-29] ingest | 20240103_51_derep -> red-envelope-cover-side-hustle-case.md
+## [2026-11-29] ingest | 20240103_52_derep -> baijiahao-search-topics-monetization-playbook.md
