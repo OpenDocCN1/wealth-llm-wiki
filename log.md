@@ -2885,3 +2885,4 @@
 ## [2026-11-30] ingest | 20240103_58_derep -> caihui-30days-5-launches-310k-feishu-archive.md
 ## [2026-11-30] ingest | 20240103_59_derep -> jingwen-wechat-moments-student-entrepreneurship-feishu-archive.md, friend-circle-auto-conversion-system.md, college-student-wechat-moments-ip-coaching-playbook.md
 ## [2026-11-30] ingest | 20240103_60_derep -> adult-products-miniprogram-private-domain-feishu-archive.md
+## [2026-11-30] ingest | 20240103_61_derep -> xiangshu-ershu-c-end-recycling-consignment-feishu-archive.md
