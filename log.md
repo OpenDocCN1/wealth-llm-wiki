@@ -2887,3 +2887,4 @@
 ## [2026-11-30] ingest | 20240103_60_derep -> adult-products-miniprogram-private-domain-feishu-archive.md
 ## [2026-11-30] ingest | 20240103_61_derep -> xiangshu-ershu-c-end-recycling-consignment-feishu-archive.md
 ## [2026-11-30] ingest | 20240103_62_derep -> tiktok-ads-product-selection-methodology.md, tiktok-shop-us-product-selection-pipiads-playbook.md
+## [2026-11-30] ingest | 20240109_00_derep -> monthly-opportunity-analysis-report-202401.md
