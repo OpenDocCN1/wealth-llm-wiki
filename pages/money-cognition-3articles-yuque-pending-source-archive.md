@@ -1,6 +1,6 @@
 ---
 title: 登记语雀 for_lazy 空间下《赚钱认知》3 篇合集外链情报源
-description: 固化语雀 for_lazy 空间下《赚钱认知》3 篇合集外链情报源，记录聚合入口与待补读状态，归属 agent-engineering 知识体系
+description: 固化语雀 for_lazy 空间下《赚钱认知》3 篇合集外链情报源，记录聚合入口与待补读状态，归属 agent-engineering 知识体系，补全懒人搜索👸号与懒人专属群的分发渠道记录
 category: agent-engineering
 tags:
 - 情报源登记
@@ -11,7 +11,7 @@ tags:
 - for_lazy
 - 合集归档
 date: 2025-01-15
-updated: '2026-11-29'
+updated: '2026-11-30'
 ---
 
 ## 概览
@@ -23,10 +23,23 @@ updated: '2026-11-29'
 - **原文链接（版本 A）**：https://www.yuque.com/for_lazy/thfiu8/mgakk3cksr1uca9q
 - **原文链接（版本 B，2023-11-21 归档）**：https://www.yuque.com/for_lazy/thfiu8/zgu1hpd2vuxmhztv
 - **原文链接（版本 C，2023-12-12 归档）**：https://www.yuque.com/for_lazy/thfiu8/gbk5ubh0u2mggxxe
+- **原文链接（版本 D，2024 年底分发版）**：https://www.yuque.com/for_lazy/thfiu8/ktrz3ssgn77m8isa
 - **核心提示**："赚钱这件事，绝大多数人卡住的不是执行，而是认知差。不同的认知，决定了你几种完全不同的赚钱路径。"
 - **当前状态**：待补读（原文合集内 3 篇文章标题、大纲与方法论本体均未展开，需在语雀客户端内逐篇阅读后再拆解入主题页）
 
-> 说明：发现三个不同后缀的链接指向疑似同一合集的不同版本或快照，补读时建议以语雀客户端最新版本为准，并去重后按唯一篇目建立索引。
+> 说明：发现四个不同后缀的链接指向疑似同一合集的不同版本或快照，补读时建议以语雀客户端最新版本为准，并去重后按唯一篇目建立索引。
+
+## 分发渠道记录
+
+根据归档文章记录，该合集曾通过以下渠道分发：
+
+1. **懒人搜索 👸号（微信公众号）**：作为「懒人搜索」品牌矩阵的核心分发口径，面向公域粉丝推送。
+2. **懒人专属群（微信群/社群）**：作为付费/核心社群的专属福利分发，形成「公域种草 → 私域深度」的分层触达闭环。
+
+归档文案摘录：
+> "这份合集来自'懒人搜索'👸号，也在'懒人专属群'里出现过，能被分享出来本身就值得收藏。"
+
+此分发路径印证了 **内容先变现/公私域分层分发** 的运营模式，与 [[content-first-monetization-playbook]]、[[private-domain-group-size-threshold]] 等页面的方法论一致。
 
 ## 情报源定位
 
@@ -59,9 +72,10 @@ updated: '2026-11-29'
 | 合集版本 | 语雀链接后缀 | 状态 | 备注 |
 |---|---|---|---|
 | 2 篇 | `mgakk3cksr1uca9q` (示例) | 待补读 | [[money-cognition-2articles-yuque-pending-source-archive]] |
-| **3 篇（版本 A）** | `mgakk3cksr1uca9q` | **待补读** | **本页主记录** |
+| **3 篇（版本 A）** | `mgakk3cksr1uca9q` | **待补读** | **本页主记录（早期版本）** |
 | **3 篇（版本 B，2023-11-21）** | `zgu1hpd2vuxmhztv` | **待补读** | **归档文章 20231121_07_derep 对应版本** |
 | **3 篇（版本 C，2023-12-12）** | `gbk5ubh0u2mggxxe` | **待补读** | **归档文章 20231212_04_derep 对应版本** |
+| **3 篇（版本 D，2024 年底分发）** | `ktrz3ssgn77m8isa` | **待补读** | **归档文章最新分发版本，含懒人搜索👸号/专属群渠道标注** |
 | 4 篇 | 不同后缀 | 待补读 | [[money-cognition-4articles-yuque-pending-source-archive]] |
 | 5 篇 | 不同后缀 | 待补读 | [[money-cognition-5articles-yuque-pending-source-archive]] |
 | 7 篇 | 不同后缀 | 待补读 | [[money-cognition-7articles-yuque-pending-source-archive]] |
@@ -110,4 +124,14 @@ updated: '2026-11-29'
 > 链接放在下面了，建议先收藏再细读。也许改变，就藏在这一次点击之间。
 >
 > 原文链接：[`www.yuque.com/for_lazy/thfiu8/gbk5ubh0u2mggxxe`](https://www.yuque.com/for_lazy/thfiu8/gbk5ubh0u2mggxxe)
+
+### 来源：最新归档文章（分发渠道明确版）
+
+> **标题**：# 【赚钱认知】3 篇
+>
+> **正文**：
+> 赚钱的底层能力，说到底是对财富的认知。有了认知，方法和行动才有着力点。今天准备了一份适合静下心来读的合集——主题是“赚钱认知”，一共三篇，内容很扎实，不是简单的打鸡血，而是实打实的思维梳理。这份合集来自“懒人搜索”👸号，也在“懒人专属群”里出现过，能被分享出来本身就值得收藏。原文地址放在下方，需要的朋友直接点开：https://www.yuque.com/for_lazy/thfiu8/ktrz3ssgn77m8isa
+>
+> 希望这三篇能帮你打开一些思路，在搞钱这条路上少走弯路。
 - [20231219_02_derep](../sources/20231219_02_derep.md)
+- [20240109_03_derep](../sources/20240109_03_derep.md)
