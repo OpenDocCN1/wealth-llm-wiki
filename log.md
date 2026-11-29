@@ -2857,3 +2857,4 @@
 ## [2026-11-29] ingest | 20240103_30_derep -> xiaohongshu-matrix-influencer-ad-playbook.md, xiaohongshu-capcut-remix-workflow.md, xiaohongshu-mcn-matrix-ad-monetization-playbook.md
 ## [2026-11-29] ingest | 20240103_31_derep -> better-xiaohongshu-3month-100k-feishu-archive.md
 ## [2026-11-29] ingest | 20240103_32_derep -> xiaohongshu-wallpaper-illustration-playbook.md, xiaohongshu-wallpaper-account-feishu-archive.md
+## [2026-11-29] ingest | 20240103_33_derep -> xiaohongshu-matrix-amoeba-team-model.md, private-domain-high-ticket-conversion-sop.md, xiaohongshu-education-course-matrix-to-private-funnel.md
