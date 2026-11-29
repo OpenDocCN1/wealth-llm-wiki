@@ -2874,3 +2874,4 @@
 ## [2026-11-29] ingest | 20240103_47_derep -> physical-store-acquisition-ten-rules.md, physical-store-local-short-video-playbook.md, private-domain-high-ticket-conversion-sop.md
 ## [2026-11-29] ingest | 20240103_48_derep -> other-yuque-14-articles-pending-source-archive.md
 ## [2026-11-29] ingest | 20240103_49_derep -> takeout-overlord-meal-business-playbook.md
+## [2026-11-29] ingest | 20240103_50_derep -> qixiao-2023-yearend-review-feishu-archive.md
