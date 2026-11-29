@@ -2852,3 +2852,4 @@
 ## [2026-11-29] ingest | 20240103_25_derep -> video-account-natural-flow-ecommerce-complete-playbook.md, video-account-live-script-system-playbook.md
 ## [2026-11-29] ingest | 20240103_26_derep -> jin-sixi-video-account-shop-2023-yearend-review.md, jin-sixi-video-account-shop-yuque-archive.md
 ## [2026-11-29] ingest | 20240103_27_derep -> video-account-live-sticker-feishu-archive.md
+## [2026-11-29] ingest | 20240103_28_derep -> video-account-live-data-dashboard-funnel-optimization.md, video-account-live-host-team-management.md
