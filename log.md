@@ -2823,3 +2823,4 @@
 ## [2026-11-29] ingest | 20231226_40_derep -> knowledge-worker-health-management-playbook.md
 ## [2026-11-29] ingest | 20231226_41_derep -> organization-standardization-and-talent-discipline.md
 ## [2026-11-29] ingest | 20231226_42_derep -> wang-chuan-investment-philosophy.md
+## [2026-11-29] ingest | 202401 -> monthly-opportunity-analysis-report-202401.md, software-solution-groups-202401.md
