@@ -2899,3 +2899,4 @@
 ## [2026-11-30] ingest | 20240109_09_derep -> web-rpa-tool-selection-and-troubleshooting.md, rpa-mac-cloud-computer-feishu-archive.md
 ## [2026-11-30] ingest | 20240109_10_derep -> video-account-rpa-batch-publishing-playbook.md, yingdao-rpa-beginner-learning-guide.md, rpa-knowledge-worker-automation-playbook.md
 ## [2026-11-30] ingest | 20240109_11_derep -> money-mindset-2articles-yuque-pending-source-archive.md
+## [2026-11-30] ingest | 20240109_12_derep -> time-management-principles-and-practice.md
