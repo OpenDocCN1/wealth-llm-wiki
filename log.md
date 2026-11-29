@@ -2773,3 +2773,4 @@
 ## [2026-11-29] ingest | 20231219_55_derep -> xiaohongshu-suzi-companion-playbook.md, xiaohongshu-local-high-ticket-diversion-playbook.md
 ## [2026-11-29] ingest | 20231219_56_derep -> self-media-ecological-niche-playbook.md, long-term-presistence-credibility.md
 ## [2026-11-29] ingest | 20231219_57_derep -> male-grooming-niche-offline-playbook.md, physical-store-local-short-video-playbook.md, private-domain-high-ticket-conversion-sop.md
+## [2026-11-29] ingest | 20231219_58_derep -> organization-standardization-and-talent-discipline.md, longge-club-community-values-culture.md, joint-venture-partnership-boundary.md
