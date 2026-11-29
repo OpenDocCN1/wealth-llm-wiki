@@ -2780,3 +2780,4 @@
 ## [2026-11-29] ingest | 20231219_62_derep -> blue-eye-samurai-animation-case-study.md
 ## [2026-11-29] ingest | 20231219_63_derep -> money-cognition-distilled-list.md
 ## [2026-11-29] ingest | 20231219_64_derep -> zen-investment-thinking-framework.md
+## [2026-11-29] ingest | 20231226_00_derep -> longge-weekly-report-archive.md
