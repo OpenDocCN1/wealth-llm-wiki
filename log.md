@@ -2872,3 +2872,4 @@
 ## [2026-11-29] ingest | 20240103_45_derep -> offline-physical-pending-source-archive.md
 ## [2026-11-29] ingest | 20240103_46_derep -> pet-supplies-delivery-operations-playbook.md, meituan-local-life-platform-layout.md
 ## [2026-11-29] ingest | 20240103_47_derep -> physical-store-acquisition-ten-rules.md, physical-store-local-short-video-playbook.md, private-domain-high-ticket-conversion-sop.md
+## [2026-11-29] ingest | 20240103_48_derep -> other-yuque-14-articles-pending-source-archive.md
