@@ -2809,3 +2809,4 @@
 ## [2026-11-29] ingest | 20231226_26_derep -> baidu-search-ads-niche-product-playbook.md
 ## [2026-11-29] ingest | 20231226_27_derep -> baidu-digital-human-live-streaming-playbook.md
 ## [2026-11-29] ingest | 20231226_28_derep -> telecom-operator-agent-case.md
+## [2026-11-29] ingest | 20231226_29_derep -> healing-practitioner-enablement-coaching-playbook.md, private-domain-high-ticket-conversion-sop.md, paid-community-co-learning-playbook.md
