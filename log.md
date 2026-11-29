@@ -2847,3 +2847,4 @@
 ## [2026-11-29] ingest | 20240103_20_derep -> qianlaoyi-douyin-green-screen-hand-broadcast-feishu-archive.md, douyin-unmanned-live-streaming-playbook.md, video-account-single-product-live-playbook.md
 ## [2026-11-29] ingest | 20240103_21_derep -> zhifan-xiaohongshu-black-friday-haul-feishu-archive.md
 ## [2026-11-29] ingest | 20240103_22_derep -> video-account-yuque-6-articles-archive.md
+## [2026-11-29] ingest | 20240103_23_derep -> feng-queen-number-6figure-feishu-archive.md, feng-queen-number-6figure-case.md, queen-number-traffic-main-aggregation.md
