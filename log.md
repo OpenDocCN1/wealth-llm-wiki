@@ -2921,3 +2921,4 @@
 ## [2026-11-30] ingest | 20240109_31_derep -> cj-affiliate-commission-junction-guide.md, domestic-cpa-task-platform-case-study.md
 ## [2026-11-30] ingest | 20240109_32_derep -> outbound-payment-infrastructure-playbook.md, paddle-account-setup-guide.md
 ## [2026-11-30] ingest | 20240109_33_derep -> tiktok-shop-us-product-selection-pipiads-playbook.md, tiktok-shop-full-management-model.md
+## [2026-11-30] ingest | 20240109_34_derep -> overseas-tool-app-selection-methodology.md
