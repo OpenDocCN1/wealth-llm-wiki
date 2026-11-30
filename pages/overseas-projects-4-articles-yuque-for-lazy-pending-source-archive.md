@@ -12,12 +12,12 @@ tags:
 - 合集归档
 - for_lazy
 date: 2025-01-15
-updated: '2026-11-25'
+updated: '2026-11-30'
 ---
 
 ## 概述
 
-本页固化语雀 `for_lazy` 空间下标题为 **「【海外项目】共收录4篇」** 的合集外链入口，作为情报源占位页纳入知识库索引。原文仅提供聚合入口，未展开单篇标题与方法论细节，属**空壳占位类归档**，需后续在语雀客户端内逐篇补读后再拆解入主题页。
+本页固化语雀 `for_lazy` 空间下标题为 **「海外项目合集｜共 4 篇干货」** 的合集外链入口，作为情报源占位页纳入知识库索引。原文仅提供聚合入口，未展开单篇标题与方法论细节，属**空壳占位类归档**，需后续在语雀客户端内逐篇补读后再拆解入主题页。
 
 ## 入口信息
 
@@ -25,9 +25,10 @@ updated: '2026-11-25'
 |------|------|
 | **来源平台** | 语雀 |
 | **空间** | `for_lazy` |
-| **合集标题** | 【海外项目】共收录4篇 |
-| **外链地址** | <https://www.yuque.com/for_lazy/thfiu8/cxgp1fehqf0urip3> |
+| **合集标题** | 海外项目合集｜共 4 篇干货 |
+| **外链地址** | <https://www.yuque.com/for_lazy/thfiu8/isvi0mgp734bkrxw> |
 | **登记日期** | 2025-01-15 |
+| **分发渠道** | 👸号「懒人搜索」、懒人专属群 |
 | **状态** | 待补读（原文未展开单篇内容） |
 
 ## 归档上下文
@@ -37,6 +38,7 @@ updated: '2026-11-25'
   - [[overseas-projects-5-articles-yuque-pending-source-archive]]
   - [[overseas-projects-8-articles-yuque-pending-source-archive]]
 - 另有一版由 **静水流深** 整理的 3 篇合集，已登记为 [[overseas-projects-three-articles-archive]]，含英文工具站、Wise 套利、联盟营销等实战复盘。
+- 本合集为 `for_lazy` 空间内的第 4 个版本（链接后缀 `isvi0mgp734bkrxw`），与既有 3 篇版（`cxgp1fehqf0urip3`）为不同收录批次。
 
 ## 后续处理建议
 
@@ -57,4 +59,4 @@ updated: '2026-11-25'
 
 ## 来源
 
-- [20231107_47_derep](../sources/20231107_47_derep.md)
+- [20240109_30_derep](../sources/20240109_30_derep.md)
