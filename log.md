@@ -2926,3 +2926,4 @@
 ## [2026-11-30] ingest | 20240109_36_derep -> douyin-weixiao-product-promotion-feishu-archive.md
 ## [2026-11-30] ingest | 20240109_37_derep -> qixiao-freelancer-handbook-feishu-archive.md
 ## [2026-11-30] ingest | 20240109_38_derep -> gallup-strengths-2-chinese-interpretation-feishu-archive.md
+## [2026-11-30] ingest | 20240109_39_derep -> navia-instax-street-vending-feishu-archive.md, qixi-flower-street-vending-playbook.md
