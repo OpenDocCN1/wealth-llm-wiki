@@ -2924,3 +2924,4 @@
 ## [2026-11-30] ingest | 20240109_34_derep -> overseas-tool-app-selection-methodology.md
 ## [2026-11-30] ingest | 20240109_35_derep -> other-yuque-9-articles-pending-source-archive.md
 ## [2026-11-30] ingest | 20240109_36_derep -> douyin-weixiao-product-promotion-feishu-archive.md
+## [2026-11-30] ingest | 20240109_37_derep -> qixiao-freelancer-handbook-feishu-archive.md
