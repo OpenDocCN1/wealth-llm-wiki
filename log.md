@@ -2918,3 +2918,4 @@
 ## [2026-11-30] ingest | 20240109_28_derep -> xiaohongshu-paid-community-launch-case.md, xiaohongshu-traffic-diversion-comprehensive-playbook.md, xiaohongshu-viral-content-production-system.md
 ## [2026-11-30] ingest | 20240109_29_derep -> xiaohongshu-blue-ocean-keyword-domination-playbook.md, xiaohongshu-keyword-tool-viral-topic-selection.md, xiaohongshu-matrix-amoeba-team-model.md
 ## [2026-11-30] ingest | 20240109_30_derep -> overseas-projects-4-articles-yuque-for-lazy-pending-source-archive.md
+## [2026-11-30] ingest | 20240109_31_derep -> cj-affiliate-commission-junction-guide.md, domestic-cpa-task-platform-case-study.md
